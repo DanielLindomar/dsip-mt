@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Auditoria de classificação, sobreposição temática e assimetria de visibilidade entre as cinco áreas-chave, em um corpus de 8.690 trabalhos recuperados no OpenAlex">
+
+<title>Análise bibliométrica do corpus bilíngue sobre o Pantanal – Observatório DSIP-MT</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../assets/favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-0eca588f5a8880a216a5a01961afba28.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../assets/logo-unemat-branco.png" alt="UNEMAT — Universidade do Estado de Mato Grosso" class="navbar-logo light-content">
+    <img src="../assets/logo-unemat-branco.png" alt="UNEMAT — Universidade do Estado de Mato Grosso" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Observatório DSIP-MT</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../municipios/index.html"> 
+<span class="menu-text">Municípios</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../indicadores/index.html"> 
+<span class="menu-text">Indicadores</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-dimensões" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Dimensões</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-dimensões">    
+        <li>
+    <a class="dropdown-item" href="../dimensoes/d1.html">
+ <span class="dropdown-text">D1 · Perfil econômico-produtivo</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../dimensoes/d2.html">
+ <span class="dropdown-text">D2 · Áreas de especial interesse</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../dimensoes/d3.html">
+ <span class="dropdown-text">D3 · Perfil sociodemográfico</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../dimensoes/d4.html">
+ <span class="dropdown-text">D4 · Perfil ambiental</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../dimensoes/d5.html">
+ <span class="dropdown-text">D5 · Infraestrutura</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../dimensoes/d6.html">
+ <span class="dropdown-text">D6 · Gestão pública</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-revisão-de-literatura" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Revisão de literatura</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-revisão-de-literatura">    
+        <li>
+    <a class="dropdown-item" href="../revisao/index.html">
+ <span class="dropdown-text">As cinco áreas-chave</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../revisao/economica.html">
+ <span class="dropdown-text">Econômica</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../revisao/infraestrutura.html">
+ <span class="dropdown-text">Infraestrutura</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../revisao/setor-publico.html">
+ <span class="dropdown-text">Setor Público</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../revisao/sociodemografica.html">
+ <span class="dropdown-text">Sociodemográfica</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../revisao/ambiental.html">
+ <span class="dropdown-text">Ambiental</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../revisao/estudos.html">
+ <span class="dropdown-text">Estudos do corpus (todas as áreas)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../revisao/bibliometria.html">
+ <span class="dropdown-text">Análise bibliométrica (corpus bilíngue)</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../dados/index.html"> 
+<span class="menu-text">Dados</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca/index.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sobre.html"> 
+<span class="menu-text">Sobre</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Nesta página</h2>
+   
+  <ul class="collapse">
+  <li><a href="#o-corpus" id="toc-o-corpus" class="nav-link active" data-scroll-target="#o-corpus">O corpus</a></li>
+  <li><a href="#auditoria-da-correspondência" id="toc-auditoria-da-correspondência" class="nav-link" data-scroll-target="#auditoria-da-correspondência">Auditoria da correspondência</a></li>
+  <li><a href="#contribuição-dos-descritores-em-inglês" id="toc-contribuição-dos-descritores-em-inglês" class="nav-link" data-scroll-target="#contribuição-dos-descritores-em-inglês">Contribuição dos descritores em inglês</a></li>
+  <li><a href="#sobreposição-entre-as-áreas" id="toc-sobreposição-entre-as-áreas" class="nav-link" data-scroll-target="#sobreposição-entre-as-áreas">Sobreposição entre as áreas</a></li>
+  <li><a href="#base-empírica-para-análises-relacionais" id="toc-base-empírica-para-análises-relacionais" class="nav-link" data-scroll-target="#base-empírica-para-análises-relacionais">Base empírica para análises relacionais</a></li>
+  <li><a href="#dinâmica-temporal" id="toc-dinâmica-temporal" class="nav-link" data-scroll-target="#dinâmica-temporal">Dinâmica temporal</a></li>
+  <li><a href="#idioma-visibilidade-e-colaboração" id="toc-idioma-visibilidade-e-colaboração" class="nav-link" data-scroll-target="#idioma-visibilidade-e-colaboração">Idioma, visibilidade e colaboração</a></li>
+  <li><a href="#limitações" id="toc-limitações" class="nav-link" data-scroll-target="#limitações">Limitações</a></li>
+  <li><a href="#relação-com-a-revisão-de-literatura-do-projeto" id="toc-relação-com-a-revisão-de-literatura-do-projeto" class="nav-link" data-scroll-target="#relação-com-a-revisão-de-literatura-do-projeto">Relação com a revisão de literatura do projeto</a></li>
+  <li><a href="#documentos-e-dados" id="toc-documentos-e-dados" class="nav-link" data-scroll-target="#documentos-e-dados">Documentos e dados</a></li>
+  <li><a href="#como-citar" id="toc-como-citar" class="nav-link" data-scroll-target="#como-citar">Como citar</a></li>
+  </ul>
+<div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/DanielLindomar/dsip-mt/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Análise bibliométrica do corpus bilíngue sobre o Pantanal</h1>
+</div>
+
+<div>
+  <div class="description">
+    Auditoria de classificação, sobreposição temática e assimetria de visibilidade entre as cinco áreas-chave, em um corpus de 8.690 trabalhos recuperados no OpenAlex
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="faixa-versao">
+<p>Análise de autoria de <strong>Ernandes Sobreira Oliveira Junior</strong>, membro da equipe do Projeto DSIP-MT, concluída em agosto de 2026. Esta página apresenta os principais resultados; o texto integral, as bases e o <em>script</em> encontram-se ao final, em <a href="#documentos-e-dados">Documentos e dados</a>.</p>
+</div>
+<div class="callout callout-style-default callout-important callout-titled" title="Corpus distinto do corpus da revisão sistemática">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Importante</span>Corpus distinto do corpus da revisão sistemática
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>O corpus aqui analisado <strong>não</strong> corresponde ao da <a href="../revisao/index.html">revisão de literatura das cinco áreas-chave</a>. Trata-se de um levantamento bibliométrico amplo, formado pelos trabalhos indexados no OpenAlex que mencionam o Pantanal e satisfazem ao menos uma das trinta expressões de busca do Protocolo 1, sem recorte temporal e sem triagem de relevância. A revisão sistemática, por sua vez, apoia-se em buscas próprias no Portal de Periódicos da CAPES, na SciELO e na Scopus, restritas ao período de 2011 a 2026, seguidas de triagem e de leitura dos estudos. Por essa razão, os totais desta página não são comparáveis aos da revisão.</p>
+</div>
+</div>
+<section id="o-corpus" class="level2">
+<h2 class="anchored" data-anchor-id="o-corpus">O corpus</h2>
+<div class="kpi-grade">
+<div class="kpi"><div class="kpi-rotulo">Trabalhos distintos</div><div class="kpi-valor">8.690</div><div class="kpi-meta">publicados entre 1927 e 2026</div></div>
+<div class="kpi"><div class="kpi-rotulo">Acrescentados pelos descritores em inglês</div><div class="kpi-valor">4.042</div><div class="kpi-meta">ante 4.648 da versão em português</div></div>
+<div class="kpi"><div class="kpi-rotulo">Índice h do corpus</div><div class="kpi-valor">104</div><div class="kpi-meta">63 na versão em português</div></div>
+<div class="kpi"><div class="kpi-rotulo">Em acesso aberto</div><div class="kpi-valor">73,2%</div><div class="kpi-meta">6.358 trabalhos</div></div>
+<div class="kpi"><div class="kpi-rotulo">Arestas de citação</div><div class="kpi-valor">135.404</div><div class="kpi-meta">3.984 trabalhos com referências indexadas</div></div>
+</div>
+<p>A coleta teve origem na verificação da estratégia de busca prevista no Protocolo 1. Constatou-se, em teste realizado no Portal de Periódicos da CAPES em 17/08/2026, que a forma de escrita da expressão alterava o resultado em mais de uma ordem de grandeza: a expressão digitada sem agrupamento dos termos alternativos recuperou 20.056 registros, volume superior ao universo de 3.793 trabalhos que mencionam o Pantanal na base, ao passo que a forma com parênteses recuperou 529. Verificou-se, ainda, que o índice de busca por assunto do Portal opera sobre dados do OpenAlex, razão pela qual a extração passou a ser realizada diretamente nessa base, que oferece as referências citadas, as afiliações institucionais e as contagens de citação.</p>
+<p>Foram recuperados 10.449 registros cujo título ou resumo contém o termo Pantanal. As trinta expressões do protocolo foram, então, aplicadas localmente a esse universo, o que tornou a lógica booleana controlada e cada correspondência auditável. Com os descritores em português, obtiveram-se 4.648 trabalhos; com a reaplicação das expressões em inglês, o corpus alcançou 8.690 trabalhos, sem perda de nenhum registro da versão anterior. Do total, 4.122 trabalhos estão publicados em português, 3.599 em inglês, 227 em espanhol e 62 em outros idiomas, com predomínio de artigos de periódico (6.163), seguidos de dissertações e teses (1.074).</p>
+</section>
+<section id="auditoria-da-correspondência" class="level2">
+<h2 class="anchored" data-anchor-id="auditoria-da-correspondência">Auditoria da correspondência</h2>
+<p>A correspondência entre os termos de busca e os textos foi verificada por subcadeia, critério que reproduz o operador “contém” do Portal, mas que admite casamentos indevidos: o termo <em>rios</em> ocorre em <em>vários</em> e <em>territórios</em>, <em>cultura</em> em <em>agricultura</em> e <em>road</em> em <em>broad</em>. A auditoria classificou cada ocorrência como autônoma, como derivação legítima (a exemplo de <em>watershed</em> para <em>water</em>) ou como correspondência espúria, e reteve os registros com ao menos uma ocorrência das duas primeiras categorias.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="bibliometria_figuras/fig1_correspondencias_espurias.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figura 1 — Correspondências espúrias por expressão de busca e por idioma dos descritores, para as expressões com pelo menos cem registros recuperados e taxa de erro igual ou superior a 5% em algum idioma."><img src="bibliometria_figuras/fig1_correspondencias_espurias.png" class="img-fluid figure-img" alt="Gráfico de barras com a taxa de correspondências espúrias por expressão de busca, em português e em inglês"></a></p>
+<figcaption>Figura 1 — Correspondências espúrias por expressão de busca e por idioma dos descritores, para as expressões com pelo menos cem registros recuperados e taxa de erro igual ou superior a 5% em algum idioma.</figcaption>
+</figure>
+</div>
+<p>O erro distribui-se de forma assimétrica entre os idiomas e é específico de cada expressão. A expressão b.1 (águas ou rios) apresenta 71,6% de erro em português e 2,3% em inglês; a expressão d.1 (estrada, rodovia, hidrovia) inverte o padrão, com erro nulo em português e 35,4% em inglês; e a expressão a.4 (cultura ou diversidade) apresenta erro elevado em ambos, de 41,1% e 66,0%. Depreende-se que o erro depende da produtividade morfológica de cada termo no idioma considerado, e não do idioma em si, de modo que nenhum dos dois conjuntos de descritores se mostra sistematicamente mais confiável.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="bibliometria_figuras/fig2_areas_antes_depois.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figura 2 — Número de trabalhos por área-chave antes e depois da auditoria de correspondência."><img src="bibliometria_figuras/fig2_areas_antes_depois.png" class="img-fluid figure-img" alt="Gráfico de barras com o número de trabalhos por área-chave na classificação original e na corrigida"></a></p>
+<figcaption>Figura 2 — Número de trabalhos por área-chave antes e depois da auditoria de correspondência.</figcaption>
+</figure>
+</div>
+<table class="table-striped caption-top table">
+<caption>Efeito da auditoria de correspondência sobre as áreas-chave</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Área-chave</th>
+<th style="text-align: right;">Original</th>
+<th style="text-align: right;">Corrigida</th>
+<th style="text-align: right;">Perda</th>
+<th style="text-align: right;">Exclusivos da área</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Ambiental</td>
+<td style="text-align: right;">5.847</td>
+<td style="text-align: right;">5.185</td>
+<td style="text-align: right;">11,3%</td>
+<td style="text-align: right;">1.017</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sociodemográfica</td>
+<td style="text-align: right;">6.594</td>
+<td style="text-align: right;">4.802</td>
+<td style="text-align: right;">27,2%</td>
+<td style="text-align: right;">1.401</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Econômica</td>
+<td style="text-align: right;">3.922</td>
+<td style="text-align: right;">3.737</td>
+<td style="text-align: right;">4,7%</td>
+<td style="text-align: right;">691</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Infraestrutura</td>
+<td style="text-align: right;">1.997</td>
+<td style="text-align: right;">1.782</td>
+<td style="text-align: right;">10,8%</td>
+<td style="text-align: right;">216</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Setor Público</td>
+<td style="text-align: right;">258</td>
+<td style="text-align: right;">249</td>
+<td style="text-align: right;">3,5%</td>
+<td style="text-align: right;">9</td>
+</tr>
+</tbody>
+</table>
+<p>Após a correção, 280 trabalhos deixam de pertencer a qualquer área e 2.421 perdem ao menos uma. A área sociodemográfica é a mais afetada, em decorrência da expressão a.4, e passa de maior a segunda maior área do corpus, ultrapassada pela ambiental.</p>
+</section>
+<section id="contribuição-dos-descritores-em-inglês" class="level2">
+<h2 class="anchored" data-anchor-id="contribuição-dos-descritores-em-inglês">Contribuição dos descritores em inglês</h2>
+<table class="table-striped caption-top table">
+<caption>Perfil dos registros preexistentes e dos acrescentados pela ampliação bilíngue</caption>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Característica</th>
+<th style="text-align: right;">Registros da versão em português</th>
+<th style="text-align: right;">Registros acrescentados</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Trabalhos</td>
+<td style="text-align: right;">4.648</td>
+<td style="text-align: right;">4.042</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Publicados em inglês</td>
+<td style="text-align: right;">953 (20,5%)</td>
+<td style="text-align: right;">2.646 (65,5%)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Publicados em português</td>
+<td style="text-align: right;">3.210 (69,1%)</td>
+<td style="text-align: right;">912 (22,6%)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Citações, média</td>
+<td style="text-align: right;">5,2</td>
+<td style="text-align: right;">12,3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Citações, mediana</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Artigos de periódico</td>
+<td style="text-align: right;">3.225 (69,4%)</td>
+<td style="text-align: right;">2.938 (72,7%)</td>
+</tr>
+</tbody>
+</table>
+<p>Os trabalhos acrescentados são mais citados que os preexistentes (delta de Cliff de 0,232), e o total de citações do corpus passa de 23.950 para 73.603. A contribuição não é uniforme entre as áreas: provêm exclusivamente da busca em inglês 47,1% dos trabalhos de infraestrutura, 45,1% dos ambientais, 41,1% dos sociodemográficos e 37,7% dos econômicos, ante apenas 23,3% dos de setor público. Mesmo com o corpus duplicado, a área de setor público permanece com 249 trabalhos, o equivalente a 2,9% do total, o que indica que a escassez de literatura sobre gestão pública no Pantanal não decorre do idioma dos descritores.</p>
+</section>
+<section id="sobreposição-entre-as-áreas" class="level2">
+<h2 class="anchored" data-anchor-id="sobreposição-entre-as-áreas">Sobreposição entre as áreas</h2>
+<p>As cinco áreas sobrepõem-se amplamente: 3.150 trabalhos pertencem a duas áreas, 1.607 a três, 295 a quatro e 24 às cinco. A associação entre cada par de áreas foi avaliada por teste exato de Fisher, com correção de Holm para as dez comparações.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="bibliometria_figuras/fig3_sobreposicao_areas.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figura 3 — Sobreposição entre áreas-chave na classificação corrigida. A diagonal apresenta o tamanho de cada área; as demais células, o número de trabalhos comuns e a razão entre esse valor e o esperado sob independência."><img src="bibliometria_figuras/fig3_sobreposicao_areas.png" class="img-fluid figure-img" style="width:75.0%" alt="Matriz de sobreposição entre as cinco áreas-chave"></a></p>
+<figcaption>Figura 3 — Sobreposição entre áreas-chave na classificação corrigida. A diagonal apresenta o tamanho de cada área; as demais células, o número de trabalhos comuns e a razão entre esse valor e o esperado sob independência.</figcaption>
+</figure>
+</div>
+<table class="table-striped caption-top table">
+<caption>Associação entre pares de áreas-chave (teste exato de Fisher com correção de Holm)</caption>
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Par de áreas</th>
+<th style="text-align: right;">Observado</th>
+<th style="text-align: right;">Esperado</th>
+<th style="text-align: right;">Razão</th>
+<th style="text-align: right;">Razão de chances</th>
+<th style="text-align: right;">phi</th>
+<th style="text-align: right;">p (Holm)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Econômica × Setor Público</td>
+<td style="text-align: right;">153</td>
+<td style="text-align: right;">107,1</td>
+<td style="text-align: right;">1,43</td>
+<td style="text-align: right;">2,16</td>
+<td style="text-align: right;">0,064</td>
+<td style="text-align: right;">2,1 × 10⁻⁸</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ambiental × Setor Público</td>
+<td style="text-align: right;">186</td>
+<td style="text-align: right;">148,6</td>
+<td style="text-align: right;">1,25</td>
+<td style="text-align: right;">2,03</td>
+<td style="text-align: right;">0,053</td>
+<td style="text-align: right;">2,7 × 10⁻⁶</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sociodemográfica × Setor Público</td>
+<td style="text-align: right;">160</td>
+<td style="text-align: right;">137,6</td>
+<td style="text-align: right;">1,16</td>
+<td style="text-align: right;">1,47</td>
+<td style="text-align: right;">0,031</td>
+<td style="text-align: right;">0,013</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ambiental × Infraestrutura</td>
+<td style="text-align: right;">1.199</td>
+<td style="text-align: right;">1.063,3</td>
+<td style="text-align: right;">1,13</td>
+<td style="text-align: right;">1,51</td>
+<td style="text-align: right;">0,079</td>
+<td style="text-align: right;">9,2 × 10⁻¹³</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Econômica × Infraestrutura</td>
+<td style="text-align: right;">841</td>
+<td style="text-align: right;">766,3</td>
+<td style="text-align: right;">1,10</td>
+<td style="text-align: right;">1,24</td>
+<td style="text-align: right;">0,043</td>
+<td style="text-align: right;">2,8 × 10⁻⁴</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ambiental × Econômica</td>
+<td style="text-align: right;">2.290</td>
+<td style="text-align: right;">2.229,7</td>
+<td style="text-align: right;">1,03</td>
+<td style="text-align: right;">1,13</td>
+<td style="text-align: right;">0,029</td>
+<td style="text-align: right;">0,016</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ambiental × Sociodemográfica</td>
+<td style="text-align: right;">2.645</td>
+<td style="text-align: right;">2.865,2</td>
+<td style="text-align: right;">0,92</td>
+<td style="text-align: right;">0,65</td>
+<td style="text-align: right;">−0,104</td>
+<td style="text-align: right;">2,8 × 10⁻²¹</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Infraestrutura × Setor Público</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">51,1</td>
+<td style="text-align: right;">0,86</td>
+<td style="text-align: right;">0,83</td>
+<td style="text-align: right;">−0,012</td>
+<td style="text-align: right;">0,30</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sociodemográfica × Econômica</td>
+<td style="text-align: right;">1.736</td>
+<td style="text-align: right;">2.065,0</td>
+<td style="text-align: right;">0,84</td>
+<td style="text-align: right;">0,53</td>
+<td style="text-align: right;">−0,154</td>
+<td style="text-align: right;">1,2 × 10⁻⁴⁵</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sociodemográfica × Infraestrutura</td>
+<td style="text-align: right;">727</td>
+<td style="text-align: right;">984,7</td>
+<td style="text-align: right;">0,74</td>
+<td style="text-align: right;">0,48</td>
+<td style="text-align: right;">−0,148</td>
+<td style="text-align: right;">5,9 × 10⁻⁴²</td>
+</tr>
+</tbody>
+</table>
+<p>As áreas ambiental, econômica, de infraestrutura e de setor público formam um bloco de associações positivas, no qual o par econômica e setor público é o mais forte. A área sociodemográfica separa-se desse bloco e associa-se negativamente à infraestrutura, à econômica e à ambiental, com os maiores coeficientes phi, em valor absoluto, de toda a tabela. Cabe destacar que essa configuração só se torna visível com o corpus ampliado: na versão em português, os pares ambiental e infraestrutura e ambiental e econômica não se distinguiam do acaso, o que indica que a literatura que articula essas dimensões existe, mas se encontra publicada em inglês.</p>
+<p>Ressalta-se, contudo, que os coeficientes phi do bloco positivo, entre 0,029 e 0,079, são pequenos em termos absolutos, e que o par ambiental e econômica permanece com magnitude desprezível. A tabela sustenta, portanto, a existência e a direção das associações, e não a sua intensidade. Quanto à separação da área sociodemográfica, o documento registra duas interpretações não excludentes: uma substantiva, segundo a qual a produção sobre população, saúde, educação e cultura constitui campo pouco articulado ao que trata do sistema biofísico e de sua base material; e outra instrumental, uma vez que se trata da área que mais perdeu registros na auditoria.</p>
+</section>
+<section id="base-empírica-para-análises-relacionais" class="level2">
+<h2 class="anchored" data-anchor-id="base-empírica-para-análises-relacionais">Base empírica para análises relacionais</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="bibliometria_figuras/fig4_base_por_intersecao.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figura 4 — Número de trabalhos em cada interseção de áreas e número correspondente de trabalhos com lista de referências indexada. A linha tracejada indica o patamar de cem trabalhos."><img src="bibliometria_figuras/fig4_base_por_intersecao.png" class="img-fluid figure-img" alt="Gráfico de barras com o número de trabalhos e de trabalhos com referências em cada interseção de áreas"></a></p>
+<figcaption>Figura 4 — Número de trabalhos em cada interseção de áreas e número correspondente de trabalhos com lista de referências indexada. A linha tracejada indica o patamar de cem trabalhos.</figcaption>
+</figure>
+</div>
+<p>Seis interseções superam 400 trabalhos com referências indexadas, patamar que sustenta redes de cocitação e de acoplamento bibliográfico; na versão em português, nenhuma alcançava 150. As interseções que envolvem o setor público permanecem frágeis, com no máximo 76 trabalhos com referências, e admitem apenas tratamento descritivo. Observa-se, ademais, que essas interseções apresentam ano mediano entre 2020 e 2022, ante 2017 a 2019 nas demais, o que caracteriza a dimensão de gestão pública como a mais recente do corpus.</p>
+</section>
+<section id="dinâmica-temporal" class="level2">
+<h2 class="anchored" data-anchor-id="dinâmica-temporal">Dinâmica temporal</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="bibliometria_figuras/fig5_dinamica_temporal.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figura 5 — À esquerda, contagem anual de trabalhos por área-chave entre 2000 e 2025; à direita, participação de cada área no total anual do corpus."><img src="bibliometria_figuras/fig5_dinamica_temporal.png" class="img-fluid figure-img" alt="Dois painéis com a contagem anual de trabalhos por área-chave e a participação de cada área no total anual"></a></p>
+<figcaption>Figura 5 — À esquerda, contagem anual de trabalhos por área-chave entre 2000 e 2025; à direita, participação de cada área no total anual do corpus.</figcaption>
+</figure>
+</div>
+<table class="table-striped caption-top table">
+<caption>Tendência temporal por área-chave entre 2000 e 2025 (regressão de Poisson com deslocamento pelo total anual)</caption>
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Área-chave</th>
+<th style="text-align: right;">Trabalhos (2000–2025)</th>
+<th style="text-align: right;">tau de Kendall</th>
+<th style="text-align: right;">Razão de taxas</th>
+<th style="text-align: right;">IC 95%</th>
+<th style="text-align: right;">p</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Ambiental</td>
+<td style="text-align: right;">4.629</td>
+<td style="text-align: right;">+0,923</td>
+<td style="text-align: right;">1,0117</td>
+<td style="text-align: right;">1,0080 a 1,0155</td>
+<td style="text-align: right;">5,4 × 10⁻¹⁰</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sociodemográfica</td>
+<td style="text-align: right;">4.341</td>
+<td style="text-align: right;">+0,888</td>
+<td style="text-align: right;">1,0110</td>
+<td style="text-align: right;">1,0064 a 1,0157</td>
+<td style="text-align: right;">3,3 × 10⁻⁶</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Econômica</td>
+<td style="text-align: right;">3.389</td>
+<td style="text-align: right;">+0,881</td>
+<td style="text-align: right;">0,9994</td>
+<td style="text-align: right;">0,9935 a 1,0054</td>
+<td style="text-align: right;">0,85</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Infraestrutura</td>
+<td style="text-align: right;">1.598</td>
+<td style="text-align: right;">+0,857</td>
+<td style="text-align: right;">1,0081</td>
+<td style="text-align: right;">0,9997 a 1,0165</td>
+<td style="text-align: right;">0,059</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Setor Público</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">+0,760</td>
+<td style="text-align: right;">1,0694</td>
+<td style="text-align: right;">1,0398 a 1,0998</td>
+<td style="text-align: right;">2,7 × 10⁻⁶</td>
+</tr>
+</tbody>
+</table>
+<p>O corpus cresce 7,2% ao ano entre 2000 e 2025, e as cinco áreas crescem em números absolutos. Em termos relativos, a área de setor público apresenta o único crescimento de magnitude apreciável, com ganho de participação de 6,9% ao ano. As áreas ambiental e sociodemográfica ganham participação de forma modesta, a econômica mantém-se estável e a de infraestrutura situa-se no limiar da significância. Cabe a ressalva de que o crescimento estimado confunde a expansão da produção com a ampliação da cobertura da base ao longo do período.</p>
+</section>
+<section id="idioma-visibilidade-e-colaboração" class="level2">
+<h2 class="anchored" data-anchor-id="idioma-visibilidade-e-colaboração">Idioma, visibilidade e colaboração</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="bibliometria_figuras/fig6_idioma_citacoes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figura 6 — À esquerda, composição por idioma de publicação em cada área-chave; à direita, distribuição de citações por idioma em cada área, em escala logarítmica, com valores extremos omitidos."><img src="bibliometria_figuras/fig6_idioma_citacoes.png" class="img-fluid figure-img" alt="Dois painéis com a composição por idioma de publicação e a distribuição de citações por idioma em cada área-chave"></a></p>
+<figcaption>Figura 6 — À esquerda, composição por idioma de publicação em cada área-chave; à direita, distribuição de citações por idioma em cada área, em escala logarítmica, com valores extremos omitidos.</figcaption>
+</figure>
+</div>
+<table class="table-striped caption-top table">
+<caption>Citações recebidas segundo o idioma de publicação, em cada área-chave</caption>
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Área-chave</th>
+<th style="text-align: right;">Mediana (inglês)</th>
+<th style="text-align: right;">Média (inglês)</th>
+<th style="text-align: right;">Mediana (português)</th>
+<th style="text-align: right;">Média (português)</th>
+<th style="text-align: right;">delta de Cliff</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Ambiental</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">17,5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2,4</td>
+<td style="text-align: right;">0,420</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sociodemográfica</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">17,5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2,1</td>
+<td style="text-align: right;">0,486</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Econômica</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">17,0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2,0</td>
+<td style="text-align: right;">0,420</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Infraestrutura</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">18,0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2,6</td>
+<td style="text-align: right;">0,380</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Setor Público</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">11,5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0,8</td>
+<td style="text-align: right;">0,363</td>
+</tr>
+</tbody>
+</table>
+<p>O efeito do idioma sobre as citações constitui o resultado mais robusto da análise: verifica-se nas cinco áreas, com deltas de Cliff entre 0,363 e 0,486, e a mediana de citações dos trabalhos em português é nula em todas elas. A colaboração internacional, por sua vez, não acompanha essa assimetria, uma vez que a proporção de trabalhos com afiliação em dois ou mais países varia pouco, de 30,3% no setor público a 35,3% na área econômica. Depreende-se que a visibilidade externa se associa ao idioma de publicação, e não à composição internacional das equipes. Ressalta-se que as contagens de citação refletem a cobertura de indexação e a composição documental de cada área, razão pela qual não devem ser interpretadas como medida de qualidade.</p>
+<p>Quanto à distribuição institucional, as mesmas instituições lideram as cinco áreas: a Universidade Federal de Mato Grosso do Sul ocupa a primeira posição em quatro delas e é superada pela Universidade Federal de Mato Grosso apenas na de infraestrutura. Uma vez que a cobertura de vínculo institucional varia de 47,8% a 61,2% dos trabalhos, as contagens por instituição constituem estimativas mínimas.</p>
+</section>
+<section id="limitações" class="level2">
+<h2 class="anchored" data-anchor-id="limitações">Limitações</h2>
+<p>Os conjuntos de descritores em inglês foram reconstituídos por inferência, com recuperação integral em 28 das 30 expressões. A distinção entre derivação legítima e correspondência espúria envolve julgamento semântico, passível de revisão por meio do inventário de termos que acompanha as bases. Não houve triagem manual de relevância temática, de modo que as contagens permanecem contagens de vocabulário, e não de pertencimento temático. A ausência de descritores em espanhol mantém sub-representada a literatura hispano-americana, com 227 trabalhos, o que é relevante para um bioma que se estende pela Bolívia e pelo Paraguai. Por fim, as contagens de citação referem-se à data da coleta e favorecem os trabalhos mais antigos.</p>
+</section>
+<section id="relação-com-a-revisão-de-literatura-do-projeto" class="level2">
+<h2 class="anchored" data-anchor-id="relação-com-a-revisão-de-literatura-do-projeto">Relação com a revisão de literatura do projeto</h2>
+<p>Na revisão sistemática das cinco áreas-chave, o corpus bilíngue foi empregado como indicador descritivo de cobertura das buscas, isto é, como referência externa para estimar a fração da literatura indexada que as buscas da revisão recuperaram. Nenhum de seus registros integrou o funil de seleção dos estudos. Os resultados desta página complementam a revisão em dois pontos: a escassez de literatura sobre gestão pública, observada também no corpus da revisão (17 estudos, o menor das cinco áreas), mostra-se característica do campo, e não do instrumento de coleta; e a fraca articulação entre a literatura sociodemográfica e as demais ajuda a situar os temas que permanecem na fronteira entre as áreas.</p>
+</section>
+<section id="documentos-e-dados" class="level2">
+<h2 class="anchored" data-anchor-id="documentos-e-dados">Documentos e dados</h2>
+<div class="cartoes">
+<a class="cartao" href="../arquivos/relatorios/Bibliometria_Comparacao_Areas_Chave_20260818.pdf"><h4 class="anchored">Comparação entre as cinco áreas-chave em um corpus bibliométrico bilíngue sobre o Pantanal</h4><p>Documento técnico do Protocolo 1, com o texto integral, seis figuras e oito tabelas.</p><p class="nota-fonte">PDF · 13 págs. · Ernandes Sobreira Oliveira Junior · agosto de 2026</p></a>
+<a class="cartao" href="../arquivos/relatorios/Bibliometria_Metodo_Extracao_Dados_20260818.pdf"><h4 class="anchored">Procedimentos de extração de dados bibliográficos</h4><p>Seção de método do Protocolo 1: teste da sintaxe de busca, extração no OpenAlex, composição do corpus em português e teste de robustez quanto ao idioma.</p><p class="nota-fonte">PDF · 11 págs. · Ernandes Sobreira Oliveira Junior · agosto de 2026</p></a>
+<a class="cartao" href="../arquivos/revisao/bibliometria/DSIP-MT-UNI_corpus_bibliometrico_bilingue.zip"><h4 class="anchored">Bases do corpus bilíngue (pacote completo)</h4><p>Corpus, autoria, instituições, termos, arestas de citação, endereços em acesso aberto, corpus reclassificado, auditoria por busca, base por conjunto e <em>script</em> das análises.</p><p class="nota-fonte">ZIP · 5,5 MB · dez arquivos e LEIA-ME</p></a>
+<a class="cartao" href="../arquivos/revisao/bibliometria/DSIP-MT-UNI_corpus_reclassificado.csv"><h4 class="anchored">Corpus reclassificado</h4><p>Um trabalho por linha, com as áreas-chave originais e as corrigidas pela auditoria de correspondência.</p><p class="nota-fonte">CSV · 3,8 MB · 8.690 registros</p></a>
+<a class="cartao" href="../arquivos/revisao/bibliometria/DSIP-MT-UNI_auditoria_por_busca.csv"><h4 class="anchored">Auditoria por expressão de busca</h4><p>Correspondências válidas e espúrias em cada uma das trinta expressões, por idioma dos descritores.</p><p class="nota-fonte">CSV · 60 linhas</p></a>
+<a class="cartao" href="../arquivos/revisao/bibliometria/DSIP-MT-UNI_base_por_conjunto.csv"><h4 class="anchored">Base empírica por conjunto</h4><p>Número de trabalhos, de referências indexadas e de arestas de citação por área-chave e por interseção.</p><p class="nota-fonte">CSV · 15 linhas</p></a>
+</div>
+<div class="nota-fonte">
+<p>Fonte: Oliveira Junior (2026), com dados do OpenAlex, base aberta sob licença CC0. Os arquivos em CSV empregam ponto e vírgula como separador e codificação UTF-8. Em conformidade com as regras de conteúdo deste <em>site</em>, não se publicam os arquivos RIS e BibTeX do corpus, que contêm os resumos dos trabalhos, e foram suprimidos os endereços de e-mail presentes em campos de autoria.</p>
+</div>
+</section>
+<section id="como-citar" class="level2">
+<h2 class="anchored" data-anchor-id="como-citar">Como citar</h2>
+<blockquote class="blockquote">
+<p>OLIVEIRA JUNIOR, E. S. <em>Comparação entre as cinco áreas-chave em um corpus bibliométrico bilíngue sobre o Pantanal</em>: auditoria de classificação, sobreposição temática e assimetria de visibilidade. Documento técnico do Protocolo 1. Projeto DSIP-MT, Convênio 984799/2025 SUDECO–UNEMAT, ago. 2026. Disponível em: https://daniellindomar.github.io/dsip-mt/revisao/bibliometria.html.</p>
+</blockquote>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> De volta ao topo</a></main> <!-- /main -->
+<script>
+// Siglas explicadas ao passar o cursor (ou tocar, no celular). Aplica-se a parágrafos, listas e legendas.
+(function () {
+  var G = {
+    "PN-13": "Pantanal Norte: os 13 municípios do recorte do convênio SUDECO–UNEMAT",
+    "VAB": "Valor Adicionado Bruto: riqueza gerada pelos setores, sem os impostos",
+    "PIB": "Produto Interno Bruto",
+    "SICOR": "Sistema de Operações do Crédito Rural (Banco Central); cobre o crédito com recursos públicos",
+    "IFDM": "Índice FIRJAN de Desenvolvimento Municipal (0 a 1)",
+    "CAGED": "Cadastro Geral de Empregados e Desempregados (admissões e desligamentos)",
+    "RAIS": "Relação Anual de Informações Sociais (empregos formais em 31/12)",
+    "PRODES": "Monitoramento do desmatamento por satélite (INPE)",
+    "SNIS": "Sistema Nacional de Informações sobre Saneamento (adesão voluntária)",
+    "FPM": "Fundo de Participação dos Municípios",
+    "CAR": "Cadastro Ambiental Rural",
+    "IDEB": "Índice de Desenvolvimento da Educação Básica (0 a 10)",
+    "IDHM": "Índice de Desenvolvimento Humano Municipal (0 a 1)",
+    "FOFA": "Forças, Oportunidades, Fraquezas e Ameaças (matriz SWOT)",
+    "BPC": "Benefício de Prestação Continuada",
+    "CEMPRE": "Cadastro Central de Empresas (IBGE)",
+    "FOB": "Valor da mercadoria sem frete e seguro",
+    "Siconfi": "Sistema de Informações Contábeis e Fiscais do Setor Público (Tesouro Nacional)",
+    "PRISMA": "Protocolo de registro das etapas de busca e seleção de estudos",
+    "UC": "Unidade de Conservação",
+    "TI": "Terra Indígena",
+    "ZPE": "Zona de Processamento de Exportação"
+  };
+  var chaves = Object.keys(G).sort(function (a, b) { return b.length - a.length; });
+  var re = new RegExp("(^|[^\\wÀ-ú-])(" + chaves.map(function (k) { return k.replace(/[-]/g, "\\-"); }).join("|") + ")(?![\\wÀ-ú-])");
+  function marcar(el) {
+    var usados = {};
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        var p = n.parentNode;
+        while (p && p !== el) { if (/^(A|ABBR|CODE|SCRIPT|STYLE|SVG|BUTTON|SELECT|OPTION)$/i.test(p.nodeName)) return NodeFilter.FILTER_REJECT; p = p.parentNode; }
+        return re.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+      }
+    });
+    var nos = []; while (w.nextNode()) nos.push(w.currentNode);
+    nos.forEach(function (n) {
+      var m = n.nodeValue.match(re); if (!m || usados[m[2]]) return;
+      usados[m[2]] = true;
+      var i = m.index + m[1].length, depois = n.splitText(i); depois.splitText(m[2].length);
+      var ab = document.createElement("abbr"); ab.title = G[m[2]]; ab.tabIndex = 0; ab.textContent = m[2];
+      depois.parentNode.replaceChild(ab, depois);
+    });
+  }
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("main p, main li, main figcaption, main .kpi-rotulo, main .kpi-meta").forEach(marcar);
+  });
+})();
+</script>
+<div id="dica-grafico" role="tooltip" aria-hidden="true"></div>
+<script>
+// Dica imediata para elementos com data-tip (pontos, barras e linhas dos gráficos SVG; selos).
+(function () {
+  var dica = document.getElementById("dica-grafico");
+  function mostrar(el, x, y) {
+    dica.textContent = el.getAttribute("data-tip");
+    dica.style.display = "block";
+    var w = dica.offsetWidth, h = dica.offsetHeight;
+    var left = Math.min(x + 12, window.innerWidth - w - 8), top = y - h - 12;
+    if (top < 4) top = y + 16;
+    dica.style.left = left + "px"; dica.style.top = top + "px";
+  }
+  function esconder() { dica.style.display = "none"; }
+  document.addEventListener("mouseover", function (e) {
+    var el = e.target.closest && e.target.closest("[data-tip]"); if (el) mostrar(el, e.clientX, e.clientY);
+  });
+  document.addEventListener("mousemove", function (e) {
+    var el = e.target.closest && e.target.closest("[data-tip]"); if (el && dica.style.display === "block") mostrar(el, e.clientX, e.clientY);
+  });
+  document.addEventListener("mouseout", function (e) {
+    if (e.target.closest && e.target.closest("[data-tip]")) esconder();
+  });
+  document.addEventListener("touchstart", function (e) {
+    var el = e.target.closest && e.target.closest("[data-tip]"); var t = e.touches[0];
+    if (el) mostrar(el, t.clientX, t.clientY); else esconder();
+  }, { passive: true });
+  window.addEventListener("scroll", esconder, { passive: true });
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/daniellindomar\.github\.io\/dsip-mt\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Projeto DSIP-MT · Convênio 984799/2025 SUDECO–UNEMAT · Versão preliminar para a equipe do projeto · Atualizado em 01/12/2026 · Encontrou um erro? Use o link “Criar uma issue” (GitHub) ou escreva à coordenação.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/DanielLindomar/dsip-mt/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><img src="..\assets/logo-unemat.png" height="40" alt="UNEMAT"> <img src="..\assets/logo-sudeco.png" height="40" alt="SUDECO"></p>
+</div>
+  </div>
+</footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -1,0 +1,61 @@
+﻿cod;area;idioma;termos;orig;valido;espurio;pct
+a.1;Sociodemografica;PT;saude, doencas, bem estar;327;299;28;8.562691131498472
+a.1;Sociodemografica;EN;health, disease, well-being;1309;1307;2;0.15278838808250572
+a.2;Sociodemografica;PT;saneamento, qualidade de vida;37;30;7;18.91891891891892
+a.2;Sociodemografica;EN;sanitation, quality of life;24;16;8;33.333333333333336
+a.3;Sociodemografica;PT;educacao, ensino, aprendizagem;427;427;0;0.0
+a.3;Sociodemografica;EN;education, teaching, learning;1569;1569;0;0.0
+a.4;Sociodemografica;PT;cultura, diversidade;2094;1234;860;41.06972301814709
+a.4;Sociodemografica;EN;culture, diversity;3462;1177;2285;66.00231080300405
+a.5;Sociodemografica;PT;inclusao, exclusao;73;73;0;0.0
+a.5;Sociodemografica;EN;inclusion, exclusion;78;78;0;0.0
+a.6;Sociodemografica;PT;populacao, assistencia social, vulnerabilidade social;344;334;10;2.9069767441860463
+a.6;Sociodemografica;EN;population, social assistance, social vulnerability;981;975;6;0.6116207951070336
+b.1;Ambiental;PT;aguas, rios;1501;427;1074;71.5522984676882
+b.1;Ambiental;EN;water, river;2399;2344;55;2.292621925802418
+b.2;Ambiental;PT;poluicao, degradacao;141;141;0;0.0
+b.2;Ambiental;EN;pollution, degradation;322;322;0;0.0
+b.3;Ambiental;PT;queimadas, secas;227;227;0;0.0
+b.3;Ambiental;EN;fire, drought;617;617;0;0.0
+b.4;Ambiental;PT;biota, biodiversidade;507;437;70;13.806706114398422
+b.4;Ambiental;EN;biota, biodiversity;1102;1032;70;6.352087114337568
+b.5;Ambiental;PT;fauna, flora;924;855;69;7.467532467532467
+b.5;Ambiental;EN;fauna, flora;924;855;69;7.467532467532467
+b.6;Ambiental;PT;sustentavel, sustentabilidade;397;397;0;0.0
+b.6;Ambiental;EN;sustainable, sustainability;1183;1183;0;0.0
+c.1;Economica;PT;economia;110;109;1;0.9090909090909091
+c.1;Economica;EN;economy, economic;1153;1153;0;0.0
+c.2;Economica;PT;emprego, renda;156;156;0;0.0
+c.2;Economica;EN;employment, income;59;59;0;0.0
+c.3;Economica;PT;agricultura, pecuaria;1025;1025;0;0.0
+c.3;Economica;EN;agriculture, livestock, cattle ranching;1741;1715;26;1.4933946008041357
+c.4;Economica;PT;comercio, servicos;184;184;0;0.0
+c.4;Economica;EN;commerce, trade, services;358;358;0;0.0
+c.5;Economica;PT;industria, agroindustria;156;156;0;0.0
+c.5;Economica;EN;industry, agroindustry;59;59;0;0.0
+c.6;Economica;PT;producao, comercializacao;703;598;105;14.935988620199147
+c.6;Economica;EN;production;644;464;180;27.950310559006212
+d.1;Infraestrutura;PT;estrada, rodovia, hidrovia;137;137;0;0.0
+d.1;Infraestrutura;EN;road, highway, waterway;542;350;192;35.42435424354244
+d.2;Infraestrutura;PT;pavimentacao, saneamento;31;31;0;0.0
+d.2;Infraestrutura;EN;paving, sanitation;21;21;0;0.0
+d.3;Infraestrutura;PT;internet, telefone;34;34;0;0.0
+d.3;Infraestrutura;EN;internet, telephone;31;31;0;0.0
+d.4;Infraestrutura;PT;praca, parque;193;193;0;0.0
+d.4;Infraestrutura;EN;square, park;255;218;37;14.509803921568627
+d.5;Infraestrutura;PT;energia, iluminacao;118;118;0;0.0
+d.5;Infraestrutura;EN;energy, lighting;283;283;0;0.0
+d.6;Infraestrutura;PT;ponte, transporte;195;153;42;21.53846153846154
+d.6;Infraestrutura;EN;bridge, transport;668;668;0;0.0
+e.1;Setor Publico;PT;gestao publica, governanca;34;31;3;8.823529411764707
+e.1;Setor Publico;EN;public management, governance;95;93;2;2.1052631578947367
+e.2;Setor Publico;PT;orcamento publico, transferencias;2;2;0;0.0
+e.2;Setor Publico;EN;public budget, transfers;0;0;0;0.0
+e.3;Setor Publico;PT;planejamento publico, secretarias;4;3;1;25.0
+e.3;Setor Publico;EN;public planning, secretariat;5;5;0;0.0
+e.4;Setor Publico;PT;prestacao de servicos, conselho municipal;2;0;2;100.0
+e.4;Setor Publico;EN;service provision, municipal council;0;0;0;0.0
+e.5;Setor Publico;PT;servidor publico, qualificacao, valorizacao;74;74;0;0.0
+e.5;Setor Publico;EN;public servant, qualification;12;11;1;8.333333333333334
+e.6;Setor Publico;PT;prestacao de contas, controle social, transparencia;23;23;0;0.0
+e.6;Setor Publico;EN;accountability, social control, transparency;18;18;0;0.0
