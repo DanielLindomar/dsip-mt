@@ -1,0 +1,16 @@
+﻿conj;n;ref;pct;arestas;art;ano;pt;en;es
+Ambiental;5185;2404;46.4;86716;3609;2018;2202;2385;93
+Sociodemografica;4802;2131;44.4;73100;3366;2018;2439;1824;99
+Economica;3737;1625;43.5;53463;2618;2017;1923;1512;103
+Infraestrutura;1782;894;50.2;32386;1218;2018;704;872;41
+Setor Publico;249;85;34.1;2754;153;2021;140;76;3
+Ambiental ∩ Sociodemografica;2645;1101;41.6;38388;1830;2019;1311;1020;39
+Ambiental ∩ Economica;2290;1065;46.5;39185;1555;2018;1009;1101;32
+Ambiental ∩ Infraestrutura;1199;625;52.1;22409;825;2018;431;634;22
+Ambiental ∩ Setor Publico;186;76;40.9;2678;113;2022;85;73;2
+Sociodemografica ∩ Economica;1736;669;38.5;21376;1151;2018;998;593;39
+Sociodemografica ∩ Infraestrutura;727;330;45.4;13075;488;2018;339;313;9
+Sociodemografica ∩ Setor Publico;160;54;33.8;1515;95;2022;92;45;3
+Economica ∩ Infraestrutura;841;411;48.9;15680;553;2018;343;441;12
+Economica ∩ Setor Publico;153;52;34.0;2037;97;2021;82;52;2
+Infraestrutura ∩ Setor Publico;44;15;34.1;554;29;2020;20;20;0

@@ -12,7 +12,10 @@ Publicado em: https://daniellindomar.github.io/dsip-mt/
    & "C:\Program Files\R\R-4.6.0\bin\Rscript.exe" scripts/01_preparar_dados.R
    & "C:\Program Files\R\R-4.6.0\bin\Rscript.exe" scripts/02_preparar_revisao.R
    python scripts/03_extrair_figuras.py
+   python scripts/05_preparar_bibliometria.py
    ```
+
+   O script 05 lê `06_Pesquisa/05_Site_Observatorio/_insumos_bibliometria_ernandes/` (material de Ernandes Sobreira Oliveira Junior, copiado do Drive da coordenação) e grava as figuras de `revisao/bibliometria.qmd` e os arquivos de `arquivos/revisao/bibliometria/`. Os dois PDFs `arquivos/relatorios/Bibliometria_*.pdf` são exportados pelo Word a partir dos `.docx` originais.
 
 2. **Renderizar e conferir localmente:** `quarto preview`
 

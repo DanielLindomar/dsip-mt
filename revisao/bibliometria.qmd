@@ -1,0 +1,159 @@
+---
+title: "Análise bibliométrica do corpus bilíngue sobre o Pantanal"
+description: "Auditoria de classificação, sobreposição temática e assimetria de visibilidade entre as cinco áreas-chave, em um corpus de 8.690 trabalhos recuperados no OpenAlex"
+---
+
+::: {.faixa-versao}
+Análise de autoria de **Ernandes Sobreira Oliveira Junior**, membro da equipe do Projeto DSIP-MT, concluída em agosto de 2026. Esta página apresenta os principais resultados; o texto integral, as bases e o *script* encontram-se ao final, em [Documentos e dados](#documentos-e-dados).
+:::
+
+::: {.callout-important title="Corpus distinto do corpus da revisão sistemática"}
+O corpus aqui analisado **não** corresponde ao da [revisão de literatura das cinco áreas-chave](index.qmd). Trata-se de um levantamento bibliométrico amplo, formado pelos trabalhos indexados no OpenAlex que mencionam o Pantanal e satisfazem ao menos uma das trinta expressões de busca do Protocolo 1, sem recorte temporal e sem triagem de relevância. A revisão sistemática, por sua vez, apoia-se em buscas próprias no Portal de Periódicos da CAPES, na SciELO e na Scopus, restritas ao período de 2011 a 2026, seguidas de triagem e de leitura dos estudos. Por essa razão, os totais desta página não são comparáveis aos da revisão.
+:::
+
+## O corpus
+
+```{=html}
+<div class="kpi-grade">
+<div class="kpi"><div class="kpi-rotulo">Trabalhos distintos</div><div class="kpi-valor">8.690</div><div class="kpi-meta">publicados entre 1927 e 2026</div></div>
+<div class="kpi"><div class="kpi-rotulo">Acrescentados pelos descritores em inglês</div><div class="kpi-valor">4.042</div><div class="kpi-meta">ante 4.648 da versão em português</div></div>
+<div class="kpi"><div class="kpi-rotulo">Índice h do corpus</div><div class="kpi-valor">104</div><div class="kpi-meta">63 na versão em português</div></div>
+<div class="kpi"><div class="kpi-rotulo">Em acesso aberto</div><div class="kpi-valor">73,2%</div><div class="kpi-meta">6.358 trabalhos</div></div>
+<div class="kpi"><div class="kpi-rotulo">Arestas de citação</div><div class="kpi-valor">135.404</div><div class="kpi-meta">3.984 trabalhos com referências indexadas</div></div>
+</div>
+```
+
+A coleta teve origem na verificação da estratégia de busca prevista no Protocolo 1. Constatou-se, em teste realizado no Portal de Periódicos da CAPES em 17/08/2026, que a forma de escrita da expressão alterava o resultado em mais de uma ordem de grandeza: a expressão digitada sem agrupamento dos termos alternativos recuperou 20.056 registros, volume superior ao universo de 3.793 trabalhos que mencionam o Pantanal na base, ao passo que a forma com parênteses recuperou 529. Verificou-se, ainda, que o índice de busca por assunto do Portal opera sobre dados do OpenAlex, razão pela qual a extração passou a ser realizada diretamente nessa base, que oferece as referências citadas, as afiliações institucionais e as contagens de citação.
+
+Foram recuperados 10.449 registros cujo título ou resumo contém o termo Pantanal. As trinta expressões do protocolo foram, então, aplicadas localmente a esse universo, o que tornou a lógica booleana controlada e cada correspondência auditável. Com os descritores em português, obtiveram-se 4.648 trabalhos; com a reaplicação das expressões em inglês, o corpus alcançou 8.690 trabalhos, sem perda de nenhum registro da versão anterior. Do total, 4.122 trabalhos estão publicados em português, 3.599 em inglês, 227 em espanhol e 62 em outros idiomas, com predomínio de artigos de periódico (6.163), seguidos de dissertações e teses (1.074).
+
+## Auditoria da correspondência
+
+A correspondência entre os termos de busca e os textos foi verificada por subcadeia, critério que reproduz o operador "contém" do Portal, mas que admite casamentos indevidos: o termo *rios* ocorre em *vários* e *territórios*, *cultura* em *agricultura* e *road* em *broad*. A auditoria classificou cada ocorrência como autônoma, como derivação legítima (a exemplo de *watershed* para *water*) ou como correspondência espúria, e reteve os registros com ao menos uma ocorrência das duas primeiras categorias.
+
+![Figura 1 — Correspondências espúrias por expressão de busca e por idioma dos descritores, para as expressões com pelo menos cem registros recuperados e taxa de erro igual ou superior a 5% em algum idioma.](bibliometria_figuras/fig1_correspondencias_espurias.png){fig-alt="Gráfico de barras com a taxa de correspondências espúrias por expressão de busca, em português e em inglês"}
+
+O erro distribui-se de forma assimétrica entre os idiomas e é específico de cada expressão. A expressão b.1 (águas ou rios) apresenta 71,6% de erro em português e 2,3% em inglês; a expressão d.1 (estrada, rodovia, hidrovia) inverte o padrão, com erro nulo em português e 35,4% em inglês; e a expressão a.4 (cultura ou diversidade) apresenta erro elevado em ambos, de 41,1% e 66,0%. Depreende-se que o erro depende da produtividade morfológica de cada termo no idioma considerado, e não do idioma em si, de modo que nenhum dos dois conjuntos de descritores se mostra sistematicamente mais confiável.
+
+![Figura 2 — Número de trabalhos por área-chave antes e depois da auditoria de correspondência.](bibliometria_figuras/fig2_areas_antes_depois.png){fig-alt="Gráfico de barras com o número de trabalhos por área-chave na classificação original e na corrigida"}
+
+| Área-chave | Original | Corrigida | Perda | Exclusivos da área |
+|:---|---:|---:|---:|---:|
+| Ambiental | 5.847 | 5.185 | 11,3% | 1.017 |
+| Sociodemográfica | 6.594 | 4.802 | 27,2% | 1.401 |
+| Econômica | 3.922 | 3.737 | 4,7% | 691 |
+| Infraestrutura | 1.997 | 1.782 | 10,8% | 216 |
+| Setor Público | 258 | 249 | 3,5% | 9 |
+
+: Efeito da auditoria de correspondência sobre as áreas-chave {.striped}
+
+Após a correção, 280 trabalhos deixam de pertencer a qualquer área e 2.421 perdem ao menos uma. A área sociodemográfica é a mais afetada, em decorrência da expressão a.4, e passa de maior a segunda maior área do corpus, ultrapassada pela ambiental.
+
+## Contribuição dos descritores em inglês
+
+| Característica | Registros da versão em português | Registros acrescentados |
+|:---|---:|---:|
+| Trabalhos | 4.648 | 4.042 |
+| Publicados em inglês | 953 (20,5%) | 2.646 (65,5%) |
+| Publicados em português | 3.210 (69,1%) | 912 (22,6%) |
+| Citações, média | 5,2 | 12,3 |
+| Citações, mediana | 0 | 1 |
+| Artigos de periódico | 3.225 (69,4%) | 2.938 (72,7%) |
+
+: Perfil dos registros preexistentes e dos acrescentados pela ampliação bilíngue {.striped}
+
+Os trabalhos acrescentados são mais citados que os preexistentes (delta de Cliff de 0,232), e o total de citações do corpus passa de 23.950 para 73.603. A contribuição não é uniforme entre as áreas: provêm exclusivamente da busca em inglês 47,1% dos trabalhos de infraestrutura, 45,1% dos ambientais, 41,1% dos sociodemográficos e 37,7% dos econômicos, ante apenas 23,3% dos de setor público. Mesmo com o corpus duplicado, a área de setor público permanece com 249 trabalhos, o equivalente a 2,9% do total, o que indica que a escassez de literatura sobre gestão pública no Pantanal não decorre do idioma dos descritores.
+
+## Sobreposição entre as áreas
+
+As cinco áreas sobrepõem-se amplamente: 3.150 trabalhos pertencem a duas áreas, 1.607 a três, 295 a quatro e 24 às cinco. A associação entre cada par de áreas foi avaliada por teste exato de Fisher, com correção de Holm para as dez comparações.
+
+![Figura 3 — Sobreposição entre áreas-chave na classificação corrigida. A diagonal apresenta o tamanho de cada área; as demais células, o número de trabalhos comuns e a razão entre esse valor e o esperado sob independência.](bibliometria_figuras/fig3_sobreposicao_areas.png){fig-alt="Matriz de sobreposição entre as cinco áreas-chave" width=75%}
+
+| Par de áreas | Observado | Esperado | Razão | Razão de chances | phi | p (Holm) |
+|:---|---:|---:|---:|---:|---:|---:|
+| Econômica × Setor Público | 153 | 107,1 | 1,43 | 2,16 | 0,064 | 2,1 × 10⁻⁸ |
+| Ambiental × Setor Público | 186 | 148,6 | 1,25 | 2,03 | 0,053 | 2,7 × 10⁻⁶ |
+| Sociodemográfica × Setor Público | 160 | 137,6 | 1,16 | 1,47 | 0,031 | 0,013 |
+| Ambiental × Infraestrutura | 1.199 | 1.063,3 | 1,13 | 1,51 | 0,079 | 9,2 × 10⁻¹³ |
+| Econômica × Infraestrutura | 841 | 766,3 | 1,10 | 1,24 | 0,043 | 2,8 × 10⁻⁴ |
+| Ambiental × Econômica | 2.290 | 2.229,7 | 1,03 | 1,13 | 0,029 | 0,016 |
+| Ambiental × Sociodemográfica | 2.645 | 2.865,2 | 0,92 | 0,65 | −0,104 | 2,8 × 10⁻²¹ |
+| Infraestrutura × Setor Público | 44 | 51,1 | 0,86 | 0,83 | −0,012 | 0,30 |
+| Sociodemográfica × Econômica | 1.736 | 2.065,0 | 0,84 | 0,53 | −0,154 | 1,2 × 10⁻⁴⁵ |
+| Sociodemográfica × Infraestrutura | 727 | 984,7 | 0,74 | 0,48 | −0,148 | 5,9 × 10⁻⁴² |
+
+: Associação entre pares de áreas-chave (teste exato de Fisher com correção de Holm) {.striped}
+
+As áreas ambiental, econômica, de infraestrutura e de setor público formam um bloco de associações positivas, no qual o par econômica e setor público é o mais forte. A área sociodemográfica separa-se desse bloco e associa-se negativamente à infraestrutura, à econômica e à ambiental, com os maiores coeficientes phi, em valor absoluto, de toda a tabela. Cabe destacar que essa configuração só se torna visível com o corpus ampliado: na versão em português, os pares ambiental e infraestrutura e ambiental e econômica não se distinguiam do acaso, o que indica que a literatura que articula essas dimensões existe, mas se encontra publicada em inglês.
+
+Ressalta-se, contudo, que os coeficientes phi do bloco positivo, entre 0,029 e 0,079, são pequenos em termos absolutos, e que o par ambiental e econômica permanece com magnitude desprezível. A tabela sustenta, portanto, a existência e a direção das associações, e não a sua intensidade. Quanto à separação da área sociodemográfica, o documento registra duas interpretações não excludentes: uma substantiva, segundo a qual a produção sobre população, saúde, educação e cultura constitui campo pouco articulado ao que trata do sistema biofísico e de sua base material; e outra instrumental, uma vez que se trata da área que mais perdeu registros na auditoria.
+
+## Base empírica para análises relacionais
+
+![Figura 4 — Número de trabalhos em cada interseção de áreas e número correspondente de trabalhos com lista de referências indexada. A linha tracejada indica o patamar de cem trabalhos.](bibliometria_figuras/fig4_base_por_intersecao.png){fig-alt="Gráfico de barras com o número de trabalhos e de trabalhos com referências em cada interseção de áreas"}
+
+Seis interseções superam 400 trabalhos com referências indexadas, patamar que sustenta redes de cocitação e de acoplamento bibliográfico; na versão em português, nenhuma alcançava 150. As interseções que envolvem o setor público permanecem frágeis, com no máximo 76 trabalhos com referências, e admitem apenas tratamento descritivo. Observa-se, ademais, que essas interseções apresentam ano mediano entre 2020 e 2022, ante 2017 a 2019 nas demais, o que caracteriza a dimensão de gestão pública como a mais recente do corpus.
+
+## Dinâmica temporal
+
+![Figura 5 — À esquerda, contagem anual de trabalhos por área-chave entre 2000 e 2025; à direita, participação de cada área no total anual do corpus.](bibliometria_figuras/fig5_dinamica_temporal.png){fig-alt="Dois painéis com a contagem anual de trabalhos por área-chave e a participação de cada área no total anual"}
+
+| Área-chave | Trabalhos (2000–2025) | tau de Kendall | Razão de taxas | IC 95% | p |
+|:---|---:|---:|---:|---:|---:|
+| Ambiental | 4.629 | +0,923 | 1,0117 | 1,0080 a 1,0155 | 5,4 × 10⁻¹⁰ |
+| Sociodemográfica | 4.341 | +0,888 | 1,0110 | 1,0064 a 1,0157 | 3,3 × 10⁻⁶ |
+| Econômica | 3.389 | +0,881 | 0,9994 | 0,9935 a 1,0054 | 0,85 |
+| Infraestrutura | 1.598 | +0,857 | 1,0081 | 0,9997 a 1,0165 | 0,059 |
+| Setor Público | 210 | +0,760 | 1,0694 | 1,0398 a 1,0998 | 2,7 × 10⁻⁶ |
+
+: Tendência temporal por área-chave entre 2000 e 2025 (regressão de Poisson com deslocamento pelo total anual) {.striped}
+
+O corpus cresce 7,2% ao ano entre 2000 e 2025, e as cinco áreas crescem em números absolutos. Em termos relativos, a área de setor público apresenta o único crescimento de magnitude apreciável, com ganho de participação de 6,9% ao ano. As áreas ambiental e sociodemográfica ganham participação de forma modesta, a econômica mantém-se estável e a de infraestrutura situa-se no limiar da significância. Cabe a ressalva de que o crescimento estimado confunde a expansão da produção com a ampliação da cobertura da base ao longo do período.
+
+## Idioma, visibilidade e colaboração
+
+![Figura 6 — À esquerda, composição por idioma de publicação em cada área-chave; à direita, distribuição de citações por idioma em cada área, em escala logarítmica, com valores extremos omitidos.](bibliometria_figuras/fig6_idioma_citacoes.png){fig-alt="Dois painéis com a composição por idioma de publicação e a distribuição de citações por idioma em cada área-chave"}
+
+| Área-chave | Mediana (inglês) | Média (inglês) | Mediana (português) | Média (português) | delta de Cliff |
+|:---|---:|---:|---:|---:|---:|
+| Ambiental | 3 | 17,5 | 0 | 2,4 | 0,420 |
+| Sociodemográfica | 4 | 17,5 | 0 | 2,1 | 0,486 |
+| Econômica | 3 | 17,0 | 0 | 2,0 | 0,420 |
+| Infraestrutura | 3 | 18,0 | 0 | 2,6 | 0,380 |
+| Setor Público | 1 | 11,5 | 0 | 0,8 | 0,363 |
+
+: Citações recebidas segundo o idioma de publicação, em cada área-chave {.striped}
+
+O efeito do idioma sobre as citações constitui o resultado mais robusto da análise: verifica-se nas cinco áreas, com deltas de Cliff entre 0,363 e 0,486, e a mediana de citações dos trabalhos em português é nula em todas elas. A colaboração internacional, por sua vez, não acompanha essa assimetria, uma vez que a proporção de trabalhos com afiliação em dois ou mais países varia pouco, de 30,3% no setor público a 35,3% na área econômica. Depreende-se que a visibilidade externa se associa ao idioma de publicação, e não à composição internacional das equipes. Ressalta-se que as contagens de citação refletem a cobertura de indexação e a composição documental de cada área, razão pela qual não devem ser interpretadas como medida de qualidade.
+
+Quanto à distribuição institucional, as mesmas instituições lideram as cinco áreas: a Universidade Federal de Mato Grosso do Sul ocupa a primeira posição em quatro delas e é superada pela Universidade Federal de Mato Grosso apenas na de infraestrutura. Uma vez que a cobertura de vínculo institucional varia de 47,8% a 61,2% dos trabalhos, as contagens por instituição constituem estimativas mínimas.
+
+## Limitações
+
+Os conjuntos de descritores em inglês foram reconstituídos por inferência, com recuperação integral em 28 das 30 expressões. A distinção entre derivação legítima e correspondência espúria envolve julgamento semântico, passível de revisão por meio do inventário de termos que acompanha as bases. Não houve triagem manual de relevância temática, de modo que as contagens permanecem contagens de vocabulário, e não de pertencimento temático. A ausência de descritores em espanhol mantém sub-representada a literatura hispano-americana, com 227 trabalhos, o que é relevante para um bioma que se estende pela Bolívia e pelo Paraguai. Por fim, as contagens de citação referem-se à data da coleta e favorecem os trabalhos mais antigos.
+
+## Relação com a revisão de literatura do projeto
+
+Na revisão sistemática das cinco áreas-chave, o corpus bilíngue foi empregado como indicador descritivo de cobertura das buscas, isto é, como referência externa para estimar a fração da literatura indexada que as buscas da revisão recuperaram. Nenhum de seus registros integrou o funil de seleção dos estudos. Os resultados desta página complementam a revisão em dois pontos: a escassez de literatura sobre gestão pública, observada também no corpus da revisão (17 estudos, o menor das cinco áreas), mostra-se característica do campo, e não do instrumento de coleta; e a fraca articulação entre a literatura sociodemográfica e as demais ajuda a situar os temas que permanecem na fronteira entre as áreas.
+
+## Documentos e dados
+
+```{=html}
+<div class="cartoes">
+<a class="cartao" href="../arquivos/relatorios/Bibliometria_Comparacao_Areas_Chave_20260818.pdf"><h4>Comparação entre as cinco áreas-chave em um corpus bibliométrico bilíngue sobre o Pantanal</h4><p>Documento técnico do Protocolo 1, com o texto integral, seis figuras e oito tabelas.</p><p class="nota-fonte">PDF · 13 págs. · Ernandes Sobreira Oliveira Junior · agosto de 2026</p></a>
+<a class="cartao" href="../arquivos/relatorios/Bibliometria_Metodo_Extracao_Dados_20260818.pdf"><h4>Procedimentos de extração de dados bibliográficos</h4><p>Seção de método do Protocolo 1: teste da sintaxe de busca, extração no OpenAlex, composição do corpus em português e teste de robustez quanto ao idioma.</p><p class="nota-fonte">PDF · 11 págs. · Ernandes Sobreira Oliveira Junior · agosto de 2026</p></a>
+<a class="cartao" href="../arquivos/revisao/bibliometria/DSIP-MT-UNI_corpus_bibliometrico_bilingue.zip"><h4>Bases do corpus bilíngue (pacote completo)</h4><p>Corpus, autoria, instituições, termos, arestas de citação, endereços em acesso aberto, corpus reclassificado, auditoria por busca, base por conjunto e <em>script</em> das análises.</p><p class="nota-fonte">ZIP · 5,5 MB · dez arquivos e LEIA-ME</p></a>
+<a class="cartao" href="../arquivos/revisao/bibliometria/DSIP-MT-UNI_corpus_reclassificado.csv"><h4>Corpus reclassificado</h4><p>Um trabalho por linha, com as áreas-chave originais e as corrigidas pela auditoria de correspondência.</p><p class="nota-fonte">CSV · 3,8 MB · 8.690 registros</p></a>
+<a class="cartao" href="../arquivos/revisao/bibliometria/DSIP-MT-UNI_auditoria_por_busca.csv"><h4>Auditoria por expressão de busca</h4><p>Correspondências válidas e espúrias em cada uma das trinta expressões, por idioma dos descritores.</p><p class="nota-fonte">CSV · 60 linhas</p></a>
+<a class="cartao" href="../arquivos/revisao/bibliometria/DSIP-MT-UNI_base_por_conjunto.csv"><h4>Base empírica por conjunto</h4><p>Número de trabalhos, de referências indexadas e de arestas de citação por área-chave e por interseção.</p><p class="nota-fonte">CSV · 15 linhas</p></a>
+</div>
+```
+
+::: {.nota-fonte}
+Fonte: Oliveira Junior (2026), com dados do OpenAlex, base aberta sob licença CC0. Os arquivos em CSV empregam ponto e vírgula como separador e codificação UTF-8. Em conformidade com as regras de conteúdo deste *site*, não se publicam os arquivos RIS e BibTeX do corpus, que contêm os resumos dos trabalhos, e foram suprimidos os endereços de e-mail presentes em campos de autoria.
+:::
+
+## Como citar
+
+> OLIVEIRA JUNIOR, E. S. *Comparação entre as cinco áreas-chave em um corpus bibliométrico bilíngue sobre o Pantanal*: auditoria de classificação, sobreposição temática e assimetria de visibilidade. Documento técnico do Protocolo 1. Projeto DSIP-MT, Convênio 984799/2025 SUDECO–UNEMAT, ago. 2026. Disponível em: https://daniellindomar.github.io/dsip-mt/revisao/bibliometria.html.

@@ -57,6 +57,8 @@ website:
             text: "Ambiental"
           - href: revisao/estudos.qmd
             text: "Estudos do corpus (todas as áreas)"
+          - href: revisao/bibliometria.qmd
+            text: "Análise bibliométrica (corpus bilíngue)"
       - href: dados/index.qmd
         text: Dados
       - href: biblioteca/index.qmd
@@ -65,7 +67,7 @@ website:
         text: Sobre
   page-footer:
     left: |
-      Projeto DSIP-MT · Convênio 984799/2025 SUDECO–UNEMAT · Versão preliminar para a equipe do projeto · Atualizado em 16/10/2026 · Encontrou um erro? Use o link "Criar uma issue" (GitHub) ou escreva à coordenação.
+      Projeto DSIP-MT · Convênio 984799/2025 SUDECO–UNEMAT · Versão preliminar para a equipe do projeto · Atualizado em 01/12/2026 · Encontrou um erro? Use o link "Criar uma issue" (GitHub) ou escreva à coordenação.
     right: |
       ![UNEMAT](/assets/logo-unemat.png){height=40} ![SUDECO](/assets/logo-sudeco.png){height=40}
 

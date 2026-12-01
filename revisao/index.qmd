@@ -32,7 +32,7 @@ txt_card <- function(i) {
           s$slug, s$area, s$itens, s$data_validacao, num_br(s$estudos), s$complementar, s$dimensao_fase_i, s$data_drive)
 }
 cat('```{=html}\n<div class="cartoes">\n', paste(vapply(seq_len(nrow(sit)), txt_card, ""), collapse = "\n"),
-    '\n<a class="cartao" href="estudos.html"><h4>Estudos do corpus</h4><p>Os estudos das cinco áreas, com busca, filtros por área, ano e recorte geográfico, e arquivos BibTeX.</p></a>\n</div>\n```\n', sep = "")
+    '\n<a class="cartao" href="estudos.html"><h4>Estudos do corpus</h4><p>Os estudos das cinco áreas, com busca, filtros por área, ano e recorte geográfico, e arquivos BibTeX.</p></a>\n<a class="cartao" href="bibliometria.html"><h4>Análise bibliométrica do corpus bilíngue</h4><p>Auditoria das expressões de busca, sobreposição entre as cinco áreas e efeito do idioma, em 8.690 trabalhos do OpenAlex.</p><p class="nota-fonte">Ernandes Sobreira Oliveira Junior · agosto de 2026</p></a>\n</div>\n```\n', sep = "")
 ```
 
 ## Quadro comparativo

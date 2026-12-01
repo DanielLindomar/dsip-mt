@@ -67,6 +67,20 @@ div(class = "cartoes", lapply(names(areas_rse), function(a) {
 
 Os pacotes completos de cada área, que incluem os relatórios em Word, as matrizes, os instrumentos de campo, os anexos e os *scripts*, encontram-se no repositório do projeto, e a situação de cada área é apresentada em [Revisão de literatura](../revisao/index.qmd).
 
+## Análise bibliométrica (Protocolo 1)
+
+Os documentos a seguir, de autoria de Ernandes Sobreira Oliveira Junior, membro da equipe do projeto, registram a verificação da estratégia de busca do Protocolo 1, a extração dos dados bibliográficos no OpenAlex e a comparação entre as cinco áreas-chave em um corpus bilíngue de 8.690 trabalhos. Esse corpus é distinto do corpus da revisão sistemática; os principais resultados e as bases encontram-se em [Análise bibliométrica do corpus bilíngue](../revisao/bibliometria.qmd).
+
+```{r}
+div(class = "cartoes",
+  item("Bibliometria_Comparacao_Areas_Chave_20260818.pdf",
+       "Comparação entre as cinco áreas-chave em um corpus bibliométrico bilíngue sobre o Pantanal",
+       "Auditoria de classificação, sobreposição temática e assimetria de visibilidade. Ernandes Sobreira Oliveira Junior, agosto de 2026."),
+  item("Bibliometria_Metodo_Extracao_Dados_20260818.pdf",
+       "Procedimentos de extração de dados bibliográficos",
+       "Seção de método do Protocolo 1. Ernandes Sobreira Oliveira Junior, agosto de 2026."))
+```
+
 ## Como citar
 
 > UNIVERSIDADE DO ESTADO DE MATO GROSSO. Projeto Desenvolvimento Sustentável e Inclusivo do Pantanal Norte Mato-grossense (DSIP-MT). *Título do relatório*. Convênio 984799/2025 SUDECO–UNEMAT. Versão de 08/07/2026. Disponível em: https://daniellindomar.github.io/dsip-mt/. Acesso em: dia mês ano.
