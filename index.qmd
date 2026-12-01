@@ -71,6 +71,8 @@ mapa_municipio(NULL, altura = 400, prefixo = "municipios/")
 
 ## Novidades
 
+- **01/12/2026** — Correção da descrição da triagem na seção de revisão de literatura: a triagem por título e por resumo foi assistida por inteligência artificial (dois julgadores independentes, implementados como execuções de um modelo de linguagem, com desempate), e a lista final de estudos foi validada pela coordenação. O texto anterior mencionava apenas "dois avaliadores independentes".
+
 - **01/12/2026** — Publicação da [análise bibliométrica do corpus bilíngue sobre o Pantanal](revisao/bibliometria.qmd), de autoria de Ernandes Sobreira Oliveira Junior: auditoria das expressões de busca do Protocolo 1, sobreposição entre as cinco áreas-chave e efeito do idioma de publicação sobre as citações, em 8.690 trabalhos recuperados no OpenAlex. O documento técnico e o método de extração constam da Biblioteca, e as bases do corpus encontram-se disponíveis para *download*.
 
 - **26/11/2026** — Correção de seis problemas das bases da Fase I, refletida nos relatórios, nas planilhas e neste *site*: a pesca do D1, que estava contada em dobro; a redação sobre a Indicação Geográfica "Pantanal" no D2; os leitos e a cobertura de saúde suplementar do D3; os focos de calor de 2023–2024 do D4, que passam a considerar apenas o satélite de referência do INPE; e o Fundo de Participação dos Municípios (FPM) do D6, sem a dupla contagem de 2022–2023. As séries de focos de calor (até 2024) e de dependência do FPM (até 2023) voltam a ser exibidas por inteiro. As tipologias municipais da revisão de literatura foram recalculadas com as bases corrigidas, sem mudança no status dos municípios; na área ambiental, Lambari D'Oeste e Rondonópolis passam ao grupo de conversão agropecuária consolidada.

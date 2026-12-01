@@ -90,7 +90,7 @@ reactable(pr |> transmute(etapa, rotulo, valor = ifelse(nzchar(valor_texto), val
 ```{r}
 #| results: asis
 regra <- function(e) { r <- unique(pr$etapa_rotulo[pr$etapa == e]); if (length(r)) sub("^[^(]*\\((.*)\\)\\s*$", "\\1", r[1]) else "" }
-cat(sprintf("::: {.nota-fonte}\nFonte: elaboração própria com base na planilha de triagem e no fluxo PRISMA do pacote da área %s (Anexo B da revisão sistemática). %s. Triagem por título: %s. Triagem por resumo: %s.%s\n:::\n",
+cat(sprintf("::: {.nota-fonte}\nFonte: elaboração própria com base na planilha de triagem e no fluxo PRISMA do pacote da área %s (Anexo B da revisão sistemática). %s. Triagem por título: %s. Triagem por resumo: %s. A triagem foi assistida por inteligência artificial: os avaliadores e o desempate correspondem a execuções independentes de um modelo de linguagem, com instruções escritas, e a lista final de estudos foi validada pela coordenação.%s\n:::\n",
             DE, M[["datas_prisma"]], regra("Triagem por título"), regra("Triagem por resumo"),
             if (pv("corpus") > pv("estudos")) sprintf(" Os %d registros incluídos correspondem a %d estudos distintos, uma vez que %d registros constituem versões do mesmo estudo em outra língua ou em outra base, mantidas no *corpus* por deliberação da coordenação de 21/09/2026.",
                                                      pv("corpus"), pv("estudos"), pv("corpus") - pv("estudos")) else ""))
