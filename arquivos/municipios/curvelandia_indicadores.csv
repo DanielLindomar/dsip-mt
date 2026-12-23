@@ -79,6 +79,101 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,15.52
 5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,16.03
 5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,15.95
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1985,0.0362
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1986,0.0039
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1987,0.0679
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1988,0.3492
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1989,0.1881
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1990,0.1683
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1991,0.1266
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1992,0.1729
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1993,0.2819
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1994,0.3245
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1995,0.2421
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1996,0.246
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1997,0.1546
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1998,0.2052
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1999,0.249
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2000,0.3018
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2001,0.4688
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2002,0.4085
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2003,1.3397
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2004,1.4338
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2005,1.6
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2006,1.8222
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2007,1.9905
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2008,2.4831
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2009,3.764
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2010,4.8696
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2011,4.7675
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2012,4.0462
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2013,4.1559
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2014,4.0239
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2015,3.5397
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2016,3.9181
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2017,4.2761
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2018,4.567
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2019,5.1124
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2020,5.0673
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2021,5.0232
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2022,5.0342
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2023,5.0759
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2024,4.9956
+5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,2025,4.9963
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2013,0.0378
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2014,0.0372
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2015,0.0475
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2016,0.0566
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2017,0.0936
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2018,0.1254
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2019,0.1676
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2020,0.204
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2021,0.2488
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2022,0.2399
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2023,0.1968
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2024,0.2312
+5103437,Curvelândia,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2025,0.2549
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1985,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1986,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1987,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1988,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1989,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1990,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1991,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1992,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1993,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1994,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1995,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1996,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1997,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1998,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,1999,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2000,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2001,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2002,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2003,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2004,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2005,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2006,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2007,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2008,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2009,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2010,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2011,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2012,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2013,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2014,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2015,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2016,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2017,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2018,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2019,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2020,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2021,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2022,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2023,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2024,0
+5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2025,0
 5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2006,63
 5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2007,70
 5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2008,72
@@ -95,6 +190,73 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2019,81
 5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2020,84
 5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2021,84
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,63.3088
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,63.9062
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,60.8417
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2003,56.7343
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2004,59.653
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2005,54.1273
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2006,54.0711
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2007,60.7796
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2008,59.1297
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2009,60.0177
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2010,54.7317
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2011,43.3723
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2012,57.2758
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2013,54.4501
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2014,57.5357
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2015,44.768
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2016,43.6575
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2017,53.9872
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2018,62.3187
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2019,65.6667
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2020,71.0628
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2021,68.853
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2022,71.0207
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2023,61.4566
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2024,47.4797
+5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2025,51.6388
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1985,17.047
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1986,18.927
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1987,21.3713
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1988,24.4249
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1989,27.9936
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1990,31.3871
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1991,34.9725
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1992,40.4945
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1993,44.4608
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1994,48.7666
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1995,52.1034
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1996,54.926
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1997,57.3797
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1998,59.3083
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,1999,61.864
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2000,63.1818
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2001,64.151
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2002,65.5678
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2003,65.8029
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2004,65.9623
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2005,66.3529
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2006,66.695
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2007,66.486
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2008,65.7272
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2009,64.1413
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2010,63.5262
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2011,63.8148
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2012,64.3802
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2013,64.3338
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2014,64.46
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2015,64.8381
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2016,64.3869
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2017,64.2073
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2018,63.9987
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2019,63.6627
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2020,63.8722
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2021,64.1466
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2022,66.2101
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2023,66.2669
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2024,66.444
+5103437,Curvelândia,D1,pastagem_pct,Pastagem (% do território),%,2025,66.2827
 5103437,Curvelândia,D1,perc_superior,Empregados formais com ensino superior,%,2006,11.6731517509728
 5103437,Curvelândia,D1,perc_superior,Empregados formais com ensino superior,%,2007,13.4782608695652
 5103437,Curvelândia,D1,perc_superior,Empregados formais com ensino superior,%,2008,9.09090909090909
@@ -462,6 +624,31 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,10.63
 5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,11.46
 5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,10.99
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,15.1884
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,18.4077
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,14.5278
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,18.3901
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,23.3561
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,18.8476
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,24.4794
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,24.6361
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,18.6052
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,27.0411
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,15.3825
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,15.2433
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,21.917
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,13.8416
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,15.9911
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.5582
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,14.8539
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,14.4501
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,13.1913
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,16.0417
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,12.8637
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,16.1121
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,24.8462
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,14.9612
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,17.2485
 5103437,Curvelândia,D3,populacao,População,habitantes,2001,4591
 5103437,Curvelândia,D3,populacao,População,habitantes,2002,4650
 5103437,Curvelândia,D3,populacao,População,habitantes,2003,4709
@@ -520,6 +707,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,63.76
 5103437,Curvelândia,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,40.5
 5103437,Curvelândia,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,62.88
+5103437,Curvelândia,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,6.0266
 5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,0
 5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,7.4
 5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2005,10.2
@@ -552,6 +740,260 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,626.78
 5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1100.89
 5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1158.97
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.4226
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,0.4493
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,0.4355
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1988,0.5639
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1989,0.5165
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1990,0.5596
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1991,0.6001
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1992,0.6122
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1993,0.5631
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1994,0.5407
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1995,0.701
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1996,0.7862
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1997,0.825
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1998,0.8276
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1999,0.8941
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2000,0.4993
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2001,0.4906
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2002,0.5199
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2003,0.5001
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2004,0.4829
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2005,0.4519
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2006,0.4863
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2007,0.4855
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2008,0.4372
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2009,0.3847
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2010,0.4462
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2011,0.46
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2012,0.4299
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2013,0.3643
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2014,0.4558
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2015,0.5299
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2016,0.5894
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2017,0.629
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2018,0.6419
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2019,0.6298
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2020,0.5515
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2021,0.4359
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2022,0.4532
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2023,0.4825
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2024,0.3692
+5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2025,0.4593
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1985,2.2475
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1986,2.7039
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1987,2.6009
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1988,2.8536
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1989,2.6798
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1990,2.8075
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1991,2.8409
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1992,2.6719
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1993,2.674
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1994,2.4855
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1995,3.1941
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1996,3.3687
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1997,3.2272
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1998,3.5781
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1999,3.6762
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2000,2.6144
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2001,2.5026
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2002,2.5061
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2003,2.623
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2004,2.2578
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2005,2.5262
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2006,2.7162
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2007,2.6613
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2008,2.4809
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2009,2.3066
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2010,2.6617
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2011,2.677
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2012,2.5958
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2013,2.1739
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2014,2.6583
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2015,2.5968
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2016,2.5769
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2017,2.7535
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2018,2.667
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2019,2.6443
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2020,2.1853
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2021,1.5445
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2022,1.7514
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2023,2.1948
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2024,1.9744
+5103437,Curvelândia,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2025,2.255
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1985,56.4626
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1986,36.3792
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1987,122.4232
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1988,71.4898
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1989,44.8761
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1990,25.7604
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1991,26.0325
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1992,15.4661
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1993,44.863
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1994,19.9299
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1995,29.9128
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1996,8.1678
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1997,21.6539
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1998,17.1489
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,1999,14.6315
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2000,11.8812
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2001,6.6092
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2002,6.0408
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2003,5.0436
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2004,13.3441
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2005,4.2168
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2006,3.9431
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2007,11.7051
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2008,11.7764
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2009,9.5693
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2010,17.7775
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2011,8.9183
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2012,6.6638
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2013,0.6879
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2014,0.0284
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2015,0
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2016,0.0353
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2017,0
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2018,0.0896
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2019,0.6864
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2020,9.5511
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2021,7.8743
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2022,0.0629
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2023,0
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2024,3.6397
+5103437,Curvelândia,D4,area_queimada_km2,Área queimada no ano,km²,2025,0.1215
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1985,15.7961
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1986,10.1775
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1987,34.2494
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1988,20.0002
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1989,12.5547
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1990,7.2068
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1991,7.2829
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1992,4.3268
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1993,12.551
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1994,5.5756
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1995,8.3685
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1996,2.285
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1997,6.0579
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1998,4.7976
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,1999,4.0934
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2000,3.3239
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2001,1.849
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2002,1.69
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2003,1.411
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2004,3.7332
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2005,1.1797
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2006,1.1031
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2007,3.2747
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2008,3.2946
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2009,2.6771
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2010,4.9735
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2011,2.495
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2012,1.8643
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2013,0.1924
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2014,0.008
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2015,0
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2016,0.0099
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2017,0
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2018,0.0251
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2019,0.192
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2020,2.672
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2021,2.2029
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2022,0.0176
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,0
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,1.0182
+5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.034
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1981,1475.1051
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1982,1684.5716
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1983,1359.4235
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1984,1421.9528
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1985,1398.1043
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1986,1432.0201
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1987,1503.6452
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1988,1535.2614
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1989,1729.9261
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1990,1617.6857
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1991,1396.9641
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1992,1520.6627
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1993,1055.0027
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1994,1217.4379
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1995,1485.6482
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1996,1645.6961
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1997,1457.0653
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1998,1608.6499
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1999,1316.7947
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2000,1415.4127
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2001,1415.308
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2002,1310.351
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2003,1415.2881
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2004,1337.7879
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2005,1424.7726
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2006,1579.8999
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2007,1355.4354
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2008,1206.8401
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2009,1338.6655
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2010,1052.5305
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2011,1456.3411
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2012,1363.8823
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2013,1401.6232
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2014,1916.3365
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2015,1299.4766
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2016,1274.1014
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2017,1549.2545
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2018,1502.327
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2019,1154.8407
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2020,921.1333
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2021,1327.1966
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2022,1228.2624
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2023,901.8884
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2024,1169.0369
+5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,2025,1291.5858
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1981,6.9032
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1982,22.0836
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1983,-1.4804
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1984,3.0512
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1985,1.3228
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1986,3.7808
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1987,8.9716
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1988,11.2628
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1989,25.3705
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1990,17.2363
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1991,1.2402
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1992,10.2049
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1993,-23.5423
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1994,-11.7703
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1995,7.6673
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1996,19.2662
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1997,5.5958
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1998,16.5814
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1999,-4.5698
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2000,2.5772
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2001,2.5696
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2002,-5.0368
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2003,2.5682
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2004,-3.0484
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2005,3.2555
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2006,14.4979
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2007,-1.7694
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2008,-12.5384
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2009,-2.9848
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2010,-23.7214
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2011,5.5434
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2012,-1.1573
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2013,1.5779
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2014,38.88
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2015,-5.8249
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2016,-7.6638
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2017,12.2769
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2018,8.876
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2019,-16.3069
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2020,-33.244
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2021,-3.8159
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2022,-10.9859
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-34.6387
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-15.278
+5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-6.3967
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,50.17
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,55.74
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,33.45
@@ -644,6 +1086,130 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,9.14
 5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,9.14
 5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,9.14
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,7.1232
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,4.1146
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,25.8482
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1988,11.1052
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1989,6.4022
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1990,2.5403
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1991,4.7508
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1992,2.4191
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1993,5.5499
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1994,2.8427
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1995,4.4672
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1996,0.8562
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1997,4.0649
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1998,1.7674
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1999,2.2043
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2000,1.7102
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2001,0.7672
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2002,0.5277
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2003,0.3759
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2004,1.7658
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2005,0.204
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2006,0.1243
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2007,0.245
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2008,0.2625
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2009,0.1315
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2010,0.8211
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2011,0.0989
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2012,0.1342
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2013,0.0637
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2014,2e-04
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2015,0
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2016,0
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2017,0
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2018,2e-04
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2019,0.0875
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2020,1.9574
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2021,0.4975
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2022,0.0176
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2023,0
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2024,0.9212
+5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2025,0.0012
+5103437,Curvelândia,D4,queimado_3x_pct,Território queimado em três ou mais anos (1985–2025),%,2025,29.2003
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1985,2.6787
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1986,3.1565
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1987,3.0442
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1988,3.4384
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1989,3.1999
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1990,3.3813
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1991,3.4718
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1992,3.3062
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1993,3.2637
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1994,3.0382
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1995,3.9244
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1996,4.1941
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1997,4.0898
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1998,4.4536
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,1999,4.6133
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2000,3.1815
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2001,3.0729
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2002,3.1015
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2003,3.2021
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2004,2.7534
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2005,3.0468
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2006,3.2797
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2007,3.2129
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2008,2.9794
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2009,2.7371
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2010,3.1611
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2011,3.1744
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2012,3.0314
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2013,2.5386
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2014,3.1129
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2015,3.1261
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2016,3.1655
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2017,3.3806
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2018,3.3084
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2019,3.2737
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2020,2.7399
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2021,1.9827
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2022,2.2076
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2023,2.6821
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2024,2.3518
+5103437,Curvelândia,D4,superficie_agua_km2,Superfície de água,km²,2025,2.7235
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1985,0.7494
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1986,0.8831
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1987,0.8517
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1988,0.9619
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1989,0.8952
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1990,0.946
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1991,0.9713
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1992,0.925
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1993,0.9131
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1994,0.85
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1995,1.0979
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1996,1.1733
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1997,1.1442
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1998,1.246
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,1999,1.2906
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2000,0.8901
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2001,0.8597
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2002,0.8677
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2003,0.8958
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2004,0.7703
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2005,0.8524
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2006,0.9175
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2007,0.8988
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2008,0.8335
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2009,0.7657
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2010,0.8844
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2011,0.8881
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2012,0.8481
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2013,0.7102
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2014,0.8709
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2015,0.8746
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2016,0.8856
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2017,0.9458
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2018,0.9256
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2019,0.9158
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2020,0.7665
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2021,0.5547
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2022,0.6176
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.7503
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.658
+5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.7619
 5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2000,72.66
 5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2001,74.01
 5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2002,76.91

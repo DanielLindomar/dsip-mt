@@ -80,6 +80,101 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,20.76
 5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,20.73
 5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,21.49
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1985,11.9714
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1986,12.0007
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1987,13.152
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1988,13.5329
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1989,14.0527
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1990,14.6122
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1991,15.0832
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1992,15.1808
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1993,15.4295
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1994,16.0841
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1995,16.2061
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1996,16.7163
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1997,16.7652
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1998,18.0572
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1999,18.9519
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2000,19.4512
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2001,20.1596
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2002,20.9717
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2003,21.7047
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2004,23.6694
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2005,26.5991
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2006,27.6632
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2007,27.9839
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2008,28.1327
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2009,28.0007
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2010,27.0853
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2011,26.4203
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2012,25.8599
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2013,26.0446
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2014,25.8645
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2015,25.727
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2016,25.8343
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2017,26.1829
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2018,26.438
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2019,27.0058
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2020,27.1173
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2021,27.1931
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2022,27.237
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2023,27.2446
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2024,27.259
+5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,2025,27.259
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2013,0.0195
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2014,0.0202
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2015,0.0253
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2016,0.0244
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2017,0.0281
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2018,0.0288
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2019,0.0276
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2020,0.0325
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2021,0.036
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2022,0.036
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2023,0.0472
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2024,0.0516
+5104609,Itiquira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2025,0.0563
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1985,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1986,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1987,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1988,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1989,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1990,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1991,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1992,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1993,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1994,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1995,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1996,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1997,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1998,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,1999,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2000,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2001,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2002,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2003,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2004,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2005,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2006,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2007,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2008,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2009,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2010,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2011,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2012,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2013,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2014,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2015,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2016,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2017,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2018,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2019,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2020,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2021,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2022,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2023,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2024,0
+5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2025,0.6028
 5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2006,234
 5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2007,235
 5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2008,205
@@ -96,6 +191,73 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2019,277
 5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2020,281
 5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2021,295
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,48.1302
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,48.4466
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,51.1756
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2003,51.0617
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2004,48.8902
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2005,42.7832
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2006,41.0864
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2007,45.134
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2008,45.8368
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2009,47.6526
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2010,37.1462
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2011,36.3955
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2012,42.4783
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2013,41.1575
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2014,40.2296
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2015,37.2981
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2016,35.1297
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2017,37.6774
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2018,40.7891
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2019,39.9822
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2020,41.3328
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2021,41.3406
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2022,41.4248
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2023,39.2036
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2024,36.4809
+5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2025,39.1208
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1985,10.5333
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1986,12.8045
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1987,15.0267
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1988,17.2369
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1989,19.1695
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1990,21.3426
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1991,23.2369
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1992,24.9186
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1993,27.5161
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1994,28.9732
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1995,30.1969
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1996,30.9734
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1997,31.5534
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1998,31.646
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,1999,31.7248
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2000,32.0004
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2001,32.1119
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2002,31.8495
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2003,31.7436
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2004,30.7261
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2005,29.1119
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2006,28.5695
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2007,28.443
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2008,28.1001
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2009,27.9977
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2010,28.4728
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2011,28.8949
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2012,29.0229
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2013,28.722
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2014,28.7805
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2015,28.8899
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2016,28.947
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2017,28.9139
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2018,28.6527
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2019,28.1961
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2020,28.1505
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2021,28.1049
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2022,28.5821
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2023,28.8624
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2024,28.636
+5104609,Itiquira,D1,pastagem_pct,Pastagem (% do território),%,2025,28.3126
 5104609,Itiquira,D1,perc_superior,Empregados formais com ensino superior,%,2006,4.36989004792783
 5104609,Itiquira,D1,perc_superior,Empregados formais com ensino superior,%,2007,5.84359782297336
 5104609,Itiquira,D1,perc_superior,Empregados formais com ensino superior,%,2008,6.76526117054751
@@ -522,6 +684,31 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,7.8
 5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,7.58
 5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,7.44
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,10.3819
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,11.5214
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,8.7177
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,13.6154
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,16.0387
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,12.3682
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,14.7229
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,15.9132
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,12.3044
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,16.3138
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,13.1443
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,13.3593
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,15.6572
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,9.6496
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,12.3498
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,9.7863
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,11.2517
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,11.3884
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,11.1708
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,12.6627
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,10.5122
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,12.5541
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,15.5818
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,11.6308
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,11.9077
 5104609,Itiquira,D3,populacao,População,habitantes,2000,9200
 5104609,Itiquira,D3,populacao,População,habitantes,2001,9349
 5104609,Itiquira,D3,populacao,População,habitantes,2002,9451
@@ -582,6 +769,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,56.32
 5104609,Itiquira,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,28.41
 5104609,Itiquira,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,69.54
+5104609,Itiquira,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,27.5174
 5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,23.4
 5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,22.4
 5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,20.3
@@ -615,6 +803,260 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,535.17
 5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,859.02
 5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,909.9
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.9642
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,1.1504
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,1.4784
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1988,1.5954
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1989,1.6151
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1990,1.6955
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1991,1.9849
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1992,2.1208
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1993,2.3337
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1994,2.214
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1995,2.4447
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1996,2.6104
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1997,2.5702
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1998,2.6881
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1999,2.6927
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2000,3.317
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2001,2.9966
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2002,4.2899
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2003,5.0647
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2004,11.85
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2005,13.5324
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2006,13.5182
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2007,13.3726
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2008,14.2598
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2009,13.3721
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2010,13.5689
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2011,12.4541
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2012,13.2003
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2013,12.5772
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2014,12.7491
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2015,12.7097
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2016,12.242
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2017,12.9829
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2018,12.5084
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2019,13.0448
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2020,12.4131
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2021,12.4537
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2022,12.6283
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2023,12.5133
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2024,12.6385
+5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2025,12.5985
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1985,133.4872
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1986,85.2647
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1987,133.7295
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1988,151.838
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1989,142.5468
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1990,100.3915
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1991,151.615
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1992,109.5692
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1993,142.0672
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1994,103.9726
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1995,118.1115
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1996,122.1126
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1997,123.7077
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1998,88.4453
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1999,77.5022
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2000,69.9319
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2001,77.1671
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2002,84.352
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2003,64.8097
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2004,35.2206
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2005,55.1254
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2006,55.2978
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2007,49.9669
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2008,58.1204
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2009,43.3623
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2010,39.9141
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2011,45.3037
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2012,31.6149
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2013,29.9103
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2014,53.6407
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2015,46.8543
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2016,39.8311
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2017,31.0265
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2018,45.4963
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2019,41.8471
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2020,25.7443
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2021,21.8684
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2022,27.2181
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2023,32.2171
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2024,21.7284
+5104609,Itiquira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2025,24.7725
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1985,1109.6199
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1986,202.1518
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1987,579.1467
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1988,1045.3504
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1989,59.3022
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1990,247.4293
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1991,656.6034
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1992,64.9617
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1993,338.1618
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1994,308.6358
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1995,293.7896
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1996,203.408
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1997,118.3542
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1998,50.7249
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,1999,324.6012
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2000,110.6335
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2001,209.2241
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2002,64.1453
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2003,91.7964
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2004,289.4429
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2005,116.3086
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2006,93.3823
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2007,43.2367
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2008,55.1166
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2009,64.5419
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2010,861.7744
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2011,37.9813
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2012,26.8714
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2013,168.2573
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2014,64.9722
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2015,79.1344
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2016,44.3625
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2017,111.4861
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2018,69.8496
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2019,29.7097
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2020,247.9286
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2021,23.9418
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2022,22.8766
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2023,104.6884
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2024,79.5427
+5104609,Itiquira,D4,area_queimada_km2,Área queimada no ano,km²,2025,25.421
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1985,12.7552
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1986,2.3238
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1987,6.6574
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1988,12.0164
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1989,0.6817
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1990,2.8442
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1991,7.5477
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1992,0.7467
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1993,3.8872
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1994,3.5478
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1995,3.3772
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1996,2.3382
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1997,1.3605
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1998,0.5831
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1999,3.7313
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2000,1.2717
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2001,2.4051
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2002,0.7374
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2003,1.0552
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2004,3.3272
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2005,1.337
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2006,1.0734
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2007,0.497
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2008,0.6336
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2009,0.7419
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2010,9.9062
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2011,0.4366
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2012,0.3089
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2013,1.9341
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2014,0.7469
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2015,0.9097
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2016,0.51
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2017,1.2815
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2018,0.8029
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2019,0.3415
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2020,2.85
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2021,0.2752
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2022,0.263
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,1.2034
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,0.9144
+5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.2922
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1981,1492.3183
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1982,1815.2019
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1983,1472.5487
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1984,1685.1083
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1985,1581.831
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1986,1621.4826
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1987,1669.2916
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1988,1780.3705
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1989,2052.2726
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1990,1843.4564
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1991,1942.8355
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1992,1634.6875
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1993,1668.3426
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1994,1646.1367
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1995,1632.9389
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1996,1803.3601
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1997,1896.6561
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1998,1920.7868
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1999,1503.4839
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2000,1735.8699
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2001,1863.5515
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2002,1561.5687
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2003,1603.0194
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2004,1405.4891
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2005,1418.0306
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2006,1755.7915
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2007,1485.9053
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2008,1754.0964
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2009,1643.443
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2010,1288.0513
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2011,1629.4807
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2012,1687.3006
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2013,1612.3836
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2014,2007.353
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2015,1485.7151
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2016,1464.7653
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2017,1487.8828
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2018,1704.3257
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2019,1370.7222
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2020,1127.4872
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2021,1392.5326
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2022,1138.096
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2023,1242.313
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2024,1412.9038
+5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,2025,1502.3874
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1981,-8.1489
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1982,11.7243
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1983,-9.3657
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1984,3.7171
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1985,-2.6395
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1986,-0.199
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1987,2.7436
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1988,9.5805
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1989,26.3158
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1990,13.4633
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1991,19.5801
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1992,0.6138
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1993,2.6852
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1994,1.3185
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1995,0.5062
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1996,10.9954
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1997,16.7377
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1998,18.223
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1999,-7.4617
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2000,6.8415
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2001,14.7002
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2002,-3.8866
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2003,-1.3354
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2004,-13.4932
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2005,-12.7213
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2006,8.0676
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2007,-8.5437
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2008,7.9633
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2009,1.1527
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2010,-20.7214
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2011,0.2933
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2012,3.8521
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2013,-0.759
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2014,23.5511
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2015,-8.5554
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2016,-9.8448
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2017,-8.4219
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2018,4.9
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2019,-15.6331
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2020,-30.604
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2021,-14.2907
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2022,-29.9511
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-23.5366
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-13.0368
+5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-7.5292
 5104609,Itiquira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,28.26
 5104609,Itiquira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,37.57
 5104609,Itiquira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,20.22
@@ -710,6 +1152,130 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,37.99
 5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,37.97
 5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,37.62
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,11.3796
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,1.9735
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,6.001
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1988,10.648
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1989,0.3736
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1990,2.3924
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1991,6.0805
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1992,0.4295
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1993,3.4183
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1994,3.2649
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1995,2.7624
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1996,1.7342
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1997,1.1939
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1998,0.4249
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1999,3.1415
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2000,0.8993
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2001,2.1486
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2002,0.5393
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2003,0.5123
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2004,2.7303
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2005,1.0843
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2006,0.9452
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2007,0.3942
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2008,0.3052
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2009,0.4749
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2010,8.2628
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2011,0.3228
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2012,0.2221
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2013,1.4618
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2014,0.5698
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2015,0.1752
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2016,0.2938
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2017,0.79
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2018,0.357
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2019,0.1498
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2020,2.3258
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2021,0.0397
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2022,0.0142
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2023,1.0295
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2024,0.3448
+5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2025,0.061
+5104609,Itiquira,D4,queimado_3x_pct,Território queimado em três ou mais anos (1985–2025),%,2025,12.3844
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1985,134.7139
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1986,86.5998
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1987,135.5052
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1988,153.7825
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1989,144.4377
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1990,102.3933
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1991,153.9568
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1992,112.0076
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1993,144.7025
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1994,106.4197
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1995,120.7714
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1996,124.97
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1997,126.4611
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1998,91.3267
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,1999,80.3084
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2000,73.3501
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2001,80.3086
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2002,88.7465
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2003,69.9359
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2004,47.1088
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2005,68.7394
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2006,68.9183
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2007,63.4431
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2008,72.5005
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2009,56.8273
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2010,53.5024
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2011,57.7971
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2012,44.8599
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2013,42.5262
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2014,66.435
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2015,59.5767
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2016,52.1212
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2017,44.1071
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2018,58.1136
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2019,54.9754
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2020,38.1864
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2021,34.35
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2022,39.8655
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2023,44.7759
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2024,34.4044
+5104609,Itiquira,D4,superficie_agua_km2,Superfície de água,km²,2025,37.4106
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1985,1.5486
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1986,0.9955
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1987,1.5577
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1988,1.7678
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1989,1.6603
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1990,1.177
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1991,1.7698
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1992,1.2875
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1993,1.6634
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1994,1.2233
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1995,1.3883
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1996,1.4365
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1997,1.4537
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1998,1.0498
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,1999,0.9232
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2000,0.8432
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2001,0.9232
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2002,1.0202
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2003,0.8039
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2004,0.5415
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2005,0.7902
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2006,0.7922
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2007,0.7293
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2008,0.8334
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2009,0.6532
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2010,0.615
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2011,0.6644
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2012,0.5157
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2013,0.4888
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2014,0.7637
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2015,0.6848
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2016,0.5991
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2017,0.507
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2018,0.668
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2019,0.6319
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2020,0.439
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2021,0.3949
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2022,0.4583
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.5147
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.3955
+5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.43
 5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2000,56.27
 5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2001,56.82
 5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2002,57.29

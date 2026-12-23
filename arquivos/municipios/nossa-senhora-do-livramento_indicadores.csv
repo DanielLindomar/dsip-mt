@@ -80,6 +80,101 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106109,Nossa Senhora do Livramento,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,10.44
 5106109,Nossa Senhora do Livramento,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,15.11
 5106109,Nossa Senhora do Livramento,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,14.51
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1985,0.184
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1986,0.1856
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1987,0.3697
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1988,0.3817
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1989,0.3317
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1990,0.3066
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1991,0.2448
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1992,0.2291
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1993,0.2534
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1994,0.2618
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1995,0.248
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1996,0.2319
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1997,0.2138
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1998,0.2004
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,1999,0.245
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2000,0.28
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2001,0.2863
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2002,0.2827
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2003,0.2409
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2004,0.2029
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2005,0.1654
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2006,0.1712
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2007,0.2307
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2008,0.2494
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2009,0.2238
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2010,0.2008
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2011,0.1887
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2012,0.174
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2013,0.2037
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2014,0.2269
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2015,0.3773
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2016,0.4274
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2017,0.4707
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2018,0.4689
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2019,0.4849
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2020,0.549
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2021,0.5579
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2022,0.5651
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2023,0.5648
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2024,0.5629
+5106109,Nossa Senhora do Livramento,D1,lavoura_pct,Lavoura (% do território),%,2025,0.5615
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2013,0.0309
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2014,0.0279
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2015,0.0303
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2016,0.0322
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2017,0.0494
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2018,0.0524
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2019,0.0496
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2020,0.0571
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2021,0.0586
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2022,0.0663
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2023,0.0884
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2024,0.0957
+5106109,Nossa Senhora do Livramento,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2025,0.101
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1985,51.5956
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1986,76.4518
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1987,85.5675
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1988,93.4608
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1989,99.1591
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1990,104.6376
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1991,111.6128
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1992,116.7656
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1993,123.7153
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1994,130.6693
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1995,130.3713
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1996,130.466
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1997,131.1955
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1998,131.386
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,1999,131.6842
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2000,132.4221
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2001,133.3035
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2002,133.3268
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2003,133.5113
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2004,133.9018
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2005,134.4041
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2006,134.1308
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2007,134.1216
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2008,133.6609
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2009,133.699
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2010,134.8921
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2011,135.961
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2012,136.0606
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2013,135.7406
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2014,135.8811
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2015,137.5327
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2016,138.3881
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2017,139.823
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2018,140.5667
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2019,141.3979
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2020,151.8552
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2021,158.4259
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2022,161.9068
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2023,164.8172
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2024,170.1442
+5106109,Nossa Senhora do Livramento,D1,mineracao_km2,Área de mineração,km²,2025,176.9266
 5106109,Nossa Senhora do Livramento,D1,numero_empresas,Empresas formais,empresas,2006,82
 5106109,Nossa Senhora do Livramento,D1,numero_empresas,Empresas formais,empresas,2007,86
 5106109,Nossa Senhora do Livramento,D1,numero_empresas,Empresas formais,empresas,2008,82
@@ -96,6 +191,73 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106109,Nossa Senhora do Livramento,D1,numero_empresas,Empresas formais,empresas,2019,138
 5106109,Nossa Senhora do Livramento,D1,numero_empresas,Empresas formais,empresas,2020,198
 5106109,Nossa Senhora do Livramento,D1,numero_empresas,Empresas formais,empresas,2021,190
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,42.5709
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,42.7669
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,39.8878
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2003,38.6176
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2004,41.0769
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2005,34.0241
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2006,34.4566
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2007,35.327
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2008,35.2241
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2009,35.9947
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2010,29.4023
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2011,29.8196
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2012,35.5279
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2013,35.2057
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2014,24.9311
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2015,22.5754
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2016,22.2221
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2017,24.7562
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2018,28.4381
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2019,29.4154
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2020,32.973
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2021,29.2295
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2022,32.7173
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2023,25.6709
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2024,20.7352
+5106109,Nossa Senhora do Livramento,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2025,21.447
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1985,4.2918
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1986,4.7878
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1987,4.9059
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1988,5.2272
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1989,5.7543
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1990,6.4446
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1991,7.3552
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1992,8.6509
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1993,9.6434
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1994,11.6737
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1995,13.0243
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1996,14.5533
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1997,15.4793
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1998,16.3236
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,1999,17.3747
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2000,18.0375
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2001,19.0058
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2002,19.8383
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2003,21.2072
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2004,22.189
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2005,22.9228
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2006,23.3691
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2007,23.6553
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2008,23.7114
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2009,24.0306
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2010,24.3567
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2011,24.4147
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2012,24.725
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2013,24.7133
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2014,24.5464
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2015,24.582
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2016,24.6357
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2017,24.745
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2018,25.1515
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2019,25.2844
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2020,25.6869
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2021,26.4059
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2022,27.0203
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2023,28.1148
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2024,28.3213
+5106109,Nossa Senhora do Livramento,D1,pastagem_pct,Pastagem (% do território),%,2025,28.7859
 5106109,Nossa Senhora do Livramento,D1,perc_superior,Empregados formais com ensino superior,%,2006,16.734693877551
 5106109,Nossa Senhora do Livramento,D1,perc_superior,Empregados formais com ensino superior,%,2007,17.7924217462932
 5106109,Nossa Senhora do Livramento,D1,perc_superior,Empregados formais com ensino superior,%,2008,12.7848101265823
@@ -499,6 +661,31 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106109,Nossa Senhora do Livramento,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,10.04
 5106109,Nossa Senhora do Livramento,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,11.22
 5106109,Nossa Senhora do Livramento,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,12.51
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,13.0609
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,15.7138
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,12.5767
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,17.3014
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,20.448
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,16.4598
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,20.3739
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,21.6291
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,16.207
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,23.6191
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,14.2597
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,13.9516
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,19.5043
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,12.6526
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,14.7022
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.3782
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,13.4887
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,13.3443
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,12.3849
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,14.0206
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,11.4576
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,14.5688
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,21.0018
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,13.3417
+5106109,Nossa Senhora do Livramento,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,14.7195
 5106109,Nossa Senhora do Livramento,D3,populacao,População,habitantes,2000,12141
 5106109,Nossa Senhora do Livramento,D3,populacao,População,habitantes,2001,12344
 5106109,Nossa Senhora do Livramento,D3,populacao,População,habitantes,2002,12488
@@ -559,6 +746,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106109,Nossa Senhora do Livramento,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,74.43
 5106109,Nossa Senhora do Livramento,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,53.55
 5106109,Nossa Senhora do Livramento,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,41.17
+5106109,Nossa Senhora do Livramento,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,34.3876
 5106109,Nossa Senhora do Livramento,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,15.6
 5106109,Nossa Senhora do Livramento,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,24.3
 5106109,Nossa Senhora do Livramento,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,20.8
@@ -592,6 +780,260 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106109,Nossa Senhora do Livramento,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,685.35
 5106109,Nossa Senhora do Livramento,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1170.49
 5106109,Nossa Senhora do Livramento,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1393.15
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,1.7419
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,1.9727
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,2.3263
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1988,2.9806
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1989,3.2639
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1990,3.8363
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1991,4.4844
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1992,4.7504
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1993,5.5503
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1994,5.8871
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1995,6.2941
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1996,6.5714
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1997,6.7473
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1998,7.3147
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1999,7.4171
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2000,5.6928
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2001,5.3387
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2002,6.5058
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2003,7.3745
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2004,7.0125
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2005,7.0001
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2006,7.7839
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2007,7.748
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2008,7.3219
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2009,7.8259
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2010,8.3565
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2011,7.9577
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2012,8.3563
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2013,8.0812
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2014,10.0745
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2015,10.2821
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2016,11.0074
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2017,11.9636
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2018,12.0596
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2019,12.1475
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2020,9.8758
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2021,6.4678
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2022,9.6385
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2023,9.5466
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2024,8.9692
+5106109,Nossa Senhora do Livramento,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2025,9.1847
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1985,115.3984
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1986,44.2867
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1987,41.5673
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1988,209.6722
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1989,178.6638
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1990,60.9778
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1991,83.019
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1992,57.9084
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1993,124.467
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1994,56.7212
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1995,83.6304
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1996,186.7636
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1997,32.1226
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1998,44.8061
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1999,59.8963
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2000,27.9071
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2001,43.3999
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2002,73.8956
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2003,66.602
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2004,62.5706
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2005,42.5099
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2006,96.1219
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2007,71.781
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2008,106.0077
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2009,129.9714
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2010,57.3261
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2011,35.6123
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2012,25.9756
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2013,33.6465
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2014,68.6718
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2015,63.0252
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2016,74.1248
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2017,61.6134
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2018,87.5832
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2019,42.6319
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2020,18.7057
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2021,22.2776
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2022,50.6508
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2023,30.4989
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2024,19.9134
+5106109,Nossa Senhora do Livramento,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2025,31.5769
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1985,210.108
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1986,154.3229
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1987,211.0754
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1988,199.4592
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1989,41.8475
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1990,117.8807
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1991,477.6821
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1992,107.9336
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1993,270.1954
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1994,30.507
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1995,169.376
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1996,73.4765
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1997,78.2025
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1998,75.8779
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,1999,417.1884
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2000,64.823
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2001,145.2859
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2002,113.1104
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2003,24.7379
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2004,64.5878
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2005,357.581
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2006,20.9178
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2007,179.2656
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2008,152.7189
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2009,10.954
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2010,279.7262
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2011,77.0432
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2012,71.4244
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2013,117.6781
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2014,50.3756
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2015,142.3029
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2016,92.5803
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2017,179.0472
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2018,138.0161
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2019,181.9393
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2020,810.8472
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2021,28.2427
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2022,32.2598
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2023,63.9763
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2024,322.9801
+5106109,Nossa Senhora do Livramento,D4,area_queimada_km2,Área queimada no ano,km²,2025,22.651
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1985,3.7949
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1986,2.7874
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1987,3.8124
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1988,3.6026
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1989,0.7558
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1990,2.1291
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1991,8.6278
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1992,1.9495
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1993,4.8802
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1994,0.551
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1995,3.0593
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1996,1.3271
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1997,1.4125
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1998,1.3705
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,1999,7.5352
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2000,1.1708
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2001,2.6241
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2002,2.043
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2003,0.4468
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2004,1.1666
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2005,6.4586
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2006,0.3778
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2007,3.2379
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2008,2.7584
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2009,0.1978
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2010,5.0524
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2011,1.3915
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2012,1.2901
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2013,2.1255
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2014,0.9099
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2015,2.5703
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2016,1.6722
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2017,3.2339
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2018,2.4928
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2019,3.2862
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2020,14.6454
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2021,0.5101
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2022,0.5827
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,1.1555
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,5.8336
+5106109,Nossa Senhora do Livramento,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.4091
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1981,1479.2991
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1982,1564.8368
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1983,1383.0056
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1984,1351.2867
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1985,1288.8926
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1986,1378.3224
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1987,1381.7182
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1988,1581.6431
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1989,1714.8075
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1990,1460.8867
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1991,1569.405
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1992,1425.8034
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1993,1138.6514
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1994,1457.9464
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1995,1687.3406
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1996,1465.9173
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1997,1519.6289
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1998,1428.158
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,1999,1241.5065
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2000,1374.3298
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2001,1484.1006
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2002,1230.0078
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2003,1386.9053
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2004,1314.5866
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2005,1299.1644
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2006,1673.8318
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2007,1404.0416
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2008,1438.1391
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2009,1642.2451
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2010,1180.4142
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2011,1511.566
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2012,1503.1561
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2013,1455.7796
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2014,1673.7256
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2015,1383.0788
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2016,1479.5525
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2017,1471.0479
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2018,1655.1421
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2019,1169.5388
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2020,877.9556
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2021,1126.3307
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2022,1191.5977
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2023,1049.881
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2024,954.3238
+5106109,Nossa Senhora do Livramento,D4,chuva_anual_mm,Chuva no ano,mm,2025,1314.8317
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1981,4.3164
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1982,10.3483
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1983,-2.474
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1984,-4.7107
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1985,-9.1106
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1986,-2.8042
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1987,-2.5648
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1988,11.5334
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1989,20.9238
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1990,3.018
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1991,10.6704
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1992,0.544
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1993,-19.7052
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1994,2.8107
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1995,18.9869
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1996,3.3727
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1997,7.1603
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1998,0.71
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1999,-12.4521
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2000,-3.0858
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2001,4.655
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2002,-13.263
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2003,-2.199
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2004,-7.2987
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2005,-8.3862
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2006,18.0343
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2007,-0.9906
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2008,1.4139
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2009,15.8069
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2010,-16.7602
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2011,6.5918
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2012,5.9987
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2013,2.6579
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2014,18.0268
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2015,-2.4688
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2016,4.3343
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2017,3.7345
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2018,16.7164
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2019,-17.5271
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2020,-38.0888
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2021,-20.574
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2022,-15.9716
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-25.9651
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-32.7035
+5106109,Nossa Senhora do Livramento,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-7.2814
 5106109,Nossa Senhora do Livramento,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,35.54
 5106109,Nossa Senhora do Livramento,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,60.58
 5106109,Nossa Senhora do Livramento,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,59.85
@@ -687,6 +1129,130 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106109,Nossa Senhora do Livramento,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,59.44
 5106109,Nossa Senhora do Livramento,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,59.1
 5106109,Nossa Senhora do Livramento,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,58.87
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,3.6692
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,2.7007
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,3.7396
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1988,3.4361
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1989,0.6862
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1990,2.084
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1991,8.2385
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1992,1.9098
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1993,4.5974
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1994,0.517
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1995,2.9251
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1996,1.0802
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1997,1.3181
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1998,1.2967
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1999,6.9998
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2000,1.0429
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2001,2.4127
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2002,1.781
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2003,0.4047
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2004,1.1096
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2005,6.2241
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2006,0.3451
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2007,3.0608
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2008,2.3024
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2009,0.1717
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2010,4.7761
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2011,1.2566
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2012,1.2058
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2013,1.9712
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2014,0.834
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2015,2.3465
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2016,1.5052
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2017,3.0775
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2018,2.2247
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2019,3.0272
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2020,13.4392
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2021,0.455
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2022,0.5056
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2023,0.9883
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2024,5.4283
+5106109,Nossa Senhora do Livramento,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2025,0.3631
+5106109,Nossa Senhora do Livramento,D4,queimado_3x_pct,Território queimado em três ou mais anos (1985–2025),%,2025,16.1985
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1985,117.3027
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1986,46.3946
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1987,44.001
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1988,212.8237
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1989,182.0904
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1990,64.9464
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1991,87.6165
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1992,62.7696
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1993,130.1964
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1994,62.7999
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1995,90.1185
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1996,193.5411
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1997,39.0414
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1998,52.3036
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,1999,67.4891
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2000,33.7625
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2001,48.9043
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2002,80.5611
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2003,74.1256
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2004,69.6975
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2005,49.5806
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2006,104.0089
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2007,79.6066
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2008,113.44
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2009,137.9266
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2010,65.7675
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2011,43.6541
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2012,34.4217
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2013,41.8519
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2014,78.8807
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2015,73.443
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2016,85.2625
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2017,73.6942
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2018,99.7678
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2019,54.919
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2020,28.6809
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2021,28.8034
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2022,60.3897
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2023,40.1742
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2024,28.9816
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_km2,Superfície de água,km²,2025,40.8761
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1985,2.1187
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1986,0.838
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1987,0.7947
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1988,3.844
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1989,3.2889
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1990,1.1731
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1991,1.5825
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1992,1.1337
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1993,2.3516
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1994,1.1343
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1995,1.6277
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1996,3.4957
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1997,0.7052
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1998,0.9447
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,1999,1.219
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2000,0.6098
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2001,0.8833
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2002,1.4551
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2003,1.3388
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2004,1.2589
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2005,0.8955
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2006,1.8786
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2007,1.4378
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2008,2.0489
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2009,2.4912
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2010,1.1879
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2011,0.7885
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2012,0.6217
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2013,0.7559
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2014,1.4247
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2015,1.3265
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2016,1.54
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2017,1.3311
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2018,1.802
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2019,0.9919
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2020,0.518
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2021,0.5202
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2022,1.0908
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.7256
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.5235
+5106109,Nossa Senhora do Livramento,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.7383
 5106109,Nossa Senhora do Livramento,D4,taxa_antropizacao,Taxa de antropização,%,2000,23.5
 5106109,Nossa Senhora do Livramento,D4,taxa_antropizacao,Taxa de antropização,%,2001,24.29
 5106109,Nossa Senhora do Livramento,D4,taxa_antropizacao,Taxa de antropização,%,2002,24.89

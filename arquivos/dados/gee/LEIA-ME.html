@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>leia-me – Observatório DSIP-MT</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<link href="../../../assets/favicon.png" rel="icon" type="image/png">
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-4612fc92a98ad2309c09590b34bb029a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../../assets/logo-unemat-branco.png" alt="UNEMAT — Universidade do Estado de Mato Grosso" class="navbar-logo light-content">
+    <img src="../../../assets/logo-unemat-branco.png" alt="UNEMAT — Universidade do Estado de Mato Grosso" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">Observatório DSIP-MT</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../municipios/index.html"> 
+<span class="menu-text">Municípios</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../indicadores/index.html"> 
+<span class="menu-text">Indicadores</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-dimensões" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Dimensões</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-dimensões">    
+        <li>
+    <a class="dropdown-item" href="../../../dimensoes/d1.html">
+ <span class="dropdown-text">D1 · Perfil econômico-produtivo</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../dimensoes/d2.html">
+ <span class="dropdown-text">D2 · Áreas de especial interesse</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../dimensoes/d3.html">
+ <span class="dropdown-text">D3 · Perfil sociodemográfico</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../dimensoes/d4.html">
+ <span class="dropdown-text">D4 · Perfil ambiental</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../dimensoes/d5.html">
+ <span class="dropdown-text">D5 · Infraestrutura</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../dimensoes/d6.html">
+ <span class="dropdown-text">D6 · Gestão pública</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-revisão-de-literatura" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Revisão de literatura</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-revisão-de-literatura">    
+        <li>
+    <a class="dropdown-item" href="../../../revisao/index.html">
+ <span class="dropdown-text">As cinco áreas-chave</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../revisao/economica.html">
+ <span class="dropdown-text">Econômica</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../revisao/infraestrutura.html">
+ <span class="dropdown-text">Infraestrutura</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../revisao/setor-publico.html">
+ <span class="dropdown-text">Setor Público</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../revisao/sociodemografica.html">
+ <span class="dropdown-text">Sociodemográfica</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../revisao/ambiental.html">
+ <span class="dropdown-text">Ambiental</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../revisao/estudos.html">
+ <span class="dropdown-text">Estudos do corpus (todas as áreas)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../revisao/bibliometria.html">
+ <span class="dropdown-text">Análise bibliométrica (corpus bilíngue)</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../../dados/index.html"> 
+<span class="menu-text">Dados</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../biblioteca/index.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../sobre.html"> 
+<span class="menu-text">Sobre</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Nesta página</h2>
+   
+  <ul class="collapse">
+  <li><a href="#dados-complementares-google-earth-engine" id="toc-dados-complementares-google-earth-engine" class="nav-link active" data-scroll-target="#dados-complementares-google-earth-engine">Dados complementares — Google Earth Engine</a>
+  <ul class="collapse">
+  <li><a href="#origem" id="toc-origem" class="nav-link" data-scroll-target="#origem">Origem</a></li>
+  <li><a href="#segunda-rodada-fontes-adicionais-22122026" id="toc-segunda-rodada-fontes-adicionais-22122026" class="nav-link" data-scroll-target="#segunda-rodada-fontes-adicionais-22122026">Segunda rodada: fontes adicionais (22/12/2026)</a></li>
+  <li><a href="#método-mapbiomas-fogo-e-água-primeira-rodada" id="toc-método-mapbiomas-fogo-e-água-primeira-rodada" class="nav-link" data-scroll-target="#método-mapbiomas-fogo-e-água-primeira-rodada">Método (MapBiomas Fogo e Água, primeira rodada)</a></li>
+  <li><a href="#execução-e-verificação-21122026" id="toc-execução-e-verificação-21122026" class="nav-link" data-scroll-target="#execução-e-verificação-21122026">Execução e verificação (21/12/2026)</a></li>
+  <li><a href="#execução-e-verificação-segunda-rodada-22-e-23122026" id="toc-execução-e-verificação-segunda-rodada-22-e-23122026" class="nav-link" data-scroll-target="#execução-e-verificação-segunda-rodada-22-e-23122026">Execução e verificação, segunda rodada (22 e 23/12/2026)</a></li>
+  <li><a href="#termos-de-uso" id="toc-termos-de-uso" class="nav-link" data-scroll-target="#termos-de-uso">Termos de uso</a></li>
+  <li><a href="#arquivos" id="toc-arquivos" class="nav-link" data-scroll-target="#arquivos">Arquivos</a></li>
+  <li><a href="#ressalvas" id="toc-ressalvas" class="nav-link" data-scroll-target="#ressalvas">Ressalvas</a></li>
+  <li><a href="#uso-no-projeto" id="toc-uso-no-projeto" class="nav-link" data-scroll-target="#uso-no-projeto">Uso no projeto</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/DanielLindomar/dsip-mt/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+
+
+
+
+<section id="dados-complementares-google-earth-engine" class="level1">
+<h1>Dados complementares — Google Earth Engine</h1>
+<p>Cálculo de dezembro de 2026 para os 141 municípios de Mato Grosso (Projeto DSIP-MT). Os dados não integram os Relatórios Parciais I (Fase I, congelados em 08/07/2026); constituem dados complementares, como os do Observatório Sebrae.</p>
+<section id="origem" class="level2">
+<h2 class="anchored" data-anchor-id="origem">Origem</h2>
+<ul>
+<li>Plataforma: Google Earth Engine (projeto <code>dsip-mt</code>, cota não comercial).</li>
+<li>Mapas de origem (30 m, Landsat), todos do MapBiomas Brasil:
+<ul>
+<li><strong>Fogo, Coleção 5.1</strong> — <code>projects/mapbiomas-public/assets/brazil/fire/collection5_1/mapbiomas_fire_collection51_annual_burned_v1</code> (banda <code>burned_area_AAAA</code>, valor 1 = área queimada no ano);</li>
+<li><strong>Água, Coleção 5</strong> — <code>projects/mapbiomas-public/assets/brazil/water/collection5/mapbiomas_brazil_collection5_water_annual_v4</code> (banda <code>classification_AAAA</code>, valor 1 = superfície de água no ano);</li>
+<li><strong>Água, Coleção 5, mensal</strong> — <code>projects/mapbiomas-public/assets/brazil/water/collection5/mapbiomas_brazil_collection5_water_monthly_v4</code> (uma imagem por mês; valor &gt; 0 = água no mês).</li>
+</ul></li>
+<li>Verificação independente: <strong>MODIS MCD64A1, versão 6.1</strong> (NASA, área queimada mensal, 500 m), <code>MODIS/061/MCD64A1</code>.</li>
+<li>Malha municipal: a mesma da Fase I (<code>07_Entrega_Fase_I/01_Bases_Brutas/dados_coletados/shapefiles/municipios_mt.gpkg</code>, IBGE via geobr), sem simplificação, com arestas planas em EPSG:4326.</li>
+<li>Script: <code>coletar_gee.py</code> (Python 3.12, <code>earthengine-api</code> 1.7.56). As versões dos ativos, os parâmetros de cálculo e o custo de cada tarefa estão em <code>proveniencia_gee.json</code>; o estado das tarefas, em <code>tarefas.json</code>.</li>
+</ul>
+</section>
+<section id="segunda-rodada-fontes-adicionais-22122026" class="level2">
+<h2 class="anchored" data-anchor-id="segunda-rodada-fontes-adicionais-22122026">Segunda rodada: fontes adicionais (22/12/2026)</h2>
+<p>Calculadas por <code>coletar_gee_ampliado.py</code> e tratadas por <code>tratar_gee_ampliado.py</code>, com a mesma malha municipal; versões e custo em <code>proveniencia_gee_ampliado.json</code>, estado das tarefas em <code>tarefas_ampliado.json</code>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tema</th>
+<th>Ativo no Earth Engine</th>
+<th>Resolução</th>
+<th>Anos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Uso da terra</td>
+<td><code>.../lulc/collection11/mapbiomas_brazil_collection11_coverage_v3</code></td>
+<td>30 m</td>
+<td>1985–2025</td>
+</tr>
+<tr class="even">
+<td>Vigor da pastagem</td>
+<td><code>.../lulc/collection11/mapbiomas_brazil_collection11_pasture_vigor_v1</code></td>
+<td>30 m</td>
+<td>2000–2025</td>
+</tr>
+<tr class="odd">
+<td>Mineração (tipo e substância)</td>
+<td><code>.../lulc/collection11/mapbiomas_brazil_collection11_mining_substances_v1</code></td>
+<td>30 m</td>
+<td>1985–2025</td>
+</tr>
+<tr class="even">
+<td>Fogo por cobertura</td>
+<td><code>.../fire/collection5_1/mapbiomas_fire_collection51_annual_burned_coverage_v1</code></td>
+<td>30 m</td>
+<td>1985–2025</td>
+</tr>
+<tr class="odd">
+<td>Recorrência do fogo</td>
+<td><code>.../fire/collection5_1/mapbiomas_fire_collection51_fire_frequency_v1</code> (banda <code>fire_frequency_1985_2025</code>)</td>
+<td>30 m</td>
+<td>acumulado</td>
+</tr>
+<tr class="even">
+<td>Tipos de corpo d’água</td>
+<td><code>.../water/collection5/mapbiomas_brazil_collection5_water_bodies_v4</code></td>
+<td>30 m</td>
+<td>1985–2025</td>
+</tr>
+<tr class="odd">
+<td>Chuva</td>
+<td><code>UCSB-CHC/CHIRPS/V3/DAILY_RNL</code>; versão 2 (<code>UCSB-CHG/CHIRPS/DAILY</code>) para verificação</td>
+<td>0,05° (≈ 5,5 km)</td>
+<td>1981–2025</td>
+</tr>
+<tr class="even">
+<td>Luzes noturnas</td>
+<td><code>NOAA/VIIRS/DNB/ANNUAL_V21</code> (até 2021) e <code>ANNUAL_V22</code> (desde 2022), banda <code>average_masked</code>; compostos mensais <code>MONTHLY_V1/VCMSLCFG</code> para verificação</td>
+<td>15” (≈ 460 m)</td>
+<td>2013–2025</td>
+</tr>
+<tr class="odd">
+<td>PM2,5</td>
+<td><code>projects/sat-io/open-datasets/GLOBAL-SATELLITE-PM25/ANNUAL</code> (SatPM2.5 V6.GL.02); <code>NASA/GSFC/MERRA/aer/2</code> e <code>ECMWF/CAMS/NRT</code> para verificação</td>
+<td>0,01° (≈ 1 km); ≈ 55 km; ≈ 44 km</td>
+<td>1998–2022; 1998–2025; 2017–2025</td>
+</tr>
+<tr class="even">
+<td>Tempo até unidade de saúde</td>
+<td><code>projects/malariaatlasproject/assets/accessibility/accessibility_to_healthcare/2019</code>; superfície de atrito <code>.../accessibility/friction_surface/2019_v5_1</code>; população <code>WorldPop/GP/100m/R2025A/v1/pop</code> (2022)</td>
+<td>≈ 1 km; 100 m</td>
+<td>2019</td>
+</tr>
+</tbody>
+</table>
+<p>Os caminhos iniciados por <code>...</code> completam-se com <code>projects/mapbiomas-public/assets/brazil</code>.</p>
+<ul>
+<li><strong>Classes do MapBiomas.</strong> A área de cada classe é somada por município e ano com o redutor agrupado <code>sum().group()</code>, na grade nativa de 30 m; classe ausente do mapa em um ano corresponde a área zero. Pastagem é a classe 15; lavoura, a classe 18 e subclasses (19, 39, 20, 40, 62, 41, 36, 46, 47, 35, 48); vegetação nativa, as classes de floresta (3, 4, 5, 6, 7, 49) e de vegetação herbácea e arbustiva (11, 12, 29, 32, 50, 77, 84), conforme a legenda oficial da Coleção 11. O mosaico de usos (21) não entra em pastagem nem em lavoura.</li>
+<li><strong>Mineração.</strong> O código tem quatro dígitos: tipo (1 garimpo, 2 industrial), cobertura (1 solo exposto, 2 revegetação) e substância declarada no processo minerário (15 = ouro).</li>
+<li><strong>Corpos d’água.</strong> 1 natural; 3 reservatório; 4 hidrelétrica; 6 aquicultura.</li>
+<li><strong>Chuva.</strong> Soma dos dias de cada mês e média espacial do município; o desvio compara o ano com a média de 1991–2020 do próprio município.</li>
+<li><strong>Luzes noturnas.</strong> Radiância com fundo e luzes efêmeras removidos pelo produtor, multiplicada pela área do pixel e dividida pela área do município.</li>
+<li><strong>PM2,5.</strong> Média espacial do município na estimativa anual do Atmospheric Composition Analysis Group (Universidade de Washington em St.&nbsp;Louis), que combina a profundidade óptica de aerossóis medida por satélite com um modelo de transporte químico e a calibra com estações de superfície. O modelo de previsão CAMS, testado inicialmente, foi mantido apenas como verificação: passa por mudanças de versão ao longo da série e altera a ordem dos municípios de um ano para outro.</li>
+<li><strong>Tempo até unidade de saúde.</strong> Minutos de viagem motorizada até a unidade mais próxima, ponderados pela população de cada pixel. O mapa original omite unidades: em 42 dos 141 municípios, a própria sede aparecia a mais de 10 minutos da unidade mais próxima, embora o CNES de 2023 registre unidade de atendimento em todos eles. Por isso, as 141 sedes (<code>sedes_municipais_mt.csv</code>, coordenadas do cadastro municipal do DATASUS) foram incluídas como pontos de atendimento, e adota-se o menor entre o tempo do mapa e o tempo até a sede mais próxima. O cálculo do tempo foi validado contra o mapa original em 800 pontos (razão mediana de 1,003; diferença máxima de 3,5 minutos).</li>
+</ul>
+</section>
+<section id="método-mapbiomas-fogo-e-água-primeira-rodada" class="level2">
+<h2 class="anchored" data-anchor-id="método-mapbiomas-fogo-e-água-primeira-rodada">Método (MapBiomas Fogo e Água, primeira rodada)</h2>
+<p>A área de cada pixel (<code>ee.Image.pixelArea</code>, em km²) é multiplicada pela máscara da camada (queimado, água) e somada por município com o redutor <code>sum</code>, na grade nativa do MapBiomas (EPSG:4326, <code>crsTransform</code> da própria coleção, cerca de 30 m), sem <code>bestEffort</code>. Os pixels cortados pela divisa municipal entram pela fração que fica dentro do município. A área do município (<code>area_municipio_km2</code>) é somada da mesma forma, e os percentuais usam essa área como denominador. As três camadas do MapBiomas estão na mesma grade de pixels (conferido em 21/12/2026). A área queimada do MODIS é a união dos 12 meses do ano (<code>BurnDate</code> &gt; 0), somada na projeção nativa do produto.</p>
+</section>
+<section id="execução-e-verificação-21122026" class="level2">
+<h2 class="anchored" data-anchor-id="execução-e-verificação-21122026">Execução e verificação (21/12/2026)</h2>
+<p>Quatro tarefas em lote, exportadas para o Google Drive (pasta <code>DSIP-MT_GEE_exportacoes</code>) e baixadas para <code>01_brutos/</code>: teste de Poconé (0,5 EECU-h), anual para os 141 municípios (23,4 EECU-h), mensal para o PN-13 (33,4 EECU-h) e MODIS (0,1 EECU-h), cerca de 57 EECU-h no total. O projeto operava em modo restrito por ter excedido a cota mensal, o que alongou a fila para cerca de três horas.</p>
+<p>Verificações realizadas:</p>
+<ul>
+<li><strong>Linhas:</strong> 5.781 linhas anuais (141 municípios × 41 anos), 6.396 mensais (13 × 492 meses) e 533 do pulso de inundação (13 × 41), sem valores ausentes nas variáveis do MapBiomas.</li>
+<li><strong>Área:</strong> a área municipal somada pelos pixels difere no máximo 0,05% da área geodésica do polígono (elipsoide GRS80); soma de Mato Grosso: 903.213 km², contra 903.204 km².</li>
+<li><strong>Poconé:</strong> o teste interativo de 2020 e a rodada completa coincidem (17.155,9 km² de área; 4.910,6 km² queimados; 581,0 km² de água).</li>
+<li><strong>MODIS:</strong> correlação anual de r = 0,97 no PN-13 (2001–2025) e de r = 0,94 por município e ano em Mato Grosso; o MODIS registra área cerca de 1,6 vez maior, efeito da resolução de 500 m.</li>
+<li><strong>Focos INPE (AQUA, Fase I):</strong> correlação anual de r = 0,96 no PN-13 (2003–2024); r = 0,93 por município e ano no PN-13 e r = 0,60 em Mato Grosso, onde focos de desmatamento e pequenas queimadas pesam mais.</li>
+<li><strong>Mensal × anual:</strong> nos municípios pantaneiros a superfície anual supera o máximo mensal (mediana de 1,19 a 1,27 vez em Cáceres, Barão de Melgaço, Santo Antônio do Leverger e Poconé), coerente com o limiar de 1 mês; nos municípios fora da planície fica próxima de 1, coerente com o limiar de 6 meses.</li>
+</ul>
+</section>
+<section id="execução-e-verificação-segunda-rodada-22-e-23122026" class="level2">
+<h2 class="anchored" data-anchor-id="execução-e-verificação-segunda-rodada-22-e-23122026">Execução e verificação, segunda rodada (22 e 23/12/2026)</h2>
+<p>Nove camadas foram calculadas por exportação em lote (chuva v3 e v2, luzes anuais e mensais, tempo de viagem original e corrigido, recorrência do fogo, PM2,5 do CAMS e mineração), com custo de 52,4 EECU-h. Como o projeto operava em modo restrito, com uma tarefa por vez, e a mineração ocupou a fila por oito horas e meia, as camadas anuais de 30 m (uso da terra, vigor, fogo por cobertura, corpos d’água e, para conferência, a própria mineração) passaram a consultas diretas, na etapa <code>blocos</code> de <code>coletar_gee_ampliado.py</code>: poucos municípios por consulta, duas consultas por vez, com vários anos reunidos em uma chave por pixel, desfeita após a soma. As quatro exportações equivalentes foram canceladas antes de começar e figuram como “Cancelled” em <code>tarefas_ampliado.json</code>.</p>
+<p>Verificações realizadas (<code>tratar_gee_ampliado.py conferir</code>):</p>
+<ul>
+<li><strong>Consulta direta × exportação:</strong> a mineração, calculada pelos dois caminhos nos 141 municípios e 41 anos, coincide nas 6.292 combinações de município, ano e classe (diferença máxima inferior a 1e-8 km²).</li>
+<li><strong>Uso da terra:</strong> a soma das classes reproduz a área de cada município em todos os anos, e não há classe fora da legenda oficial. A vegetação nativa supera a da Fase I (coleção anterior) em 2,3 pontos percentuais na média de 2000 a 2021, com correlação de 0,98; a diferença chega a 35 pontos em Rio Branco e a 15 em Glória D’Oeste (2021), porque a Coleção 11 classifica como formação savânica ou campestre parte da área antes atribuída à pastagem.</li>
+<li><strong>Vigor:</strong> a pastagem avaliada coincide com a classe 15 do uso da terra (diferença máxima de 0,02 km²).</li>
+<li><strong>Mineração:</strong> a área em solo exposto coincide com a classe 30 do uso da terra; a diferença entre as duas medidas corresponde à área em revegetação.</li>
+<li><strong>Fogo por cobertura e recorrência:</strong> a soma das classes e a soma das repetições reproduzem a área queimada anual da primeira rodada (diferença máxima de 0,001 km²).</li>
+<li><strong>Corpos d’água:</strong> a soma dos tipos difere da superfície de água anual em até 12 km² (Cáceres, 1988), menos de 0,3% do total do PN-13 em cada ano.</li>
+<li><strong>Tempo de viagem:</strong> toda a população está coberta; a inclusão das sedes reduziu o tempo em mais de cinco minutos em 50 municípios e não o aumentou em nenhum.</li>
+</ul>
+</section>
+<section id="termos-de-uso" class="level2">
+<h2 class="anchored" data-anchor-id="termos-de-uso">Termos de uso</h2>
+<p>Os dados do MapBiomas são públicos, sob licença <strong>CC BY 4.0</strong>, e podem ser redistribuídos com citação. Forma de citar: “Projeto MapBiomas — Coleção 5.1 de Fogo / Coleção 5 de Água, acessadas no Google Earth Engine em dezembro de 2026”. Os produtos MODIS são de uso livre, com citação de Giglio, L. et al., MCD64A1 MODIS/Terra+Aqua Burned Area Monthly L3 Global 500m SIN Grid V061, NASA EOSDIS LP DAAC.</p>
+<p>Demais fontes, todas com redistribuição permitida mediante citação: <strong>CHIRPS v3</strong> (domínio público; doi:10.15780/G2JQ0P); <strong>VIIRS, luzes noturnas anuais</strong> (domínio público; Elvidge et al., 2021, doi:10.3390/rs13050922); <strong>SatPM2.5 V6.GL.02</strong> (CC BY 4.0; Shen et al., 2024, doi:10.1021/acsestair.3c00054, acessado pelo catálogo comunitário do Earth Engine: Roy et al., 2026, doi:10.1029/2026EF009796); <strong>MERRA-2</strong> (NASA/GMAO, uso livre), só para conferência; <strong>CAMS</strong>, só para conferência (licença Copernicus: “Gerado com informações do Copernicus Atmosphere Monitoring Service, 2026; nem a Comissão Europeia nem o ECMWF respondem pelo uso dado a essas informações”); <strong>Malaria Atlas Project, tempo até unidade de saúde</strong> (CC BY 4.0; Weiss et al., Nature Medicine, 2020); <strong>WorldPop R2025A</strong> (CC BY 4.0; Bondarenko et al., 2025). O <strong>ERA5-Land</strong>, usado apenas para conferir a chuva, provém do Copernicus Climate Change Service (Muñoz-Sabater et al., 2021, doi:10.5194/essd-13-4349-2021): contém informações modificadas do serviço, 2026, e nem a Comissão Europeia nem o ECMWF respondem pelo uso dado a elas.</p>
+</section>
+<section id="arquivos" class="level2">
+<h2 class="anchored" data-anchor-id="arquivos">Arquivos</h2>
+<p><code>01_brutos/</code> — tabelas exportadas pelo Earth Engine (CSV). <code>02_tratados/</code> — bases no formato id_municipio × ano (e × mês).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Base tratada</th>
+<th>Conteúdo</th>
+<th>Anos</th>
+<th>Cobertura</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>gee_fogo_agua_anual.csv</td>
+<td>Área queimada e superfície de água anuais (km² e % do território); área queimada MODIS para verificação</td>
+<td>1985–2025 (MODIS: 2001–2025)</td>
+<td>141 municípios</td>
+</tr>
+<tr class="even">
+<td>gee_agua_mensal_pn13.csv</td>
+<td>Área com água em cada mês</td>
+<td>1985–2025, 12 meses</td>
+<td>PN-13</td>
+</tr>
+<tr class="odd">
+<td>gee_pulso_inundacao_pn13.csv</td>
+<td>Por ano: maior e menor área mensal com água (cheia e seca), meses em que ocorrem e amplitude</td>
+<td>1985–2025</td>
+<td>PN-13</td>
+</tr>
+<tr class="even">
+<td>gee_uso_terra_anual.csv</td>
+<td>Pastagem, lavoura, soja, vegetação nativa e mosaico de usos</td>
+<td>1985–2025</td>
+<td>141 municípios</td>
+</tr>
+<tr class="odd">
+<td>gee_vigor_pastagem.csv</td>
+<td>Pastagem por nível de vigor vegetativo</td>
+<td>2000–2025</td>
+<td>141 municípios</td>
+</tr>
+<tr class="even">
+<td>gee_mineracao_anual.csv</td>
+<td>Área de mineração: garimpo, industrial e em processos de ouro</td>
+<td>1985–2025</td>
+<td>141 municípios</td>
+</tr>
+<tr class="odd">
+<td>gee_fogo_cobertura_anual.csv</td>
+<td>Área queimada em vegetação nativa, pastagem e lavoura</td>
+<td>1985–2025</td>
+<td>141 municípios</td>
+</tr>
+<tr class="even">
+<td>gee_fogo_recorrencia.csv</td>
+<td>Território queimado em um, três e dez ou mais anos</td>
+<td>acumulado 1985–2025</td>
+<td>141 municípios</td>
+</tr>
+<tr class="odd">
+<td>gee_chuva_mensal.csv, gee_chuva_anual.csv</td>
+<td>Chuva do mês e do ano, média de 1991–2020 e desvio</td>
+<td>1981–2025</td>
+<td>141 municípios</td>
+</tr>
+<tr class="even">
+<td>gee_chuva_conferencia_pn13.csv</td>
+<td>Chuva anual do recorte em três fontes (CHIRPS v3, CHIRPS v2 e ERA5-Land), por <code>conferir_chuva.py</code></td>
+<td>1981–2025</td>
+<td>PN-13</td>
+</tr>
+<tr class="odd">
+<td>gee_corpos_agua_anual.csv</td>
+<td>Superfície de água em corpos naturais, hidrelétricas, reservatórios e aquicultura</td>
+<td>1985–2025</td>
+<td>141 municípios</td>
+</tr>
+<tr class="even">
+<td>gee_luzes_noturnas.csv</td>
+<td>Radiância noturna e área iluminada</td>
+<td>2013–2025</td>
+<td>141 municípios</td>
+</tr>
+<tr class="odd">
+<td>gee_luzes_conferencia.csv</td>
+<td>Luz noturna total por grupo: compostos anuais e mediana dos mensais, por <code>conferir_luzes.py</code></td>
+<td>2014–2025</td>
+<td>PN-13 e demais municípios</td>
+</tr>
+<tr class="even">
+<td>gee_pm25_anual.csv</td>
+<td>PM2,5 junto ao solo, média do ano</td>
+<td>1998–2022</td>
+<td>141 municípios</td>
+</tr>
+<tr class="odd">
+<td>gee_pm25_conferencia_pn13.csv</td>
+<td>PM2,5 do recorte em três fontes (satélite, MERRA-2 e CAMS), por <code>conferir_pm25.py</code></td>
+<td>1998–2025</td>
+<td>PN-13</td>
+</tr>
+<tr class="even">
+<td>gee_tempo_saude.csv</td>
+<td>Tempo de viagem até unidade de saúde e população a mais de 30 e 60 minutos</td>
+<td>2019</td>
+<td>141 municípios</td>
+</tr>
+<tr class="odd">
+<td>dicionario_gee.csv</td>
+<td>Descrição de cada variável</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>Na pasta principal, além dos scripts, encontra-se <code>sedes_municipais_mt.csv</code>, com as coordenadas das 141 sedes e o número de unidades de saúde do CNES em 2023, entrada do cálculo do tempo de viagem.</p>
+</section>
+<section id="ressalvas" class="level2">
+<h2 class="anchored" data-anchor-id="ressalvas">Ressalvas</h2>
+<ul>
+<li><p><strong>Água anual e bioma.</strong> O MapBiomas adota limiares diferentes por bioma: no Pantanal, conta como água o pixel com água em pelo menos 1 mês do ano; no Cerrado e na Amazônia, em pelo menos 6 meses. A superfície de água dos municípios pantaneiros corresponde, portanto, à área alagada no ano e não se compara diretamente à dos municípios fora do Pantanal.</p></li>
+<li><p><strong>Meses nublados.</strong> Os mapas mensais de água preenchem lacunas de nuvem com informação dos meses e anos vizinhos (documento de método da Coleção 5, seção 3.2); nos meses mais chuvosos, o valor depende mais desse preenchimento.</p></li>
+<li><p><strong>Coleções.</strong> As séries usam uma única coleção de cada produto do início ao fim. Não devem ser misturadas com números de coleções anteriores (por exemplo, a Coleção de uso da terra até 2021 usada na Fase I).</p></li>
+<li><p><strong>Escala.</strong> Os valores servem para comparar municípios e anos; não se prestam à avaliação de imóveis rurais individuais.</p></li>
+<li><p><strong>Fogo.</strong> A área queimada mede a extensão atingida pelo fogo no ano, e não o número de focos de calor; as duas medidas respondem a perguntas distintas e podem divergir.</p></li>
+<li><p><strong>Modelos e resolução.</strong> PM2,5 e tempo de viagem são estimativas de modelo, e não medições. A estimativa de PM2,5 é distribuída em grade de 1 km, mas parte das informações que a compõem tem resolução menor, de modo que diferenças pequenas entre municípios vizinhos não devem ser interpretadas; Mato Grosso dispõe de poucas estações para a calibração. O tempo de viagem não considera porte, especialidade ou funcionamento das unidades, nem a interrupção de estradas nas cheias. Unidades rurais ausentes do mapa original continuam ausentes, de modo que o tempo pode estar superestimado fora das sedes.</p></li>
+<li><p><strong>Chuva.</strong> CHIRPS v3, CHIRPS v2 e ERA5-Land concordam quanto ao ano mais seco no Pantanal Norte (2020) e à chuva abaixo da média em 2019–2025 (de 18% a 28%), mas divergem quanto à redução entre 1985–1994 e 2016–2025 (10%, 19% e 28%). A correlação entre chuva e superfície de água (0,62) decorre da tendência comum: sem ela, é de 0,16, sem significância estatística.</p></li>
+<li><p><strong>Vigor da pastagem.</strong> O vigor vegetativo é um indício de degradação, e não a sua medida em campo.</p></li>
+<li><p><strong>Luzes noturnas.</strong> O produto mudou de versão em 2022 (V2.1 para V2.2). A continuidade foi conferida com a mediana dos compostos mensais: a razão entre as duas séries em 2022 fica no intervalo de 2014–2021 tanto no PN-13 (1,19; intervalo de 1,18 a 1,27) quanto nos demais municípios (1,26; de 1,20 a 1,35). O aumento de 2014 a 2025 é de 101% (compostos anuais) e 84% (mediana mensal) no PN-13, e de 154% e 140% nos demais. Entre 2022 e 2023 a luz dos demais municípios cresceu cerca de 25% nas duas séries, no período em que o programa estadual MT Iluminado trocou a iluminação pública por LED; parte do aumento pode decorrer dessa troca, e não de expansão econômica.</p></li>
+<li><p><strong>PM2,5.</strong> Na média do PN-13, a estimativa por satélite e a MERRA-2 têm correlação anual de 0,93 (1998–2022). A MERRA-2 foi amostrada em dois horários por dia; em setembro de 2020, essa amostra supera em 6% a média das 24 horas. O CAMS acompanha os anos críticos (r = 0,90), mas fica abaixo das outras duas fontes desde 2021.</p></li>
+<li><p><strong>Mineração.</strong> O mapa não informa se a atividade é autorizada.</p></li>
+</ul>
+</section>
+<section id="uso-no-projeto" class="level2">
+<h2 class="anchored" data-anchor-id="uso-no-projeto">Uso no projeto</h2>
+<p>Os indicadores entram no Observatório DSIP-MT (https://daniellindomar.github.io/dsip-mt/) nas dimensões D1, D3 e D4, identificados pelo selo “GEE”. As séries mensais do PN-13 são apresentadas na página D4, na seção sobre água e fogo, e servem também ao planejamento do trabalho de campo (calendário de cheia e seca).</p>
+
+
+</section>
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> De volta ao topo</a></main> <!-- /main -->
+<script>
+// Siglas explicadas ao passar o cursor (ou tocar, no celular). Aplica-se a parágrafos, listas e legendas.
+(function () {
+  var G = {
+    "PN-13": "Pantanal Norte: os 13 municípios do recorte do convênio SUDECO–UNEMAT",
+    "VAB": "Valor Adicionado Bruto: riqueza gerada pelos setores, sem os impostos",
+    "PIB": "Produto Interno Bruto",
+    "SICOR": "Sistema de Operações do Crédito Rural (Banco Central); cobre o crédito com recursos públicos",
+    "IFDM": "Índice FIRJAN de Desenvolvimento Municipal (0 a 1)",
+    "CAGED": "Cadastro Geral de Empregados e Desempregados (admissões e desligamentos)",
+    "RAIS": "Relação Anual de Informações Sociais (empregos formais em 31/12)",
+    "PRODES": "Monitoramento do desmatamento por satélite (INPE)",
+    "SNIS": "Sistema Nacional de Informações sobre Saneamento (adesão voluntária)",
+    "FPM": "Fundo de Participação dos Municípios",
+    "CAR": "Cadastro Ambiental Rural",
+    "IDEB": "Índice de Desenvolvimento da Educação Básica (0 a 10)",
+    "IDHM": "Índice de Desenvolvimento Humano Municipal (0 a 1)",
+    "FOFA": "Forças, Oportunidades, Fraquezas e Ameaças (matriz SWOT)",
+    "BPC": "Benefício de Prestação Continuada",
+    "CEMPRE": "Cadastro Central de Empresas (IBGE)",
+    "FOB": "Valor da mercadoria sem frete e seguro",
+    "Siconfi": "Sistema de Informações Contábeis e Fiscais do Setor Público (Tesouro Nacional)",
+    "PRISMA": "Protocolo de registro das etapas de busca e seleção de estudos",
+    "UC": "Unidade de Conservação",
+    "TI": "Terra Indígena",
+    "ZPE": "Zona de Processamento de Exportação"
+  };
+  var chaves = Object.keys(G).sort(function (a, b) { return b.length - a.length; });
+  var re = new RegExp("(^|[^\\wÀ-ú-])(" + chaves.map(function (k) { return k.replace(/[-]/g, "\\-"); }).join("|") + ")(?![\\wÀ-ú-])");
+  function marcar(el) {
+    var usados = {};
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        var p = n.parentNode;
+        while (p && p !== el) { if (/^(A|ABBR|CODE|SCRIPT|STYLE|SVG|BUTTON|SELECT|OPTION)$/i.test(p.nodeName)) return NodeFilter.FILTER_REJECT; p = p.parentNode; }
+        return re.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+      }
+    });
+    var nos = []; while (w.nextNode()) nos.push(w.currentNode);
+    nos.forEach(function (n) {
+      var m = n.nodeValue.match(re); if (!m || usados[m[2]]) return;
+      usados[m[2]] = true;
+      var i = m.index + m[1].length, depois = n.splitText(i); depois.splitText(m[2].length);
+      var ab = document.createElement("abbr"); ab.title = G[m[2]]; ab.tabIndex = 0; ab.textContent = m[2];
+      depois.parentNode.replaceChild(ab, depois);
+    });
+  }
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("main p, main li, main figcaption, main .kpi-rotulo, main .kpi-meta").forEach(marcar);
+  });
+})();
+</script>
+<div id="dica-grafico" role="tooltip" aria-hidden="true"></div>
+<script>
+// Dica imediata para elementos com data-tip (pontos, barras e linhas dos gráficos SVG; selos).
+(function () {
+  var dica = document.getElementById("dica-grafico");
+  function mostrar(el, x, y) {
+    dica.textContent = el.getAttribute("data-tip");
+    dica.style.display = "block";
+    var w = dica.offsetWidth, h = dica.offsetHeight;
+    var left = Math.min(x + 12, window.innerWidth - w - 8), top = y - h - 12;
+    if (top < 4) top = y + 16;
+    dica.style.left = left + "px"; dica.style.top = top + "px";
+  }
+  function esconder() { dica.style.display = "none"; }
+  document.addEventListener("mouseover", function (e) {
+    var el = e.target.closest && e.target.closest("[data-tip]"); if (el) mostrar(el, e.clientX, e.clientY);
+  });
+  document.addEventListener("mousemove", function (e) {
+    var el = e.target.closest && e.target.closest("[data-tip]"); if (el && dica.style.display === "block") mostrar(el, e.clientX, e.clientY);
+  });
+  document.addEventListener("mouseout", function (e) {
+    if (e.target.closest && e.target.closest("[data-tip]")) esconder();
+  });
+  document.addEventListener("touchstart", function (e) {
+    var el = e.target.closest && e.target.closest("[data-tip]"); var t = e.touches[0];
+    if (el) mostrar(el, t.clientX, t.clientY); else esconder();
+  }, { passive: true });
+  window.addEventListener("scroll", esconder, { passive: true });
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/daniellindomar\.github\.io\/dsip-mt\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Projeto DSIP-MT · Convênio 984799/2025 SUDECO–UNEMAT · Versão preliminar para a equipe do projeto · Atualizado em 23/12/2026 · Encontrou um erro? Use o link “Criar uma issue” (GitHub) ou escreva à coordenação.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/DanielLindomar/dsip-mt/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p><img src="../../..\assets/logo-unemat.png" height="40" alt="UNEMAT"> <img src="../../..\assets/logo-sudeco.png" height="40" alt="SUDECO"></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
