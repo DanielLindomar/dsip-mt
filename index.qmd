@@ -32,7 +32,7 @@ div(class = "atalhos",
                   lapply(seq_len(nrow(M13)), function(j) tags$option(value = paste0("municipios/", M13$slug[j], ".html"), M13$municipio[j])))),
   div(tags$label(`for` = "ir-ind", "Ir para um indicador"),
       tags$select(id = "ir-ind", class = "form-select", onchange = "if (this.value) window.location = this.value",
-                  tags$option(value = "", "Escolha um dos 72 indicadores…"),
+                  tags$option(value = "", "Escolha um dos 89 indicadores…"),
                   lapply(split(IND, IND$dim), function(g) tags$optgroup(label = paste(g$dim[1], "·", DIMS[[g$dim[1]]]),
                     lapply(seq_len(nrow(g)), function(j) tags$option(value = paste0("indicadores/", g$id[j], ".html"), g$rotulo[j])))))))
 ```
@@ -60,7 +60,7 @@ mapa_municipio(NULL, altura = 400, prefixo = "municipios/")
 ```{=html}
 <div class="cartoes">
   <a class="cartao" href="municipios/index.html"><h4>Municípios</h4><p>Perfil de cada um dos 13 municípios: indicadores das seis dimensões, comparação com o Pantanal Norte e Mato Grosso, FOFA municipal e ficha em PDF.</p></a>
-  <a class="cartao" href="indicadores/index.html"><h4>Indicadores</h4><p>Os 72 indicadores com mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e evolução no tempo.</p></a>
+  <a class="cartao" href="indicadores/index.html"><h4>Indicadores</h4><p>Os 89 indicadores com mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e evolução no tempo.</p></a>
   <a class="cartao" href="dimensoes/d1.html"><h4>Dimensões</h4><p>Principais resultados, figuras e ressalvas dos seis Relatórios Parciais I (D1 a D6).</p></a>
   <a class="cartao" href="revisao/index.html"><h4>Revisão de literatura</h4><p>Matrizes FOFA das cinco áreas-chave, FOFA municipal, matrizes complementares e estudos dos corpora.</p></a>
   <a class="cartao" href="dados/index.html"><h4>Dados</h4><p>Explorador de indicadores para os 141 municípios de MT e download das bases tratadas com dicionários.</p></a>
@@ -70,6 +70,8 @@ mapa_municipio(NULL, altura = 400, prefixo = "municipios/")
 ```
 
 ## Novidades
+
+- **23/12/2026** — Inclusão de 17 indicadores calculados pela equipe do projeto no Google Earth Engine para os 141 municípios de Mato Grosso, identificados pelo selo GEE. Na [dimensão ambiental](dimensoes/d4.qmd#agua-fogo), acrescentam-se área queimada, recorrência do fogo, vegetação nativa queimada, superfície de água, corpos naturais e reservatórios, e chuva; na [econômica](dimensoes/d1.qmd#uso-terra), pastagem, lavoura, vigor da pastagem, mineração e luzes noturnas; e, na [sociodemográfica](dimensoes/d3.qmd#ar-acesso), material particulado fino e tempo de viagem até unidades de saúde. As séries, que em sua maioria se estendem de 1985 a 2025, são dados complementares e não alteram os Relatórios Parciais I; as bases, os *scripts* e o registro de proveniência constam da página [Dados](dados/index.qmd).
 
 - **01/12/2026** — Correção da descrição da triagem na seção de revisão de literatura: a triagem por título e por resumo foi assistida por inteligência artificial (dois julgadores independentes, implementados como execuções de um modelo de linguagem, com desempate), e a lista final de estudos foi validada pela coordenação. O texto anterior mencionava apenas "dois avaliadores independentes".
 

@@ -1,0 +1,14 @@
+---
+title: "Material particulado fino (PM2,5), média do ano"
+description: "D3 — µg/m³. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "pm25_media"
+```
+
+{{< include _indicador.qmd >}}
+

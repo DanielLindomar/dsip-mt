@@ -20,11 +20,149 @@ Fonte do texto: Síntese Executiva dos Relatórios Parciais I, Projeto DSIP-MT (
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
 ```
 
-A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae e não integram os Relatórios Parciais I.
+A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae, e os identificados pelo selo [GEE]{.selo-gee}, dados complementares calculados pela equipe do projeto no Google Earth Engine; nem uns nem outros integram os Relatórios Parciais I. O método e as ressalvas dos segundos encontram-se na seção [Uso da terra, mineração e luzes noturnas](#uso-terra).
 
 ```{r}
 resumo_dimensao("D1")
 ```
+
+## Uso da terra, mineração e luzes noturnas {#uso-terra}
+
+::: {.callout-note}
+## Dados complementares calculados no Google Earth Engine
+Os resultados desta seção não integram o Relatório Parcial I. Foram calculados pela equipe do projeto em dezembro de 2026, no Google Earth Engine, a partir dos mapas de uso da terra, vigor da pastagem e mineração do MapBiomas (Coleção 11, 30 m), somados sobre a malha municipal do IBGE, e das luzes noturnas registradas pelo sensor VIIRS (cerca de 500 m, 2013 a 2025). Os indicadores correspondentes figuram na tabela anterior com o selo [GEE]{.selo-gee}; as bases, os scripts e o registro de proveniência encontram-se na página [Dados](../dados/index.qmd).
+:::
+
+```{r}
+#| include: false
+geedir <- function(f) file.path(RAIZ, "arquivos/dados/gee", f)
+pv <- function(x, d = 0) paste0(num(x, d), "%")
+UT <- ler(geedir("gee_uso_terra_anual.csv")); VG <- ler(geedir("gee_vigor_pastagem.csv"))
+# parcela do território (ou da pastagem) do conjunto de municípios, ano a ano
+parte <- function(d, g, num, den) d[d$pn13 == g, ] |> group_by(ano) |> summarise(p = 100 * sum(.data[[num]]) / sum(.data[[den]]), .groups = "drop")
+ut <- function(g, v) parte(UT, g, paste0(v, "_km2"), "area_municipio_km2")
+em <- function(d, a) d$p[d$ano == a]
+pa_pn <- ut(1, "pastagem"); pa_mt <- ut(0, "pastagem"); la_pn <- ut(1, "lavoura"); la_mt <- ut(0, "lavoura"); na_pn <- ut(1, "veg_nativa")
+pico_mt <- pa_mt[which.max(pa_mt$p), ]
+u25 <- UT[UT$pn13 == 1 & UT$ano == 2025, ]; pa_mun <- u25[order(-u25$pastagem_pct), ]
+la_dois <- 100 * sum(u25$lavoura_km2[u25$municipio %in% c("Itiquira", "Rondonópolis")]) / sum(u25$lavoura_km2)
+um <- function(m, a, v = "pastagem_pct") UT[[v]][UT$municipio == m & UT$ano == a]
+F1 <- ler(file.path(RAIZ, "arquivos/dados/d4_uso_terra.csv")); F1 <- F1[F1$id_municipio %in% PN & F1$ano == 2021, ]
+f1_nat <- 100 * sum(F1$area_natural_km2) / sum(F1$area_total_mapbiomas_km2)
+f1_glo <- F1$perc_natural[F1$municipio == "Glória D'Oeste"]
+vb_pn <- parte(VG, 1, "vigor_baixo_km2", "pastagem_avaliada_km2"); vb_mt <- parte(VG, 0, "vigor_baixo_km2", "pastagem_avaliada_km2")
+v25 <- VG[VG$pn13 == 1 & VG$ano == 2025, ]; v25 <- v25[order(-v25$pastagem_baixo_vigor_pct), ]
+vm <- function(i) paste0(v25$municipio[i], " (", pv(v25$pastagem_baixo_vigor_pct[i], 1), ")")
+stopifnot(identical(pa_mun$municipio[1:3], c("Curvelândia", "Mirassol D'Oeste", "Glória D'Oeste")), pico_mt$ano %in% 2008:2013, em(pa_mt, 2025) < pico_mt$p,
+          which.max(pa_pn$p) == nrow(pa_pn), all(la_dois > sapply(setdiff(u25$municipio, c("Itiquira", "Rondonópolis")), function(m) 100 * u25$lavoura_km2[u25$municipio == m] / sum(u25$lavoura_km2))),
+          em(vb_pn, 2025) > em(vb_mt, 2025), em(vb_pn, 2020) > em(vb_pn, 2016) + 5, nrow(F1) == 13,
+          identical(v25$municipio[1:3], c("Glória D'Oeste", "Porto Esperidião", "Lambari D'Oeste")), identical(tail(v25$municipio, 2), c("Rondonópolis", "Juscimeira")))
+```
+
+### Pastagem e lavoura
+
+```{r}
+#| results: asis
+gu <- svg_linhas(list(
+  list(nome = "Pastagem, Pantanal Norte", cor = "#b45309", larg = 2.8, dash = "", x = pa_pn$ano, y = pa_pn$p),
+  list(nome = "Pastagem, demais municípios de MT", cor = "#b45309", larg = 1.8, dash = "5,4", x = pa_mt$ano, y = pa_mt$p),
+  list(nome = "Lavoura, Pantanal Norte", cor = "#2f6b3a", larg = 2.8, dash = "", x = la_pn$ano, y = la_pn$p),
+  list(nome = "Lavoura, demais municípios de MT", cor = "#2f6b3a", larg = 1.8, dash = "5,4", x = la_mt$ano, y = la_mt$p)),
+  fmt = "int", titulo = "Pastagem e lavoura, 1985–2025 (% do território)", y0 = TRUE)
+cat("```{=html}\n", gu, "\n```\n", sep = "")
+```
+
+A ocupação agropecuária do Pantanal Norte assenta-se na pastagem. Entre 1985 e 2025, essa classe passou de `r pv(em(pa_pn, 1985), 1)` para `r pv(em(pa_pn, 2025), 1)` do território dos treze municípios, enquanto a lavoura passou de `r pv(em(la_pn, 1985), 1)` para `r pv(em(la_pn, 2025), 1)` e a vegetação nativa recuou de `r pv(em(na_pn, 1985), 1)` para `r pv(em(na_pn, 2025), 1)`. No conjunto dos demais municípios de Mato Grosso, a trajetória difere, uma vez que a pastagem atingiu o máximo em `r pico_mt$ano` (`r pv(pico_mt$p, 1)`) e recuou desde então para `r pv(em(pa_mt, 2025), 1)`, ao passo que a lavoura avançou de `r pv(em(la_mt, 1985), 1)` para `r pv(em(la_mt, 2025), 1)`. No recorte, ao contrário, a parcela de pastagem registrada em 2025 é a maior da série.
+
+A lavoura concentra-se em poucos municípios: Itiquira e Rondonópolis reúnem `r pv(la_dois)` da área cultivada do recorte em 2025. A pastagem, por sua vez, ocupa mais da metade do território em Curvelândia (`r pv(pa_mun$pastagem_pct[1], 1)`), Mirassol D'Oeste (`r pv(pa_mun$pastagem_pct[2], 1)`) e Glória D'Oeste (`r pv(pa_mun$pastagem_pct[3], 1)`), municípios de pequena extensão. Nos municípios que abrangem a planície pantaneira, a parcela é menor, embora tenha crescido desde 2000, a exemplo de Santo Antônio do Leverger, de `r pv(um("Santo Antônio do Leverger", 2000), 1)` para `r pv(um("Santo Antônio do Leverger", 2025), 1)`, e de Barão de Melgaço, de `r pv(um("Barão de Melgaço", 2000), 1)` para `r pv(um("Barão de Melgaço", 2025), 1)`.
+
+Esses valores não devem ser combinados com os do uso da terra da Fase I, que provêm de uma coleção anterior do MapBiomas. A Coleção 11 classifica como formação savânica ou campestre parte da área antes atribuída à pastagem, de modo que, em 2021, a vegetação nativa corresponde a `r pv(em(na_pn, 2021), 1)` do território do recorte na série atual e a `r pv(f1_nat, 1)` na da Fase I; em Glória D'Oeste, a diferença é maior, de `r pv(um("Glória D'Oeste", 2021, "veg_nativa_pct"), 1)` para `r pv(f1_glo, 1)`. A distinção entre pastagem e campo nativo permanece, portanto, a principal incerteza dessa classe.
+
+### Vigor da pastagem
+
+```{r}
+#| results: asis
+gv <- svg_linhas(list(
+  list(nome = "Pantanal Norte", cor = "#b45309", larg = 2.8, dash = "", x = vb_pn$ano, y = vb_pn$p),
+  list(nome = "Demais municípios de MT", cor = "#1d4e89", larg = 1.8, dash = "2,3", x = vb_mt$ano, y = vb_mt$p)),
+  fmt = "int", titulo = "Pastagem com baixo vigor vegetativo, 2000–2025 (% da pastagem)", y0 = TRUE)
+cat("```{=html}\n", gv, "\n```\n", sep = "")
+```
+
+O MapBiomas classifica a pastagem em três níveis de vigor vegetativo, estimados por satélite, dos quais o mais baixo constitui indício de degradação. No Pantanal Norte, a parcela da pastagem com baixo vigor diminuiu de `r pv(em(vb_pn, 2000), 1)` em 2000 para `r pv(em(vb_pn, 2025), 1)` em 2025, e, no conjunto dos demais municípios do estado, de `r pv(em(vb_mt, 2000), 1)` para `r pv(em(vb_mt, 2025), 1)`. A melhora no recorte não foi contínua: a parcela voltou a aumentar entre 2016 (`r pv(em(vb_pn, 2016), 1)`) e 2020 (`r pv(em(vb_pn, 2020), 1)`), afastando-se da observada no restante do estado, e só nos últimos anos a distância se reduziu.
+
+As condições variam amplamente entre os municípios. Em 2025, as maiores parcelas de pastagem com baixo vigor encontram-se em `r vm(1)`, `r vm(2)` e `r vm(3)`, e as menores, em `r vm(12)` e `r vm(13)`. O indicador descreve o estado da vegetação, e não a sua causa, visto que solo, manejo e lotação não são observados; a identificação de pastagem degradada requer, por conseguinte, verificação em campo.
+
+### Mineração
+
+```{r}
+#| include: false
+MI <- ler(geedir("gee_mineracao_anual.csv"))
+mi_ano <- MI |> group_by(pn13, ano) |> summarise(across(c(mineracao_km2, garimpo_km2, mineracao_ouro_km2), sum), .groups = "drop")
+mi <- function(g, a, v = "mineracao_km2") mi_ano[[v]][mi_ano$pn13 == g & mi_ano$ano == a]
+mi_m <- function(m, a, v = "mineracao_km2") MI[[v]][MI$municipio == m & MI$ano == a]
+mi_rk <- MI[MI$ano == 2025, ]; mi_rk$rk <- rank(-mi_rk$mineracao_km2)
+LV <- "Nossa Senhora do Livramento"; PO <- "Poconé"
+mi_dois <- 100 * (mi_m(LV, 2025) + mi_m(PO, 2025)) / mi(1, 2025)
+stopifnot(mi(1, 2019) / mi(1, 1995) < 1.15, mi(1, 2025) / mi(1, 2019) > 1.25, mi_dois > 99, mi_rk$rk[mi_rk$municipio == LV] == 2, mi_rk$rk[mi_rk$municipio == PO] == 6, mi_m(PO, 2025, "garimpo_km2") == mi_m(PO, 2025),
+          sum(MI$mineracao_km2[MI$pn13 == 1 & MI$ano == 2025] >= 0.01) == 4)
+```
+
+```{r}
+#| results: asis
+serie_mi <- function(m) MI[MI$municipio == m, ]
+gm <- svg_linhas(list(
+  list(nome = LV, cor = "#7c3a00", larg = 2.8, dash = "", x = serie_mi(LV)$ano, y = serie_mi(LV)$mineracao_km2),
+  list(nome = PO, cor = "#1d4e89", larg = 2.8, dash = "", x = serie_mi(PO)$ano, y = serie_mi(PO)$mineracao_km2)),
+  fmt = "int", titulo = "Área de mineração, 1985–2025 (km²)", y0 = TRUE)
+cat("```{=html}\n", gm, "\n```\n", sep = "")
+```
+
+A mineração mapeada no recorte restringe-se praticamente a dois municípios vizinhos: Nossa Senhora do Livramento e Poconé reúnem `r pv(mi_dois, 1)` da área registrada em 2025. Entre 1985 e 2025, essa área passou de `r num(mi_m(LV, 1985), 1)` para `r num(mi_m(LV, 2025), 1)` km² no primeiro e de `r num(mi_m(PO, 1985), 1)` para `r num(mi_m(PO, 2025), 1)` km² no segundo, os quais ocupam, respectivamente, a segunda e a sexta posições entre os 141 municípios do estado. O crescimento concentrou-se em dois períodos: o primeiro, até meados da década de 1990; o segundo, após 2019, quando a área do recorte, praticamente estável por mais de duas décadas, aumentou de `r num(mi(1, 2019))` para `r num(mi(1, 2025))` km².
+
+Trata-se sobretudo de garimpo, que corresponde a `r pv(100 * mi(1, 2025, "garimpo_km2") / mi(1, 2025))` da área mapeada no recorte em 2025, e de áreas associadas, em `r pv(100 * mi(1, 2025, "mineracao_ouro_km2") / mi(1, 2025))` dos casos, a processos minerários de ouro. A medida inclui as áreas em revegetação e, por esse motivo, supera a classe de mineração do mapa geral de uso da terra, restrita ao solo exposto. O mapa não informa se a atividade é autorizada, e a ausência de registro em um município não equivale à inexistência de extração, dado que cavas de pequeno porte podem não ser identificadas.
+
+### Luzes noturnas
+
+```{r}
+#| include: false
+LZ <- ler(geedir("gee_luzes_noturnas.csv")); LF <- ler(geedir("gee_luzes_conferencia.csv"))
+indice <- function(v, a) 100 * v / v[a == 2014]
+lz_pn <- LZ |> filter(pn13 == 1, ano >= 2014) |> group_by(ano) |> summarise(v = sum(luz_soma), .groups = "drop") |> mutate(i = indice(v, ano))
+lz_mt <- LZ |> filter(pn13 == 0, ano >= 2014) |> group_by(ano) |> summarise(v = sum(luz_soma), .groups = "drop") |> mutate(i = indice(v, ano))
+confere <- function(g) LF |> filter(pn13 == g) |> mutate(i = indice(luz_mediana_mensal, ano), razao = luz_anual / luz_mediana_mensal)
+lz_cf <- confere(1); lz_cm <- confere(0)
+no_intervalo <- function(d) { r <- d$razao[d$ano == 2022]; a <- d$razao[d$ano < 2022]; r >= min(a) && r <= max(a) }
+var_1a <- function(v, a) 100 * (v[a == 2023] / v[a == 2022] - 1)
+salto_mt <- var_1a(lz_mt$v, lz_mt$ano)
+parte_roo <- function(a) 100 * LZ$luz_soma[LZ$id_municipio == 5107602 & LZ$ano == a] / sum(LZ$luz_soma[LZ$pn13 == 1 & LZ$ano == a])
+lz_mun <- LZ |> filter(pn13 == 1, ano == 2025) |> arrange(desc(luz_media))
+rho <- function(id) { s <- SER[SER$indicador == id & !is.na(SER$ano), ]; a <- max(intersect(s$ano, LZ$ano))
+  m <- inner_join(LZ[LZ$ano == a, ], s[s$ano == a, c("id_municipio", "valor")], by = "id_municipio"); list(ano = a, r = cor(m$luz_soma, m$valor, method = "spearman")) }
+rho_pop <- rho("populacao"); rho_pib <- rho("pib_real")
+ult <- function(d) d$i[d$ano == 2025] - 100
+stopifnot(identical(lz_mun$municipio[1:2], c("Rondonópolis", "Mirassol D'Oeste")), tail(lz_mun$municipio, 1) == "Barão de Melgaço",
+          ult(lz_mt) > ult(lz_pn), parte_roo(2025) < parte_roo(2014),
+          no_intervalo(lz_cf), no_intervalo(lz_cm), abs(salto_mt - var_1a(lz_cm$luz_mediana_mensal, lz_cm$ano)) < 3)
+```
+
+```{r}
+#| results: asis
+gl <- svg_linhas(list(
+  list(nome = "Pantanal Norte", cor = "#b45309", larg = 2.8, dash = "", x = lz_pn$ano, y = lz_pn$i),
+  list(nome = "Demais municípios de MT", cor = "#1d4e89", larg = 1.8, dash = "2,3", x = lz_mt$ano, y = lz_mt$i),
+  list(nome = "Pantanal Norte (mediana mensal), verificação", cor = "#6b7280", larg = 1.8, dash = "5,4", x = lz_cf$ano, y = lz_cf$i)),
+  fmt = "int", titulo = "Luz noturna total, 2014–2025 (índice, 2014 = 100)")
+cat("```{=html}\n", gl, "\n```\n", sep = "")
+```
+
+A luz noturna observada por satélite aproxima a urbanização, a eletrificação e a atividade econômica, com a vantagem de estar disponível para todos os municípios até 2025, ao passo que o PIB municipal é divulgado com defasagem. Nos 141 municípios de Mato Grosso, a luz total associa-se estreitamente à população (correlação de Spearman de `r num(rho_pop$r, 2)` em `r rho_pop$ano`) e ao PIB real (`r num(rho_pib$r, 2)` em `r rho_pib$ano`), o que ampara essa leitura, sem que o indicador substitua as contas municipais.
+
+Entre 2014 e 2025, a luz total do Pantanal Norte aumentou `r pv(ult(lz_pn))`, menos que a do conjunto dos demais municípios do estado (`r pv(ult(lz_mt))`). Mais da metade dela provém de Rondonópolis, cuja participação, contudo, recuou de `r pv(parte_roo(2014))` para `r pv(parte_roo(2025))`, visto que a luz cresceu em ritmo superior nos demais municípios do recorte. Quando se considera a radiância média do território, Rondonópolis (`r num(lz_mun$luz_media[1], 2)` nW/cm²/sr) e Mirassol D'Oeste (`r num(lz_mun$luz_media[2], 2)`) distanciam-se dos demais, e Barão de Melgaço apresenta o menor valor (`r num(tail(lz_mun$luz_media, 1), 2)`), resultado esperado em município extenso, de baixa densidade e situado na planície pantaneira.
+
+O aumento não deve, contudo, ser lido apenas como expansão econômica. Entre 2022 e 2023, a luz dos demais municípios do estado cresceu `r pv(salto_mt)` em um único ano, período em que o programa estadual MT Iluminado substituiu a iluminação pública por luminárias de LED, com mais de 218 mil unidades instaladas em 132 municípios até o fim de 2023, segundo o [Governo de Mato Grosso](https://www.setasc.mt.gov.br/web/mt/w/mt-iluminado-melhora-a-qualidade-de-vida-em-munic%C3%ADpios-da-regi%C3%A3o-norte-do-estado). É plausível que parte do crescimento recente decorra dessa substituição, cujo efeito não se separou nesta análise; por essa razão, o indicador é mais adequado à comparação entre municípios em um mesmo ano do que à medida do crescimento econômico.
+
+Como o produto anual mudou de versão em 2022, verificou-se se a mudança teria produzido um degrau artificial na série. Para isso, calculou-se a mediana dos doze compostos mensais de cada ano, medida que descarta clarões passageiros, como os de queimadas. A razão entre as duas séries em 2022 situa-se no intervalo observado nos anos anteriores, e a mediana mensal registra, entre 2014 e 2025, aumento de `r pv(ult(lz_cf))` no Pantanal Norte e de `r pv(ult(lz_cm))` nos demais municípios, de modo que o crescimento não decorre da mudança de versão, embora a sua magnitude dependa do produto adotado. Nos municípios de menor porte, as variações relativas partem de valores muito baixos e devem ser lidas com cautela.
 
 
 ## Documentos

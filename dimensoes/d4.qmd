@@ -20,11 +20,186 @@ Fonte do texto: Síntese Executiva dos Relatórios Parciais I, Projeto DSIP-MT (
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
 ```
 
-A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae e não integram os Relatórios Parciais I.
+A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [GEE]{.selo-gee} constituem dados complementares calculados pela equipe do projeto no Google Earth Engine e não integram os Relatórios Parciais I; o método e as ressalvas encontram-se na seção [Água, fogo e chuva no Pantanal Norte](#agua-fogo).
 
 ```{r}
 resumo_dimensao("D4")
 ```
+
+## Água, fogo e chuva no Pantanal Norte {#agua-fogo}
+
+::: {.callout-note}
+## Dados complementares calculados no Google Earth Engine
+Os resultados desta seção não integram o Relatório Parcial I. Foram calculados pela equipe do projeto em dezembro de 2026, no Google Earth Engine, a partir dos mapas do MapBiomas — Fogo, Coleção 5.1, e Água, Coleção 5 —, com resolução de 30 m e cobertura de 1985 a 2025, somados sobre a malha municipal do IBGE, e da chuva estimada pelo CHIRPS v3 (cerca de 5 km, 1981 a 2025). Os indicadores anuais correspondentes figuram na tabela anterior com o selo [GEE]{.selo-gee}; as bases, o script e o registro de proveniência encontram-se na página [Dados](../dados/index.qmd).
+:::
+
+```{r}
+#| include: false
+GA <- ler(ds("gee_fogo_agua_anual.csv"))
+GM <- ler(ds("gee_agua_mensal_pn13.csv"))
+GP <- ler(ds("gee_pulso_inundacao_pn13.csv"))
+MESES <- c("jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez")
+rot_mes <- function(v) MESES[as.integer(v)]
+pn_g <- GA[GA$pn13 == 1, ]
+area_pn <- sum(pn_g$area_municipio_km2[pn_g$ano == 2025])
+tot <- pn_g |> group_by(ano) |>
+  summarise(fogo = sum(area_queimada_km2), agua = sum(superficie_agua_km2),
+            modis = if (all(is.na(modis_area_queimada_km2))) NA_real_ else sum(modis_area_queimada_km2), .groups = "drop")
+# focos de calor do INPE (Fase I): densidade x área -> número de focos do recorte
+focos <- SER[SER$indicador == "densidade_focos_por_1000km2" & SER$id_municipio %in% PN & !is.na(SER$ano), ] |>
+  left_join(GA |> filter(ano == 2025) |> select(id_municipio, area_municipio_km2), by = "id_municipio") |>
+  group_by(ano) |> summarise(focos = sum(valor * area_municipio_km2 / 1000), .groups = "drop")
+v_modis <- tot |> filter(!is.na(modis))
+r_modis <- cor(v_modis$fogo, v_modis$modis)
+v_focos <- inner_join(tot, focos, by = "ano")
+r_focos <- cor(v_focos$fogo, v_focos$focos)
+# água mês a mês no recorte: média de cada mês em dois períodos
+mens <- GM |> group_by(ano, mes) |> summarise(agua = sum(agua_km2), .groups = "drop") |>
+  mutate(periodo = ifelse(ano <= 2018, "1985–2018", "2019–2025")) |>
+  group_by(periodo, mes) |> summarise(agua = mean(agua), .groups = "drop")
+# números citados no texto
+fogo_med <- mean(tot$fogo); fogo_med_pct <- 100 * fogo_med / area_pn
+top <- tot |> arrange(desc(fogo)) |> slice(1:3)
+pct_mun <- function(id, a) pn_g$area_queimada_pct[pn_g$id_municipio == id & pn_g$ano == a]
+agua_a <- mean(tot$agua[tot$ano <= 1994]); agua_b <- mean(tot$agua[tot$ano >= 2016])
+agua_min <- tot[which.min(tot$agua), ]
+mt_agua <- GA |> group_by(ano) |> summarise(agua = sum(superficie_agua_km2), .groups = "drop")
+var_mt <- 100 * (mean(mt_agua$agua[mt_agua$ano >= 2016]) / mean(mt_agua$agua[mt_agua$ano <= 1994]) - 1)
+m1 <- mens[mens$periodo == "1985–2018", ]; m2 <- mens[mens$periodo == "2019–2025", ]
+razao_modis <- sum(v_modis$modis) / sum(v_modis$fogo)
+pv <- function(x, d = 0) paste0(num(x, d), "%")
+# chuva: média do recorte ponderada pela área e conferência com outras duas fontes
+geedir <- function(f) file.path(RAIZ, "arquivos/dados/gee", f)
+CH <- ler(geedir("gee_chuva_anual.csv"))
+CF <- ler(geedir("gee_chuva_conferencia_pn13.csv"))
+chuva <- CF |> transmute(ano, mm = chirps_v3_mm)
+normal <- mean(chuva$mm[chuva$ano %in% 1991:2020])
+dec_var <- function(v) 100 * (mean(v[CF$ano %in% 2016:2025]) / mean(v[CF$ano %in% 1985:1994]) - 1)
+rec_var <- function(v) 100 * (mean(v[CF$ano %in% 2019:2025]) / mean(v[CF$ano %in% 1991:2020]) - 1)
+FONTES <- c("chirps_v3_mm", "chirps_v2_mm", "era5_land_mm")
+v_dec <- sapply(FONTES, function(f) dec_var(CF[[f]])); v_rec <- sapply(FONTES, function(f) rec_var(CF[[f]]))
+stopifnot(all(chuva$mm[chuva$ano >= 2019] < normal), all(sapply(FONTES, function(f) CF$ano[which.min(CF[[f]])]) == 2020))
+ca <- inner_join(chuva, tot, by = "ano")
+semt <- function(y, x) residuals(lm(y ~ x))
+r_ca <- cor(ca$mm, ca$agua, method = "spearman")
+r_ca0 <- cor(semt(ca$mm, ca$ano), semt(ca$agua, ca$ano), method = "spearman")
+# recorrência do fogo: parcela do território queimada em 1, 3 e 10 ou mais anos (1985–2025)
+RE <- ler(geedir("gee_fogo_recorrencia.csv"))
+rec_pct <- function(d, k) 100 * sum(d[[paste0("queimado_", k, "x_km2")]]) / sum(d$area_municipio_km2)
+re_pn <- RE[RE$pn13 == 1, ] |> arrange(desc(queimado_3x_pct)); re_mt <- RE[RE$pn13 == 0, ]
+stopifnot(identical(re_pn$municipio[1:3], c("Glória D'Oeste", "Mirassol D'Oeste", "Porto Esperidião")),
+          setequal(tail(re_pn$municipio, 2), c("Juscimeira", "Rondonópolis")), rec_pct(re_pn, 10) < rec_pct(re_mt, 10) / 2)
+# vegetação nativa queimada e corpos d'água naturais x reservatórios
+FC <- ler(geedir("gee_fogo_cobertura_anual.csv")); CA <- ler(geedir("gee_corpos_agua_anual.csv"))
+nat_fogo <- function(d) 100 * sum(d$queimada_nativa_km2) / sum(d$queimada_total_km2)
+fc_pn <- FC[FC$pn13 == 1, ]; fc_mt <- FC[FC$pn13 == 0, ]
+fc_mun <- sapply(split(fc_pn, fc_pn$municipio), nat_fogo); fc20 <- fc_pn[fc_pn$ano == 2020, ]
+ca_ano <- function(g, a, v) sum(CA[[v]][CA$pn13 == g & CA$ano == a])
+ca_dec <- function(d, v, p) mean(d[[v]][d$ano %in% p])
+ca_antr <- function(g, a) 100 * ca_ano(g, a, "agua_antropica_km2") / (ca_ano(g, a, "agua_antropica_km2") + ca_ano(g, a, "agua_natural_km2"))
+jus <- CA[CA$municipio == "Juscimeira", ]
+ca_dif <- CA |> filter(pn13 == 1) |> group_by(ano) |> summarise(v = sum(agua_natural_km2 + agua_antropica_km2), .groups = "drop") |> inner_join(tot, by = "ano")
+stopifnot(identical(names(sort(fc_mun, decreasing = TRUE))[1:2], c("Barão de Melgaço", "Poconé")), identical(names(sort(fc_mun))[1:2], c("Lambari D'Oeste", "Mirassol D'Oeste")),
+          max(abs(fc_pn$queimada_total_km2 - pn_g$area_queimada_km2[match(paste(fc_pn$id_municipio, fc_pn$ano), paste(pn_g$id_municipio, pn_g$ano))])) < 0.01,
+          min(jus$ano[jus$agua_hidreletrica_km2 > 1]) == 2009, all(jus$agua_hidreletrica_km2[jus$ano < 2009] < 0.01),
+          max(abs(ca_dif$v / ca_dif$agua - 1)) < 0.003,
+          all(sapply(split(CA[CA$pn13 == 1, ], CA$municipio[CA$pn13 == 1]), function(d) ca_dec(d, "agua_natural_km2", 2016:2025) < ca_dec(d, "agua_natural_km2", 1985:1994))))
+ag2 <- mean(tot$agua[tot$ano %in% 1995:2004]); ch1 <- mean(chuva$mm[chuva$ano %in% 1985:1994]); ch2 <- mean(chuva$mm[chuva$ano %in% 1995:2004])
+```
+
+### Área queimada
+
+```{r}
+#| results: asis
+g1 <- svg_linhas(list(
+  list(nome = "MapBiomas Fogo (30 m)", cor = "#b42318", larg = 2.8, dash = "", x = tot$ano, y = tot$fogo),
+  list(nome = "MODIS MCD64A1 (500 m), verificação", cor = "#6b7280", larg = 1.8, dash = "5,4", x = v_modis$ano, y = v_modis$modis)),
+  fmt = "int", titulo = "Área queimada no Pantanal Norte, 1985–2025 (km²)", y0 = TRUE)
+cat("```{=html}\n", g1, "\n```\n", sep = "")
+```
+
+Entre 1985 e 2025, queimaram-se em média `r num(fogo_med)` km² por ano no Pantanal Norte, o equivalente a `r pv(fogo_med_pct, 1)` do território dos treze municípios. A série caracteriza-se, contudo, menos pela média do que pela irregularidade, uma vez que anos de queima reduzida alternam-se com episódios extremos. O maior deles ocorreu em `r top$ano[1]`, quando o fogo atingiu `r num(top$fogo[1])` km², ou `r pv(100 * top$fogo[1] / area_pn, 1)` do recorte, e alcançou `r pv(pct_mun(5101605, 2020), 1)` do território de Barão de Melgaço e `r pv(pct_mun(5106505, 2020), 1)` do de Poconé. Seguem-se `r top$ano[2]`, com `r num(top$fogo[2])` km², e `r top$ano[3]`, com `r num(top$fogo[3])` km², de modo que dois dos três anos de maior queima da série situam-se no período recente.
+
+A contagem das vezes em que cada pixel queimou permite distinguir a extensão do fogo da sua repetição. Entre 1985 e 2025, `r pv(rec_pct(re_pn, 1), 1)` do território do recorte queimou ao menos uma vez e `r pv(rec_pct(re_pn, 3), 1)` queimou em três ou mais anos, ante `r pv(rec_pct(re_mt, 1), 1)` e `r pv(rec_pct(re_mt, 3), 1)` no conjunto dos demais municípios de Mato Grosso. A queima muito frequente, em dez ou mais anos, é menos comum no Pantanal Norte (`r pv(rec_pct(re_pn, 10), 1)` do território) do que no restante do estado (`r pv(rec_pct(re_mt, 10), 1)`). A recorrência, por sua vez, não se restringe à planície: as maiores parcelas do território queimadas em três ou mais anos encontram-se em Glória D'Oeste (`r pv(re_pn$queimado_3x_pct[1], 1)`), Mirassol D'Oeste (`r pv(re_pn$queimado_3x_pct[2], 1)`) e Porto Esperidião (`r pv(re_pn$queimado_3x_pct[3], 1)`), e as menores, em Juscimeira e Rondonópolis.
+
+O cruzamento da área queimada com o uso e a cobertura da terra indica o que o fogo atingiu. Entre 1985 e 2025, `r pv(nat_fogo(fc_pn), 1)` da área queimada no recorte correspondia a vegetação nativa, que reúne formações florestais, savânicas, campestres e alagáveis, e `r pv(100 * sum(fc_pn$queimada_pastagem_km2) / sum(fc_pn$queimada_total_km2), 1)`, a pastagem; no conjunto dos demais municípios do estado, as proporções foram de `r pv(nat_fogo(fc_mt), 1)` e `r pv(100 * sum(fc_mt$queimada_pastagem_km2) / sum(fc_mt$queimada_total_km2), 1)`. Em 2020, a vegetação nativa respondeu por `r pv(nat_fogo(fc20), 1)` da área queimada, o equivalente a `r num(sum(fc20$queimada_nativa_km2))` km², ou `r pv(100 * sum(fc20$queimada_nativa_km2) / area_pn, 1)` do território. O contraste interno é acentuado, visto que essa participação alcança `r pv(fc_mun[["Barão de Melgaço"]], 1)` em Barão de Melgaço e `r pv(fc_mun[["Poconé"]], 1)` em Poconé, ao passo que, em Lambari D'Oeste (`r pv(fc_mun[["Lambari D'Oeste"]], 1)`) e Mirassol D'Oeste (`r pv(fc_mun[["Mirassol D'Oeste"]], 1)`), o fogo incide em proporção semelhante ou superior sobre áreas de uso agropecuário.
+
+### Superfície de água
+
+```{r}
+#| results: asis
+g2 <- svg_linhas(list(
+  list(nome = "Superfície de água no ano (MapBiomas Água)", cor = "#2E86AB", larg = 2.8, dash = "", x = tot$ano, y = tot$agua)),
+  fmt = "int", titulo = "Superfície de água no Pantanal Norte, 1985–2025 (km²)", y0 = TRUE)
+cat("```{=html}\n", g2, "\n```\n", sep = "")
+```
+
+A superfície de água descreve trajetória de retração persistente. A média anual passou de `r num(agua_a)` km² no decênio 1985–1994 para `r num(agua_b)` km² em 2016–2025, redução de `r pv(-100 * (agua_b / agua_a - 1), 1)`, ao passo que, no conjunto de Mato Grosso, a redução entre os mesmos decênios foi de `r pv(-var_mt, 1)`. O menor valor da série registrou-se em `r agua_min$ano`, com `r num(agua_min$agua)` km², e os cinco menores valores ocorreram todos a partir de 2020. A retração alcança doze dos treze municípios, com as maiores perdas relativas em Poconé, Santo Antônio do Leverger e Itiquira, conforme a síntese ao final da seção; a exceção, Juscimeira, explica-se pela formação de um reservatório de hidrelétrica, conforme exposto a seguir.
+
+A distinção entre corpos naturais e antrópicos mostra que a retração se concentra nos primeiros. No recorte, a água em corpos naturais passou de `r num(ca_ano(1, 1985, "agua_natural_km2"))` km² em 1985 para `r num(ca_ano(1, 2025, "agua_natural_km2"))` km² em 2025, enquanto a de reservatórios e aquicultura aumentou de `r num(ca_ano(1, 1985, "agua_antropica_km2"))` para `r num(ca_ano(1, 2025, "agua_antropica_km2"))` km², acréscimo que corresponde a fração mínima da perda. Os corpos antrópicos representam `r pv(ca_antr(1, 2025), 1)` da superfície de água do Pantanal Norte, ante `r pv(ca_antr(0, 2025), 1)` no conjunto dos demais municípios de Mato Grosso, onde a expansão das hidrelétricas compensou parte da retração. Em Juscimeira, um reservatório de hidrelétrica de cerca de `r num(jus$agua_hidreletrica_km2[jus$ano == 2009], 1)` km² aparece no mapa a partir de 2009, ao passo que a água em corpos naturais recuou de `r num(ca_dec(jus, "agua_natural_km2", 1985:1994), 1)` km², em média, no primeiro decênio, para `r num(ca_dec(jus, "agua_natural_km2", 2016:2025), 1)` km² no último; a retração dos corpos naturais alcança, portanto, os treze municípios.
+
+### Cheia e seca ao longo do ano
+
+```{r}
+#| results: asis
+g3 <- svg_linhas(lapply(split(mens, mens$periodo), function(d) list(
+  nome = paste("Média", d$periodo[1]), cor = if (d$periodo[1] == "2019–2025") "#b42318" else "#2E86AB",
+  larg = 2.6, dash = if (d$periodo[1] == "2019–2025") "6,4" else "", x = d$mes, y = d$agua)),
+  fmt = "int", titulo = "Área com água em cada mês no Pantanal Norte (km²)", rot_x = rot_mes, xt_fixos = 1:12, y0 = TRUE)
+cat("```{=html}\n", g3, "\n```\n", sep = "")
+```
+
+A série mensal indica que a retração alcança tanto a cheia quanto a seca. Entre 1985 e 2018, a área com água no recorte culminava em média em `r c("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro")[m1$mes[which.max(m1$agua)]]`, com `r num(max(m1$agua))` km², e recuava a cerca de `r num(min(m1$agua))` km² no fim do ano; no período 2019–2025, o máximo mensal médio não passou de `r num(max(m2$agua))` km², valor inferior ao próprio mínimo do período anterior. A amplitude entre cheia e seca, que expressa a intensidade do pulso de inundação, reduziu-se assim de `r num(max(m1$agua) - min(m1$agua))` para `r num(max(m2$agua) - min(m2$agua))` km². O calendário do pulso, por sua vez, manteve-se, com a cheia entre março e maio e a seca entre setembro e dezembro.
+
+### Chuva
+
+```{r}
+#| results: asis
+g4 <- svg_linhas(list(
+  list(nome = "Chuva no ano (CHIRPS v3)", cor = "#1d4e89", larg = 2.8, dash = "", x = chuva$ano, y = chuva$mm),
+  list(nome = "Média de 1991–2020", cor = "#6b7280", larg = 1.8, dash = "5,4", x = chuva$ano, y = rep(normal, nrow(chuva)))),
+  fmt = "int", titulo = "Chuva anual no Pantanal Norte, 1981–2025 (mm)", y0 = TRUE)
+cat("```{=html}\n", g4, "\n```\n", sep = "")
+```
+
+A chuva anual no recorte foi em média de `r num(normal)` mm entre 1991 e 2020. Desde 2019, todos os anos situaram-se abaixo desse valor, e 2020, com `r num(chuva$mm[chuva$ano == 2020])` mm, ou `r pv(100 * (1 - chuva$mm[chuva$ano == 2020] / normal))` a menos que a média, foi o ano mais seco da série, coincidindo com o maior episódio de fogo. Uma vez que a estimativa por satélite varia conforme o produto, o resultado foi confrontado com o CHIRPS v2 e com a reanálise ERA5-Land. As três fontes apontam 2020 como o ano mais seco e indicam, para 2019–2025, chuva de `r num(min(abs(v_rec)))`% a `r num(max(abs(v_rec)))`% inferior à média de 1991–2020. Divergem, contudo, quanto à intensidade da redução entre os decênios 1985–1994 e 2016–2025, estimada em `r pv(abs(v_dec[["chirps_v2_mm"]]))` pelo CHIRPS v2, `r pv(abs(v_dec[["chirps_v3_mm"]]))` pelo CHIRPS v3 e `r pv(abs(v_dec[["era5_land_mm"]]))` pelo ERA5-Land, razão pela qual se considera estabelecida a direção da mudança, mas não a sua magnitude.
+
+A redução da chuva acompanha a retração da água, sem que dela se possa inferir a causa. A correlação entre as duas séries anuais, de `r num(r_ca, 2)`, decorre sobretudo da tendência de queda comum a ambas, visto que recua a `r num(r_ca0, 2)` quando essa tendência é descontada. Além disso, entre 1985–1994 e 1995–2004 a superfície de água diminuiu `r pv(100 * (1 - ag2 / agua_a))`, enquanto a chuva diminuiu `r pv(100 * (1 - ch2 / ch1))`. Cabe considerar que a inundação da planície depende também da chuva nas cabeceiras da bacia, da operação de reservatórios e do uso da terra a montante, fatores que esta análise não contempla.
+
+### Síntese por município
+
+```{r}
+moda <- function(x) as.integer(names(which.max(table(x))))
+tab_g <- pn_g |> group_by(id_municipio, municipio) |>
+  summarise(queima_media = mean(area_queimada_pct),
+            ano_max = ano[which.max(area_queimada_pct)], queima_max = max(area_queimada_pct),
+            agua_8594 = mean(superficie_agua_km2[ano <= 1994]), agua_1625 = mean(superficie_agua_km2[ano >= 2016]),
+            .groups = "drop") |>
+  left_join(GP |> group_by(id_municipio) |> summarise(mes_cheia = moda(mes_max), mes_seca = moda(mes_min), .groups = "drop"),
+            by = "id_municipio") |>
+  mutate(var_agua = ifelse(agua_8594 > 0, 100 * (agua_1625 / agua_8594 - 1), NA_real_)) |>
+  arrange(municipio)
+reactable(transmute(tab_g, Município = municipio,
+                    `Queima média (%)` = num(queima_media, 1),
+                    `Maior queima (%)` = num(queima_max, 1), Ano = ano_max,
+                    `Água 1985–94 (km²)` = num(agua_8594, 0),
+                    `Água 2016–25 (km²)` = num(agua_1625, 0),
+                    `Var. (%)` = ifelse(is.na(var_agua), "—", paste0(ifelse(var_agua > 0, "+", ""), num(var_agua, 0))),
+                    Cheia = rot_mes(mes_cheia), Seca = rot_mes(mes_seca)),
+          compact = TRUE, striped = TRUE, pagination = FALSE, wrap = TRUE,
+          defaultColDef = colDef(minWidth = 60, align = "right",
+                                 headerStyle = list(wordBreak = "normal", overflowWrap = "normal", fontSize = "0.85em")),
+          columns = list(Município = colDef(minWidth = 140, align = "left"),
+                         Cheia = colDef(minWidth = 52, align = "center"), Seca = colDef(minWidth = 52, align = "center")))
+```
+
+[Área queimada em percentual do território municipal; Ano indica o ano da maior queima. A superfície de água corresponde à média anual de cada decênio, e Var. à variação entre os dois decênios; as colunas Cheia e Seca indicam os meses mais frequentes de maior e de menor área com água entre 1985 e 2025. Nos municípios situados fora da planície, de pequena superfície de água, esses meses refletem rios, lagoas e reservatórios e pouco informam sobre o pulso de inundação.]{.nota-fonte}
+
+### Verificação e ressalvas
+
+As séries foram submetidas a quatro verificações. A área de cada município obtida pela soma dos pixels difere em no máximo 0,05% da área geodésica do polígono do IBGE, o que confirma o tratamento correto das bordas e da projeção. A área queimada do MapBiomas acompanha a do produto MODIS MCD64A1, de 500 m, com correlação anual de r = `r num(r_modis, 2)` no recorte entre 2001 e 2025, embora o MODIS registre área cerca de `r num(razao_modis, 1)` vez maior; a diferença de nível atribui-se em boa parte à resolução, pois cada pixel do MODIS, de aproximadamente 21 ha, entra inteiro na soma quando nele se detecta queima. A mesma série correlaciona-se, ainda, com o número de focos de calor do satélite de referência do INPE empregado na Fase I, com r = `r num(r_focos, 2)` entre 2003 e 2024, de modo que as duas medidas concordam quanto aos anos críticos, ainda que apenas a área queimada permita comparação de nível ao longo de toda a série. Por fim, as camadas derivadas mostraram-se coerentes com as anuais: a soma da área queimada por classe de uso e a soma das repetições reproduzem o total queimado em todos os municípios, e a soma dos corpos naturais e antrópicos difere em menos de 0,3% da superfície de água do recorte em cada ano.
+
+A leitura dos resultados requer, contudo, cinco ressalvas. Em primeiro lugar, o MapBiomas Água classifica como água, no bioma Pantanal, o pixel coberto em ao menos um mês do ano, ao passo que no Cerrado e na Amazônia exige seis meses; a superfície anual corresponde, na planície, à extensão máxima alcançada pela cheia, e os municípios que se estendem por mais de um bioma combinam critérios distintos. Em segundo lugar, as lacunas causadas por nuvens na série mensal são preenchidas pelo próprio MapBiomas com base em meses vizinhos, o que suaviza a variação de um mês para o outro. Em terceiro lugar, as séries provêm de uma única coleção de cada mapa e deverão ser recalculadas a cada nova coleção, que pode revisar valores passados. Em quarto lugar, a área queimada mede a extensão atingida pelo fogo em cada ano, e não o número de ocorrências, razão pela qual a soma de vários anos não equivale à área atingida ao menos uma vez, já que um mesmo local pode queimar em anos sucessivos. Por fim, a identificação da vegetação queimada e a separação entre corpos naturais e reservatórios dependem da classificação do próprio MapBiomas e herdam as suas incertezas.
 
 
 ## Documentos

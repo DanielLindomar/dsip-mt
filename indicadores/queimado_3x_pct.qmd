@@ -1,0 +1,14 @@
+---
+title: "Território queimado em três ou mais anos (1985–2025)"
+description: "D4 — %. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "queimado_3x_pct"
+```
+
+{{< include _indicador.qmd >}}
+

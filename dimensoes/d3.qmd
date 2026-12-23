@@ -20,11 +20,83 @@ Fonte do texto: Síntese Executiva dos Relatórios Parciais I, Projeto DSIP-MT (
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
 ```
 
-A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae e não integram os Relatórios Parciais I.
+A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae, e os identificados pelo selo [GEE]{.selo-gee}, dados complementares calculados pela equipe do projeto no Google Earth Engine; nem uns nem outros integram os Relatórios Parciais I. O método e as ressalvas dos segundos encontram-se na seção [Qualidade do ar e acesso à saúde](#ar-acesso).
 
 ```{r}
 resumo_dimensao("D3")
 ```
+
+## Qualidade do ar e acesso à saúde {#ar-acesso}
+
+::: {.callout-note}
+## Dados complementares calculados no Google Earth Engine
+Os resultados desta seção não integram o Relatório Parcial I. Foram calculados pela equipe do projeto em dezembro de 2026, no Google Earth Engine, a partir da estimativa de PM2,5 por satélite da Universidade de Washington em St. Louis (SatPM2.5 V6.GL.02, cerca de 1 km, 1998 a 2022) e do mapa de tempo de viagem até unidades de saúde do Malaria Atlas Project (2019, cerca de 1 km). Os indicadores correspondentes figuram na tabela anterior com o selo [GEE]{.selo-gee}; as bases, os scripts e o registro de proveniência encontram-se na página [Dados](../dados/index.qmd).
+:::
+
+### Material particulado fino
+
+```{r}
+#| include: false
+geedir <- function(f) file.path(RAIZ, "arquivos/dados/gee", f)
+pv <- function(x, d = 0) paste0(num(x, d), "%")
+PM <- ler(geedir("gee_pm25_anual.csv")); PF <- ler(geedir("gee_pm25_conferencia_pn13.csv"))
+area_g <- ler(geedir("gee_fogo_agua_anual.csv")) |> filter(ano == 2025) |> select(id_municipio, area_municipio_km2)
+pm_mt <- PM |> filter(pn13 == 0) |> left_join(area_g, by = "id_municipio") |> group_by(ano) |>
+  summarise(mt = weighted.mean(pm25_media, area_municipio_km2), .groups = "drop")
+pm <- PF |> filter(!is.na(satelite_1km)) |> transmute(ano, pn = satelite_1km) |> left_join(pm_mt, by = "ano")
+pm_top <- pm |> arrange(desc(pn)) |> slice(1:2)
+acima_mt <- pm$ano[pm$pn > pm$mt]
+r_merra <- cor(PF$satelite_1km, PF$merra2, use = "complete.obs"); r_cams <- cor(PF$satelite_1km, PF$cams, use = "complete.obs")
+# concentração da fumaça: média de julho a outubro e dos demais meses, na reanálise
+seca <- mean(PF$merra2_jul_out); demais <- mean((12 * PF$merra2 - 4 * PF$merra2_jul_out) / 8)
+pm_mun <- PM |> filter(pn13 == 1) |> group_by(municipio) |> summarise(media = mean(pm25_media), a2020 = pm25_media[ano == 2020], .groups = "drop") |> arrange(desc(media))
+stopifnot(setequal(pm_top$ano, c(2007, 2020)), identical(as.integer(acima_mt), 2020L), min(PM$pm25_media) > 5,
+          PF$ano[which.min(PF$merra2)] == 2025, setequal(tail(pm_mun$municipio, 3), c("Juscimeira", "Itiquira", "Rondonópolis")),
+          pm_mun$municipio[1] == "Porto Esperidião", pm_mun$municipio[which.max(pm_mun$a2020)] == "Cáceres")
+```
+
+```{r}
+#| results: asis
+g1 <- svg_linhas(list(
+  list(nome = "Pantanal Norte (satélite, 1 km)", cor = "#b45309", larg = 2.8, dash = "", x = pm$ano, y = pm$pn),
+  list(nome = "Demais municípios de MT (satélite, 1 km)", cor = "#1d4e89", larg = 1.8, dash = "2,3", x = pm$ano, y = pm$mt),
+  list(nome = "Pantanal Norte (MERRA-2), verificação", cor = "#6b7280", larg = 1.8, dash = "5,4", x = PF$ano, y = PF$merra2)),
+  fmt = "dec1", titulo = "PM2,5 junto ao solo, média do ano, 1998–2025 (µg/m³)", y0 = TRUE)
+cat("```{=html}\n", g1, "\n```\n", sep = "")
+```
+
+O material particulado fino (PM2,5) reúne partículas com diâmetro de até 2,5 micrômetros, capazes de alcançar os alvéolos pulmonares, e tem na fumaça das queimadas uma de suas principais fontes na região. Entre 1998 e 2022, a concentração média anual estimada no Pantanal Norte foi de `r num(mean(pm$pn), 1)` µg/m³, e em nenhum ano ficou abaixo de `r num(min(pm$pn), 1)` µg/m³, mais que o dobro do valor de 5 µg/m³ recomendado pela Organização Mundial da Saúde (2021) para a média anual. Esse valor é também ultrapassado em todos os municípios de Mato Grosso, em todos os anos da série. Os maiores valores do recorte registraram-se em `r pm_top$ano[1]` e `r pm_top$ano[2]`, com `r num(pm_top$pn[1], 1)` e `r num(pm_top$pn[2], 1)` µg/m³. O segundo episódio distingue-se do primeiro porque, em 2020, ano da maior área queimada da série, a concentração no Pantanal Norte superou a do conjunto dos demais municípios do estado, o que não ocorreu em nenhum outro dos `r nrow(pm)` anos.
+
+A poluição concentra-se na estação seca. Na reanálise MERRA-2, da NASA, a média de julho a outubro foi de `r num(seca, 1)` µg/m³ entre 1998 e 2025, ante `r num(demais, 1)` µg/m³ nos demais meses, e em 2020 alcançou `r num(PF$merra2_jul_out[PF$ano == 2020], 1)` µg/m³. A mesma fonte permite acompanhar os anos ainda não cobertos pela estimativa por satélite, e indica novo pico em 2024, com média anual de `r num(PF$merra2[PF$ano == 2024], 1)` µg/m³, seguido, em 2025, do menor valor da série, de `r num(min(PF$merra2), 1)` µg/m³. No interior do recorte, as médias do período são mais elevadas a oeste, com `r num(pm_mun$media[1], 1)` µg/m³ em Porto Esperidião, e mais baixas no sudeste, em Juscimeira, Itiquira e Rondonópolis, com cerca de `r num(mean(tail(pm_mun$media, 3)))` µg/m³. Em 2020, o maior valor coube a Cáceres, com `r num(max(pm_mun$a2020), 1)` µg/m³.
+
+Cumpre observar que se trata de estimativas, e não de medições em estação. A série por satélite foi confrontada com a MERRA-2, produzida por método distinto, ainda que também assimile observações de satélite, e as duas concordam tanto no nível quanto nos anos críticos, com correlação anual de r = `r num(r_merra, 2)` entre 1998 e 2022. O modelo de previsão CAMS, do serviço europeu Copernicus, também foi examinado; embora reproduza os anos críticos (r = `r num(r_cams, 2)`), indica desde 2021 valores inferiores aos das outras duas fontes, razão pela qual foi mantido apenas como verificação. Diferenças pequenas entre municípios vizinhos não devem ser interpretadas, visto que parte das informações que compõem a estimativa é mais grosseira que a grade de 1 km.
+
+### Tempo de viagem até unidades de saúde
+
+```{r}
+#| include: false
+TS <- ler(geedir("gee_tempo_saude.csv"))
+ts_pn <- TS[TS$pn13 == 1, ] |> arrange(desc(tempo_saude_min)); ts_mt <- TS[TS$pn13 == 0, ]
+pond <- function(d, v) weighted.mean(d[[v]], d$populacao_modelo)
+ts_60 <- function(d) sum(d$pop_mais_60min_pct * d$populacao_modelo) / 100
+tm <- function(m, v = "tempo_saude_min") TS[[v]][TS$municipio == m]
+ts_cor <- sum(TS$tempo_mapa_original_min - TS$tempo_saude_min > 5)
+stopifnot(setequal(ts_pn$municipio[1:2], c("Barão de Melgaço", "Porto Esperidião")), setequal(tail(ts_pn$municipio, 3), c("Rondonópolis", "Mirassol D'Oeste", "Curvelândia")),
+          all(TS$tempo_mapa_original_min - TS$tempo_saude_min > -0.001), min(TS$pop_coberta_pct) > 99.9, tm("Curvelândia", "tempo_mapa_original_min") > 4 * tm("Curvelândia"))
+```
+
+Em média, um habitante do Pantanal Norte encontra-se a `r num(pond(ts_pn, "tempo_saude_min"))` minutos de viagem motorizada da unidade de saúde mais próxima, valor próximo ao do conjunto dos demais municípios de Mato Grosso (`r num(pond(ts_mt, "tempo_saude_min"))` minutos). A média regional reflete, contudo, o peso de Rondonópolis, onde o tempo é de `r num(tm("Rondonópolis"))` minutos, e encobre distâncias muito desiguais. Em Barão de Melgaço (`r num(tm("Barão de Melgaço"))` minutos) e Porto Esperidião (`r num(tm("Porto Esperidião"))` minutos), a média supera uma hora e cerca de metade da população reside a mais de 60 minutos de uma unidade. No recorte como um todo, estima-se nessa condição `r pv(100 * ts_60(ts_pn) / sum(ts_pn$populacao_modelo), 1)` da população, o equivalente a cerca de `r num(ts_60(ts_pn) / 1000)` mil pessoas.
+
+```{r}
+reactable(transmute(ts_pn, Município = municipio, `Tempo médio (min)` = num(tempo_saude_min, 1),
+                    `População a mais de 30 min (%)` = num(pop_mais_30min_pct, 1), `População a mais de 60 min (%)` = num(pop_mais_60min_pct, 1)),
+          compact = TRUE, striped = TRUE, pagination = FALSE, sortable = FALSE,
+          defaultColDef = colDef(align = "right", minWidth = 90), columns = list(Município = colDef(minWidth = 160, align = "left")))
+```
+
+[Municípios em ordem decrescente de tempo médio, ponderado pela população. Fontes: Malaria Atlas Project (2019), completado com as sedes municipais, e WorldPop (população de 2022).]{.nota-fonte}
+
+Os valores resultam de um modelo que estima o tempo de deslocamento a partir de estradas, rios, relevo e cobertura da terra, e não de percursos observados. O mapa original omite unidades de saúde em parte dos municípios, de modo que, em 42 dos 141, a própria sede aparecia a mais de dez minutos da unidade mais próxima, embora o Cadastro Nacional de Estabelecimentos de Saúde (CNES) registre unidade em todos eles. Por essa razão, as sedes municipais foram acrescentadas como pontos de atendimento, o que reduziu o tempo em mais de cinco minutos em `r ts_cor` municípios do estado; em Curvelândia, por exemplo, a média passou de `r num(tm("Curvelândia", "tempo_mapa_original_min"))` para `r num(tm("Curvelândia"))` minutos. Unidades rurais ausentes do mapa permanecem ausentes, o que pode superestimar o tempo fora das sedes. O indicador tampouco considera o porte, a especialidade ou o funcionamento das unidades, nem a interrupção de estradas durante a cheia, circunstância relevante nos municípios da planície.
 
 
 ## Documentos

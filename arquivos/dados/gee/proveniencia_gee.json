@@ -1,0 +1,83 @@
+{
+ "projeto_gee": "dsip-mt",
+ "data_execucao": "2026-12-21",
+ "earthengine_api": "1.7.56",
+ "malha": "IBGE (geobr), arquivo municipios_mt.gpkg da Fase I; 141 municípios; arestas planas em EPSG:4326; sem simplificação",
+ "ativos": {
+  "projects/mapbiomas-public/assets/brazil/fire/collection5_1/mapbiomas_fire_collection51_annual_burned_v1": {
+   "system:version": 1787853718882431,
+   "bandas": "burned_area_AAAA (1 = queimado)",
+   "uso": "área queimada anual"
+  },
+  "projects/mapbiomas-public/assets/brazil/water/collection5/mapbiomas_brazil_collection5_water_annual_v4": {
+   "system:version": 1779917256246073,
+   "bandas": "classification_AAAA (1 = água)",
+   "uso": "superfície de água anual"
+  },
+  "projects/mapbiomas-public/assets/brazil/water/collection5/mapbiomas_brazil_collection5_water_monthly_v4": {
+   "imagens": 492,
+   "banda": "water_monthly (>0 = água no mês)",
+   "uso": "água mês a mês, PN-13"
+  },
+  "MODIS/061/MCD64A1": {
+   "imagens": 312,
+   "banda": "BurnDate (>0 = queimado)",
+   "uso": "verificação independente da área queimada"
+  }
+ },
+ "calculo": {
+  "area": "ee.Image.pixelArea() em km², somada por município (redutor sum, ponderado pela fração do pixel na borda)",
+  "mapbiomas": {
+   "crs": "EPSG:4326",
+   "crsTransform": [
+    0.00026949458523585647,
+    0,
+    -74.0002486653286,
+    0,
+    -0.00026949458523585647,
+    6.382170767555553
+   ],
+   "tileScale": 4,
+   "bestEffort": false
+  },
+  "modis": {
+   "crs": "projeção nativa SR-ORG:6974",
+   "scale": 463.3127165279165,
+   "tileScale": 4
+  },
+  "anos_mapbiomas": [
+   1985,
+   2025
+  ],
+  "anos_modis": [
+   2001,
+   2025
+  ]
+ },
+ "tarefas": [
+  {
+   "nome": "gee_mapbiomas_anual_mt",
+   "id": "L7T7RAPC2YIK2M6LRYWQKOMI",
+   "enviada": "2026-12-21T14:45:39",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 84117.984375,
+   "fim": "2026-12-21T19:44:32.678819Z"
+  },
+  {
+   "nome": "gee_mapbiomas_agua_mensal_pn13",
+   "id": "KSXZHUUAPLU5DCTYLDYGUY45",
+   "enviada": "2026-12-21T14:45:43",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 120244.484375,
+   "fim": "2026-12-21T21:16:43.999737Z"
+  },
+  {
+   "nome": "gee_modis_queimada_anual_mt",
+   "id": "T5DJP7E6LSKHCADZLACJQGPH",
+   "enviada": "2026-12-21T14:46:19",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 417.2886657714844,
+   "fim": "2026-12-21T21:42:44.425857Z"
+  }
+ ]
+}

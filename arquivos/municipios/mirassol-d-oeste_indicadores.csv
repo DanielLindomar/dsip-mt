@@ -80,6 +80,101 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,27.43
 5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,30.46
 5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,32.17
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1985,0.096
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1986,0.1059
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1987,0.4346
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1988,0.6279
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1989,0.5219
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1990,0.455
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1991,0.4055
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1992,0.3692
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1993,0.4479
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1994,0.4464
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1995,0.3948
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1996,0.4589
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1997,0.4007
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1998,0.3742
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1999,0.4642
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2000,0.5881
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2001,0.5474
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2002,0.5071
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2003,0.9232
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2004,1.191
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2005,1.5553
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2006,2.1022
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2007,2.5466
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2008,3.0005
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2009,3.1706
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2010,3.3693
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2011,3.4728
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2012,3.4276
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2013,3.8
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2014,4.5751
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2015,5.9905
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2016,6.699
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2017,7.2242
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2018,7.4752
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2019,7.7436
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2020,8.2735
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2021,8.272
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2022,8.3155
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2023,8.3518
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2024,8.3212
+5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2025,8.3121
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2013,0.2104
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2014,0.2566
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2015,0.2327
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2016,0.244
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2017,0.2681
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2018,0.3653
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2019,0.3881
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2020,0.3948
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2021,0.418
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2022,0.4023
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2023,0.4089
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2024,0.4164
+5105622,Mirassol D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2025,0.5044
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1985,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1986,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1987,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1988,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1989,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1990,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1991,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1992,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1993,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1994,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1995,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1996,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1997,0.0017
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1998,0.0103
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,1999,0.0155
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2000,0.0181
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2001,0.0198
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2002,0.0215
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2003,0.0207
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2004,0.0207
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2005,0.0215
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2006,0.0215
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2007,0.0215
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2008,0.0215
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2009,0.0233
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2010,0.0233
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2011,0.0233
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2012,0.0233
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2013,0.0233
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2014,0.0241
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2015,0.0241
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2016,0.0241
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2017,0.0241
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2018,0.0233
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2019,0.0224
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2020,0.0215
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2021,0.0215
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2022,0.0215
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2023,0.0215
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2024,0.0215
+5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2025,0.0215
 5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2006,564
 5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2007,568
 5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2008,617
@@ -96,6 +191,73 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2019,761
 5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2020,851
 5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2021,905
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,57.3989
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,57.8148
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,53.5806
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2003,51.3226
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2004,52.4066
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2005,52.4738
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2006,52.0708
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2007,53.8216
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2008,49.7755
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2009,52.4011
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2010,49.062
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2011,43.7385
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2012,53.9393
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2013,51.5824
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2014,47.8292
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2015,40.4368
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2016,40.0732
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2017,45.7485
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2018,51.5842
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2019,53.8702
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2020,58.9475
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2021,53.3798
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2022,55.7814
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2023,45.2617
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2024,35.0891
+5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2025,37.2204
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1985,17.7823
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1986,20.7277
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1987,25.1327
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1988,27.9111
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1989,31.8184
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1990,34.5256
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1991,37.7114
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1992,41.1797
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1993,43.9709
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1994,47.3875
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1995,50.5024
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1996,53.3761
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1997,55.0364
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1998,56.2431
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1999,57.9219
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2000,58.9024
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2001,59.7269
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2002,60.9085
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2003,62.2072
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2004,63.3975
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2005,63.8834
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2006,64.0004
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2007,63.5759
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2008,63.2693
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2009,63.4333
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2010,63.4088
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2011,63.4897
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2012,63.6513
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2013,63.1889
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2014,62.1352
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2015,61.1958
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2016,61.2052
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2017,61.3135
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2018,61.7023
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2019,61.7774
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2020,61.6288
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2021,61.9339
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2022,61.992
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2023,61.958
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2024,61.7525
+5105622,Mirassol D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2025,61.5761
 5105622,Mirassol D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2006,5.02014254725752
 5105622,Mirassol D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2007,5.52361909522619
 5105622,Mirassol D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2008,5.71863448575777
@@ -518,6 +680,31 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,9.86
 5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,11.07
 5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,10.23
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,15.0451
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,18.2487
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,13.9493
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,18.0624
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,22.593
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,18.3104
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,24.4719
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,24.0337
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,17.9934
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,26.5756
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,15.0463
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,15.2694
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,22.0711
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,13.5365
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,15.9435
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.4302
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,14.8689
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,14.4011
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,12.8994
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,15.8765
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,12.6088
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,15.8738
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,24.8562
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,14.7156
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,16.9809
 5105622,Mirassol D'Oeste,D3,populacao,População,habitantes,2000,22997
 5105622,Mirassol D'Oeste,D3,populacao,População,habitantes,2001,22606
 5105622,Mirassol D'Oeste,D3,populacao,População,habitantes,2002,22716
@@ -578,6 +765,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,56.56
 5105622,Mirassol D'Oeste,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,29.33
 5105622,Mirassol D'Oeste,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,84.64
+5105622,Mirassol D'Oeste,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,4.4455
 5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,23.1
 5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,25.4
 5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,24.4
@@ -611,6 +799,260 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,769.86
 5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1292.12
 5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1316.04
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.5279
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,0.6762
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,0.6839
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1988,0.8328
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1989,0.7562
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1990,0.7777
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1991,0.9054
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1992,0.8665
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1993,0.8157
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1994,0.8837
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1995,1.0267
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1996,1.2189
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1997,1.0224
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1998,1.068
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1999,1.3592
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2000,0.6329
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2001,0.6283
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2002,0.699
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2003,0.6869
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2004,0.6929
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2005,0.6542
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2006,0.7412
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2007,0.6775
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2008,0.6327
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2009,0.5577
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2010,0.6349
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2011,0.64
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2012,0.5998
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2013,0.5526
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2014,0.6119
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2015,0.6567
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2016,0.6964
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2017,0.7351
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2018,0.7645
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2019,0.7843
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2020,0.6481
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2021,0.5113
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2022,0.6223
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2023,0.6988
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2024,0.5407
+5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2025,0.6652
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1985,1.8955
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1986,1.8062
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1987,1.7099
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1988,2.1167
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1989,1.8003
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1990,1.8843
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1991,2.0826
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1992,1.8518
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1993,1.9808
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1994,1.6697
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1995,1.8977
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1996,2.0164
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1997,1.8279
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1998,1.7356
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1999,2.1076
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2000,1.0262
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2001,1.1088
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2002,1.1741
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2003,1.1888
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2004,0.8758
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2005,1.0047
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2006,0.9703
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2007,0.8928
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2008,0.7709
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2009,0.5241
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2010,0.8732
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2011,0.8376
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2012,0.8513
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2013,0.7476
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2014,0.8867
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2015,0.99
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2016,1.005
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2017,1.0414
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2018,1.0685
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2019,0.9872
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2020,0.7631
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2021,0.4676
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2022,0.538
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2023,0.7957
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2024,0.6425
+5105622,Mirassol D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2025,0.7828
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1985,168.4449
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1986,131.8895
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1987,423.2954
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1988,261.7993
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1989,209.2495
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1990,105.0062
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1991,125.1926
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1992,52.371
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1993,69.7269
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1994,73.1617
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1995,112.9567
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1996,46.8254
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1997,164.5069
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1998,36.4798
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1999,98.158
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2000,73.4883
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2001,44.3699
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2002,48.0348
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2003,54.303
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2004,71.1154
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2005,84.3694
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2006,46.513
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2007,91.6667
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2008,78.9184
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2009,53.865
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2010,80.127
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2011,40.4411
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2012,39.5096
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2013,4.872
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2014,0.3264
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2015,0.0741
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2016,0.3238
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2017,0.1688
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2018,1.3842
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2019,7.5923
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2020,7.2581
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2021,4.8519
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2022,4.7461
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2023,0.9243
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2024,9.5964
+5105622,Mirassol D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2025,6.1978
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1985,15.5207
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1986,12.1524
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1987,39.0029
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1988,24.1225
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1989,19.2805
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1990,9.6754
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1991,11.5354
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1992,4.8255
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1993,6.4247
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1994,6.7412
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1995,10.408
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1996,4.3145
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1997,15.1578
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1998,3.3613
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1999,9.0444
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2000,6.7713
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2001,4.0883
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2002,4.426
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2003,5.0035
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2004,6.5526
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2005,7.7739
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2006,4.2858
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2007,8.4463
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2008,7.2716
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2009,4.9632
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2010,7.383
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2011,3.7263
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2012,3.6405
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2013,0.4489
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2014,0.0301
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2015,0.0068
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2016,0.0298
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2017,0.0156
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2018,0.1275
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2019,0.6996
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2020,0.6688
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2021,0.4471
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2022,0.4373
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,0.0852
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,0.8842
+5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.5711
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1981,1546.1748
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1982,1787.1517
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1983,1334.8366
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1984,1483.6913
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1985,1444.6288
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1986,1483.1899
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1987,1540.9668
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1988,1617.0342
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1989,1775.8942
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1990,1605.8411
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1991,1446.4926
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1992,1600.7996
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1993,1062.5183
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1994,1297.4755
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1995,1423.7673
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1996,1658.5305
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1997,1472.4853
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1998,1661.7637
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1999,1326.8155
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2000,1470.6194
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2001,1474.5216
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2002,1322.0293
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2003,1505.4876
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2004,1341.5677
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2005,1435.4916
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2006,1638.2645
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2007,1335.5157
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2008,1222.4795
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2009,1339.2416
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2010,1025.4394
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2011,1453.6612
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2012,1423.433
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2013,1476.0325
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2014,1930.3066
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2015,1368.6725
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2016,1269.8911
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2017,1583.8444
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2018,1538.1111
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2019,1190.3153
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2020,948.016
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2021,1350.0822
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2022,1210.0473
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2023,915.6505
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2024,1148.9739
+5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2025,1297.4971
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1981,9.8042
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1982,26.9176
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1983,-5.2043
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1984,5.3668
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1985,2.5928
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1986,5.3312
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1987,9.4344
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1988,14.8364
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1989,26.1181
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1990,14.0415
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1991,2.7251
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1992,13.6835
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1993,-24.5435
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1994,-7.8576
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1995,1.1112
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1996,17.7834
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1997,4.571
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1998,18.013
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1999,-5.774
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2000,4.4385
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2001,4.7156
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2002,-6.1139
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2003,6.9147
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2004,-4.7263
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2005,1.9439
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2006,16.3441
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2007,-5.1561
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2008,-13.1836
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2009,-4.8915
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2010,-27.1767
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2011,3.2342
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2012,1.0875
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2013,4.8229
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2014,37.084
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2015,-2.8014
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2016,-9.8165
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2017,12.4794
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2018,9.2316
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2019,-15.4677
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2020,-32.675
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2021,-4.1216
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2022,-14.0664
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-34.9735
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-18.4037
+5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-7.8561
 5105622,Mirassol D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,103.12
 5105622,Mirassol D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,130.06
 5105622,Mirassol D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,64.1
@@ -706,6 +1148,130 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,8.65
 5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,8.6
 5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,8.53
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,8.3103
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,6.4113
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,28.8555
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1988,13.4592
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1989,9.5577
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1990,3.0106
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1991,5.3689
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1992,2.2967
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1993,1.4606
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1994,2.2411
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1995,4.3021
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1996,1.1896
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1997,10.5299
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1998,1.2521
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1999,3.5896
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2000,2.4109
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2001,1.9935
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2002,2.2396
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2003,2.4349
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2004,2.9823
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2005,3.1693
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2006,0.8723
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2007,3.3318
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2008,2.463
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2009,0.9786
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2010,2.9222
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2011,0.8689
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2012,1.4847
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2013,0.1237
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2014,0.016
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2015,0
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2016,9e-04
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2017,0.0022
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2018,0.0366
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2019,0.5531
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2020,0.3111
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2021,0.2452
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2022,0.0401
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2023,0.0061
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2024,0.4433
+5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2025,0.0261
+5105622,Mirassol D'Oeste,D4,queimado_3x_pct,Território queimado em três ou mais anos (1985–2025),%,2025,39.124
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1985,2.4299
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1986,2.4933
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1987,2.4065
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1988,2.9626
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1989,2.5569
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1990,2.6723
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1991,3
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1992,2.7191
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1993,2.8115
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1994,2.5614
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1995,2.9359
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1996,3.2462
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1997,2.8639
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1998,2.8179
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1999,3.4823
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2000,1.6779
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2001,1.7587
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2002,1.8981
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2003,1.9034
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2004,1.5695
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2005,1.6804
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2006,1.7307
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2007,1.5873
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2008,1.4189
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2009,1.0904
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2010,1.5189
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2011,1.4828
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2012,1.451
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2013,1.2974
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2014,1.4978
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2015,1.6434
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2016,1.698
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2017,1.7732
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2018,1.8296
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2019,1.7687
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2020,1.4099
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2021,0.9789
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2022,1.1603
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2023,1.4945
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2024,1.1831
+5105622,Mirassol D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2025,1.4481
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1985,0.2239
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1986,0.2297
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1987,0.2217
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1988,0.273
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1989,0.2356
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1990,0.2462
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1991,0.2764
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1992,0.2505
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1993,0.2591
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1994,0.236
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1995,0.2705
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1996,0.2991
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1997,0.2639
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1998,0.2596
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1999,0.3209
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2000,0.1546
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2001,0.1621
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2002,0.1749
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2003,0.1754
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2004,0.1446
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2005,0.1548
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2006,0.1595
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2007,0.1463
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2008,0.1307
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2009,0.1005
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2010,0.1399
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2011,0.1366
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2012,0.1337
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2013,0.1195
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2014,0.138
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2015,0.1514
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2016,0.1565
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2017,0.1634
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2018,0.1686
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2019,0.163
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2020,0.1299
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2021,0.0902
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2022,0.1069
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.1377
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.109
+5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.1334
 5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2000,71.12
 5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2001,72.73
 5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2002,73.3

@@ -80,6 +80,101 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,16.58
 5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,18.43
 5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,17.26
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1985,1.1694
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1986,1.1726
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1987,1.5749
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1988,1.7057
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1989,1.8805
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1990,2.1555
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1991,2.4949
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1992,2.5456
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1993,2.7013
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1994,3.035
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1995,3.2647
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1996,4.4851
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1997,4.8525
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1998,5.214
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1999,6.5376
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2000,7.372
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2001,8.6447
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2002,8.9556
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2003,9.7495
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2004,13.1875
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2005,14.8692
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2006,16.1952
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2007,16.6499
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2008,17.1279
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2009,17.299
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2010,17.3346
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2011,16.67
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2012,16.1588
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2013,16.5245
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2014,16.3701
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2015,15.7397
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2016,16.1333
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2017,16.2297
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2018,16.0242
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2019,16.4042
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2020,16.4655
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2021,16.5457
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2022,16.6644
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2023,16.6699
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2024,16.6836
+5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,2025,16.6759
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2013,0.032
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2014,0.0303
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2015,0.0304
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2016,0.0347
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2017,0.0459
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2018,0.0535
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2019,0.0759
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2020,0.0964
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2021,0.1029
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2022,0.1011
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2023,0.1177
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2024,0.1633
+5105200,Juscimeira,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2025,0.1429
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1985,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1986,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1987,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1988,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1989,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1990,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1991,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1992,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1993,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1994,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1995,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1996,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1997,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1998,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,1999,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2000,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2001,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2002,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2003,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2004,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2005,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2006,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2007,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2008,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2009,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2010,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2011,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2012,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2013,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2014,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2015,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2016,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2017,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2018,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2019,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2020,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2021,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2022,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2023,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2024,0
+5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2025,0
 5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2006,192
 5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2007,171
 5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2008,226
@@ -96,6 +191,73 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2019,186
 5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2020,206
 5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2021,192
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,18.4619
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,18.5021
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,15.1208
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2003,13.711
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2004,13.4574
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2005,9.2573
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2006,9.065
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2007,9.6051
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2008,9.482
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2009,10.2256
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2010,8.9002
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2011,9.2346
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2012,10.8179
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2013,9.9668
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2014,9.3952
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2015,8.2077
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2016,7.8589
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2017,8.6189
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2018,9.7406
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2019,9.8097
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2020,11.5681
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2021,10.6405
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2022,11.2003
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2023,8.4678
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2024,7.1515
+5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2025,7.1441
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1985,20.5751
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1986,25.4899
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1987,28.9505
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1988,31.7456
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1989,34.3713
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1990,36.494
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1991,38.0202
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1992,39.0686
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1993,40.3642
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1994,42.18
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1995,42.9034
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1996,43.5008
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1997,44.0036
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1998,44.4684
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,1999,45.1234
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2000,45.3406
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2001,44.9675
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2002,44.832
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2003,44.194
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2004,42.9199
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2005,42.1696
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2006,41.6705
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2007,41.3099
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2008,40.9416
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2009,40.6052
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2010,40.2864
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2011,40.8093
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2012,40.8687
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2013,40.5208
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2014,40.5625
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2015,40.9557
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2016,40.7666
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2017,40.7663
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2018,41.1646
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2019,41.1142
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2020,41.2263
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2021,40.9513
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2022,40.9262
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2023,40.894
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2024,40.6679
+5105200,Juscimeira,D1,pastagem_pct,Pastagem (% do território),%,2025,40.8664
 5105200,Juscimeira,D1,perc_superior,Empregados formais com ensino superior,%,2006,8.15217391304348
 5105200,Juscimeira,D1,perc_superior,Empregados formais com ensino superior,%,2007,7.54884547069272
 5105200,Juscimeira,D1,perc_superior,Empregados formais com ensino superior,%,2008,8.37837837837838
@@ -482,6 +644,31 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,5.98
 5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,6.26
 5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,6.2
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,10.6661
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,12.0993
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,9.1563
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,14.6563
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,16.6641
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,13.8065
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,16.2123
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,16.6208
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,13.3657
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,17.8763
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,12.8741
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,13.1269
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,17.0138
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,10.4413
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,13.3606
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,10.1265
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,11.3781
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,11.7669
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,11.6307
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,12.7057
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,10.4218
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,12.6554
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,16.1967
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,11.3663
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,12.198
 5105200,Juscimeira,D3,populacao,População,habitantes,2000,12063
 5105200,Juscimeira,D3,populacao,População,habitantes,2001,12197
 5105200,Juscimeira,D3,populacao,População,habitantes,2002,12298
@@ -542,6 +729,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,60.62
 5105200,Juscimeira,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,28.28
 5105200,Juscimeira,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,68.41
+5105200,Juscimeira,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,23.4094
 5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,28.5
 5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,27.7
 5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,25.6
@@ -575,6 +763,260 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,531.92
 5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,847.32
 5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,894.12
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.4537
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,0.4589
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,0.5551
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1988,0.5611
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1989,0.5585
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1990,0.5645
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1991,0.6161
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1992,0.6273
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1993,0.6599
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1994,0.641
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1995,0.7106
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1996,0.7184
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1997,0.6565
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1998,0.6771
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1999,0.7931
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2000,0.4305
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2001,0.4022
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2002,0.4975
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2003,0.4572
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2004,0.4348
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2005,0.4503
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2006,0.4984
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2007,0.4906
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2008,0.4863
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2009,9.9428
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2010,9.985
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2011,9.643
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2012,10.5556
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2013,9.7672
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2014,9.958
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2015,10.0768
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2016,10.0584
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2017,9.9741
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2018,9.9989
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2019,9.9755
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2020,9.4483
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2021,9.2225
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2022,11.2107
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2023,11.5933
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2024,11.6407
+5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2025,11.6088
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1985,6.1153
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1986,6.1175
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1987,6.7429
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1988,6.9364
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1989,7.1014
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1990,6.758
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1991,7.0279
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1992,6.9892
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1993,7.2445
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1994,6.8334
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1995,6.8509
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1996,6.9313
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1997,6.6427
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1998,6.4234
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1999,6.8067
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2000,4.4257
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2001,3.4739
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2002,4.3923
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2003,4.3693
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2004,3.987
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2005,3.9485
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2006,3.837
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2007,3.8134
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2008,4.2252
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2009,1.5839
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2010,1.9778
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2011,2.6271
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2012,1.7367
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2013,2.2483
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2014,2.3751
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2015,2.4385
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2016,2.3872
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2017,2.2005
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2018,2.251
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2019,2.3896
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2020,2.4332
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2021,2.3206
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2022,1.5003
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2023,1.3091
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2024,1.3088
+5105200,Juscimeira,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2025,1.3694
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1985,156.5348
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1986,39.9241
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1987,96.1433
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1988,218.5483
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1989,15.1524
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1990,20.855
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1991,137.0124
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1992,22.1057
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1993,27.6092
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1994,18.4742
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1995,28.4902
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1996,25.3571
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1997,19.9072
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1998,5.0573
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,1999,88.636
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2000,46.034
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2001,24.6657
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2002,47.8295
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2003,26.2312
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2004,19.5979
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2005,18.7325
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2006,9.6528
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2007,24.3391
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2008,7.4603
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2009,5.1672
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2010,27.5349
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2011,11.3705
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2012,4.5788
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2013,23.5614
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2014,14.0132
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2015,20.4731
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2016,24.7741
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2017,16.1135
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2018,7.3437
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2019,3.7563
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2020,169.2445
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2021,22.0779
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2022,7.0083
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2023,4.7004
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2024,42.2671
+5105200,Juscimeira,D4,area_queimada_km2,Área queimada no ano,km²,2025,6.988
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1985,6.8317
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1986,1.7424
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1987,4.196
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1988,9.5381
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1989,0.6613
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1990,0.9102
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1991,5.9796
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1992,0.9648
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1993,1.2049
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1994,0.8063
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1995,1.2434
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1996,1.1067
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1997,0.8688
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1998,0.2207
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,1999,3.8683
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2000,2.0091
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2001,1.0765
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2002,2.0874
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2003,1.1448
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2004,0.8553
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2005,0.8175
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2006,0.4213
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2007,1.0622
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2008,0.3256
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2009,0.2255
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2010,1.2017
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2011,0.4962
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2012,0.1998
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2013,1.0283
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2014,0.6116
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2015,0.8935
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2016,1.0812
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2017,0.7032
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2018,0.3205
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2019,0.1639
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2020,7.3864
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2021,0.9635
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2022,0.3059
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,0.2051
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,1.8447
+5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.305
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1981,1826.827
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1982,1716.2519
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1983,1686.9742
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1984,1678.8812
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1985,1509.2733
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1986,1717.0699
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1987,1845.6087
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1988,1520.472
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1989,2090.8086
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1990,1806.6541
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1991,1887.7868
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1992,2084.1841
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1993,1492.792
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1994,1782.3895
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1995,1709.4367
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1996,1716.6396
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1997,1734.3976
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1998,1809.2408
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1999,1625.7766
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2000,1650.2519
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2001,1787.6201
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2002,1700.9331
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2003,1813.3593
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2004,1688.2719
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2005,1519.6637
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2006,1921.1988
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2007,1457.9487
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2008,1523.4495
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2009,1768.1674
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2010,1302.9682
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2011,1638.1351
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2012,1780.104
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2013,1737.7536
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2014,1994.5411
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2015,1385.7926
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2016,1471.813
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2017,1574.5322
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2018,1784.1126
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2019,1523.0396
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2020,1346.7806
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2021,1626.5472
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2022,1314.7699
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2023,1223.0592
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2024,1291.6017
+5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,2025,1530.4703
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1981,9.1445
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1982,2.5381
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1983,0.7889
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1984,0.3054
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1985,-9.8279
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1986,2.587
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1987,10.2666
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1988,-9.1588
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1989,24.9162
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1990,7.9393
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1991,12.7866
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1992,24.5204
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1993,-10.8126
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1994,6.4896
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1995,2.131
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1996,2.5613
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1997,3.6223
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1998,8.0938
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1999,-2.8673
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2000,-1.4051
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2001,6.8021
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2002,1.6229
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2003,8.3399
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2004,0.8665
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2005,-9.2071
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2006,14.7828
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2007,-12.8943
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2008,-8.9809
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2009,5.6398
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2010,-22.1537
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2011,-2.129
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2012,6.353
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2013,3.8228
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2014,19.1646
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2015,-17.2053
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2016,-12.066
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2017,-5.929
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2018,6.5925
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2019,-9.0054
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2020,-19.5361
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2021,-2.8213
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2022,-21.4486
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-26.9279
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-22.8328
+5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-8.5615
 5105200,Juscimeira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,22.63
 5105200,Juscimeira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,36.36
 5105200,Juscimeira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,21.89
@@ -670,6 +1112,130 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,19.33
 5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,19.31
 5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,19.29
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,5.5053
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,1.5255
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,3.7678
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1988,7.3611
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1989,0.4303
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1990,0.6913
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1991,4.379
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1992,0.7522
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1993,0.7688
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1994,0.4071
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1995,0.6752
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1996,0.8184
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1997,0.5535
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1998,0.0273
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1999,2.027
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2000,0.9468
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2001,0.5119
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2002,0.5385
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2003,0.5512
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2004,0.2968
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2005,0.2389
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2006,0.1117
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2007,0.4316
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2008,0.0971
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2009,0.0571
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2010,0.4662
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2011,0.2158
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2012,0.124
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2013,0.5373
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2014,0.0619
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2015,0.236
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2016,0.6091
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2017,0.196
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2018,0.0357
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2019,0.0205
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2020,4.2922
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2021,0.5761
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2022,0.1076
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2023,0.0022
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2024,1.2914
+5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2025,0.0048
+5105200,Juscimeira,D4,queimado_3x_pct,Território queimado em três ou mais anos (1985–2025),%,2025,6.0918
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1985,6.6172
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1986,6.6248
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1987,7.3443
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1988,7.5505
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1989,7.7138
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1990,7.3741
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1991,7.7003
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1992,7.6637
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1993,7.9541
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1994,7.5169
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1995,7.6107
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1996,7.7004
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1997,7.3488
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1998,7.1465
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,1999,7.6453
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2000,4.8953
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2001,3.9143
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2002,4.928
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2003,4.8644
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2004,4.4556
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2005,4.4326
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2006,4.37
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2007,4.3388
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2008,4.7462
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2009,11.5614
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2010,11.9966
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2011,12.3027
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2012,12.3232
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2013,12.0473
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2014,12.3639
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2015,12.5444
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2016,12.4748
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2017,12.2047
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2018,12.2799
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2019,12.3934
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2020,11.9102
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2021,11.5701
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2022,12.7373
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2023,12.9263
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2024,12.9731
+5105200,Juscimeira,D4,superficie_agua_km2,Superfície de água,km²,2025,13.0096
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1985,0.2888
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1986,0.2891
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1987,0.3205
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1988,0.3295
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1989,0.3367
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1990,0.3218
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1991,0.3361
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1992,0.3345
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1993,0.3471
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1994,0.3281
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1995,0.3322
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1996,0.3361
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1997,0.3207
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1998,0.3119
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,1999,0.3337
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2000,0.2136
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2001,0.1708
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2002,0.2151
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2003,0.2123
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2004,0.1945
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2005,0.1935
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2006,0.1907
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2007,0.1894
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2008,0.2071
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2009,0.5046
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2010,0.5236
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2011,0.5369
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2012,0.5378
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2013,0.5258
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2014,0.5396
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2015,0.5475
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2016,0.5444
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2017,0.5327
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2018,0.5359
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2019,0.5409
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2020,0.5198
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2021,0.505
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2022,0.5559
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.5641
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.5662
+5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.5678
 5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2000,60.51
 5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2001,61.07
 5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2002,62.18

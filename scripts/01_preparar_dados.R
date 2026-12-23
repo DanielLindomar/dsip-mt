@@ -18,6 +18,7 @@ REL   <- file.path(DRIVE, "07_Entrega_Fase_I/03_Relatorios")
 BRUT  <- file.path(DRIVE, "07_Entrega_Fase_I/01_Bases_Brutas")
 ECON  <- file.path(DRIVE, "06_Pesquisa/02_Revisao_FOFA/04_Entrega_Area_Economica")
 OST   <- file.path(DRIVE, "06_Pesquisa/01_Coleta_Dados/Sebrae_Observatorio")   # dados complementares (OST/Sebrae)
+GEE   <- file.path(DRIVE, "06_Pesquisa/01_Coleta_Dados/Earth_Engine")          # dados complementares (MapBiomas via Earth Engine)
 
 stopifnot(dir.exists(TRAT))
 dir.create("dados_site", showWarnings = FALSE)
@@ -55,6 +56,7 @@ ANO_MAX <- c(aberturas_por_1000_hab = 2025, empresas_cadastur = 2025, leitos_hos
 ler_ind <- function(i) {
   r <- ind[i, ]
   x <- ler(if (identical(r$origem, "sebrae")) file.path(OST, "02_tratados", r$arquivo)
+           else if (identical(r$origem, "gee")) file.path(GEE, "02_tratados", r$arquivo)
            else file.path(TRAT, "por_dimensao", r$arquivo))
   if (!r$variavel %in% names(x)) stop("Variável ausente: ", r$variavel, " em ", r$arquivo)
   ano <- if (is.na(r$ano_col) || r$ano_col == "") NA_integer_ else suppressWarnings(as.integer(x[[r$ano_col]]))
@@ -151,6 +153,17 @@ tm <- ler(file.path(OST, "02_tratados", "sebrae_turismo_mapa.csv")) |> group_by(
 tc <- ler(file.path(OST, "02_tratados", "sebrae_turismo_categorizacao.csv")) |> select(id_municipio, categoria_turistica)
 gravar(left_join(tm, tc, by = "id_municipio"), "dados_site/turismo_info.csv")
 msg("OST/Sebrae: %d bases copiadas (ISDEL fora)", length(ost))
+
+# ---- 6c. Dados complementares do Google Earth Engine (MapBiomas, CHIRPS, VIIRS, SatPM2.5 e Malaria Atlas Project) ----
+dir.create("arquivos/dados/gee", recursive = TRUE, showWarnings = FALSE)
+gee <- list.files(file.path(GEE, "02_tratados"), "^(gee_.*|dicionario_gee)[.]csv$", full.names = TRUE)
+file.copy(gee, "arquivos/dados/gee", overwrite = TRUE)
+file.copy(file.path(GEE, c("LEIA-ME.md", "coletar_gee.py", "coletar_gee_ampliado.py", "tratar_gee_ampliado.py", "conferir_chuva.py", "conferir_pm25.py", "conferir_luzes.py", "sedes_municipais_mt.csv",
+                           "proveniencia_gee.json", "proveniencia_gee_ampliado.json")), "arquivos/dados/gee", overwrite = TRUE)
+# séries do PN-13 usadas nos gráficos da página D4
+file.copy(file.path(GEE, "02_tratados", c("gee_fogo_agua_anual.csv", "gee_agua_mensal_pn13.csv", "gee_pulso_inundacao_pn13.csv")),
+          "dados_site", overwrite = TRUE)
+msg("Earth Engine: %d bases copiadas", length(gee))
 
 # ---- 8. Páginas de município (13 arquivos gerados a partir de _perfil.qmd) --
 for (i in which(mun$pn13)) {

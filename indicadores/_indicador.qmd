@@ -25,6 +25,7 @@ cat(sprintf("**Dimensão:** %s · %s  \n**Unidade:** %s  \n**Ano de referência:
             R_$dim, DIMS[[R_$dim]], R_$unidade, ifelse(is.na(AR), "retrato único", AR)))
 if (!is.na(R_$nota) && nzchar(R_$nota)) cat(sprintf("**Nota:** %s\n", R_$nota))
 if (identical(R_$origem, "sebrae")) cat("\n**Origem:** dado complementar obtido por meio do [Observatório Setorial Territorial do Sebrae](https://observatorio.sebrae.com.br/) (OST), coletado em 30/09/2026. A descrição desses dados encontra-se na seção de dados complementares da página [Dados](../dados/index.qmd).\n")
+if (identical(R_$origem, "gee")) cat(sprintf("\n**Origem:** dado complementar calculado pela equipe do projeto no Google Earth Engine, em dezembro de 2026, a partir da fonte indicada na nota e da malha municipal do IBGE. A leitura para o Pantanal Norte, a verificação e as ressalvas encontram-se na página [%s · %s](../dimensoes/%s.qmd#%s), e a descrição do cálculo, na seção de dados complementares da página [Dados](../dados/index.qmd).\n", R_$dim, DIMS[[R_$dim]], tolower(R_$dim), c(D1 = "uso-terra", D3 = "ar-acesso", D4 = "agua-fogo")[[R_$dim]]))
 ```
 
 ```{r}

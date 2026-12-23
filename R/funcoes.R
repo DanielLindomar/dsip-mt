@@ -66,7 +66,14 @@ esc <- function(x) { x <- gsub("&", "&amp;", x, fixed = TRUE); x <- gsub("<", "&
   x <- gsub(">", "&gt;", x, fixed = TRUE); gsub("\"", "&quot;", x, fixed = TRUE) }
 
 info_ind <- function(id) IND[IND$id == id, ]
-selo_ost <- function(r) if (identical(r$origem, "sebrae")) ' <span class="selo-ost" data-tip="Dado complementar obtido via Observatório Setorial Territorial do Sebrae (OST); fonte original na nota">OST</span>' else ""
+# Selo das fontes complementares (não integram os Relatórios Parciais I): OST/Sebrae e Google Earth Engine
+selo_ost <- function(r) {
+  if (identical(r$origem, "sebrae")) return(' <span class="selo-ost" data-tip="Dado complementar obtido via Observatório Setorial Territorial do Sebrae (OST); fonte original na nota">OST</span>')
+  if (identical(r$origem, "gee")) return(' <span class="selo-gee" data-tip="Dado complementar calculado pela equipe do projeto no Google Earth Engine; fonte original na nota">GEE</span>')
+  ""
+}
+selo_tag <- function(origem) if (length(origem) != 1 || is.na(origem)) NULL else
+  switch(origem, sebrae = span(class = "selo-ost", "OST"), gee = span(class = "selo-gee", "GEE"), NULL)
 url_ind  <- function(id, prefixo = "../indicadores/") paste0(prefixo, id, ".html")
 
 # ---- Consultas -------------------------------------------------------------
@@ -130,27 +137,29 @@ svg_posicao <- function(vals, destaque, med_mt, fmt, w = 130, h = 26) {
 }
 
 # series: lista de list(nome, cor, larg, dash, x, y)
-svg_linhas <- function(series, fmt, titulo = "", w = 680, h = 260) {
+# rot_x: função que converte os valores do eixo x em rótulos (padrão: o próprio ano); xt_fixos: marcas fixas do eixo x
+svg_linhas <- function(series, fmt, titulo = "", w = 680, h = 260, rot_x = NULL, xt_fixos = NULL, y0 = FALSE) {
   ys <- unlist(lapply(series, `[[`, "y")); xs <- unlist(lapply(series, `[[`, "x"))
   ys <- ys[is.finite(ys)]
   if (length(ys) < 2) return("")
+  lab_x <- function(v) if (is.null(rot_x)) as.character(as.integer(v)) else rot_x(v)
   pl <- 62; pr <- 14; pt <- 12; pb <- 26
   xr <- range(xs); if (diff(xr) == 0) xr <- xr + c(-1, 1)
-  yt <- pretty(range(ys), n = 5); yr <- range(yt)
+  yt <- pretty(range(if (y0) c(0, ys) else ys), n = 5); yr <- range(yt)
   sx <- function(x) pl + (x - xr[1]) / diff(xr) * (w - pl - pr)
   sy <- function(y) h - pb - (y - yr[1]) / diff(yr) * (h - pt - pb)
   grade <- paste(sprintf('<line x1="%d" x2="%d" y1="%.1f" y2="%.1f" stroke="#eef0f4"/><text x="%d" y="%.1f" text-anchor="end" font-size="11" fill="#6b7280">%s</text>',
                          pl, w - pr, sy(yt), sy(yt), pl - 6, sy(yt) + 4, fmt_eixo(yt)), collapse = "")
-  xt <- pretty(xr, n = 6); xt <- xt[xt >= xr[1] & xt <= xr[2] & xt == round(xt)]
-  eixo_x <- paste(sprintf('<text x="%.1f" y="%d" text-anchor="middle" font-size="11" fill="#6b7280">%d</text>',
-                          sx(xt), h - 8, as.integer(xt)), collapse = "")
+  xt <- if (is.null(xt_fixos)) { xt <- pretty(xr, n = 6); xt[xt >= xr[1] & xt <= xr[2] & xt == round(xt)] } else xt_fixos
+  eixo_x <- paste(sprintf('<text x="%.1f" y="%d" text-anchor="middle" font-size="11" fill="#6b7280">%s</text>',
+                          sx(xt), h - 8, lab_x(xt)), collapse = "")
   zero <- if (yr[1] < 0 && yr[2] > 0) sprintf('<line x1="%d" x2="%d" y1="%.1f" y2="%.1f" stroke="#9ca3af"/>', pl, w - pr, sy(0), sy(0)) else ""
   linhas <- vapply(series, function(s) {
     ok <- is.finite(s$y); o <- order(s$x); x <- s$x[o]; y <- s$y[o]; ok <- ok[o]
     if (sum(ok) == 0) return("")
     seg <- paste0(ifelse(c(TRUE, !ok[-length(ok)]) & ok, "M", "L")[ok], sprintf("%.1f %.1f", sx(x[ok]), sy(y[ok])), collapse = " ")
-    pts <- paste(sprintf('<circle class="pt" cx="%.1f" cy="%.1f" r="%s" fill="%s" stroke="transparent" stroke-width="9" data-tip="%s · %d: %s"/>',
-                         sx(x[ok]), sy(y[ok]), if (s$larg >= 2.5) "3" else "2.2", s$cor, esc(s$nome), as.integer(x[ok]),
+    pts <- paste(sprintf('<circle class="pt" cx="%.1f" cy="%.1f" r="%s" fill="%s" stroke="transparent" stroke-width="9" data-tip="%s · %s: %s"/>',
+                         sx(x[ok]), sy(y[ok]), if (s$larg >= 2.5) "3" else "2.2", s$cor, esc(s$nome), lab_x(x[ok]),
                          fmt_valor(y[ok], fmt)), collapse = "")
     sprintf('<g class="serie"><path class="linha" d="%s" fill="none" stroke="%s" stroke-width="%s" %s data-tip="%s"/>%s</g>', seg, s$cor, s$larg,
             if (nzchar(s$dash)) sprintf('stroke-dasharray="%s"', s$dash) else "", esc(s$nome), pts)

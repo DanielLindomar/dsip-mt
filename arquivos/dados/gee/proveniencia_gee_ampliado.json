@@ -1,0 +1,297 @@
+{
+ "projeto_gee": "dsip-mt",
+ "data_execucao": "2026-12-22",
+ "earthengine_api": "1.7.56",
+ "malha": "a mesma de proveniencia_gee.json (141 municípios, IBGE/geobr, sem simplificação)",
+ "calculo": {
+  "mapbiomas": "área por classe: ee.Image.pixelArea() somada com Reducer.sum().group(), grade nativa de 30 m, tileScale 4",
+  "chuva": "soma dos dias do mês e média espacial do município, grade nativa de 0,05°",
+  "luzes": "average_masked (nW/cm²/sr) x área do pixel, grade nativa de 15\"",
+  "pm25": "só para conferência (CAMS): média de 6, 12, 18 e 24 h da rodada de 00 UTC; dias acima de 15 µg/m³ (OMS, 2021)",
+  "tempo_saude": "minutos até a unidade de saúde mais próxima, transporte motorizado, 2019; população WorldPop 2022",
+  "tempo_saude_sedes": "menor valor entre o mapa do MAP e o tempo motorizado até a sede municipal mais próxima (141 sedes de MT, todas com unidade de atendimento no CNES de 2023), por ee.Image.cumulativeCost sobre a superfície de atrito do MAP, grade de ~1 km",
+  "pm25_satelite": "média espacial do município na grade nativa de 0,01° (SatPM2.5 V6.GL.02, anual), consulta interativa em lotes de 12 municípios"
+ },
+ "ativos": {
+  "UCSB-CHC/CHIRPS/V3/DAILY_RNL": {
+   "camada": "chuva_mensal",
+   "anos": [
+    1981,
+    2025
+   ],
+   "atualizado_em": "2026-12-18T22:46:00.533392Z"
+  },
+  "UCSB-CHG/CHIRPS/DAILY": {
+   "camada": "chuva_v2",
+   "anos": [
+    1981,
+    2025
+   ],
+   "atualizado_em": "2026-12-18T01:01:06.850149Z"
+  },
+  "NOAA/VIIRS/DNB/ANNUAL_V21": {
+   "camada": "luzes",
+   "anos": [
+    2013,
+    2025
+   ],
+   "atualizado_em": "2026-11-30T19:37:29.785467Z"
+  },
+  "NOAA/VIIRS/DNB/ANNUAL_V22": {
+   "camada": "luzes",
+   "anos": [
+    2013,
+    2025
+   ],
+   "atualizado_em": "2026-11-30T19:37:29.995450Z"
+  },
+  "projects/malariaatlasproject/assets/accessibility/accessibility_to_healthcare/2019": {
+   "camada": "tempo_saude_sedes",
+   "anos": [
+    2019,
+    2019
+   ],
+   "atualizado_em": "2025-12-01T21:04:22.718410Z"
+  },
+  "WorldPop/GP/100m/R2025A/v1/pop": {
+   "camada": "tempo_saude_sedes",
+   "anos": [
+    2019,
+    2019
+   ],
+   "atualizado_em": "2026-09-30T11:06:35.722882Z"
+  },
+  "projects/mapbiomas-public/assets/brazil/fire/collection5_1/mapbiomas_fire_collection51_fire_frequency_v1": {
+   "camada": "recorrencia",
+   "anos": [
+    2025,
+    2025
+   ],
+   "atualizado_em": "2026-08-27T18:02:25.059327Z"
+  },
+  "NOAA/VIIRS/DNB/MONTHLY_V1/VCMSLCFG": {
+   "camada": "luzes_mensais",
+   "anos": [
+    2014,
+    2025
+   ],
+   "atualizado_em": "2026-10-30T23:42:51.772357Z"
+  },
+  "ECMWF/CAMS/NRT": {
+   "camada": "pm25",
+   "anos": [
+    2017,
+    2025
+   ],
+   "atualizado_em": "2026-12-21T20:05:30.333132Z"
+  },
+  "projects/mapbiomas-public/assets/brazil/lulc/collection11/mapbiomas_brazil_collection11_mining_substances_v1": {
+   "camada": "mineracao",
+   "anos": [
+    1985,
+    2025
+   ],
+   "atualizado_em": "2026-08-05T18:29:31.431101Z"
+  },
+  "projects/mapbiomas-public/assets/brazil/water/collection5/mapbiomas_brazil_collection5_water_bodies_v4": {
+   "camada": "corpos_agua",
+   "anos": [
+    1985,
+    2025
+   ],
+   "atualizado_em": "2026-06-12T00:22:34.359022Z"
+  },
+  "projects/mapbiomas-public/assets/brazil/fire/collection5_1/mapbiomas_fire_collection51_annual_burned_coverage_v1": {
+   "camada": "fogo_cobertura",
+   "anos": [
+    1985,
+    2025
+   ],
+   "atualizado_em": "2026-08-27T18:02:02.977295Z"
+  },
+  "projects/mapbiomas-public/assets/brazil/lulc/collection11/mapbiomas_brazil_collection11_pasture_vigor_v1": {
+   "camada": "vigor",
+   "anos": [
+    2000,
+    2025
+   ],
+   "atualizado_em": "2026-08-05T22:10:38.910858Z"
+  },
+  "projects/mapbiomas-public/assets/brazil/lulc/collection11/mapbiomas_brazil_collection11_coverage_v3": {
+   "camada": "uso",
+   "anos": [
+    1985,
+    2025
+   ],
+   "atualizado_em": "2026-08-06T05:29:04.562570Z"
+  },
+  "projects/malariaatlasproject/assets/accessibility/friction_surface/2019_v5_1": {
+   "camada": "tempo_saude_sedes",
+   "anos": [
+    2019,
+    2019
+   ],
+   "atualizado_em": "2025-12-01T21:04:22.251925Z"
+  },
+  "projects/sat-io/open-datasets/GLOBAL-SATELLITE-PM25/ANNUAL": {
+   "camada": "pm25_satelite",
+   "anos": [
+    1998,
+    2022
+   ],
+   "atualizado_em": "2024-06-19T17:29:23.656112Z"
+  }
+ },
+ "tarefas": [
+  {
+   "nome": "gee2_chuva_mensal",
+   "id": "NE2B5YPI3HJMMPPD6MQPLP2E",
+   "enviada": "2026-12-22T09:00:30",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 953.106201171875,
+   "fim": "2026-12-22T13:46:13.330208Z"
+  },
+  {
+   "nome": "gee2_chuva_v2",
+   "id": "VSZXJQYJJ6GLAEKMKP276Y3J",
+   "enviada": "2026-12-22T09:01:04",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 422.4573669433594,
+   "fim": "2026-12-22T14:38:20.374663Z"
+  },
+  {
+   "nome": "gee2_luzes",
+   "id": "HMXJHCWCEIHOG6BML5VYYQZW",
+   "enviada": "2026-12-22T09:01:35",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 214.49786376953125,
+   "fim": "2026-12-22T15:30:24.088968Z"
+  },
+  {
+   "nome": "gee2_tempo_saude",
+   "id": "EPKN3KFSYZ633IXDOK3ZODIK",
+   "enviada": "2026-12-22T09:02:56",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 923.9824829101562,
+   "fim": "2026-12-22T16:35:22.426723Z"
+  },
+  {
+   "nome": "gee2_recorrencia",
+   "id": "DGCJFZOQ72MEJZR4NVWCMLWM",
+   "enviada": "2026-12-22T09:02:57",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 3915.287353515625,
+   "fim": "2026-12-22T17:30:32.865357Z"
+  },
+  {
+   "nome": "gee2_luzes_mensais",
+   "id": "KFYYGCCCTNTPJFEXRT6WVSCB",
+   "enviada": "2026-12-22T09:02:58",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 386.14532470703125,
+   "fim": "2026-12-22T18:28:37.046302Z"
+  },
+  {
+   "nome": "gee2_pm25",
+   "id": "H2CBC6KOYGQ2ZYMFLJHLLLEV",
+   "enviada": "2026-12-22T09:03:28",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 1742.122314453125,
+   "fim": "2026-12-22T19:06:21.721208Z"
+  },
+  {
+   "nome": "gee2_mineracao",
+   "id": "4SBD7UMVQBZSOZCXPJJOOLD7",
+   "enviada": "2026-12-22T09:03:31",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 136806.265625,
+   "fim": "2026-12-23T04:20:49.825709Z"
+  },
+  {
+   "nome": "gee2_corpos_agua",
+   "id": "5RDZOGYOXUBF3AXXL6QBPW2L",
+   "enviada": "2026-12-22T09:03:35",
+   "estado": "FAILED",
+   "eecu_segundos": null,
+   "fim": null,
+   "erro": "Cancelled."
+  },
+  {
+   "nome": "gee2_fogo_cobertura",
+   "id": "HZYKQ5MDHFCAUHQRFKEJT4N3",
+   "enviada": "2026-12-22T09:03:36",
+   "estado": "FAILED",
+   "eecu_segundos": null,
+   "fim": null,
+   "erro": "Cancelled."
+  },
+  {
+   "nome": "gee2_vigor",
+   "id": "AHJFLECT6FX66LIVYN23SPPD",
+   "enviada": "2026-12-22T09:04:02",
+   "estado": "FAILED",
+   "eecu_segundos": null,
+   "fim": null,
+   "erro": "Cancelled."
+  },
+  {
+   "nome": "gee2_uso",
+   "id": "NI5PKSKHTCNDYYB57SWDMITT",
+   "enviada": "2026-12-22T09:04:05",
+   "estado": "FAILED",
+   "eecu_segundos": null,
+   "fim": null,
+   "erro": "Cancelled."
+  },
+  {
+   "nome": "gee2_tempo_saude_sedes",
+   "id": "WMXNZODCDKXXGUXIX25DQE5C",
+   "enviada": "2026-12-22T13:11:46",
+   "estado": "SUCCEEDED",
+   "eecu_segundos": 43106.58203125,
+   "fim": "2026-12-23T04:50:15.673342Z"
+  }
+ ],
+ "consultas_diretas": {
+  "pm25_satelite": {
+   "data": "2026-12-22",
+   "linhas": 3525,
+   "lote_municipios": 12
+  },
+  "corpos_agua": {
+   "data": "2026-12-22",
+   "linhas": 13569,
+   "consultas": 300,
+   "anos_por_consulta": 7,
+   "calculo": "área por classe na grade nativa de 30 m, com os anos do bloco reunidos numa chave por pixel (por_chave)"
+  },
+  "vigor": {
+   "data": "2026-12-22",
+   "linhas": 10998,
+   "consultas": 250,
+   "anos_por_consulta": 6,
+   "calculo": "área por classe na grade nativa de 30 m, com os anos do bloco reunidos numa chave por pixel (por_chave)"
+  },
+  "fogo_cobertura": {
+   "data": "2026-12-23",
+   "linhas": 51474,
+   "consultas": 550,
+   "anos_por_consulta": 4,
+   "calculo": "área por classe na grade nativa de 30 m, com os anos do bloco reunidos numa chave por pixel (por_chave)"
+  },
+  "uso": {
+   "data": "2026-12-23",
+   "linhas": 76359,
+   "consultas": 550,
+   "anos_por_consulta": 4,
+   "calculo": "área por classe na grade nativa de 30 m, com os anos do bloco reunidos numa chave por pixel (por_chave)"
+  },
+  "mineracao": {
+   "data": "2026-12-23",
+   "linhas": 6292,
+   "consultas": 1050,
+   "anos_por_consulta": 2,
+   "calculo": "área por classe na grade nativa de 30 m, com os anos do bloco reunidos numa chave por pixel (por_chave)"
+  }
+ }
+}

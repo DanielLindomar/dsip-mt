@@ -80,6 +80,101 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,12.74
 5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,14.06
 5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,14.41
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1985,0.0266
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1986,0.0267
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1987,0.0673
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1988,0.135
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1989,0.1037
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1990,0.1258
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1991,0.1084
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1992,0.1267
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1993,0.1601
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1994,0.2934
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1995,0.3846
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1996,0.5824
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1997,0.6972
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1998,0.8346
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1999,1.2354
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2000,0.8862
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2001,0.9958
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2002,0.9616
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2003,1.1762
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2004,1.2813
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2005,2.2213
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2006,3.1489
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2007,4.1652
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2008,4.9081
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2009,5.4176
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2010,6.0094
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2011,5.805
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2012,4.8639
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2013,4.5051
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2014,4.5181
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2015,4.3351
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2016,4.3638
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2017,4.7373
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2018,4.6298
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2019,4.8822
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2020,5.1739
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2021,5.2201
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2022,5.3353
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2023,5.3797
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2024,5.3654
+5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,2025,5.3592
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2013,0.0127
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2014,0.0107
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2015,0.0106
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2016,0.0113
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2017,0.0151
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2018,0.0181
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2019,0.0152
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2020,0.0199
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2021,0.0309
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2022,0.0354
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2023,0.0546
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2024,0.0605
+5105234,Lambari D'Oeste,D1,luz_media,Luzes noturnas (radiância média),nW/cm²/sr,2025,0.0728
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1985,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1986,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1987,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1988,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1989,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1990,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1991,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1992,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1993,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1994,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1995,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1996,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1997,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1998,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,1999,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2000,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2001,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2002,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2003,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2004,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2005,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2006,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2007,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2008,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2009,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2010,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2011,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2012,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2013,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2014,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2015,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2016,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2017,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2018,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2019,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2020,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2021,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2022,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2023,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2024,0
+5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2025,0
 5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2006,36
 5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2007,53
 5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2008,64
@@ -96,6 +191,73 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2019,78
 5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2020,87
 5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2021,90
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,64.5942
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,64.8793
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,60.0669
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2003,58.0159
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2004,60.009
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2005,62.1548
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2006,62.9026
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2007,63.0274
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2008,58.9742
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2009,61.1421
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2010,58.5234
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2011,56.7405
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2012,64.659
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2013,63.8122
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2014,62.0038
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2015,59.4921
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2016,59.5118
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2017,62.4141
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2018,64.8027
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2019,66.2385
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2020,69.667
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2021,71.1739
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2022,70.9593
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2023,68.7366
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2024,63.2381
+5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2025,65.9106
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1985,9.3549
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1986,10.5957
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1987,12.1898
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1988,13.6841
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1989,15.4083
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1990,17.5337
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1991,19.3496
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1992,25.135
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1993,27.824
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1994,30.4028
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1995,33.9239
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1996,36.7698
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1997,39.2816
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1998,42.217
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,1999,44.6938
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2000,46.0214
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2001,47.0217
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2002,48.3553
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2003,49.2639
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2004,49.84
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2005,49.7079
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2006,49.4405
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2007,48.637
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2008,47.665
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2009,46.8852
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2010,46.3911
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2011,46.7277
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2012,47.4691
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2013,47.5233
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2014,47.5555
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2015,47.8994
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2016,48.0662
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2017,48.0012
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2018,48.4627
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2019,48.2729
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2020,48.0297
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2021,47.9906
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2022,47.9839
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2023,48.0741
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2024,48.1635
+5105234,Lambari D'Oeste,D1,pastagem_pct,Pastagem (% do território),%,2025,48.3524
 5105234,Lambari D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2006,4.33190970103722
 5105234,Lambari D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2007,5.44157002676182
 5105234,Lambari D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2008,5.99400599400599
@@ -458,6 +620,31 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,13.67
 5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,13.07
 5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,12.32
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,15.3032
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,18.5309
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,14.7876
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,18.7224
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,24.0703
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,19.606
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,25.1608
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,25.2055
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,18.8824
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,27.3786
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,15.4085
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,15.4042
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,21.7743
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,14.172
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,16.2085
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.8111
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,15.0609
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,14.5718
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,13.3158
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,16.1853
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,12.9021
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,16.0215
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,24.0978
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,14.5913
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,17.0843
 5105234,Lambari D'Oeste,D3,populacao,População,habitantes,2000,4690
 5105234,Lambari D'Oeste,D3,populacao,População,habitantes,2001,4456
 5105234,Lambari D'Oeste,D3,populacao,População,habitantes,2002,4332
@@ -518,6 +705,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,65.33
 5105234,Lambari D'Oeste,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,35.53
 5105234,Lambari D'Oeste,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,61.86
+5105234,Lambari D'Oeste,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,29.5133
 5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,14.5
 5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,8.9
 5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,18.3
@@ -551,6 +739,260 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,930.6
 5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1430.93
 5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1502.62
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.2033
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,0.2053
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,0.1863
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1988,0.188
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1989,0.1783
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1990,0.2361
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1991,0.2723
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1992,0.3197
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1993,0.3166
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1994,0.3606
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1995,0.605
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1996,0.8264
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1997,0.9356
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1998,0.9634
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1999,1.3458
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2000,0.8807
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2001,0.8181
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2002,1.0436
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2003,1.0484
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2004,0.9083
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2005,0.9139
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2006,1.0191
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2007,0.9655
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2008,0.8741
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2009,0.7629
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2010,0.8307
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2011,0.8083
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2012,0.7264
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2013,0.5178
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2014,0.7143
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2015,0.8203
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2016,0.794
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2017,0.8553
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2018,0.9182
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2019,1.0136
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2020,0.7828
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2021,0.7104
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2022,0.8038
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2023,0.8295
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2024,0.6415
+5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,2025,0.8019
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1985,10.7096
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1986,11.6843
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1987,11.522
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1988,11.7335
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1989,11.6753
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1990,11.8416
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1991,11.7189
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1992,11.4681
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1993,11.4125
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1994,10.6598
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1995,11.8093
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1996,11.6473
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1997,10.9259
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1998,10.7921
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,1999,11.97
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2000,8.8755
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2001,8.4653
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2002,8.7714
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2003,9.0226
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2004,8.5154
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2005,8.4635
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2006,8.8481
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2007,8.249
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2008,8.0829
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2009,7.5521
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2010,7.9911
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2011,8.0475
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2012,7.9052
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2013,7.3075
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2014,7.33
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2015,7.4183
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2016,7.3996
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2017,7.5192
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2018,7.2678
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2019,7.2997
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2020,6.8819
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2021,6.0444
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2022,6.716
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2023,7.7614
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2024,7.0668
+5105234,Lambari D'Oeste,D4,agua_natural_km2,Superfície de água em corpos naturais,km²,2025,8.0088
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1985,165.0819
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1986,97.2062
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1987,210.6147
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1988,274.0351
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1989,141.9453
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1990,82.6215
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1991,83.1144
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1992,65.504
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1993,154.4161
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1994,104.0469
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1995,114.2778
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1996,108.8479
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1997,142.6578
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1998,109.5257
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,1999,176.3378
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2000,81.8422
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2001,70.6115
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2002,72.5911
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2003,62.8572
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2004,69.582
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2005,111.4575
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2006,114.3258
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2007,138.9524
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2008,119.1937
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2009,95.1665
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2010,90.7146
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2011,47.5671
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2012,45.6248
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2013,2.7241
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2014,0.12
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2015,1.0645
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2016,1.9745
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2017,0.797
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2018,1.3688
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2019,2.3409
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2020,7.9386
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2021,0.1207
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2022,1.9114
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2023,0.949
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2024,10.2693
+5105234,Lambari D'Oeste,D4,area_queimada_km2,Área queimada no ano,km²,2025,3.0801
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1985,9.1193
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1986,5.3698
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1987,11.6346
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1988,15.1381
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1989,7.8412
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1990,4.5641
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1991,4.5913
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1992,3.6185
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1993,8.5302
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1994,5.7477
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1995,6.3129
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1996,6.0129
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1997,7.8806
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1998,6.0503
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,1999,9.7411
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2000,4.5211
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2001,3.9007
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2002,4.01
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2003,3.4723
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2004,3.8438
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2005,6.1571
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2006,6.3155
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2007,7.6759
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2008,6.5844
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2009,5.2571
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2010,5.0112
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2011,2.6277
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2012,2.5204
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2013,0.1505
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2014,0.0066
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2015,0.0588
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2016,0.1091
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2017,0.044
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2018,0.0756
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2019,0.1293
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2020,0.4385
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2021,0.0067
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2022,0.1056
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,0.0524
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,0.5673
+5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.1702
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1981,1545.9099
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1982,1757.4094
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1983,1479.3404
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1984,1558.0307
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1985,1488.0311
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1986,1567.5866
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1987,1457.5091
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1988,1659.1183
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1989,1786.7874
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1990,1761.4484
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1991,1428.3135
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1992,1503.2197
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1993,1092.1794
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1994,1307.7896
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1995,1543.0286
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1996,1769.4049
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1997,1655.1602
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1998,1650.9257
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1999,1365.5992
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2000,1567.3001
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2001,1447.2505
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2002,1374.7143
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2003,1501.3229
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2004,1427.2153
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2005,1456.9587
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2006,1689.7758
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2007,1514.8155
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2008,1284.0235
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2009,1518.6624
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2010,1077.9167
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2011,1541.3329
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2012,1483.2227
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2013,1517.4785
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2014,1930.9752
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2015,1387.2395
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2016,1490.0584
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2017,1635.6609
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2018,1614.5793
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2019,1265.1877
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2020,983.1996
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2021,1430.6176
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2022,1300.7067
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2023,969.8702
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2024,1213.6719
+5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,2025,1379.9297
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1981,5.3443
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1982,19.7567
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1983,0.808
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1984,6.1702
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1985,1.4002
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1986,6.8214
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1987,-0.6797
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1988,13.0587
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1989,21.7586
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1990,20.0319
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1991,-2.6692
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1992,2.4352
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1993,-25.5747
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1994,-10.8822
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1995,5.1479
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1996,20.5741
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1997,12.789
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1998,12.5004
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,1999,-6.9428
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2000,6.8019
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2001,-1.3788
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2002,-6.3217
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2003,2.3059
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2004,-2.744
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2005,-0.7172
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2006,15.1478
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2007,3.2254
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2008,-12.5017
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2009,3.4875
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2010,-26.5466
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2011,5.0324
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2012,1.0725
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2013,3.4068
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2014,31.5841
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2015,-5.4682
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2016,1.5383
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2017,11.4602
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2018,10.0237
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2019,-13.7852
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2020,-33.001
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2021,-2.5122
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2022,-11.3648
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-33.9093
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-17.2957
+5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-5.9663
 5105234,Lambari D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,51.98
 5105234,Lambari D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,73.45
 5105234,Lambari D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,58.76
@@ -646,6 +1088,130 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,23.42
 5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,23.39
 5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,23.26
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,5.39
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,2.9104
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,7.1808
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1988,9.1452
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1989,3.8952
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1990,2.7374
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1991,2.1938
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1992,1.9049
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1993,4.5482
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1994,2.3713
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1995,1.9468
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1996,2.3251
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1997,3.7873
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1998,1.692
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1999,3.5498
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2000,1.1932
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2001,1.472
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2002,1.3314
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2003,0.7655
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2004,0.8842
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2005,1.6489
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2006,0.9949
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2007,1.4061
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2008,0.9778
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2009,0.6302
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2010,0.7493
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2011,0.2525
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2012,0.2506
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2013,0.0562
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2014,0
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2015,0.0075
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2016,0.0879
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2017,0.0171
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2018,0.041
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2019,0.0996
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2020,0.2989
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2021,0.0067
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2022,0.0829
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2023,0.0524
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2024,0.442
+5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,2025,0.0078
+5105234,Lambari D'Oeste,D4,queimado_3x_pct,Território queimado em três ou mais anos (1985–2025),%,2025,19.837
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1985,10.9202
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1986,11.8986
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1987,11.7177
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1988,11.93
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1989,11.8618
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1990,12.0868
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1991,12.0003
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1992,11.7969
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1993,11.7367
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1994,11.0295
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1995,12.4244
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1996,12.4813
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1997,11.87
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1998,11.7641
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,1999,13.3277
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2000,9.7657
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2001,9.2914
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2002,9.8244
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2003,10.0812
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2004,9.4356
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2005,9.388
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2006,9.8798
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2007,9.224
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2008,8.9665
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2009,8.3262
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2010,8.833
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2011,8.8661
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2012,8.642
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2013,7.8365
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2014,8.0564
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2015,8.2506
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2016,8.2056
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2017,8.3856
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2018,8.198
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2019,8.3253
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2020,7.675
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2021,6.7668
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2022,7.5311
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2023,8.6039
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2024,7.7234
+5105234,Lambari D'Oeste,D4,superficie_agua_km2,Superfície de água,km²,2025,8.8267
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1985,0.6032
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1986,0.6573
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1987,0.6473
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1988,0.659
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1989,0.6553
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1990,0.6677
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1991,0.6629
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1992,0.6517
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1993,0.6483
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1994,0.6093
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1995,0.6863
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1996,0.6895
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1997,0.6557
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1998,0.6499
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,1999,0.7362
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2000,0.5395
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2001,0.5133
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2002,0.5427
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2003,0.5569
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2004,0.5212
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2005,0.5186
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2006,0.5458
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2007,0.5095
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2008,0.4953
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2009,0.46
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2010,0.4879
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2011,0.4898
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2012,0.4774
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2013,0.4329
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2014,0.445
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2015,0.4558
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2016,0.4533
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2017,0.4632
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2018,0.4529
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2019,0.4599
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2020,0.424
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2021,0.3738
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2022,0.416
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.4753
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.4267
+5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.4876
 5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2000,56.41
 5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2001,56.44
 5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2002,58.37
