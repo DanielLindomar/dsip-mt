@@ -70,11 +70,12 @@ if (anyDuplicated(tem$id) || !setequal(tem$id, ind$id) || any(tem$dim != ind$dim
   stop("dados_site/temas.csv não corresponde a indicadores.csv: ", paste(c(setdiff(ind$id, tem$id), setdiff(tem$id, ind$id)), collapse = ", "))
 
 # ---- Regras de ano por indicador (tabela única) ---------------------------------
-# ano_unico: valor de um só ano, repetido nos demais anos da base; fica apenas esse ano.
+# ano_unico: fica apenas esse ano, porque a base repete o valor nos demais ou porque a série não se compara de um ano para outro.
 # ano_min / ano_max: primeiro e último ano exibidos. Quando a coleta de um ano se completar,
 #   basta aumentar ano_max nesta tabela; o ano de referência é recalculado adiante.
 # zero: ausência de registro significa zero na fonte (o município não exportou). As linhas que faltam
 #   entram com zero para os 141 municípios, em todos os anos da série.
+# sem_evolucao: a página mantém o último valor de cada município, mas não traça a evolução nem as medianas de cada ano.
 # motivo: texto público, exibido na página Dados.
 # IDHM: 1970 e 1980 seguem a metodologia antiga. A edição de 1991 só é comparável quando a base a traz para os 141 municípios
 #   (Atlas 2013); com cobertura menor, os valores de 1991 também são os da metodologia antiga.
@@ -95,11 +96,18 @@ REGRAS <- tibble::tribble(
   "idhm",                     IDHM_MIN,       NA,         NA, FALSE, "As edições anteriores seguem outra metodologia do índice e não são comparáveis.",
   "taxa_urbanizacao",               NA,       NA,       2022, FALSE, "Valor do Censo 2022.",
   "cagr_pop_2010_2025",             NA,       NA,       2025, FALSE, "Taxa única, relativa ao período de 2010 a 2025.",
-  "cobertura_aps",                2022,       NA,         NA, FALSE, "Até 2021, a capacidade informada não corresponde às equipes contadas em 17 municípios do estado.")
+  "cobertura_aps",                2022,       NA,         NA, FALSE, "Até 2021, a capacidade informada não corresponde às equipes contadas em 17 municípios do estado.",
+  "tempo_integral",                 NA,       NA,       2025, FALSE, "A série anual oscila por mudança de registro na rede estadual e não permite ler tendência.",
+  "cobertura_5g",                   NA,       NA,       2025, FALSE, "Os dados de 2024 usam a população e os limites municipais anteriores ao Censo 2022 e não se comparam com os de 2025.",
+  "cobertura_4g5g_pct",             NA,       NA,       2025, FALSE, "O valor de 2025 usa a população do Censo 2022, e os anteriores, a população anterior ao Censo; os anos não se comparam.",
+  "pessoal_mil_hab",                NA,       NA,       2025, FALSE, "A declaração das prefeituras oscila muito de um ano para outro, sem explicação na fonte.",
+  "pessoal_sem_vinculo",            NA,       NA,       2025, FALSE, "A declaração das prefeituras oscila muito de um ano para outro, sem explicação na fonte.")
 # passo: intervalo, em anos, entre os valores exibidos, contado a partir do último. Médias de três anos são exibidas sem sobreposição,
 #   porque a diferença entre médias vizinhas permitiria deduzir contagens de um a quatro casos, que não são divulgadas por município.
 REGRAS <- bind_rows(mutate(REGRAS, passo = NA_real_), tibble(id = c("hanseniase_media3", "tuberculose_media3", "mort_cronicas", "obitos_agressao_media3"), zero = FALSE, passo = 3,
-  motivo = "Médias de três anos exibidas sem sobreposição. O município em que a média permite deduzir contagem de um a quatro casos fica sem valor."))
+  motivo = "Médias de três anos exibidas sem sobreposição. O município em que a média permite deduzir contagem de um a quatro casos fica sem valor."),
+  tibble(id = "residuos_inadequados", zero = FALSE, sem_evolucao = TRUE,
+         motivo = "O grupo de municípios que respondeu à pesquisa mudou de 2024 para 2025, e as medianas dos dois anos não se comparam."))
 stopifnot(!anyDuplicated(REGRAS$id), all(REGRAS$id %in% ind$id))
 gravar(REGRAS, "dados_site/regras_series.csv")
 
@@ -141,7 +149,9 @@ ler_ind <- function(i) {
            else if (identical(r$origem, "compl")) file.path(COMP, r$arquivo)
            else file.path(TRAT, "por_dimensao", r$arquivo))
   if (!r$variavel %in% names(x)) stop("Variável ausente: ", r$variavel, " em ", r$arquivo)
-  ano <- if (is.na(r$ano_col) || r$ano_col == "") NA_integer_ else suppressWarnings(as.integer(x[[r$ano_col]]))
+  # ano_col: coluna do ano na base ou, quando a base não a traz, o próprio ano, em quatro algarismos
+  ano <- if (is.na(r$ano_col) || r$ano_col == "") NA_integer_ else if (grepl("^[0-9]{4}$", r$ano_col)) as.integer(r$ano_col)
+         else suppressWarnings(as.integer(x[[r$ano_col]]))
   # Sem rodovia das classes mapeadas (0 km), a base traz 0% pavimentado; a razão não se calcula, e o município fica sem dado.
   if (r$id == "perc_pavimentado") x[[r$variavel]][x$km_total %in% 0] <- NA
   out <- tibble(id_municipio = as.integer(x$id_municipio), indicador = r$id,
@@ -262,12 +272,26 @@ anotar <- function(d) {
   }
   d
 }
+# Texto público da D6: a descrição de origem remete a C16b_tratamento_declaracoes.csv, que não é publicado no site
+publico_d6 <- function(v) {
+  v <- gsub("nesta versão", "nesta base", v, fixed = TRUE)
+  v <- gsub("sem declaração ou declaração defeituosa", "sem declaração ou com declaração incompleta ou inconsistente", v, fixed = TRUE)
+  v <- gsub("com valor defeituoso", "com valor inconsistente", v, fixed = TRUE)
+  v <- gsub(" (lista em C16b_tratamento_declaracoes.csv)", "", v, fixed = TRUE)
+  v <- gsub("declaração defeituosa", "declaração incompleta ou inconsistente", v, fixed = TRUE)
+  v <- gsub("sem esses impostos ou defeituosa", "sem esses impostos, incompleta ou inconsistente", v, fixed = TRUE)
+  v <- gsub("sem o total ou defeituosa", "sem o total, incompleta ou inconsistente", v, fixed = TRUE)
+  v <- gsub("não traz o total ou é defeituosa", "não traz o total ou é incompleta ou inconsistente", v, fixed = TRUE)
+  gsub("quando o FPM é defeituoso", "quando o valor do FPM é inconsistente", v, fixed = TRUE)
+}
 dics <- list.files(file.path(TRAT, "dicionarios_variaveis"), "\\.csv$", full.names = TRUE)
 for (f in dics) {
   # fread mantém dobradas as aspas internas do CSV; sem o ajuste, a gravação as dobraria de novo
   d <- ler(f) |> mutate(across(where(is.character), \(v) gsub('""', '"', v, fixed = TRUE))) |>
     filter(!(arquivo == "d6_ifdm.csv" | grepl("ifdm|rank_uf|rank_br", variavel))) |>
-    completar(sub("[.]csv$", "", basename(f))) |> anotar()
+    completar(sub("[.]csv$", "", basename(f))) |> anotar() |>
+    mutate(across(where(is.character), publico_d6))
+  stopifnot(!any(grepl("defeituos|nesta versão", unlist(d))))
   gravar(d, file.path("arquivos/dados/dicionarios", basename(f)))
 }
 # Catálogo: medido nos próprios arquivos publicados, que podem ter menos colunas que os de origem (sem as do IFDM)
@@ -292,7 +316,7 @@ fo <- ler(file.path(BRUT, "FONTES_E_LICENCAS.csv")) |> filter(!grepl("-RAW$", co
 
   mutate(arquivo_base = trimws(sub(" — .*$", "", nome_base)), nome_base = gsub("\\s*\\(CANÔNICO\\)", "", nome_base))
 fl <- fo |> left_join(fp, by = c("codigo_base", "arquivo_base")) |>
-  transmute(codigo_base, nome_base = sub("^.*? — ", "", nome_base, perl = TRUE), fonte_oficial = coalesce(fonte_publica, fonte_oficial),
+  transmute(codigo_base, nome_base = sub("declarações defeituosas", "declarações incompletas ou inconsistentes", sub("^.*? — ", "", nome_base, perl = TRUE), fixed = TRUE), fonte_oficial = coalesce(fonte_publica, fonte_oficial),
             licenca = coalesce(licenca_publica, "Dado público (uso livre com citação da fonte)"),
             redistribuicao = coalesce(redistribuicao_publica, "Permitida, com citação da fonte"), observacao = observacao_publica)
 sem_texto <- fo[!paste(fo$codigo_base, fo$arquivo_base) %in% paste(fp$codigo_base, fp$arquivo_base), ]
@@ -386,6 +410,7 @@ comp <- comp[basename(comp) %in% dic_c$arquivo]
 velhos <- setdiff(list.files("arquivos/dados/complementares", "^(serie|ind)__.*[.]csv$"), basename(comp))
 if (length(velhos)) invisible(file.remove(file.path("arquivos/dados/complementares", velhos)))
 for (f in comp) ler(f, colClasses = "character") |> select(-any_of(fora_c$variavel[fora_c$arquivo == basename(f)])) |>
+  mutate(across(any_of("situacao"), publico_d6)) |>
   gravar(file.path("arquivos/dados/complementares", basename(f)))
 dic_c |> select(tema, arquivo, variavel, rotulo, descricao, unidade, fonte, periodo, cobertura_mt, cobertura_pn13, comparabilidade, licenca) |>
   gravar("arquivos/dados/complementares/dicionario_complementares.csv")
@@ -421,12 +446,15 @@ msg("Páginas de município geradas: %d", sum(mun$pn13))
 
 # ---- 9. CSV de indicadores por município (sem IFDM, que depende da FIRJAN) --
 dir.create("arquivos/municipios", recursive = TRUE, showWarnings = FALSE)
+source("R/notas.R")
+nota_pub <- sub("{SOBREPOSICAO}", frase_sobreposicao(ler("arquivos/dados/d2_ig_ativos.csv")), ind$nota, fixed = TRUE)
+stopifnot(!any(grepl("{", nota_pub, fixed = TRUE)))
 for (i in which(mun$pn13)) {
   m <- mun[i, ]
   x <- serie_pub |>
     filter(id_municipio == m$id_municipio, indicador %in% ind$id[ind$download == 1]) |>
-    left_join(select(ind, indicador = id, dimensao = dim, rotulo, unidade), by = "indicador") |>
-    transmute(id_municipio, municipio = m$municipio, dimensao, indicador, rotulo, unidade, ano, valor) |>
+    left_join(mutate(select(ind, indicador = id, dimensao = dim, rotulo, unidade), nota = nota_pub), by = "indicador") |>
+    transmute(id_municipio, municipio = m$municipio, dimensao, indicador, rotulo, unidade, ano, valor, nota) |>   # nota: fonte e ressalvas
     arrange(dimensao, indicador, ano)
   gravar(x, file.path("arquivos/municipios", paste0(m$slug, "_indicadores.csv")))
 }

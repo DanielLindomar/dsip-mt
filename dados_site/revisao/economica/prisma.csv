@@ -7,10 +7,10 @@ ordem,etapa,etapa_rotulo,chave,rotulo,valor,valor_texto
 6,Identificação,IDENTIFICAÇÃO,fora_periodo,Excluídos fora de 2011–2026,199,199
 7,Identificação,IDENTIFICAÇÃO,triados,Submetidos à triagem,839,839
 8,Triagem por título,TRIAGEM POR TÍTULOS (2 avaliadores independentes + desempate),titulo,Incluir / Excluir / Incerto,,123 / 525 / 191
-9,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate cada)",rodada,R1 — resumos OpenAlex (131 avaliados): incluir / excluir,,107 / 24
-10,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate cada)",rodada,R2 — resumos recuperados via Crossref e Semantic Scholar (38): incluir / excluir,,27 / 11
-11,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate cada)",rodada,R3 — resumos extraídos da interface Scopus (143): incluir / excluir,,102 / 41
-12,Resultado,RESULTADO FINAL,corpus,CORPUS INCLUÍDO,236,236
+9,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate em cada)",rodada,1ª rodada — resumos do OpenAlex (131 avaliados): incluir / excluir,,107 / 24
+10,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate em cada)",rodada,2ª rodada — resumos recuperados no Crossref e no Semantic Scholar (38 avaliados): incluir / excluir,,27 / 11
+11,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate em cada)",rodada,3ª rodada — resumos extraídos da interface da Scopus (143 avaliados): incluir / excluir,,102 / 41
+12,Resultado,RESULTADO FINAL,corpus,Registros incluídos no corpus,236,236
 13,Resultado,RESULTADO FINAL,exc_titulo,Excluídos por título,525,525
 14,Resultado,RESULTADO FINAL,exc_resumo,Excluídos por resumo,76,76
 15,Resultado,RESULTADO FINAL,exc_ident,Excluídos por identificação da fonte,1,1

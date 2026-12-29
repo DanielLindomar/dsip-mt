@@ -28,7 +28,7 @@ div(class = "cartoes",
        "Principais resultados das seis dimensões da Fase I."))
 ```
 
-## Relatórios Parciais I (Fase I, julho de 2026)
+## Relatórios Parciais I (Fase I, junho de 2026, revisados em dezembro de 2026)
 
 ```{r}
 rel <- list(
@@ -66,7 +66,7 @@ div(class = "cartoes", lapply(names(areas_rse), function(a) {
 }))
 ```
 
-Os pacotes completos de cada área, que incluem os relatórios em Word, as matrizes, os instrumentos de campo, os anexos e os *scripts*, encontram-se no repositório do projeto, e a situação de cada área é apresentada em [Revisão de literatura](../revisao/index.qmd).
+Os pacotes completos de cada área, que incluem os relatórios em Word, as matrizes, os instrumentos de campo, os anexos e os *scripts*, encontram-se na pasta do projeto no Drive da coordenação, de acesso restrito à equipe, e a situação de cada área é apresentada em [Revisão de literatura](../revisao/index.qmd).
 
 ## Análise bibliométrica (Protocolo 1)
 
@@ -84,4 +84,4 @@ div(class = "cartoes",
 
 ## Como citar
 
-> UNIVERSIDADE DO ESTADO DE MATO GROSSO. Projeto Desenvolvimento Sustentável e Inclusivo do Pantanal Norte Mato-grossense (DSIP-MT). *Título do relatório*. Convênio 984799/2025 SUDECO–UNEMAT. Versão com a *data indicada na capa*. Disponível em: https://daniellindomar.github.io/dsip-mt/. Acesso em: dia mês ano.
+> UNIVERSIDADE DO ESTADO DE MATO GROSSO. Projeto Diretrizes para o Desenvolvimento Sustentável e Inclusivo do Pantanal Matogrossense (DSIP-MT). *Título do relatório*. Convênio 984799/2025 SUDECO–UNEMAT. Versão com a *data indicada na capa*. Disponível em: https://daniellindomar.github.io/dsip-mt/. Acesso em: dia mês ano.

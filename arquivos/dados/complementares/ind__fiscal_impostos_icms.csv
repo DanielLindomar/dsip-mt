@@ -68,7 +68,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5100409,Alto Garças,2014,66.73,239.98,16.67,422375,1519072.96,105529.08,30.95,8978105.38,""
 5100409,Alto Garças,2015,"",209.82,24.9,"",1498979.14,177892.04,33.04,11444149.97,sem valor na conta de IPTU
 5100409,Alto Garças,2016,68.48,201.97,40.31,528539.39,1558907.5,311175.72,33.42,14290578.33,""
-5100409,Alto Garças,2017,"","","","","","",43,14513140.91,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5100409,Alto Garças,2017,"","","","","","",43,14513140.91,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5100409,Alto Garças,2018,114.61,280.89,52.86,973732.06,2386397.69,449103.76,30.97,13845292.91,""
 5100409,Alto Garças,2019,123.68,284.85,68.53,1112896.74,2563073.56,616586.19,31.35,15183309.82,""
 5100409,Alto Garças,2020,124.58,346.81,41.89,1193857.33,3323673.46,401469.42,31.45,17878180.27,""
@@ -84,7 +84,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5100508,Alto Paraguai,2017,3.59,40.31,21.35,27111.96,304652.05,161377.41,16.64,3534350.69,""
 5100508,Alto Paraguai,2018,26.25,43.89,31.37,211169.73,353104.35,252330.23,16.48,3922305.99,""
 5100508,Alto Paraguai,2019,23.99,63.95,46.63,203768.86,543192.68,396069.82,16.76,4396857.41,""
-5100508,Alto Paraguai,2020,"","","","","","",16.98,4478572.81,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5100508,Alto Paraguai,2020,"","","","","","",16.98,4478572.81,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5100508,Alto Paraguai,2021,13.94,61.22,12.88,140342.32,616329.85,129707.36,19.47,7207723.56,""
 5100508,Alto Paraguai,2022,23.38,109.67,23.86,172303.19,808404.91,175845.73,17.31,7747040.78,""
 5100508,Alto Paraguai,2023,26.38,127.11,177.33,201676.73,971697.85,1355614.73,17.03,8314237.12,""
@@ -156,7 +156,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5101258,Araputanga,2024,54.16,256.3,168.26,804451.63,3807080.59,2499322.29,18.88,22413101.06,""
 5101258,Araputanga,2025,59.92,316.79,105.96,921768.41,4872824.21,1629828.44,21.95,28085891.69,""
 5101308,Arenápolis,2013,33.3,71.61,26.45,178420.52,383713.28,141702.09,15.6,2396087.68,""
-5101308,Arenápolis,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5101308,Arenápolis,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5101308,Arenápolis,2015,38.44,97.37,20.84,237185.65,600850.7,128579.18,14.91,2721363.87,""
 5101308,Arenápolis,2016,36.61,112.13,42.39,237695.97,728082.97,275257.26,15.42,3317369.67,""
 5101308,Arenápolis,2017,37.88,127.83,31.3,247851.37,836468.41,204844.06,15.69,3376059.62,""
@@ -186,7 +186,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5101605,Barão de Melgaço,2015,5.64,59.93,24.48,27018.79,286980.28,117225.44,17.61,3010816.04,""
 5101605,Barão de Melgaço,2016,0.82,41.1,6.19,4410.45,219787.77,33093.76,20.1,3555893.72,atenção: ICMS de R$ 3555894 na DCA e R$ 36698 no RREO; mantido
 5101605,Barão de Melgaço,2017,2.41,41.36,266.86,13128.52,225360.69,1453945.29,17.91,3780644.68,""
-5101605,Barão de Melgaço,2018,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5101605,Barão de Melgaço,2018,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5101605,Barão de Melgaço,2019,15.64,82.64,158.66,100179.75,529352.51,1016319.32,20.93,4851981.44,""
 5101605,Barão de Melgaço,2020,11.73,60.01,1.43,75539.38,386419.85,9208.76,21.11,5375078.9,""
 5101605,Barão de Melgaço,2021,1.69,51.15,143.78,12013.58,362880.12,1019959.26,22.13,7664866.98,""
@@ -199,7 +199,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5101704,Barra do Bugres,2015,27.57,109.37,82.75,591197.58,2344957.27,1774279.88,18.9,14620252.67,""
 5101704,Barra do Bugres,2016,20.07,114.72,69.22,453615.86,2593157.68,1564677.22,19.05,17568629.96,""
 5101704,Barra do Bugres,2017,31.7,159.89,33.87,738172.45,3723080.75,788580.67,20.44,17727977.95,""
-5101704,Barra do Bugres,2018,"","","","","","",23.31,21578865.19,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5101704,Barra do Bugres,2018,"","","","","","",23.31,21578865.19,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5101704,Barra do Bugres,2019,94.28,175.64,154.62,2465649.71,4593492.17,4043876.72,24.6,25262132.71,""
 5101704,Barra do Bugres,2020,70.4,201.52,43.99,1960428.93,5611682.61,1224847.32,21.73,25377009.56,""
 5101704,Barra do Bugres,2021,100.06,147.8,153.35,3098391.32,4576776.16,4748855.11,26.61,34329411.47,""
@@ -208,9 +208,9 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5101704,Barra do Bugres,2024,154.2,346.01,91.34,4560520.6,10233444.72,2701441.3,20.67,43379346.62,""
 5101704,Barra do Bugres,2025,159.78,479.47,78.82,4881744.13,14648950.94,2408081.02,18.52,42635223.48,""
 5101803,Barra do Garças,2013,105.96,187.01,127.54,3295926.35,5816812.48,3967049.45,16.37,17813510.4,""
-5101803,Barra do Garças,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5101803,Barra do Garças,2015,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5101803,Barra do Garças,2016,"","","","","","",18.09,26078365.33,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5101803,Barra do Garças,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5101803,Barra do Garças,2015,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5101803,Barra do Garças,2016,"","","","","","",18.09,26078365.33,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5101803,Barra do Garças,2017,107.6,231.51,80.05,4391763.26,9449213.32,3267296.4,16.81,28496761.06,""
 5101803,Barra do Garças,2018,164.68,215.09,66.58,7151404.74,9340524.42,2891464,17.58,31769518.69,""
 5101803,Barra do Garças,2019,177.94,204.59,67.06,8120269.52,9336198.26,3060120.27,16.34,34448111.09,""
@@ -222,8 +222,8 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5101803,Barra do Garças,2025,273.74,412.32,195.08,21011979.36,31648652.76,14974192.46,12.48,63205552.84,""
 5101852,Bom Jesus do Araguaia,2013,4.33,129.95,114.02,13407.07,402586.79,353241.13,24.56,3373552.36,""
 5101852,Bom Jesus do Araguaia,2014,8.23,148.9,436.18,27694.1,501370.02,1468624.7,26.56,4715143.54,""
-5101852,Bom Jesus do Araguaia,2015,"","","","","","",27.45,5113607.78,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5101852,Bom Jesus do Araguaia,2016,"","","","","","",24.56,5813899.48,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5101852,Bom Jesus do Araguaia,2015,"","","","","","",27.45,5113607.78,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5101852,Bom Jesus do Araguaia,2016,"","","","","","",24.56,5813899.48,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5101852,Bom Jesus do Araguaia,2017,17.13,96.03,86.28,74272.74,416442.98,374174.16,30.16,6950561.3,""
 5101852,Bom Jesus do Araguaia,2018,12.85,76.88,198.86,59358.42,355089.41,918479.71,26.44,7634779.33,""
 5101852,Bom Jesus do Araguaia,2019,"",36.64,"","",180329.14,"",28.5,8631600.87,"sem valor na conta de IPTU, ITBI"
@@ -266,7 +266,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5102603,Campinápolis,2017,15.49,67.9,30,164913.26,723002.26,319441.56,16.93,8537310.62,""
 5102603,Campinápolis,2018,23.11,78.53,59.96,261871.23,889939.4,679428.65,18.04,9609908.04,""
 5102603,Campinápolis,2019,22.22,65.95,70.33,265520.51,788213.42,840570.77,17.86,10801213.67,""
-5102603,Campinápolis,2020,"","","","","","",17.55,10999580.65,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5102603,Campinápolis,2020,"","","","","","",17.55,10999580.65,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5102603,Campinápolis,2021,30.46,77.67,162.66,429272.32,1094705.38,2292696.2,20.89,17552915.27,""
 5102603,Campinápolis,2022,26.11,100.59,48,368836.8,1420774.94,677973.06,19.11,18627385.63,""
 5102603,Campinápolis,2023,21.74,91.22,124.85,318434.91,1336202.84,1828899.54,18.51,20324162.53,""
@@ -299,7 +299,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5102678,Campo Verde,2024,419.48,575.6,355.38,20064015.22,27531513.33,16998271.83,24.1,101212867.11,""
 5102678,Campo Verde,2025,448.71,555.08,286.85,22868494.67,28289771.69,14619112.03,25.04,110091905.78,""
 5102686,Campos de Júlio,2013,105.98,895.18,250.2,329599.63,2783929.85,778108.83,37.95,11717583.78,""
-5102686,Campos de Júlio,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5102686,Campos de Júlio,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5102686,Campos de Júlio,2015,97.94,601.89,237.26,383511.55,2356981.85,929090.05,40.39,18164849.94,""
 5102686,Campos de Júlio,2016,98.26,369.66,117.77,422152.91,1588176.46,505971.56,42.92,20983349.68,""
 5102686,Campos de Júlio,2017,103.94,476.15,232.74,468469.01,2145991.35,1048973.38,44.85,22458089.99,""
@@ -325,7 +325,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5102694,Canabrava do Norte,2024,74.57,481.05,1251.54,334077.35,2155109.45,5606889.48,27.25,16095710.38,""
 5102694,Canabrava do Norte,2025,110.84,341.28,1002.89,512573.9,1578251.99,4637848.68,30.55,19784098.18,""
 5102702,Canarana,2013,82.72,270.32,234.89,876225.52,2863475.58,2488206.78,23.82,11456465.73,""
-5102702,Canarana,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5102702,Canarana,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5102702,Canarana,2015,92.49,297.1,132.54,1189076.26,3819819.82,1703986.91,24.61,15682072.01,""
 5102702,Canarana,2016,118.49,275.55,91.27,1643959.17,3823009.3,1266315.45,26.46,19095464.27,""
 5102702,Canarana,2017,140.46,314.18,144.65,2013004.89,4502636.68,2072988.6,27.13,21197216.5,""
@@ -335,7 +335,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5102702,Canarana,2021,261.54,534.33,484.66,5022029.14,10260251.54,9306497.14,30.18,43816632.72,""
 5102702,Canarana,2022,263.07,167.49,308.82,6260688.33,3986009.88,7349641.34,29.11,49181036.84,""
 5102702,Canarana,2023,280.07,438.49,681.38,6912355.33,10822434.97,16817268.42,25.91,58596018.31,""
-5102702,Canarana,2024,"","","","","","",23.47,60620967.65,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5102702,Canarana,2024,"","","","","","",23.47,60620967.65,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5102702,Canarana,2025,263.8,411.97,283.94,7763204.24,12123344.23,8355701.88,28.31,71268129.93,""
 5102793,Carlinda,2013,13.38,75.13,69.82,76533.36,429664.45,399339.64,15.77,3423653.36,""
 5102793,Carlinda,2014,10.74,67.51,47.79,64423.42,404995.93,286700.72,15.08,3682945.24,""
@@ -343,7 +343,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5102793,Carlinda,2016,22.45,57.85,33.7,156134.4,402364.71,234397.46,13.94,3923759.8,""
 5102793,Carlinda,2017,44.5,61.61,48.04,312191.7,432232.45,337044.01,16.47,5027079.58,""
 5102793,Carlinda,2018,85.19,107.32,38.85,635014.34,799964.02,289596.34,18.4,5135443.27,""
-5102793,Carlinda,2019,"","","","","","",16.89,5682261.73,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5102793,Carlinda,2019,"","","","","","",16.89,5682261.73,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5102793,Carlinda,2020,64.82,146.43,110.48,521376.2,1177854.17,888712.51,16.56,6571562.76,""
 5102793,Carlinda,2021,86.44,108.61,86.39,758075.3,952545.58,757621.75,21.82,9879024.52,""
 5102793,Carlinda,2022,119.35,180.55,63.62,1134964.06,1716899.14,605019.38,22.08,11295233.67,""
@@ -390,7 +390,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5103056,Cláudia,2024,204.04,523.12,151.03,1925340.63,4936138.11,1425126.91,30.89,32696279.16,""
 5103056,Cláudia,2025,489.05,666.25,235.86,4725923.45,6438305.39,2279268.55,31.53,39014031.81,""
 5103106,Cocalinho,2013,6.68,67.22,260.36,19863.9,199885.01,774231.94,27.86,4970982.46,""
-5103106,Cocalinho,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103106,Cocalinho,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103106,Cocalinho,2015,6.51,154.98,422.32,22911.18,545276.28,1485860.74,26.24,6850040.83,""
 5103106,Cocalinho,2016,9.82,207.94,386.98,36840.47,780145.02,1451875.73,29.19,8299897.41,""
 5103106,Cocalinho,2017,18.61,222.96,349.86,71305.39,854106.18,1340254.5,26.36,7936975.71,""
@@ -408,7 +408,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5103205,Colíder,2016,111.3,228.05,41.21,2424063.66,4967056.66,897577.52,17.59,14100554.88,""
 5103205,Colíder,2017,123.22,216.68,46.31,2754501.4,4843507.37,1035301.12,18.28,14429699.81,""
 5103205,Colíder,2018,213.09,274.43,43.09,5068059.6,6526972.09,1024760.44,18.48,15494134.13,""
-5103205,Colíder,2019,"","","","","","",17.35,16496536.09,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103205,Colíder,2019,"","","","","","",17.35,16496536.09,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103205,Colíder,2020,212.23,252.07,60.64,5632409.8,6689607.86,1609211.9,16.15,18079612.82,""
 5103205,Colíder,2021,314.65,260.52,108.17,9255290.63,7663114.16,3181643.66,19.25,25785294.12,atenção: ICMS de R$ 25785294 na DCA e R$ 20616997 no RREO; mantido
 5103205,Colíder,2022,262.31,302.33,118.93,7573526.39,8728823.13,3433699.08,18.85,27109498.76,atenção: ICMS de R$ 27109499 na DCA e R$ 21673333 no RREO; mantido
@@ -437,8 +437,8 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5103304,Comodoro,2019,76.9,307.79,269.3,1194293.63,4779848,4182176.11,23.64,19119609.41,""
 5103304,Comodoro,2020,87.5,172.36,144.86,1449777.59,2855778.92,2400248.87,25.11,21301478.55,""
 5103304,Comodoro,2021,120.76,176.8,61.68,2229453.98,3263996.43,1138801.75,31.17,33775244.59,""
-5103304,Comodoro,2022,"","","","","","",27.64,37345419.59,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5103304,Comodoro,2023,"","","","","","",23.96,36252682.32,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103304,Comodoro,2022,"","","","","","",27.64,37345419.59,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5103304,Comodoro,2023,"","","","","","",23.96,36252682.32,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103304,Comodoro,2024,287.3,439.5,529,5303865.35,8113612.09,9765787.61,22.34,40452190.06,""
 5103304,Comodoro,2025,366.49,569.49,208.17,7032538.59,10927853.8,3994640.74,25.47,52789165.98,""
 5103353,Confresa,2013,22.37,120.58,23.32,326788.88,1761673.16,340634.17,12.06,5603204.9,""
@@ -452,10 +452,10 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5103353,Confresa,2021,188.53,224.98,183.2,5254046.63,6269753.24,5105545.14,17.92,25106611.34,""
 5103353,Confresa,2022,163.14,283.47,109.69,5266517.55,9150950.97,3541057.68,16.64,27369307.26,""
 5103353,Confresa,2023,260.24,343.58,86,8712410.34,11502760.6,2879137.02,16.83,31629641.74,""
-5103353,Confresa,2024,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103353,Confresa,2024,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103353,Confresa,2025,212.1,355.18,128.51,8475349.74,14192556.1,5135290.89,19,49323091.22,""
 5103361,Conquista D'Oeste,2013,33.49,46.71,106.84,65022.36,90689.15,207422.46,29.96,4544698.06,""
-5103361,Conquista D'Oeste,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103361,Conquista D'Oeste,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103361,Conquista D'Oeste,2015,19.66,256.35,41.75,46747.06,609496.19,99262.6,27.71,5342008.2,""
 5103361,Conquista D'Oeste,2016,18.33,103.76,47.99,47211.13,267280.53,123614.72,27.68,6216735.18,""
 5103361,Conquista D'Oeste,2017,19.74,82.31,46.24,52742.65,219887.61,123523.42,28.93,6409511.8,""
@@ -468,7 +468,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5103361,Conquista D'Oeste,2024,111.24,339.66,32.57,430926.34,1315852.62,126175.48,34.23,19566719.96,""
 5103361,Conquista D'Oeste,2025,142.72,276.31,97.33,579483.13,1121915.36,395205.99,32.57,21912727.9,""
 5103379,Cotriguaçu,2013,22.76,39.49,29.52,204479.54,354725.96,265184.63,20.82,5618352.13,""
-5103379,Cotriguaçu,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103379,Cotriguaçu,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103379,Cotriguaçu,2015,14.74,63.4,21.51,166171.28,714581.21,242436.63,18.4,6638149.94,""
 5103379,Cotriguaçu,2016,14.48,42.32,23.97,178751.34,522579.9,295999.59,18.88,7884135.85,""
 5103379,Cotriguaçu,2017,16.58,32.08,28.52,214397.83,414989.82,368864.63,19.67,8073004.66,""
@@ -476,7 +476,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5103379,Cotriguaçu,2019,20.24,36.61,54.32,298944.04,540829.52,802436.82,19.09,9431141.47,""
 5103379,Cotriguaçu,2020,49.75,40.05,47.02,794089.53,639185.71,750588.42,20.09,10967859.82,""
 5103379,Cotriguaçu,2021,32.91,41.54,77.21,592409.35,747783.97,1389658.86,26.31,16775057.54,""
-5103379,Cotriguaçu,2022,"","","","","","",25.49,18533060.59,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103379,Cotriguaçu,2022,"","","","","","",25.49,18533060.59,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103379,Cotriguaçu,2023,107.63,164.33,187.26,1131203.03,1727064.98,1968093.23,24.94,19441113.12,""
 5103379,Cotriguaçu,2024,113.65,216.28,121.03,1181779.83,2248850.38,1258498.46,22.58,20362201.16,""
 5103379,Cotriguaçu,2025,98.96,304.67,234.19,1031298.56,3174911.36,2440452.81,24.64,25227980.83,""
@@ -496,7 +496,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5103437,Curvelândia,2013,8.68,40.34,18.33,23184.08,107711.44,48938.62,17.85,2069886.74,""
 5103437,Curvelândia,2014,8.83,37.6,20.96,25149.5,107132.98,59736,18.08,2371957.1,""
 5103437,Curvelândia,2015,"",33.15,31.36,"",105571.31,99869.52,17.76,2504415.46,sem valor na conta de IPTU
-5103437,Curvelândia,2016,"","","","","","",23.33,2948177.23,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103437,Curvelândia,2016,"","","","","","",23.33,2948177.23,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103437,Curvelândia,2017,39.06,23.23,18.44,136488.74,81161.37,64424.17,22.48,3656970.63,""
 5103437,Curvelândia,2018,35.85,31.44,28.01,133236.61,116841.52,104091,18.67,3267138.02,""
 5103437,Curvelândia,2019,31.3,42.59,14.35,122189.9,166250.58,56014.83,18.77,3458259.66,""
@@ -511,7 +511,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5103452,Denise,2015,24.06,43.77,67.53,137412.53,249933.78,385625.67,18.74,3524501.7,""
 5103452,Denise,2016,21.79,46.33,36,133552.68,283985.6,220670.47,16.81,3289957.47,""
 5103452,Denise,2017,21.89,33.08,10.63,138091.66,208663.59,67073.98,17.9,3372024.57,""
-5103452,Denise,2018,"","","","","","",19.57,3848399.58,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103452,Denise,2018,"","","","","","",19.57,3848399.58,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103452,Denise,2019,48.27,38.14,26.05,341624.48,269932.37,184392.38,18.75,3729575.41,""
 5103452,Denise,2020,49.89,60.29,18.87,375532.63,453850.72,142049.27,17.92,4914984.49,""
 5103452,Denise,2021,48.62,73.17,54.35,406649.83,611952.68,454532.54,22.72,7450246.39,""
@@ -572,7 +572,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5103809,Figueirópolis D'Oeste,2024,98.02,132.97,101.9,305036.18,413798.99,317098.17,21.56,8620987.31,""
 5103809,Figueirópolis D'Oeste,2025,110.32,208.67,188.39,350276.87,662559.76,598167.43,31.02,16239290.46,""
 5103858,Gaúcha do Norte,2013,56.22,114.58,277.6,204577.99,416938.79,1010183.47,36.44,8198140.72,""
-5103858,Gaúcha do Norte,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103858,Gaúcha do Norte,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103858,Gaúcha do Norte,2015,97.88,222.47,434.26,438165.13,995879.17,1943957.47,31.75,10179135.91,""
 5103858,Gaúcha do Norte,2016,84.73,164.81,541.54,411770.4,800970.3,2631826.44,34.01,12369467.4,""
 5103858,Gaúcha do Norte,2017,"",643.55,"","",3249666.9,"",25.73,13747985.9,"sem valor na conta de IPTU, ITBI"
@@ -587,7 +587,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5103908,General Carneiro,2013,11.3,81.02,49.36,31705.9,227415.77,138558.07,32.13,4656864.84,""
 5103908,General Carneiro,2014,10.03,146.4,230.45,30203.23,440886.46,693992.8,30.27,5326208.96,""
 5103908,General Carneiro,2015,7.5,214.33,271.64,25386.4,725177.19,919078.37,28.14,5910608.51,""
-5103908,General Carneiro,2016,"","","","","","",30.04,7109264.8,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5103908,General Carneiro,2016,"","","","","","",30.04,7109264.8,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5103908,General Carneiro,2017,"",432.25,103.13,"",1595434.59,380655.66,30.41,7478270.03,sem valor na conta de IPTU
 5103908,General Carneiro,2018,9.32,440.17,325.14,36602.52,1728981.65,1277159.62,26.53,7702297.58,""
 5103908,General Carneiro,2019,"",142.09,452.5,"",588779.46,1874989.21,28.75,8822303.1,sem valor na conta de IPTU
@@ -667,7 +667,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5104542,Itanhangá,2015,68.14,80.45,49.02,264560.5,312395.58,190320.64,22.07,3936766.2,""
 5104542,Itanhangá,2016,60.69,75.91,140.61,257293.16,321823.28,596093.45,21.69,4662950.56,""
 5104542,Itanhangá,2017,115.05,102.42,40.32,509279.97,453376.72,178490.49,22.23,4718795.41,""
-5104542,Itanhangá,2018,"","","","","","",19.78,4195832.07,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5104542,Itanhangá,2018,"","","","","","",19.78,4195832.07,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5104542,Itanhangá,2019,218.67,162.2,321.62,1101874.35,817313.08,1620638.9,21.02,6119463.29,""
 5104542,Itanhangá,2020,192.27,163.22,218.25,1044059.46,886309.41,1185151.79,24.54,8183506.49,""
 5104542,Itanhangá,2021,180.13,175.94,394.4,1100216.99,1074598.12,2408915.54,28.08,12185084.05,""
@@ -721,7 +721,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5104906,Jangada,2017,1.55,341.25,36.53,8566.5,1888526.15,202138.06,18.48,3537621.7,""
 5104906,Jangada,2018,0.37,332.2,13.95,2233.99,1989510,83548.99,17.44,3566477.16,""
 5104906,Jangada,2019,7.15,197.66,98.41,44960.16,1243180.15,618935.16,17.82,4168549.65,""
-5104906,Jangada,2020,"","","","","","",16.97,3980708.58,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5104906,Jangada,2020,"","","","","","",16.97,3980708.58,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5104906,Jangada,2021,1.67,193.21,12.71,12202.9,1413438.27,92947.55,19.88,6261035.42,""
 5104906,Jangada,2022,2.59,238.46,22.02,17711.25,1629766.8,150515,17.72,6373505.66,""
 5104906,Jangada,2023,1.27,356.6,33.5,9015.41,2527619.62,237465.35,15.37,6295980.83,""
@@ -730,9 +730,9 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5105002,Jauru,2013,25.91,100.93,9.88,135678.57,528473.47,51713.64,35.33,8120571.46,""
 5105002,Jauru,2014,28.01,175.21,30.7,151860.98,949860.15,166456.72,29.72,7953817.41,""
 5105002,Jauru,2015,21.79,210.63,8.66,128108.42,1238374.47,50921.02,27.48,7313360.3,""
-5105002,Jauru,2016,"","","","","","",26.92,7603253.27,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5105002,Jauru,2016,"","","","","","",26.92,7603253.27,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5105002,Jauru,2017,21.02,226.09,90.7,127674.19,1373258.48,550883.3,26.8,7936930.31,""
-5105002,Jauru,2018,"","","","","","",24.01,7845845.03,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5105002,Jauru,2018,"","","","","","",24.01,7845845.03,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5105002,Jauru,2019,82.89,146.44,87.92,545129.15,963120.24,578199.73,26.59,9446118.01,""
 5105002,Jauru,2020,90.21,202.62,108.96,610601.72,1371425.91,737507.77,24.96,10102051.34,""
 5105002,Jauru,2021,144.43,157.76,48.8,1051198.14,1148232.52,355145.81,27.77,13266448.01,""
@@ -767,7 +767,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5105150,Juína,2024,270.38,380.56,85.59,12924310.07,18190917.01,4091429.18,15.12,43796314.22,""
 5105150,Juína,2025,317.29,406.89,142.55,15953880.05,20459580.19,7167779.68,14.4,49464618.5,""
 5105176,Juruena,2013,8.25,77.78,5.96,57248.3,540066.61,41408.87,16.96,3444153.07,""
-5105176,Juruena,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5105176,Juruena,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5105176,Juruena,2015,28.73,81.57,21.61,254640.09,723085.05,191519.39,15.87,4210198,""
 5105176,Juruena,2016,30.67,91.1,17.41,300072.24,891407.37,170336.17,14.39,4797359.28,""
 5105176,Juruena,2017,34.52,88.57,6.03,356279.64,914170.07,62197.6,16,4967137.7,""
@@ -795,7 +795,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5105234,Lambari D'Oeste,2013,7.69,204.19,68.51,23363.17,620625.99,208216.69,27.86,4432813.54,""
 5105234,Lambari D'Oeste,2014,6.27,278.07,76.04,20460.8,907507.67,248160.54,28.16,4913486.43,""
 5105234,Lambari D'Oeste,2015,5.11,64.25,110.86,18734.73,235726.56,406754.17,23.63,4574615.84,""
-5105234,Lambari D'Oeste,2016,"","","","","","",22.77,4940379.16,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5105234,Lambari D'Oeste,2016,"","","","","","",22.77,4940379.16,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5105234,Lambari D'Oeste,2017,5.65,207.77,184.32,23024.88,846555.59,750982.1,24.03,5227349.61,""
 5105234,Lambari D'Oeste,2018,24.51,223.77,80.47,106307.7,970592.07,349042.85,25.04,6184887.86,""
 5105234,Lambari D'Oeste,2019,18.24,236.95,99.53,83525.13,1084807.95,455671.39,26.15,6986890.76,""
@@ -831,7 +831,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5105309,Luciara,2023,46.49,52.36,110.18,111342.67,125402.46,263865.54,23.46,6371715.18,""
 5105309,Luciara,2024,35.5,172.24,103.8,91986.12,446280.85,268935.4,24.21,8212207.34,""
 5105309,Luciara,2025,52.29,153,666.55,142120.08,415861.83,1811647.75,24.66,11641347.89,""
-5105507,Vila Bela da Santíssima Trindade,2013,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5105507,Vila Bela da Santíssima Trindade,2013,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5105507,Vila Bela da Santíssima Trindade,2014,10.7,713.95,130.68,92621.34,6179366.76,1131099.41,23.48,12268356.68,""
 5105507,Vila Bela da Santíssima Trindade,2015,5.36,555.34,122.96,52092.4,5396576.52,1194922.57,24.63,13885047.47,""
 5105507,Vila Bela da Santíssima Trindade,2016,1.87,320.98,242.17,19586.03,3353135.85,2529905.58,24.05,16262599.06,""
@@ -850,7 +850,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5105580,Marcelândia,2016,56.71,85.11,90.54,409086.57,613978.59,653186.29,17.64,6816861.38,""
 5105580,Marcelândia,2017,62.16,119.97,55.81,448356.83,865334.49,402556.79,18.59,7096254.39,""
 5105580,Marcelândia,2018,88.96,141.15,113.58,681393.24,1081174.88,870006.33,20.61,7935263.48,""
-5105580,Marcelândia,2019,"","","","","","",20.55,8745095.46,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5105580,Marcelândia,2019,"","","","","","",20.55,8745095.46,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5105580,Marcelândia,2020,97.39,160.39,98.21,791217.56,1303047.61,797864.51,21.31,10420230.65,""
 5105580,Marcelândia,2021,145.48,201.32,157.14,1277521.86,1767863.49,1379900.72,25.92,16477987.01,""
 5105580,Marcelândia,2022,117.8,249.87,209.73,1235570.27,2620827.18,2199763.82,24.92,18280350.61,""
@@ -873,7 +873,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5105622,Mirassol D'Oeste,2013,64.64,133.28,25.9,904629.12,1865201.11,362423.18,17.87,7033998.2,""
 5105622,Mirassol D'Oeste,2014,87.62,138.19,46.04,1311959.23,2069125.86,689322.44,16.93,7618765.22,""
 5105622,Mirassol D'Oeste,2015,90.43,136.33,30.05,1517188.18,2287119.92,504122.07,17.11,8913550.46,""
-5105622,Mirassol D'Oeste,2016,"","","","","","",21.55,11504129.16,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5105622,Mirassol D'Oeste,2016,"","","","","","",21.55,11504129.16,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5105622,Mirassol D'Oeste,2017,113.35,134.68,24.16,2100035.41,2495138.74,447526.5,19.1,11511092.07,""
 5105622,Mirassol D'Oeste,2018,195.12,142.36,36.96,3846245.62,2806324.18,728526.01,15.13,10297991.12,""
 5105622,Mirassol D'Oeste,2019,193.2,153.74,35.87,4008343.89,3189797.55,744219.96,15.74,11776773.17,""
@@ -901,7 +901,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106000,Nortelândia,2015,10.73,94.97,8.94,41304.92,365442.9,34416.5,18.27,3111795.23,""
 5106000,Nortelândia,2016,8.31,106.88,17.15,33661.44,432725.28,69435.14,16.33,3377742.74,""
 5106000,Nortelândia,2017,33.71,115.69,12.48,137522.6,472018.64,50908.64,18.56,3758089.11,""
-5106000,Nortelândia,2018,"","","","","","",20.99,4799419.55,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106000,Nortelândia,2018,"","","","","","",20.99,4799419.55,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106000,Nortelândia,2019,51.97,129.28,16.4,232791.13,579111.35,73453.93,17.49,4107070.3,""
 5106000,Nortelândia,2020,27.94,172.4,47.27,130534.27,805362.25,220823.98,21.19,5827143.96,""
 5106000,Nortelândia,2021,55.38,211.39,59.69,281883.85,1075872.4,303801.17,26.61,9202247.5,""
@@ -938,7 +938,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106174,Nova Nazaré,2013,1.28,82.18,114.9,2281.31,146768,205193.32,"","",sem a conta da cota-parte do ICMS
 5106174,Nova Nazaré,2014,35.21,159.04,9.14,68576.77,309720.4,17799.73,28.73,4556179.58,""
 5106174,Nova Nazaré,2015,0.26,51.9,128.78,588.25,115283.43,286018.79,30.65,5810850.99,""
-5106174,Nova Nazaré,2016,"","","","","","",34.19,6860993.29,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106174,Nova Nazaré,2016,"","","","","","",34.19,6860993.29,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106174,Nova Nazaré,2017,17.28,66.19,107.89,43702.05,167434.67,272931.23,35.99,8042551.36,""
 5106174,Nova Nazaré,2018,22.05,66.68,404.95,59432.35,179717.33,1091453.52,32.58,8041021.37,""
 5106174,Nova Nazaré,2019,16.3,67.27,187.83,46918.95,193651.73,540751.15,34.41,8986594.39,""
@@ -1018,7 +1018,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106232,Nova Olímpia,2015,20.96,185.37,13.12,252872.31,2236686.84,158277.76,19.24,9085665.31,""
 5106232,Nova Olímpia,2016,22.64,152.82,19.13,295030.01,1991530.31,249356.89,18.78,11013536.5,""
 5106232,Nova Olímpia,2017,29.88,163.65,27.45,402543.78,2204718.58,369762.54,19.62,11068646.26,""
-5106232,Nova Olímpia,2018,"","","","","","",23.26,12538038.89,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106232,Nova Olímpia,2018,"","","","","","",23.26,12538038.89,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106232,Nova Olímpia,2019,68.59,186.79,79.6,1041468.35,2836219.91,1208676.1,23.45,14259912.68,""
 5106232,Nova Olímpia,2020,59.12,154.79,32.76,958775.2,2510349.33,531292.72,22.93,15877093.82,""
 5106232,Nova Olímpia,2021,73.58,164.96,97.07,1330949.86,2984020.89,1755863.92,28.62,23832276.25,""
@@ -1031,7 +1031,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106240,Nova Ubiratã,2015,42.49,451.38,158.85,292002.43,3101801.23,1091586.27,32.7,15596103.11,""
 5106240,Nova Ubiratã,2016,"",461.4,328.78,"",3464727.08,2468860.99,30.55,17107927.78,sem valor na conta de IPTU
 5106240,Nova Ubiratã,2017,45.56,269.79,272.32,357925.78,2119680.28,2139587.09,30.08,16400479.74,""
-5106240,Nova Ubiratã,2018,"","","","","","",30.1,18549077.79,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106240,Nova Ubiratã,2018,"","","","","","",30.1,18549077.79,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106240,Nova Ubiratã,2019,77.43,336.48,297.66,693882.14,3015523.26,2667636.65,30.96,21069897.01,""
 5106240,Nova Ubiratã,2020,63.56,326.34,538.45,616455.65,3165307.49,5222594.4,29.86,22471388.95,""
 5106240,Nova Ubiratã,2021,100.34,440.23,238.54,1089004.47,4778022.68,2589014.43,39.22,39404429.72,""
@@ -1040,8 +1040,8 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106240,Nova Ubiratã,2024,114.42,773.15,962.64,1385390.46,9361246.55,11655601.22,33.81,54600245.68,""
 5106240,Nova Ubiratã,2025,190.37,859.96,667.44,1930392,8720397,6768155.4,34.39,60215102.15,"perdeu território em 2025 para Boa Esperança do Norte: por habitante, usa a população do território novo"
 5106257,Nova Xavantina,2013,52.72,118.52,66.95,571514.54,1284984.86,725880.67,20.28,6876212.28,""
-5106257,Nova Xavantina,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5106257,Nova Xavantina,2015,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106257,Nova Xavantina,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5106257,Nova Xavantina,2015,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106257,Nova Xavantina,2016,67.15,118.96,96.88,934248.93,1655130.82,1347936.92,18.44,9828684.05,""
 5106257,Nova Xavantina,2017,146.78,174.88,129.1,2096629.03,2498100.32,1844153.91,19.9,11561395.97,""
 5106257,Nova Xavantina,2018,216.54,229.65,82.18,3291168.07,3490404.55,1248975.02,20.27,12861562.39,""
@@ -1076,8 +1076,8 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106273,Novo Horizonte do Norte,2021,26.9,41.12,35.39,95112.02,145359.32,125103.38,25.85,6583645.09,""
 5106273,Novo Horizonte do Norte,2022,38.97,78.03,85.82,120109.32,240511.88,264529.04,22.31,7325779.57,""
 5106273,Novo Horizonte do Norte,2023,55.84,120.51,20.29,178485.37,385224.87,64859.01,19.92,7292075.58,""
-5106273,Novo Horizonte do Norte,2024,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5106273,Novo Horizonte do Norte,2025,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106273,Novo Horizonte do Norte,2024,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5106273,Novo Horizonte do Norte,2025,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106281,Novo São Joaquim,2013,23.03,85.59,256.26,69541.8,258468.57,773895.96,31.46,6342374.32,""
 5106281,Novo São Joaquim,2014,26.83,91.73,138.77,83838.11,286621.37,433593.16,31.67,6916581.66,""
 5106281,Novo São Joaquim,2015,21.64,163.05,307.79,73290.68,552182.43,1042356.35,28.5,7523771.76,""
@@ -1123,7 +1123,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106315,Novo Santo Antônio,2016,5.5,63.32,25.37,9078.05,104507.77,41864.56,33.8,6046945.31,""
 5106315,Novo Santo Antônio,2017,8.99,59.97,80.94,15550.75,103687.47,139942.18,35.08,6259184.98,""
 5106315,Novo Santo Antônio,2018,30.16,51.07,49.93,55569.03,94099.93,92009.78,34.31,7022752.98,""
-5106315,Novo Santo Antônio,2019,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106315,Novo Santo Antônio,2019,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106315,Novo Santo Antônio,2020,"",145.29,119.87,"",309964.76,255729.92,37.7,8814576.75,sem valor na conta de IPTU
 5106315,Novo Santo Antônio,2021,17.03,193.37,290.21,40980.37,465208.46,698182.53,39.98,12879887.55,""
 5106315,Novo Santo Antônio,2022,42.2,138.77,565.7,78256.67,257357.31,1049121,36.99,13703023.24,""
@@ -1150,14 +1150,14 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106422,Peixoto de Azevedo,2017,17.85,76.01,5.36,415545.23,1769119.75,124835.5,15.54,11921144.77,""
 5106422,Peixoto de Azevedo,2018,37.21,81.41,33.38,921725.78,2016830.11,826964.12,16.09,12888366.3,""
 5106422,Peixoto de Azevedo,2019,74.3,88.75,20.38,1943725.24,2321729.02,533058.34,15.3,14318922.86,""
-5106422,Peixoto de Azevedo,2020,"","","","","","",11.33,13303009.32,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106422,Peixoto de Azevedo,2020,"","","","","","",11.33,13303009.32,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106422,Peixoto de Azevedo,2021,74.36,117.83,134.35,2306158.23,3654163.45,4166664.35,15.48,24534885.11,""
 5106422,Peixoto de Azevedo,2022,79.26,213.33,113.55,2386578.28,6423202.67,3418763.77,14.48,26437471.06,""
 5106422,Peixoto de Azevedo,2023,131.46,216.86,70.09,4104992.43,6771362.94,2188573.6,13.77,30164027.37,""
-5106422,Peixoto de Azevedo,2024,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106422,Peixoto de Azevedo,2024,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106422,Peixoto de Azevedo,2025,144.86,225.44,62.76,5080198.65,7906149.99,2200823.82,14.42,41542200.91,""
 5106455,Planalto da Serra,2013,24.01,52.54,52.18,34665.49,75867.16,75348.67,21.93,2321969.84,""
-5106455,Planalto da Serra,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106455,Planalto da Serra,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106455,Planalto da Serra,2015,29.87,69.35,51.97,50305.09,116798.49,87517.75,17.71,2503399.24,""
 5106455,Planalto da Serra,2016,36.7,62,37.29,65207.35,110152.27,66243.59,17.97,2940222.12,""
 5106455,Planalto da Serra,2017,23.62,123.86,22.11,42573.64,223233.9,39841.7,17.27,2918260.64,""
@@ -1168,10 +1168,10 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106455,Planalto da Serra,2022,31.58,472.27,0.01,92026.98,1376143.09,38.99,23.05,7777954.28,""
 5106455,Planalto da Serra,2023,17.01,286.8,83.81,51392.62,866676.18,253265.11,21.45,6151009.84,atenção: ICMS de R$ 6151010 na DCA e R$ 1446924 no RREO; mantido
 5106455,Planalto da Serra,2024,47.72,267.91,1283.61,156852.32,880606.81,4219210.73,27.94,14713633.85,atenção: ICMS de R$ 14713634 na DCA e R$ 11317377 no RREO; mantido
-5106455,Planalto da Serra,2025,"","","","","","",32.74,15821947.46,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106455,Planalto da Serra,2025,"","","","","","",32.74,15821947.46,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106505,Poconé,2013,10.39,80,55.86,179325.31,1380151.09,963776.34,13.78,6052881.04,""
 5106505,Poconé,2014,8.6,89.73,60.57,157715.38,1646433.36,1111394.35,14.02,6258216.19,""
-5106505,Poconé,2015,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106505,Poconé,2015,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106505,Poconé,2016,6.51,78.28,59.6,142094.54,1709424.84,1301571.77,13.52,7970823.29,""
 5106505,Poconé,2017,17.92,91.11,33.81,399944.68,2033108.22,754492.07,13.76,8370416.21,""
 5106505,Poconé,2018,38.79,112.21,40.72,909967.07,2632246.96,955276.42,13.66,9616078.87,""
@@ -1186,10 +1186,10 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106653,Pontal do Araguaia,2014,26.76,358.84,152.53,91693.69,1229554.89,522660.51,15.99,2360400.27,""
 5106653,Pontal do Araguaia,2015,23.56,137.55,191.24,91858.74,536280.03,745589.15,14.72,2640417.49,""
 5106653,Pontal do Araguaia,2016,2.19,22.6,43.32,9290.93,95914.25,183854.45,14.34,1878154.76,""
-5106653,Pontal do Araguaia,2017,"","","","","","",24.21,2832648.75,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106653,Pontal do Araguaia,2017,"","","","","","",24.21,2832648.75,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106653,Pontal do Araguaia,2018,"",314.17,206,"",1479446.18,970042.65,14.97,3241948.89,sem valor na conta de IPTU
-5106653,Pontal do Araguaia,2019,"","","","","","",20.16,3681073.05,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5106653,Pontal do Araguaia,2020,"","","","","","",23.04,4270367.97,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106653,Pontal do Araguaia,2019,"","","","","","",20.16,3681073.05,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5106653,Pontal do Araguaia,2020,"","","","","","",23.04,4270367.97,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106653,Pontal do Araguaia,2021,49.84,151.57,398.49,301899.16,918114.31,2413839.53,17.95,5647334.73,""
 5106653,Pontal do Araguaia,2022,71.07,284.78,312.41,453420.39,1816915.17,1993179.19,15.55,6094841.69,""
 5106653,Pontal do Araguaia,2023,88.79,246.53,641.69,587467.24,1631154.9,4245719.89,13.6,6771976.04,""
@@ -1261,7 +1261,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5106828,Porto Esperidião,2024,41.85,215.81,292.7,425449.48,2194149.86,2975878.65,20.65,21250686.68,""
 5106828,Porto Esperidião,2025,81.61,173.66,657.87,855339.77,1820170.79,6895269.69,24.65,24970497.57,""
 5106851,Porto Estrela,2013,5.56,21.8,143.23,10042.38,39361.98,258559.79,24.79,3033720.38,""
-5106851,Porto Estrela,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5106851,Porto Estrela,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5106851,Porto Estrela,2015,5.41,44.79,16.24,10863.43,89995.4,32633.12,23.41,3623340.7,""
 5106851,Porto Estrela,2016,9.69,39.6,20.1,20124.67,82274.38,41751.4,23.18,4243694.85,""
 5106851,Porto Estrela,2017,5.54,36.98,14.95,11395.71,76087.56,30760,25.11,4482114.16,""
@@ -1305,7 +1305,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5107065,Querência,2016,189.2,311.73,146.43,2060538.82,3394957.87,1594688.39,35.25,25114480.66,""
 5107065,Querência,2017,233.12,341.51,110.47,2664129.62,3902778.41,1262452.27,38.24,29762469.92,""
 5107065,Querência,2018,252.5,423.5,213.6,3075384.92,5158192.24,2601597.32,37.24,34461465.85,""
-5107065,Querência,2019,"","","","","","",36.66,37627663.59,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107065,Querência,2019,"","","","","","",36.66,37627663.59,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107065,Querência,2020,276.56,530.92,220.84,3912470.51,7510849.45,3124203.61,36.79,45960051.86,""
 5107065,Querência,2021,307.04,712.48,179.97,4904789.76,11381393.39,2874872.08,37.83,64407529.31,""
 5107065,Querência,2022,225.88,721.73,353.8,5565192.35,17781506.54,8716726.57,35.03,74232174.03,""
@@ -1316,10 +1316,10 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5107107,São José dos Quatro Marcos,2014,26.77,87.25,33.71,286342.44,933399.68,360593.2,20.31,7556791.73,""
 5107107,São José dos Quatro Marcos,2015,39.28,99.64,36.43,465334.13,1180485.03,431580.8,20.66,8138799.55,""
 5107107,São José dos Quatro Marcos,2016,38.77,96.36,28.94,487280.51,1211113.15,363699.38,18.82,8823285.31,""
-5107107,São José dos Quatro Marcos,2017,"","","","","","",21.07,8824152.91,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107107,São José dos Quatro Marcos,2017,"","","","","","",21.07,8824152.91,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107107,São José dos Quatro Marcos,2018,62.19,122.43,67.25,844356.47,1662390.81,913077.35,13.64,6754395.5,""
-5107107,São José dos Quatro Marcos,2019,"","","","","","",22.09,8170392.46,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5107107,São José dos Quatro Marcos,2020,"","","","","","",19.39,8848549.83,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107107,São José dos Quatro Marcos,2019,"","","","","","",22.09,8170392.46,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5107107,São José dos Quatro Marcos,2020,"","","","","","",19.39,8848549.83,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107107,São José dos Quatro Marcos,2021,69.32,98.99,57.36,1131540.08,1615802.67,936305.8,18.63,12492107.29,""
 5107107,São José dos Quatro Marcos,2022,66.64,131.22,87.6,1094735.4,2155666.05,1439052.04,16.12,12847705.38,""
 5107107,São José dos Quatro Marcos,2023,72.63,152.17,54.26,1237442.63,2592529.97,924466.96,14.95,12806489.97,""
@@ -1332,14 +1332,14 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5107156,Reserva do Cabaçal,2017,15.88,40.96,12.56,29074.56,75011.97,23007.1,23.16,3194741.17,atenção: ICMS de R$ 3194741 na DCA e R$ 2301530 no RREO; mantido
 5107156,Reserva do Cabaçal,2018,27.33,45.7,27.69,53229.7,89022.3,53935.83,17.69,2577037.34,""
 5107156,Reserva do Cabaçal,2019,33.37,52.11,131.62,68198.58,106476.25,268945.26,17.36,2827066.55,""
-5107156,Reserva do Cabaçal,2020,"","","","","","",19.44,3178508.1,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107156,Reserva do Cabaçal,2020,"","","","","","",19.44,3178508.1,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107156,Reserva do Cabaçal,2021,46.88,80.26,13.26,112165.94,192031.7,31738.07,20.65,4630071.81,""
 5107156,Reserva do Cabaçal,2022,49.99,108.35,98.48,97636.83,211604.58,192333.34,18.43,4780770.77,""
 5107156,Reserva do Cabaçal,2023,58.83,137.39,47.23,119162.05,278281.71,95659.09,17.23,5053661.13,""
 5107156,Reserva do Cabaçal,2024,53.2,172.76,76.19,109695.16,356240.7,157108.24,26.3,9490518.7,""
 5107156,Reserva do Cabaçal,2025,45.89,248.76,110.71,96302.66,522089.06,232343.63,33.33,14840660.91,""
 5107180,Ribeirão Cascalheira,2013,19.27,110.72,254.52,96643.7,555184.21,1276212.28,24.15,5024283.9,""
-5107180,Ribeirão Cascalheira,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107180,Ribeirão Cascalheira,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107180,Ribeirão Cascalheira,2015,52.68,121.46,172.06,320485.65,738889.35,1046719.33,21.58,5581193.2,""
 5107180,Ribeirão Cascalheira,2016,39.57,92.49,39.05,259737.7,607152.37,256329.41,22.62,6737654.26,""
 5107180,Ribeirão Cascalheira,2017,"",525.92,"","",3565696.08,"","","","sem a conta da cota-parte do ICMS; sem valor na conta de IPTU, ITBI"
@@ -1348,9 +1348,9 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5107180,Ribeirão Cascalheira,2020,68.04,121.96,626.01,554279.26,993534.83,5099754.71,19.73,10672841.79,""
 5107180,Ribeirão Cascalheira,2021,56.54,291.02,235.68,513300.95,2642240.47,2139796.98,28.09,16220276.78,""
 5107180,Ribeirão Cascalheira,2022,66.21,187.46,422.7,614834.13,1740695.5,3925006.35,24.19,17980304.75,""
-5107180,Ribeirão Cascalheira,2023,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107180,Ribeirão Cascalheira,2023,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107180,Ribeirão Cascalheira,2024,52.2,223.33,169.55,544518.48,2329508.45,1768539.71,26.78,23450897.71,""
-5107180,Ribeirão Cascalheira,2025,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107180,Ribeirão Cascalheira,2025,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107198,Ribeirãozinho,2013,47.31,524,19.53,57523.12,637109.28,23751.2,19.06,2200890.93,""
 5107198,Ribeirãozinho,2014,23.01,1086.56,5.51,29932.05,1413330.46,7170.22,17.72,2377439.33,""
 5107198,Ribeirãozinho,2015,38.06,652.16,260.76,55449.08,950167.4,379919.72,15.85,2679569.7,""
@@ -1369,11 +1369,11 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5107206,Rio Branco,2015,15.74,94.48,22.81,50520.62,303211.23,73191.49,13.54,2188869.24,""
 5107206,Rio Branco,2016,21.46,106.06,47.92,73182.13,361591.25,163386.16,13.12,2504313.11,""
 5107206,Rio Branco,2017,"",96.48,71.61,"",335131.55,248761.96,13.57,2582702.07,sem valor na conta de IPTU
-5107206,Rio Branco,2018,"","","","","","",14.03,2916877.14,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107206,Rio Branco,2018,"","","","","","",14.03,2916877.14,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107206,Rio Branco,2019,46.31,177.31,54.44,178602.99,683782.52,209931.25,15.1,3302641.13,""
 5107206,Rio Branco,2020,41.56,105.15,38.66,168823.14,427077.48,157028.33,14.69,3733995.56,""
 5107206,Rio Branco,2021,59.08,192.11,91.24,264197.8,859082.46,408026.89,17.79,5307839.92,""
-5107206,Rio Branco,2022,"","","","","","",15.59,5712432.43,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107206,Rio Branco,2022,"","","","","","",15.59,5712432.43,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107206,Rio Branco,2023,67.95,297.1,67.06,294119.43,1286026.79,290284.99,15.88,6146419.14,""
 5107206,Rio Branco,2024,73.18,413.4,41.06,328508.61,1855773.51,184338.84,20.55,10283097.61,""
 5107206,Rio Branco,2025,80.52,355.57,61.28,371438.04,1640280.78,282702.44,27.46,14949910.61,""
@@ -1391,7 +1391,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5107248,Santa Carmem,2024,123.2,395.62,357,699424.77,2245917.57,2026704.23,36.65,26375108.77,""
 5107248,Santa Carmem,2025,165.98,465.03,859.5,999365.83,2799904.98,5174928.39,37.21,31920979.26,""
 5107263,Santo Afonso,2013,10.76,54.76,188.22,17515.58,89153.47,306448.67,18.78,2086071.69,""
-5107263,Santo Afonso,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107263,Santo Afonso,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107263,Santo Afonso,2015,10.63,48.82,71.07,20539.75,94364.64,137358.08,18.25,2384493.01,""
 5107263,Santo Afonso,2016,11.49,44.43,127.2,23708.64,91715.8,262553.35,18.21,2752415.09,""
 5107263,Santo Afonso,2017,12.77,47.25,210.7,26966.31,99730.9,444766.83,17.74,2908091.68,""
@@ -1421,7 +1421,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5107305,São José do Rio Claro,2015,44.03,129.57,100.41,533654.46,1570621.79,1217135.59,22.17,9846402.2,""
 5107305,São José do Rio Claro,2016,39.04,199.04,50.31,513405.03,2617630.15,661589.68,22.05,11630161.19,""
 5107305,São José do Rio Claro,2017,39.9,106.62,360.8,544828.82,1455810.57,4926330.43,23,12498600.64,""
-5107305,São José do Rio Claro,2018,"","","","","","",22.61,12872737.75,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107305,São José do Rio Claro,2018,"","","","","","",22.61,12872737.75,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107305,São José do Rio Claro,2019,55.51,137.09,50.37,857937.23,2118786.33,778555.36,21.8,12286739.27,""
 5107305,São José do Rio Claro,2020,82.61,126.28,155.15,1368915.26,2092598.33,2570987.91,22.06,17061755.66,""
 5107305,São José do Rio Claro,2021,134.53,246.59,69.44,2495666.92,4574251.53,1288060.49,26.47,25896411.7,atenção: ICMS de R$ 25896412 na DCA e R$ 20497145 no RREO; mantido
@@ -1485,7 +1485,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5107701,Rosário Oeste,2014,22.68,145.92,48.89,224045.16,1441247.87,482909.35,17.15,5608949.77,""
 5107701,Rosário Oeste,2015,20.96,110.04,25.24,228805.28,1201493.13,275625.83,15.12,5224804.98,""
 5107701,Rosário Oeste,2016,22.09,179.18,48.37,254888.26,2067393.47,558163.33,13.77,6203832.25,""
-5107701,Rosário Oeste,2017,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107701,Rosário Oeste,2017,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107701,Rosário Oeste,2018,13.73,297.99,16.15,169368.79,3677069.21,199270.91,17.66,8141301.09,""
 5107701,Rosário Oeste,2019,58.56,247.86,23.56,751252.73,3179586.34,302204.85,20.29,9371705.5,""
 5107701,Rosário Oeste,2020,52.67,266.09,122.66,708500.07,3578991.07,1649888.17,15.58,10492806.25,""
@@ -1560,18 +1560,18 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5107792,Santo Antônio do Leste,2024,25.56,292.15,243.3,107676.9,1230548.13,1024779,33.95,21297610.66,""
 5107792,Santo Antônio do Leste,2025,37.61,472.91,876.48,165823.82,2085241.85,3864792.21,38.57,29117517.06,""
 5107800,Santo Antônio do Leverger,2013,3.1,216.23,37.93,32209.6,2246448.36,394052.73,16.58,5169940.26,""
-5107800,Santo Antônio do Leverger,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5107800,Santo Antônio do Leverger,2015,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5107800,Santo Antônio do Leverger,2016,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5107800,Santo Antônio do Leverger,2017,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5107800,Santo Antônio do Leverger,2018,"","","","","","",19.39,9549038,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107800,Santo Antônio do Leverger,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5107800,Santo Antônio do Leverger,2015,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5107800,Santo Antônio do Leverger,2016,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5107800,Santo Antônio do Leverger,2017,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5107800,Santo Antônio do Leverger,2018,"","","","","","",19.39,9549038,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107800,Santo Antônio do Leverger,2019,109.98,271.23,173.27,1367817.94,3373231.19,2154986.76,19.1,10884139.91,""
 5107800,Santo Antônio do Leverger,2020,7.84,261.04,86.71,105102.39,3499752.97,1162569.16,18.49,12312697.83,""
 5107800,Santo Antônio do Leverger,2021,16.65,323.07,128.36,248670.31,4824545.79,1916789.14,22.37,17602092.48,""
 5107800,Santo Antônio do Leverger,2022,22.88,325.21,86.95,321007.94,4563367.22,1220012,22.84,17603429.4,""
 5107800,Santo Antônio do Leverger,2023,20.28,542.86,180.92,295071.57,7899823.47,2632702.41,18.89,18461215.24,""
 5107800,Santo Antônio do Leverger,2024,21.31,392.74,88.99,357848.75,6596026.7,1494653.32,16.85,17725826.83,""
-5107800,Santo Antônio do Leverger,2025,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107800,Santo Antônio do Leverger,2025,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107859,São Félix do Araguaia,2013,41.9,160.53,357.33,246937.34,946177.52,2106136.77,16.68,5091218.28,""
 5107859,São Félix do Araguaia,2014,25.15,211.48,547.24,158764.29,1334779.07,3453942.35,18.21,6518889.9,""
 5107859,São Félix do Araguaia,2015,14.74,330.52,258,104316.05,2339408.31,1826094.85,19.88,7999043.77,""
@@ -1637,7 +1637,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5107925,Sorriso,2023,336.86,1092.45,191.94,35572259.16,115362684.83,20269097.71,27.82,232823029.59,""
 5107925,Sorriso,2024,330.59,1043.9,199.92,39996725.42,126295885.48,24186904.37,26.37,230462885.57,""
 5107925,Sorriso,2025,334.91,1110.01,235.04,43379031.18,143773254.55,30442755.92,20.77,228531901.25,"perdeu território em 2025 para Boa Esperança do Norte: por habitante, usa a população do território novo"
-5107941,Tabaporã,2013,"","","","","","","","",sem a conta da cota-parte do ICMS; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5107941,Tabaporã,2013,"","","","","","","","",sem a conta da cota-parte do ICMS; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5107941,Tabaporã,2014,44.31,126.42,222.22,242736.8,692575.87,1217413.58,27.07,7693203.52,""
 5107941,Tabaporã,2015,96.95,144.87,107.72,585300.7,874606.52,650339.3,24.9,8206253.44,""
 5107941,Tabaporã,2016,27.88,136.34,444.32,177678.41,868873.92,2831515.19,25.63,10098146.38,""
@@ -1696,19 +1696,19 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5108105,Tesouro,2017,13.02,188.56,161.4,33187.81,480518.5,411308.66,24.68,3921443.9,""
 5108105,Tesouro,2018,13.46,433.97,384.72,36484.54,1176172.93,1042697.52,"","",ICMS de R$ 4557853 na DCA e R$ 7315313 no RREO: esvaziado
 5108105,Tesouro,2019,10.7,327.87,393.83,30447.29,933108.64,1120822.37,25.83,5277827.22,""
-5108105,Tesouro,2020,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5108105,Tesouro,2020,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5108105,Tesouro,2021,4.93,32.17,13.85,16114.73,105133.63,45241.62,29.36,8136980.66,""
 5108105,Tesouro,2022,93.77,122.55,"",261069.56,341201.12,"",24.96,9066777.3,sem valor na conta de ITBI
 5108105,Tesouro,2023,3.16,23.64,178.08,9129.92,68262.33,514172.6,26.24,9765081.51,""
 5108105,Tesouro,2024,4.86,226.29,794.2,14467.17,673670.64,2364337.85,25.16,11399530,""
 5108105,Tesouro,2025,6.33,228.03,477.19,19297.81,695349.75,1455146.29,22.88,15540136.79,""
 5108204,Torixoréu,2013,25.85,605.63,139.33,53693.51,1257915.18,289387.33,17.04,2457755.2,""
-5108204,Torixoréu,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5108204,Torixoréu,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5108204,Torixoréu,2015,23.47,402.22,160.83,55449.08,950167.4,379919.72,15.85,2679569.7,""
-5108204,Torixoréu,2016,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
-5108204,Torixoréu,2017,"","","","","","",17.44,3289375.4,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5108204,Torixoréu,2016,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
+5108204,Torixoréu,2017,"","","","","","",17.44,3289375.4,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5108204,Torixoréu,2018,42.66,342.12,143.84,112127.97,899333.69,378115.87,19.3,3784346.31,""
-5108204,Torixoréu,2019,"","","","","","",19.86,3555464.2,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5108204,Torixoréu,2019,"","","","","","",19.86,3555464.2,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5108204,Torixoréu,2020,28.65,318.98,217.71,80140.4,892360.03,609034.49,16.74,4682704.72,""
 5108204,Torixoréu,2021,119.79,545.47,202.29,362928.03,1652553.03,612854.76,22.76,7008814.19,""
 5108204,Torixoréu,2022,54.52,288.17,510.54,208955.67,1104400.9,1956592.62,19.27,7184219.04,""
@@ -1721,7 +1721,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5108303,União do Sul,2016,21.66,125.65,41.62,51548.26,298982.03,99034.5,20.18,3696751.05,""
 5108303,União do Sul,2017,23.45,101.91,46.76,56294.91,244597.05,112229.22,22.3,3943480.91,""
 5108303,União do Sul,2018,36.66,127.01,124.01,93468.07,323858.15,316227.91,21.9,4270411.03,""
-5108303,União do Sul,2019,"","","","","","",23.31,5322499.36,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5108303,União do Sul,2019,"","","","","","",23.31,5322499.36,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5108303,União do Sul,2020,64.43,123.7,137.54,177339.32,340486.05,378597.71,25.71,5894728.37,""
 5108303,União do Sul,2021,99.13,370.99,146.39,297562.16,1113630.57,439427.18,27.46,8992430.82,""
 5108303,União do Sul,2022,68.37,404.21,124.89,241518.82,1427823.25,441160.17,25.57,10170694.2,""
@@ -1770,7 +1770,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5108600,Vila Rica,2013,37.71,82.53,72.42,466589.52,1021226.8,896158.61,18.8,7256188.42,""
 5108600,Vila Rica,2014,33.25,92.15,80.88,446213.45,1236516.65,1085312.6,17.89,7581940.28,""
 5108600,Vila Rica,2015,44.88,108.5,61.05,683496.5,1652442.46,929763.39,17.67,8186933.06,""
-5108600,Vila Rica,2016,"","","","","","",16.21,10286925.13,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5108600,Vila Rica,2016,"","","","","","",16.21,10286925.13,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5108600,Vila Rica,2017,61.26,91.98,100.44,1052911.09,1580922.29,1726395.46,17.04,10325326.25,""
 5108600,Vila Rica,2018,138.52,114.06,110.26,2535640.63,2087896.81,2018272.17,16.56,10861679.84,""
 5108600,Vila Rica,2019,128.6,115.58,75.07,2504456.58,2250817.5,1461984.6,14.74,10371384.49,""
@@ -1791,7 +1791,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5108808,Nova Guarita,2021,94.65,69.93,101.13,362421.03,267738.89,387218.39,25.17,7388291.03,""
 5108808,Nova Guarita,2022,152.04,112.63,65.74,642282.91,475805.74,277715.59,21.64,8068484.77,""
 5108808,Nova Guarita,2023,167.06,368.58,331.61,731888.24,1614803.38,1452834.87,20.61,8871080.59,""
-5108808,Nova Guarita,2024,"","","","","","",26.89,13428874.74,impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5108808,Nova Guarita,2024,"","","","","","",26.89,13428874.74,impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5108808,Nova Guarita,2025,170.63,107.71,152.62,805915.76,508712.65,720848.05,31.13,18751191.74,""
 5108857,Nova Marilândia,2013,19.27,291.44,352.32,31652.23,478738.85,578756.15,24.75,3392316.13,""
 5108857,Nova Marilândia,2014,19.72,198.01,94.56,34719.35,348688.24,166525.38,27.09,4002979.73,""
@@ -1807,7 +1807,7 @@ id_municipio,municipio,ano,iptu_pc_real,iss_pc_real,itbi_pc_real,iptu_nominal,is
 5108857,Nova Marilândia,2024,50.86,645.38,964.95,187048.34,2373700.55,3549075.97,34.98,21684490.11,""
 5108857,Nova Marilândia,2025,42.66,652.12,575.46,165370.89,2527884.74,2230723.02,33.67,21957752.89,""
 5108907,Nova Maringá,2013,59.55,179.08,183.69,234722.45,705827.59,724004.46,30.26,6013353.18,""
-5108907,Nova Maringá,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou declaração defeituosa)
+5108907,Nova Maringá,2014,"","","","","","","","",sem receita válida no ano; impostos: receita própria vazia na série (sem declaração ou com declaração incompleta ou inconsistente)
 5108907,Nova Maringá,2015,85.06,175.42,170.79,420166.55,866513.4,843654.93,26.97,6846656.59,""
 5108907,Nova Maringá,2016,53.94,266.54,155.09,291709.97,1441388.87,838709.09,28.52,8379244.57,""
 5108907,Nova Maringá,2017,75.52,147.34,234.8,427681.01,834345.57,1329636.58,27.77,8312709.38,""

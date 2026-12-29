@@ -30,7 +30,7 @@ div(class = "kpi-grade",
 
 ## Arquivos
 
-Os *corpora* são disponibilizados em formato BibTeX, sem os resumos, para uso em gerenciadores de referências (Zotero, Mendeley, JabRef) e em ferramentas de mapeamento de literatura. Os campos de resumo e de palavras-chave dos arquivos originais não são publicados, por se tratarem de textos de terceiros, e o campo `note` contém a chave interna do registro no projeto.
+Os *corpora* são disponibilizados em formato BibTeX, sem os resumos, para uso em gerenciadores de referências (Zotero, Mendeley, JabRef) e em ferramentas de mapeamento de literatura. Os campos de resumo e de palavras-chave dos arquivos originais não são publicados, por se tratar de textos de terceiros, e o campo `note` contém a chave interna do registro no projeto.
 
 ```{r}
 #| results: asis

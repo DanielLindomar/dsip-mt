@@ -21,11 +21,18 @@ div(class = "nav-mun",
 ```{r}
 #| results: asis
 cat(sprintf("**Dimensão:** %s · %s  \n**Unidade:** %s  \n**Ano de referência:** %s  \n",
-            R_$dim, DIMS[[R_$dim]], unidade_pag(R_), ifelse(is.na(AR), "retrato único", AR)))
+            R_$dim, DIMS[[R_$dim]], unidade_pag(R_), if (is.na(AR)) "retrato único" else if (R_$id == "perc_pavimentado") paste(AR, "(posição de março)") else AR))
 if (!is.na(R_$nota) && nzchar(R_$nota)) cat(sprintf("**Nota:** %s\n", R_$nota))
-if (identical(R_$origem, "sebrae")) cat("\n**Origem:** dado complementar obtido por meio do [Observatório Setorial Territorial do Sebrae](https://observatorio.sebrae.com.br/) (OST), coletado em 30/09/2026. A descrição desses dados encontra-se na seção de dados complementares da página [Dados](../dados/index.qmd).\n")
+ATUAL_ID <- ATUAL[ATUAL$id == R_$id, ]
+if (identical(R_$origem, "sebrae") && nrow(ATUAL_ID)) cat("\n**Origem:** dado complementar identificado no [Observatório Setorial Territorial do Sebrae](https://observatorio.sebrae.com.br/) (OST) e obtido diretamente na Anatel em dezembro de 2026. A descrição encontra-se na seção de séries atualizadas e indicadores acrescentados da página [Dados](../dados/index.qmd#series-atualizadas).\n")
+if (identical(R_$origem, "sebrae") && !nrow(ATUAL_ID)) cat("\n**Origem:** dado complementar obtido por meio do [Observatório Setorial Territorial do Sebrae](https://observatorio.sebrae.com.br/) (OST), coletado em 30/09/2026. A descrição desses dados encontra-se na seção de dados complementares da página [Dados](../dados/index.qmd).\n")
 if (identical(R_$origem, "compl")) cat("\n**Origem:** dado complementar coletado em dezembro de 2026 na fonte oficial indicada na nota. Não integra os Relatórios Parciais I. A descrição encontra-se na seção de séries atualizadas e indicadores acrescentados da página [Dados](../dados/index.qmd#series-atualizadas).\n")
-if (R_$id %in% ATUAL$id) cat("\n**Atualização:** a série inclui ", if (any(grepl("anos_anteriores", ATUAL$tabela[ATUAL$id == R_$id]))) "os anos de 2000 e 2001 e " else "", "anos posteriores aos dos Relatórios Parciais I, coletados em dezembro de 2026 na mesma fonte e com a mesma regra de cálculo.\n", sep = "")
+if (nrow(ATUAL_ID) && identical(R_$origem, "fase1")) {
+  if (any(ATUAL_ID$modo %in% "troca")) cat("\n**Atualização:** os dados apresentados foram obtidos em dezembro de 2026 e substituem por inteiro os dos Relatórios Parciais I, com os quais não se comparam, porque a coleção, a posição do cadastro ou a regra de cálculo é outra.\n")
+  else cat("\n**Atualização:** a série inclui ", if (any(grepl("anos_anteriores", ATUAL_ID$tabela))) "os anos de 2000 e 2001 e " else "",
+           "anos posteriores aos dos Relatórios Parciais I, coletados em dezembro de 2026 ", if (R_$id == "transf_pc_real") "nas fontes indicadas na nota" else "na mesma fonte",
+           " e com a mesma regra de cálculo.\n", sep = "")
+}
 if (identical(R_$origem, "gee")) cat(sprintf("\n**Origem:** dado complementar calculado pela equipe do projeto no Google Earth Engine, em dezembro de 2026, a partir da fonte indicada na nota e da malha municipal do IBGE. A leitura para o Pantanal Norte, a verificação e as ressalvas encontram-se na página [%s · %s](../dimensoes/%s.qmd#%s), e a descrição do cálculo, na seção de dados complementares da página [Dados](../dados/index.qmd).\n", R_$dim, DIMS[[R_$dim]], tolower(R_$dim), c(D1 = "uso-terra", D3 = "ar-acesso", D4 = "agua-fogo")[[R_$dim]]))
 ```
 

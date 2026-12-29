@@ -8,7 +8,7 @@ page-layout: full
 ```{r}
 #| include: false
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
-m13 <- MUN[MUN$pn13, ] |> arrange(municipio)
+m13 <- M13   # em ordem alfabética
 ```
 
 O recorte do projeto compreende 13 municípios, cuja delimitação constitui definição institucional do convênio SUDECO–UNEMAT. Cada perfil reúne os indicadores das seis dimensões da Fase I, a FOFA municipal das cinco áreas-chave da revisão de literatura e uma ficha em PDF, e pode ser acessado a partir do mapa ou dos cartões apresentados a seguir.
@@ -16,6 +16,8 @@ O recorte do projeto compreende 13 municípios, cuja delimitação constitui def
 ```{r}
 mapa_municipio(NULL, altura = 420)
 ```
+
+[Em azul, os 13 municípios do Pantanal Norte; em rosa, Cuiabá e Várzea Grande; em cinza, os demais de Mato Grosso.]{.nota-fonte}
 
 ```{r}
 cartao <- function(i) {
@@ -56,7 +58,7 @@ cols$slug <- colDef(show = FALSE)
 cols$Município <- colDef(minWidth = 170, sticky = "left",
   cell = function(v, i) a(href = paste0(tab$slug[i], ".html"), v))
 reactable(tab, columns = cols, compact = TRUE, striped = TRUE, highlight = TRUE,
-          defaultSorted = "Município", pagination = FALSE)
+          pagination = FALSE)
 ```
 
 ```{r}

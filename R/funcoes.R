@@ -12,20 +12,17 @@ suppressPackageStartupMessages({
 
 RAIZ <- Sys.getenv("QUARTO_PROJECT_DIR", unset = ".")
 source(file.path(RAIZ, "R", "idioma.R"))
+source(file.path(RAIZ, "R", "notas.R"))
 ds   <- function(...) file.path(RAIZ, "dados_site", ...)
-ler  <- function(f, ...) tibble::as_tibble(data.table::fread(f, encoding = "UTF-8", integer64 = "double", ...))
+# fread mantém dobradas as aspas internas do CSV; aqui voltam a ser simples
+ler  <- function(f, ...) tibble::as_tibble(data.table::fread(f, encoding = "UTF-8", integer64 = "double", ...)) |>
+  mutate(across(where(is.character), \(v) gsub('""', '"', v, fixed = TRUE)))
 # Dados gerados com a pasta de teste (DSIP_TRAT) só são renderizados com a mesma variável definida: evita publicar o teste.
 if (file.exists(ds("BASES_DE_TESTE")) && !nzchar(Sys.getenv("DSIP_TRAT")))
   stop("dados_site/ foi gerado com a pasta de teste (DSIP_TRAT). Rode scripts/01_preparar_dados.R com as bases oficiais, ",
        "ou defina DSIP_TRAT para renderizar o teste.")
 
 IND  <- ler(ds("indicadores.csv"), na.strings = "")
-# Total de área protegida: a frase sobre a sobreposição entre UC e TI é lida da própria base (união das áreas ou soma das duas).
-frase_sobreposicao <- function() {
-  x <- ler(file.path(RAIZ, "arquivos", "dados", "d2_ig_ativos.csv"))
-  if (any(x$area_protegida_total_ha < x$area_uc_ha + x$area_ti_ha - 1, na.rm = TRUE)) "o trecho coberto por mais de uma dessas áreas conta uma só vez"
-  else "o total soma as áreas, e o trecho coberto por mais de uma delas conta mais de uma vez"
-}
 IND$nota <- sub("{SOBREPOSICAO}", frase_sobreposicao(), IND$nota, fixed = TRUE)
 MUN  <- ler(ds("municipios.csv"))
 SER  <- readRDS(ds("serie.rds"))          # sem IFDM e ISDEL, cuja série não é distribuída (download = 0)
@@ -34,7 +31,7 @@ REGRAS <- ler(ds("regras_series.csv"))     # anos exibidos por indicador (tabela
 ULT  <- readRDS(ds("ultimos.rds"))
 GEO  <- readRDS(ds("geo_mt.rds"))
 PN   <- MUN$id_municipio[MUN$pn13]
-M13  <- MUN[MUN$pn13, ] |> arrange(municipio)
+M13  <- MUN[MUN$pn13, ] |> arrange(municipio, .locale = "pt")   # ordem alfabética do português: Cáceres antes de Curvelândia
 
 DIMS <- c(D1 = "Perfil econômico-produtivo", D2 = "Áreas de especial interesse",
           D3 = "Perfil sociodemográfico", D4 = "Perfil ambiental",
@@ -96,6 +93,7 @@ txt_sem_dado <- function(id) {
 }
 # Selo das fontes complementares (não integram os Relatórios Parciais I): OST/Sebrae e Google Earth Engine
 selo_ost <- function(r) {
+  if (identical(r$origem, "sebrae") && r$id %in% ATUAL$id) return(' <span class="selo-ost" data-tip="Dado complementar identificado no Observatório Setorial Territorial do Sebrae (OST) e obtido diretamente na Anatel; fonte na nota">OST</span>')
   if (identical(r$origem, "sebrae")) return(' <span class="selo-ost" data-tip="Dado complementar obtido via Observatório Setorial Territorial do Sebrae (OST); fonte original na nota">OST</span>')
   if (identical(r$origem, "compl")) return(' <span class="selo-compl" data-tip="Indicador acrescentado depois dos Relatórios Parciais I; fonte oficial na nota">COMPL</span>')
   if (identical(r$origem, "gee")) return(' <span class="selo-gee" data-tip="Dado complementar calculado pela equipe do projeto no Google Earth Engine; fonte original na nota">GEE</span>')
@@ -129,6 +127,18 @@ resumo_ind <- function(id, mun_id) {
        vals_pn = setNames(up$valor, up$id_municipio))
 }
 txt_municipios <- function(n) paste(n, if (n == 1) "município" else "municípios")
+# Municípios do recorte com valor igual a zero no ano de referência. A base arredonda o percentual de território protegido
+# em duas casas; nele vale a área, para não contar como zero o município com poucos hectares protegidos.
+zeros_pn <- function(id) {
+  v <- resumo_ind(if (id == "perc_territorio_protegido") "area_protegida_total_ha" else id, PN[1])$vals_pn
+  names(v)[v == 0]
+}
+# Posição entre os municípios do recorte, do maior para o menor valor. O empate em zero não é apresentado como colocação.
+txt_posicao <- function(id, mun_id, s) {
+  outros <- if (isTRUE(s$valor == 0) && as.character(mun_id) %in% (z <- zeros_pn(id))) length(z) - 1L else 0L
+  if (outros == 1) "empatado em zero com outro município" else if (outros > 1) paste("empatado em zero com outros", outros, "municípios")
+  else sprintf("%dº maior de %d", s$pos, s$n_pn)
+}
 
 # Situação em relação à mediana do PN-13, considerando o sentido do indicador
 situacao <- function(valor, mediana, sentido, comparavel = TRUE) {
@@ -252,7 +262,7 @@ tabela_dim <- function(dim, mun_id, nome_mun) {
       Indicador = sprintf('%s<a href="%s">%s</a>%s%s<div class="sub">%s</div>', linha_tema(id, ids), url_ind(id), esc(r$rotulo), selo_ost(r), nota, esc(unidade_pag(r))),
       Valor = sprintf('<b>%s</b><div class="sub">%s</div>', fmt_valor(s$valor, r$fmt), ifelse(is.na(s$ano), "", s$ano)),
       Posicao = sprintf('%s<div class="sub">%s</div>', svg_posicao(s$vals_pn, as.character(mun_id), s$med_mt, r$fmt),
-                        if (!is.na(s$pos)) sprintf("%dº maior de %d", s$pos, s$n_pn)
+                        if (!is.na(s$pos)) txt_posicao(id, mun_id, s)
                         else if (is.na(s$valor)) "" else paste("sem dado em", s$ano_ref)),
       Serie = svg_sparkline(ser$ano, ser$valor),
       PN = sprintf('<span class="sit %s">%s</span><div class="sub">mediana %s%s</div>', sit$cls, sit$txt, fmt_valor(s$med_pn, r$fmt), de_ano),
@@ -355,6 +365,8 @@ mapa_indicador <- function(id, altura = 460, prefixo = "../municipios/") {
     fitBounds(bb[["xmin"]], bb[["ymin"]], bb[["xmax"]], bb[["ymax"]]) |>
     htmlwidgets::onRender(js_clique(prefixo))
   if (n_antes > 0) m <- addLegend(m, "topright", colors = COR_ANTES, labels = paste("valor anterior a", ar), opacity = 0.9)
+  # na escala contínua, "sem dado" ficaria sobre os números da legenda; a regra o leva para baixo da escala
+  if (length(br) < 4 && anyNA(v)) m <- htmlwidgets::prependContent(m, tags$style(".info.legend br { clear: both; }"))
   m
 }
 
@@ -388,6 +400,7 @@ ranking_pn13 <- function(id, prefixo = "../municipios/") {
 }
 
 series_pn13 <- function(id) {
+  if (id %in% REGRAS$id[REGRAS$sem_evolucao %in% TRUE]) return("")
   r <- info_ind(id); e <- escala_natural(r)
   s <- SER[SER$indicador == id & !is.na(SER$ano), ]
   if (n_distinct(s$ano) < 2) return("")
@@ -427,7 +440,8 @@ resumo_dimensao <- function(dim, prefixo = "../indicadores/") {
     # valor extremo e quem o tem; em caso de empate entre três ou mais municípios, o número deles
     extremo <- function(x) {
       if (!length(v)) return("—")
-      m <- sort(MUN$municipio[match(as.integer(names(v)[v == x]), MUN$id_municipio)])
+      quem <- names(v)[v == x]; if (isTRUE(x == 0)) quem <- intersect(quem, zeros_pn(id))
+      m <- sort(MUN$municipio[match(as.integer(quem), MUN$id_municipio)])
       sprintf("%s<div class='sub'>%s</div>", fmt_valor(x, r$fmt), esc(if (length(m) > 2) txt_municipios(length(m)) else paste(m, collapse = " e ")))
     }
     med <- function(m, n) sprintf("%s<div class='sub'>%s</div>", fmt_valor(m, r$fmt), txt_municipios(n))

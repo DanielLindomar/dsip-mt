@@ -116,6 +116,107 @@ nomes_oficiais <- function(x) vapply(x, function(s) {
   paste(ifelse(is.na(i), p, mun$municipio[i]), collapse = "; ")
 }, character(1), USE.NAMES = FALSE)
 
+# ---- FOFA municipal: referências das fontes e texto da coluna "Base" ---------
+# O Anexo B dos pacotes identifica cada fonte pelo nome do arquivo, limitado a 70 caracteres. A tabela
+# dados_site/revisao_fontes.csv, preenchida à mão, dá a referência completa (autor, ano e título).
+FONTES <- data.table::fread("dados_site/revisao_fontes.csv", encoding = "UTF-8")
+confere(!anyDuplicated(FONTES$nome_no_anexo) && all(nzchar(FONTES$referencia)), "tabela de referências das fontes sem repetição e sem lacuna")
+referencias <- function(s) {
+  p <- trimws(strsplit(s, ";")[[1]]); p <- p[p != ""]
+  i <- match(p, FONTES$nome_no_anexo)
+  if (anyNA(i)) stop("Fonte sem referência em dados_site/revisao_fontes.csv: ", paste(p[is.na(i)], collapse = " | "))
+  paste(FONTES$referencia[i], collapse = "; ")
+}
+enumera <- function(x) if (length(x) <= 1) x else paste(paste(head(x, -1), collapse = ", "), "e", tail(x, 1))
+# Motivo de o item não admitir inferência ("regra 2" do método): vira oração causal
+motivo <- function(x) {
+  x <- sub("^regra [0-9]+ — ", "", x)
+  if (grepl("^refere-se ", x)) return(sub("^refere-se ", "porque se refere ", x))
+  if (grepl("^(trata|afirma|depende) ", x)) return(paste("porque", x))
+  paste("porque se trata de", x)
+}
+# O Anexo B lista até três fontes por par, mesmo quando a contagem é maior
+texto_base <- function(status, base, ref, crit) {
+  base <- trimws(txt(base)); ref <- trimws(txt(ref)); crit <- trimws(txt(crit))
+  n <- if (grepl("^[0-9]+ ", base)) as.integer(sub(" .*$", "", base)) else NA_integer_
+  if (status == "DOCUMENTADO") {
+    return(sprintf("%s: %s.", if (n == 1) "1 passagem que nomeia o município" else sprintf("%d passagens que nomeiam o município", n), referencias(ref)))
+  }
+  if (status == "REGIONAL") {
+    nref <- lengths(regmatches(ref, gregexpr(";", ref))) + 1L
+    return(sprintf("%s%s: %s. %s.",
+                   if (n == 1) "1 fonte de escala supramunicipal que cobre o município" else sprintf("%d fontes de escala supramunicipal que cobrem o município", n),
+                   if (n > nref) ", entre elas" else "", referencias(ref),
+                   if (n == 1) "A fonte não nomeia o município neste ponto e vale com ressalva de escala" else "As fontes não nomeiam o município neste ponto e valem com ressalva de escala"))
+  }
+  if (status == "INFERIDO") {
+    m <- trimws(strsplit(nomes_oficiais(ref), ";")[[1]])
+    return(sprintf("Similaridade estrutural com %s, %s do %s.", enumera(m),
+                   if (length(m) == 1) "município documentado" else "municípios documentados",
+                   sub(" e mesma posição", " e da mesma posição", crit, fixed = TRUE)))
+  }
+  if (status == "CONTRAINDICADO") {
+    crit <- sub("^mesmo critério de ([A-Z]{3}-[0-9]+): ", "o mesmo de \\1; ", crit)
+    return(sprintf("Dado municipal da Fase I refuta o item. Critério: %s.", sub("[.]$", "", sub(": ", "; ", crit, fixed = TRUE))))
+  }
+  # NÃO AVALIADO
+  if (base == "item não inferível") return(sprintf("Item não inferível, %s.", motivo(crit)))
+  if (base == "a verificar em campo") return(sprintf("%s.", primeira_maiuscula(crit)))
+  sprintf("%s.", primeira_maiuscula(sub("sem par documentado", "sem município documentado", base, fixed = TRUE)))
+}
+
+# ---- Rótulos do PRISMA e textos de limitação em linguagem corrente ------------
+ROTULO_PRISMA <- c(
+  "^R1 — resumos OpenAlex"                              = "1ª rodada — resumos do OpenAlex",
+  "^R2 — resumos recuperados via Crossref e Semantic Scholar \\(38\\)" = "2ª rodada — resumos recuperados no Crossref e no Semantic Scholar (38 avaliados)",
+  "^R3 — resumos extraídos da interface Scopus \\(143\\)" = "3ª rodada — resumos extraídos da interface da Scopus (143 avaliados)",
+  "^R1 — resumos recuperados em cascata \\(OpenAlex, Crossref, detalhes da coleta Scopus, Semantic Scholar\\)" =
+    "1ª rodada — resumos recuperados, nesta ordem, no OpenAlex, no Crossref, na Scopus e no Semantic Scholar",
+  "^R2 — repescagem pós-verificação adversarial"        = "2ª rodada — nova leitura após a verificação independente",
+  "^R3 — consistência pela régua da infraestrutura como objeto" = "3ª rodada — consistência com o critério da infraestrutura como objeto do estudo",
+  "^R4 — régua emendada e definição operacional literal" = "4ª rodada — critério revisto e definição operacional literal",
+  "^r2 — consistência pelas regras aprovadas no G-lista" = "2ª rodada — consistência com as regras aprovadas na validação da lista",
+  "^r3 — complementar, candidatos sem resumo real"      = "3ª rodada — candidatos sem resumo disponível",
+  "^r3c — continuação da complementar, com o PDF do lote CAFe" = "3ª rodada, continuação — leitura do texto completo em PDF",
+  "^Incluídos por arbitragem do coordenador \\(gate da lista\\)" = "Incluídos por decisão da coordenação na validação da lista",
+  "^CORPUS INCLUÍDO$"                                   = "Registros incluídos no corpus")
+ETAPA_ROTULO <- c(
+  "R1, repescagem R2, consistência R3 e régua emendada R4, 2 avaliadores [+] desempate cada" = "4 rodadas, 2 avaliadores + desempate em cada",
+  "3 rodadas, 2 avaliadores [+] desempate cada"           = "3 rodadas, 2 avaliadores + desempate em cada",
+  "R1, 2 avaliadores [+] desempate cego"                  = "3 rodadas, 2 avaliadores + desempate cego na primeira")
+trocar_rotulos <- function(x, tabela) { for (p in names(tabela)) x <- sub(p, tabela[[p]], x); x }
+# O texto remete a abas da planilha e a etapas internas do projeto, que o leitor do site não vê
+ajustar_limitacao <- function(x) {
+  x <- sub('A aba "Descartes e rejeições" registra o que caiu e por quê — ([0-9]+) proposições rejeitadas na auditoria e ([0-9]+) descartadas por convergência insuficiente',
+           "Na auditoria, foram rejeitadas \\1 proposições, e \\2 foram descartadas por convergência insuficiente", x)
+  x <- sub('A aba "Descartes e rejeições" registra o que caiu — rejeitadas na auditoria: 1; descartadas por convergência insuficiente: ([0-9]+)',
+           "Na auditoria, foi rejeitada 1 proposição, e \\1 foram descartadas por convergência insuficiente", x)
+  x <- sub("encaminhadas à Etapa 8", "encaminhadas à elaboração da FOFA municipal", x, fixed = TRUE)
+  x <- sub("foram para a Etapa 8", "foram encaminhadas à elaboração da FOFA municipal", x, fixed = TRUE)
+  x <- sub("A regra de ancoragem de agosto", "A regra de atribuição ao território", x, fixed = TRUE)
+  x <- sub("dedicados a um município), o dado em tabela ou mapa", "dedicados a um município) e o dado em tabela ou mapa", x, fixed = TRUE)
+  if (any(grepl('aba "|[Ee]tapa 8|ancoragem de agosto', x))) stop("Texto de limitação com remissão interna: ", x)
+  x
+}
+# A cláusula pode remeter a evidências por ID (EVC-XXXX) e a dossiês de trabalho; a base de evidências não é
+# publicada, e a remissão é retirada ou trocada pelo que ela designa, sem alterar o restante do texto
+ajustar_clausula <- function(x) {
+  x <- gsub("(^|[.] )EVC-[0-9]+ não", "\\1Uma das passagens não", x)
+  x <- gsub("de EVC-[0-9]+, cujo", "de uma passagem cujo", x)
+  x <- gsub("(^|[.] )Em EVC-[0-9]+,", "\\1Em uma das passagens,", x)
+  x <- gsub("\\(EVC-[0-9]+, sem município atribuível\\)", "(em passagem sem município atribuível)", x)
+  x <- gsub(",\\s*EVC-[0-9]+", "", x)
+  x <- gsub("\\s*\\(?EVC-[0-9]+\\)?", "", x)
+  x <- gsub("ancoragem de agosto", "regra de atribuição ao território", x, fixed = TRUE)
+  x <- gsub("no dossiê C", "no perfil municipal da Fase I", x, fixed = TRUE)
+  x <- gsub("do dossiê C", "do perfil municipal da Fase I", x, fixed = TRUE)
+  x <- gsub("o dossiê C", "o perfil municipal da Fase I", x, fixed = TRUE)
+  x <- gsub("que faltava no dossiê A", "que faltava nas demais evidências do item", x, fixed = TRUE)
+  ruim <- grepl("EVC-|dossiê|ancoragem de agosto|(^|[.] )(não|Em,)|\\b(de|em),|, sem município atribuível\\)", x)
+  if (any(ruim)) stop("Cláusula de insuficiência a rever: ", paste(x[ruim], collapse = " | "))
+  x
+}
+
 # ---- BibTeX ------------------------------------------------------------------
 PARTICULAS <- c("de", "da", "do", "dos", "das", "e", "d", "del", "van", "von", "der")
 iniciais <- function(nome) {
@@ -360,7 +461,7 @@ preparar_area <- function(A) {
               citacao = `Citação (trecho de onde saiu o resultado)`,
               local = txt(Local), chave_fonte = `Chave da fonte`,
               conferencia = txt(`Conferência`),
-              vinculo_estudo = txt(`Vínculo de estudo`)) |>
+              vinculo_estudo = sub("mesmo estudo que [^ ]+ \\(grupo G[0-9]+; ", "mesmo estudo de outro registro do corpus (", txt(`Vínculo de estudo`))) |>
     group_by(item_id) |> mutate(ordem_citacao = row_number()) |> ungroup()
   chk <- cit |> distinct(item_id, expressao) |> left_join(itens |> select(item_id, expressao_original), by = "item_id")
   confere(nrow(chk) == n_itens && all(chk$expressao == chk$expressao_original),
@@ -388,18 +489,6 @@ preparar_area <- function(A) {
   confere(nrow(mb) == 13 * n_itens, sprintf("%d linhas município × item (13 × %d)", nrow(mb), n_itens))
   STATUS <- c("DOCUMENTADO", "REGIONAL", "INFERIDO", "NÃO AVALIADO", "CONTRAINDICADO")
   confere(all(mb$Status %in% STATUS), "status dentro dos cinco rótulos")
-  junta_base <- function(status, base, ref, crit) {
-    b <- primeira_maiuscula(trimws(base))
-    ref <- trimws(ref); crit <- trimws(crit)
-    out <- b
-    tem_ref <- !is.na(ref) & ref != ""
-    out[tem_ref] <- ifelse(status[tem_ref] == "INFERIDO",
-                           paste0(out[tem_ref], " — município de referência: ", ref[tem_ref]),
-                           paste0(out[tem_ref], " — ", ref[tem_ref]))
-    tem_crit <- !is.na(crit) & crit != ""
-    out[tem_crit] <- paste0(out[tem_crit], " — critério: ", crit[tem_crit])
-    ifelse(is.na(out), "", out)
-  }
   fofa_mun <- mb |>
     transmute(id_municipio = id_de(`Município`),
               municipio = nome_de(id_municipio),
@@ -407,7 +496,8 @@ preparar_area <- function(A) {
               dimensao = norm_dim(`Dimensão`),
               proposicao = primeira_maiuscula(trimws(Item)),
               status = Status,
-              base = junta_base(Status, Base, `Referência`, `Critério`))
+              base = unlist(Map(texto_base, Status, Base, `Referência`, `Critério`), use.names = FALSE))
+  confere(nrow(fofa_mun) == nrow(mb) && !any(grepl("passagem\\(ns\\)|fonte\\(s\\)|regra [0-9]|\\bNA\\b", fofa_mun$base)), "coluna Base em linguagem corrente")
   confere(all(fofa_mun$item_id %in% itens$item_id), "itens do Anexo B existem na matriz")
   confere(nrow(distinct(fofa_mun, id_municipio, item_id)) == 13 * n_itens, "combinações município × item únicas")
   chk_dim <- fofa_mun |> distinct(item_id, dimensao) |> left_join(itens |> select(item_id, d2 = dimensao), by = "item_id")
@@ -440,17 +530,13 @@ preparar_area <- function(A) {
               convergencia = norm_conv(`Convergência`),
               auditoria = primeira_maiuscula(txt(Auditoria)),
               municipios_nomeados = txt(`Municípios nomeados`),
-              # a cláusula pode remeter a evidências por ID (EVC-XXXX); a base de evidências
-              # não é publicada, e o ID é retirado sem alterar o restante do texto
-              clausula_insuficiencia = txt(`Cláusula de insuficiência`) |>
-                gsub(pattern = ",\\s*EVC-[0-9]+", replacement = "") |>
-                gsub(pattern = "\\s*\\(?EVC-[0-9]+\\)?", replacement = ""))
+              clausula_insuficiencia = ajustar_clausula(txt(`Cláusula de insuficiência`)))
   confere(!anyNA(comp$abrangencia) && !anyNA(comp$confianca), "rótulos da complementar normalizados")
   confere(!any(grepl("EVC-", unlist(comp))), "matriz complementar sem identificadores EVC")
   gravar(comp, "matriz_complementar.csv")
   como_usar <- read_excel(file.path(ANX_C, "Anexo_D_Matriz_Complementar.xlsx"), "Como usar", col_names = FALSE, .name_repair = "minimal") |> unlist() |> txt()
   nao_cobre <- como_usar[grepl("^O QUE ESTA MATRIZ NÃO COBRE", como_usar)]
-  nao_cobre <- sub("^O QUE ESTA MATRIZ NÃO COBRE[.]\\s*", "", nao_cobre)
+  nao_cobre <- ajustar_limitacao(sub("^O QUE ESTA MATRIZ NÃO COBRE[.]\\s*", "", nao_cobre))
 
   # 7. PRISMA
   pr <- read_excel(file.path(ANX_S, "Anexo_B_Triagem_e_PRISMA.xlsx"), "PRISMA", col_names = FALSE, .name_repair = "minimal")
@@ -484,6 +570,8 @@ preparar_area <- function(A) {
   confere(pv("corpus") + pv("exc_titulo") + pv("exc_resumo") + pv("exc_ident") + pv("exc_dup") + pv("sem_veredito") == pv("triados"),
           "incluídos + excluídos + sem veredito = triados")
   confere(pv("corpus") >= nrow(bib), "registros no corpus ≥ estudos distintos")
+  prisma <- prisma |> mutate(rotulo = trocar_rotulos(rotulo, ROTULO_PRISMA), etapa_rotulo = trocar_rotulos(etapa_rotulo, ETAPA_ROTULO))
+  confere(!any(grepl("^[Rr][0-9]|régua|G-lista|gate|adversarial", c(prisma$rotulo, prisma$etapa_rotulo))), "rótulos do PRISMA sem código interno")
   gravar(prisma |> select(ordem, etapa, etapa_rotulo, chave, rotulo, valor, valor_texto), "prisma.csv")
 
   # 8. RSE em PDF
@@ -498,7 +586,8 @@ preparar_area <- function(A) {
   M <- c(area = A$nome, de_area = A$de_area, data_validacao_matriz = data_val, n_itens = n_itens,
          sistematica_evidencias = n_evid, obras_citadas = nrow(refs), rse_pdf = basename(rse),
          bib_pub = bib_pub, arquivos_pacote = n_arq, data_publicacao_drive = A$data_drive,
-         rotulo_grupo = rotulo_grupo, datas_prisma = txt(datas_prisma), complementar_nao_cobre = if (length(nao_cobre)) nao_cobre[1] else "")
+         rotulo_grupo = rotulo_grupo, datas_prisma = txt(datas_prisma), complementar_nao_cobre = if (length(nao_cobre)) gsub("Ficaram fora dos dossiês a reconciliação", "Ficaram fora dos levantamentos da segunda rodada a reconciliação",
+                                     gsub("os doze dossiês da segunda rodada", "os doze levantamentos da segunda rodada", nao_cobre[1], fixed = TRUE), fixed = TRUE) else "")
   if (econ) M <- c(M,
     data_deliberacao = "21/09/2026", data_regeracao = "23/09/2026", data_reverificacao = "24/09/2026",
     resumo_complementar = "87 documentos do acervo curado pela coordenação triados e 86 lidos, com 1.837 evidências extraídas",

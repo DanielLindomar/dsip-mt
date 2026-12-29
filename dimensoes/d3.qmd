@@ -4,7 +4,7 @@ lightbox: true
 ---
 
 ::: {.faixa-versao}
-Versão preliminar, destinada à equipe do projeto. Os números do texto e da tabela são calculados a partir das bases tratadas da Fase I, disponíveis no final da página. O relatório e as figuras correspondem ao documento em PDF indicado na seção Documentos.
+Versão preliminar, destinada à equipe do projeto. Os números do texto e da tabela são calculados a partir das bases tratadas da Fase I, disponíveis no final da página, e das séries atualizadas e dos indicadores complementares, disponíveis na página [Dados](../dados/index.qmd#series-atualizadas). O relatório e as figuras correspondem ao documento em PDF indicado na seção Documentos.
 :::
 
 ## Principais resultados

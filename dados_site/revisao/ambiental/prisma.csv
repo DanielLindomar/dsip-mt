@@ -8,11 +8,11 @@ ordem,etapa,etapa_rotulo,chave,rotulo,valor,valor_texto
 7,Identificação,IDENTIFICAÇÃO,dup_removidas,Duplicatas do mesmo estudo removidas (10 pela regra básica + 12 pela ampliação),22,22
 8,Identificação,IDENTIFICAÇÃO,triados,Submetidos à triagem,1429,1429
 9,Triagem por título,TRIAGEM POR TÍTULOS (2 avaliadores; divergência vai ao resumo),titulo,Incluir / Excluir / Incerto,,593 / 332 / 504
-10,Triagem por resumo,"TRIAGEM POR RESUMOS (R1, 2 avaliadores + desempate cego)",rodada,"R1 — resumos recuperados em cascata (OpenAlex, Crossref, detalhes da coleta Scopus, Semantic Scholar) (1080 avaliados): incluir / excluir",,898 / 182
-11,Triagem por resumo,"TRIAGEM POR RESUMOS (R1, 2 avaliadores + desempate cego)",rodada,r2 — consistência pelas regras aprovadas no G-lista (43 avaliados): incluir / excluir,,29 / 14
-12,Triagem por resumo,"TRIAGEM POR RESUMOS (R1, 2 avaliadores + desempate cego)",rodada,"r3 — complementar, candidatos sem resumo real (16 avaliados): incluir / excluir",,12 / 4
-13,Triagem por resumo,"TRIAGEM POR RESUMOS (R1, 2 avaliadores + desempate cego)",rodada,"r3c — continuação da complementar, com o PDF do lote CAFe (5 avaliados): incluir / excluir",,4 / 1
-14,Resultado,RESULTADO FINAL,corpus,CORPUS INCLUÍDO,897,897
+10,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate cego na primeira)",rodada,"1ª rodada — resumos recuperados, nesta ordem, no OpenAlex, no Crossref, na Scopus e no Semantic Scholar (1080 avaliados): incluir / excluir",,898 / 182
+11,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate cego na primeira)",rodada,2ª rodada — consistência com as regras aprovadas na validação da lista (43 avaliados): incluir / excluir,,29 / 14
+12,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate cego na primeira)",rodada,3ª rodada — candidatos sem resumo disponível (16 avaliados): incluir / excluir,,12 / 4
+13,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate cego na primeira)",rodada,"3ª rodada, continuação — leitura do texto completo em PDF (5 avaliados): incluir / excluir",,4 / 1
+14,Resultado,RESULTADO FINAL,corpus,Registros incluídos no corpus,897,897
 15,Resultado,RESULTADO FINAL,exc_titulo,Excluídos por título,332,332
 16,Resultado,RESULTADO FINAL,exc_resumo,Excluídos por resumo,198,198
 17,Resultado,RESULTADO FINAL,exc_ident,Excluídos por identificação da fonte,1,1

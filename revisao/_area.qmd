@@ -23,7 +23,7 @@ nb    <- num_br
 
 ```{r}
 #| results: asis
-cat(sprintf('::: {.faixa-versao}\nA versão vigente do pacote da área %s foi publicada no repositório do projeto em %s (%s arquivos, conferidos por SHA-256 no destino). A matriz FOFA foi validada pela coordenação em **%s**. Relatório: [RSE da área %s, v1 (PDF)](../arquivos/relatorios/%s).\n:::\n',
+cat(sprintf('::: {.faixa-versao}\nA versão vigente do pacote da área %s foi publicada na pasta do projeto no Drive da coordenação, de acesso restrito à equipe, em %s (%s arquivos, conferidos por SHA-256 no destino). A matriz FOFA foi validada pela coordenação em **%s**. Relatório: [RSE da área %s, v1 (PDF)](../arquivos/relatorios/%s).\n:::\n',
             DE, M[["data_publicacao_drive"]], nb(as.integer(M[["arquivos_pacote"]])), M[["data_validacao_matriz"]], DE, M[["rse_pdf"]]))
 ```
 
@@ -117,15 +117,15 @@ quadrante <- function(d) {
           p(it$proposicao[i]),
           if (nzchar(it$ressalva[i])) p(strong("Ressalva: "), it$ressalva[i]),
           if (nzchar(it$como_verificar[i])) p(strong("Como verificar em campo: "), it$como_verificar[i]),
-          p(class = "sub", sprintf("Lastro: %s estudos · convergência %s · citação principal: %s",
-                                   it$lastro_estudos[i], it$convergencia[i], it$fonte_principal[i]))))))
+          p(class = "sub", sprintf("Lastro: %s · convergência %s · citação principal: %s",
+                                   quantos(it$lastro_estudos[i], "estudo", "estudos"), it$convergencia[i], it$fonte_principal[i]))))))
 }
 div(class = "fofa-quadro", lapply(ORDEM_DIM, quadrante))
 ```
 
 ## Os `r N` itens em tabela
 
-Cada item constitui uma proposição verificável, caracterizada por cinco atributos. O **lastro** corresponde ao número de estudos distintos do *corpus* que sustentam o item, obtido pelo mapeamento das `r M[["sistematica_evidencias"]]` evidências extraídas contra os `r N` itens, realizado por dois mapeadores independentes, adotando-se a interseção entre ambos. A **convergência** indica em quantas de três execuções independentes da síntese o item foi identificado (3/3, 2/3 ou 1/3). A **confiança** resulta de critério composto de lastro e convergência, em que o lastro de 10 ou mais estudos vale 2 pontos, o de 5 a 9 vale 1 e o de 4 ou menos vale 0, ao passo que a convergência 3/3 vale 2 pontos, a 2/3 vale 1 e a 1/3 vale 0; classifica-se como alta a confiança com 3 ou mais pontos, como média a que soma 2 e como baixa a que soma 1 ou menos. A **ancoragem** identifica o território em que foi produzida a evidência das citações exibidas — Mato Grosso, Mato Grosso em parte, Pantanal Sul (Mato Grosso do Sul) e outros territórios, ou Pantanal sem território definido — e é independente da confiança. Por fim, o atributo **verificável** indica se o item pode ser verificado em campo.
+Cada item constitui uma proposição verificável, caracterizada por cinco atributos. O **lastro** corresponde ao número de estudos distintos do *corpus* que sustentam o item, obtido pelo mapeamento das `r nb(as.integer(M[["sistematica_evidencias"]]))` evidências extraídas contra os `r N` itens, realizado por dois mapeadores independentes, adotando-se a interseção entre ambos. A **convergência** indica em quantas de três execuções independentes da síntese o item foi identificado (3/3, 2/3 ou 1/3). A **confiança** resulta de critério composto de lastro e convergência, em que o lastro de 10 ou mais estudos vale 2 pontos, o de 5 a 9 vale 1 e o de 4 ou menos vale 0, ao passo que a convergência 3/3 vale 2 pontos, a 2/3 vale 1 e a 1/3 vale 0; classifica-se como alta a confiança com 3 ou mais pontos, como média a que soma 2 e como baixa a que soma 1 ou menos. A **ancoragem** identifica o território em que foi produzida a evidência das citações exibidas — Mato Grosso, Mato Grosso em parte, Pantanal Sul (Mato Grosso do Sul) e outros territórios, ou Pantanal sem território definido — e é independente da confiança. Por fim, o atributo **verificável** indica se o item pode ser verificado em campo.
 
 A seleção de cada linha exibe a proposição completa, a ressalva, o procedimento de verificação em campo e as citações exibidas (`r nrow(cit)` no total, provenientes de `r M[["obras_citadas"]]` obras), com autor, ano e *link* para o DOI.
 
@@ -173,10 +173,10 @@ reactable(tab_itens, elementId = "tab-itens", theme = tema_rev, compact = TRUE, 
 cf <- table(factor(itens$confianca, c("alta", "média", "baixa")))
 cv <- table(factor(itens$convergencia, c("3/3", "2/3", "1/3")))
 an <- table(factor(itens$ancoragem, c("Mato Grosso", "Mato Grosso (parcial)", "Pantanal Sul (MS) e outros", "Pantanal genérico")))
-cat(sprintf("Quanto à distribuição dos itens, observa-se confiança alta em %d itens, média em %d e baixa em %d; convergência 3/3 em %d, 2/3 em %d e 1/3 em %d; ancoragem em Mato Grosso em %d itens, parcialmente em Mato Grosso em %d e predominantemente no Pantanal Sul ou em outros territórios em %d%s; e %d itens verificáveis em campo.\n\n",
-            cf[[1]], cf[[2]], cf[[3]], cv[[1]], cv[[2]], cv[[3]], an[[1]], an[[2]], an[[3]],
+cat(sprintf("Quanto à distribuição dos itens, observa-se confiança alta em %s, média em %d e baixa em %d; convergência 3/3 em %d, 2/3 em %d e 1/3 em %d; ancoragem em Mato Grosso em %s, parcialmente em Mato Grosso em %d e predominantemente no Pantanal Sul ou em outros territórios em %d%s; e %s em campo.\n\n",
+            quantos(cf[[1]], "item", "itens"), cf[[2]], cf[[3]], cv[[1]], cv[[2]], cv[[3]], quantos(an[[1]], "item", "itens"), an[[2]], an[[3]],
             if (an[[4]] > 0) sprintf(" e no Pantanal sem território definido em %d", an[[4]]) else "",
-            sum(itens$verificavel_campo == "Sim")))
+            quantos(sum(itens$verificavel_campo == "Sim"), "item verificável", "itens verificáveis")))
 nao_loc <- sum(grepl("não localizada", cit$conferencia))
 cat(sprintf('::: {.nota-fonte}\nFonte: elaboração própria com base na matriz FOFA em formato integrado e na planilha dos quadros FOFA (Anexo A) do pacote da área %s. As citações exibidas constituem trechos curtos dos estudos, reproduzidos com indicação de autor e fonte para fins de estudo e crítica (Lei 9.610/1998, art. 46, III), e foram conferidas contra o texto original: %d no PDF, %d no resumo indexado e %d no PDF com variação decorrente da extração de texto%s. Dados em CSV: [itens](../arquivos/revisao/%s/itens_fofa.csv) · [citações](../arquivos/revisao/%s/citacoes_fofa.csv).\n:::\n',
             DE, sum(cit$conferencia == "confirmada no PDF"), sum(cit$conferencia == "confirmada no resumo indexado"),
@@ -194,7 +194,7 @@ anc <- tip |> select(id_municipio, municipio, slug) |>
   left_join(em |> count(id_municipio, name = "estudos"), by = "id_municipio") |>
   mutate(estudos = coalesce(estudos, 0L),
          itens = vapply(municipio, function(m) sum(vapply(strsplit(itens$municipios_citados, ";\\s*"), function(v) m %in% v, logical(1))), integer(1))) |>
-  arrange(desc(estudos), municipio)
+  arrange(desc(estudos), municipio, .locale = "pt")
 zeros <- anc$municipio[anc$estudos == 0]
 reactable(anc |> select(municipio, slug, estudos, itens), theme = tema_rev, compact = TRUE, pagination = FALSE,
   rowStyle = function(i) if (anc$estudos[i] == 0) list(background = "#fde2e2"),
@@ -211,8 +211,10 @@ reactable(anc |> select(municipio, slug, estudos, itens), theme = tema_rev, comp
 #| results: asis
 lista <- function(x) if (length(x) <= 1) x else paste(paste(head(x, -1), collapse = ", "), "e", tail(x, 1))
 if (length(zeros)) {
-  cat(sprintf("Nenhum estudo do *corpus* menciona %s (linhas destacadas). %s da revisão complementar e da pesquisa de campo para fundamentar qualquer afirmação de âmbito municipal. ",
-              lista(zeros), if (length(zeros) == 1) "Esse município depende" else "Esses municípios dependem"))
+  cat(sprintf("Nenhum estudo do *corpus* menciona %s (linhas destacadas). %s%s da revisão complementar e da pesquisa de campo para fundamentar qualquer afirmação de âmbito municipal. ",
+              lista(zeros),
+              if (AREA == "setor-publico" && "Barão de Melgaço" %in% zeros) "Um estudo refere-se a Barão de Melgaço com a grafia \"Baron Melgaço\" e não entra na contagem, feita pelo nome oficial. " else "",
+              if (length(zeros) == 1) "Esse município depende" else "Esses municípios dependem"))
 }
 cat(sprintf("No conjunto, %s dos %s estudos mencionam ao menos um município do recorte.\n\n", nb(n_distinct(em$chave)), nb(nrow(est))))
 ```
@@ -286,13 +288,15 @@ A FOFA municipal cruza os `r N` itens da matriz validada com cada um dos 13 muni
 
 | Status | O que significa | Como usar |
 |---|---|---|
-| DOCUMENTADO | Fonte direta nomeia o município ao tratar do item | Achado. Pode ser afirmado. |
+| DOCUMENTADO | Fonte direta nomeia o município ao tratar do item | Achado. O tema pode ser afirmado para o município, conforme a fonte citada. |
 | REGIONAL | Fonte de escala supramunicipal cobre o município, sem nomeá-lo neste ponto | Achado com ressalva de escala. |
 | INFERIDO <span class="rotulo-hipotese">hipótese de campo</span> | Similaridade estrutural com município documentado, segundo a tipologia municipal; a base de cada par nomeia o município de referência e o critério | Hipótese. Verificar em campo. Não conta como evidência em nenhuma contagem de lastro. |
 | CONTRAINDICADO | Indicador municipal da Fase I refuta o item | Achado negativo. |
 | NÃO AVALIADO | Sem base para afirmar ou negar | Lacuna declarada. |
 
 : Quadro 1 – Status de evidência da FOFA municipal
+
+O status refere-se ao tema do item. Quando a proposição menciona outro território, a evidência trata do mesmo tema no município, e não do fato ocorrido naquele território.
 
 ```{r}
 res <- fm |> count(id_municipio, status) |>
@@ -301,7 +305,7 @@ for (s in ORDEM_STATUS) if (!s %in% names(res)) res[[s]] <- 0L
 res <- tip |> select(id_municipio, municipio, slug, grupo, posicao_bioma) |>
   left_join(res, by = "id_municipio") |>
   mutate(base_factual = (DOCUMENTADO + REGIONAL + CONTRAINDICADO) / N) |>
-  arrange(desc(base_factual), municipio)
+  arrange(desc(base_factual), municipio, .locale = "pt")
 stopifnot(all(rowSums(res[, ORDEM_STATUS]) == N))
 col_n <- function(nome, minWidth = 85, ...) colDef(name = nome, align = "right", minWidth = minWidth, ...)
 reactable(res |> select(municipio, slug, grupo, posicao_bioma, all_of(ORDEM_STATUS), base_factual),

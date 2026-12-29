@@ -8,10 +8,10 @@ ordem,etapa,etapa_rotulo,chave,rotulo,valor,valor_texto
 7,Identificação,IDENTIFICAÇÃO,dup_removidas,Duplicatas do mesmo estudo removidas (0 pela regra básica + 0 pela ampliação),0,0
 8,Identificação,IDENTIFICAÇÃO,triados,Submetidos à triagem,84,84
 9,Triagem por título,TRIAGEM POR TÍTULOS (2 avaliadores; divergência vai ao resumo),titulo,Incluir / Excluir / Incerto,,5 / 57 / 22
-10,Triagem por resumo,"TRIAGEM POR RESUMOS (R1, 2 avaliadores + desempate cego)",rodada,"R1 — resumos recuperados em cascata (OpenAlex, Crossref, detalhes da coleta Scopus, Semantic Scholar) (25 avaliados): incluir / excluir",,18 / 7
-11,Triagem por resumo,"TRIAGEM POR RESUMOS (R1, 2 avaliadores + desempate cego)",rodada,r2 — consistência pelas regras aprovadas no G-lista (18 avaliados): incluir / excluir,,15 / 3
-12,Triagem por resumo,"TRIAGEM POR RESUMOS (R1, 2 avaliadores + desempate cego)",rodada,"r3 — complementar, candidatos sem resumo real (2 avaliados): incluir / excluir",,2 / 0
-13,Resultado,RESULTADO FINAL,corpus,CORPUS INCLUÍDO,17,17
+10,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate cego na primeira)",rodada,"1ª rodada — resumos recuperados, nesta ordem, no OpenAlex, no Crossref, na Scopus e no Semantic Scholar (25 avaliados): incluir / excluir",,18 / 7
+11,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate cego na primeira)",rodada,2ª rodada — consistência com as regras aprovadas na validação da lista (18 avaliados): incluir / excluir,,15 / 3
+12,Triagem por resumo,"TRIAGEM POR RESUMOS (3 rodadas, 2 avaliadores + desempate cego na primeira)",rodada,3ª rodada — candidatos sem resumo disponível (2 avaliados): incluir / excluir,,2 / 0
+13,Resultado,RESULTADO FINAL,corpus,Registros incluídos no corpus,17,17
 14,Resultado,RESULTADO FINAL,exc_titulo,Excluídos por título,57,57
 15,Resultado,RESULTADO FINAL,exc_resumo,Excluídos por resumo,10,10
 16,Resultado,RESULTADO FINAL,exc_ident,Excluídos por identificação da fonte,0,0

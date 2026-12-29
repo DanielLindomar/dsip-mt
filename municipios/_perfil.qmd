@@ -29,7 +29,7 @@ O município de **`r NOME`** (código IBGE `r MUN_ID`) integra o Pantanal Norte 
 
 A população estimada em `r pop$ano` é de **`r fmt_valor(pop$valor, "int")` habitantes**, o que corresponde a `r num(100 * pop$valor / pop$soma_pn, 1)`% da população do Pantanal Norte. O Produto Interno Bruto (PIB) real de `r pib$ano` alcançou **`r fmt_valor(pib$valor, "brl_mil")`**, a preços de 2024, equivalente a `r num(100 * pib$valor / pib$soma_pn, 1)`% do PIB do recorte. Em `r emp$ano`, registravam-se `r fmt_valor(emp$valor, "int")` vínculos formais de emprego no município. `r txt_tur`
 
-As comparações tomam como referência a **mediana dos 13 municípios** do recorte (PN-13) e a **mediana dos municípios de Mato Grosso**, calculadas apenas com os municípios que têm dado no ano de referência de cada indicador. Quando `r NOME` não tem dado nesse ano, a página apresenta o último valor do município, com o ano a que se refere, sem posição no recorte nem comparação com a mediana. A cor verde indica situação mais favorável que a mediana do PN-13, e a vermelha, situação menos favorável; o cinza identifica indicadores de contexto, para os quais não se define sentido de melhor ou pior. O selo [OST]{.selo-ost} identifica os dados complementares obtidos no Observatório Setorial Territorial do Sebrae; o selo [GEE]{.selo-gee}, os calculados pela equipe do projeto no Google Earth Engine a partir de mapas e modelos públicos; e o selo [COMPL]{.selo-compl}, os coletados em dezembro de 2026 em fontes oficiais. A fonte consta da nota de cada indicador.
+As comparações tomam como referência a **mediana dos 13 municípios** do recorte (PN-13) e a **mediana dos municípios de Mato Grosso**, calculadas apenas com os municípios que têm dado no ano de referência de cada indicador. Quando `r NOME` não tem dado nesse ano, a página apresenta o último valor do município, com o ano a que se refere, sem posição no recorte nem comparação com a mediana. A cor verde indica situação mais favorável que a mediana do PN-13, e a vermelha, situação menos favorável; o cinza identifica indicadores de contexto, para os quais não se define sentido de melhor ou pior. O selo [OST]{.selo-ost} identifica os dados complementares obtidos no Observatório Setorial Territorial do Sebrae ou, no caso do Índice Brasileiro de Conectividade e da cobertura 4G ou 5G, identificados nele e obtidos diretamente na Anatel; o selo [GEE]{.selo-gee}, os calculados pela equipe do projeto no Google Earth Engine a partir de mapas e modelos públicos; e o selo [COMPL]{.selo-compl}, os coletados em dezembro de 2026 em fontes oficiais. A fonte consta da nota de cada indicador.
 
 [Baixar a ficha do município em PDF](../arquivos/fichas/`r M$slug`.pdf){.btn .btn-sm .btn-primary} [Baixar os indicadores em CSV](../arquivos/municipios/`r M$slug`_indicadores.csv){.btn .btn-sm .btn-outline-primary}
 :::
@@ -37,6 +37,8 @@ As comparações tomam como referência a **mediana dos 13 municípios** do reco
 ```{r}
 mapa_municipio(MUN_ID, altura = 300)
 ```
+
+[Em azul-escuro, o município; em azul-claro, os demais do Pantanal Norte; em rosa, Cuiabá e Várzea Grande; em cinza, os demais de Mato Grosso.]{.nota-fonte}
 :::
 ::::
 
@@ -49,7 +51,7 @@ grade_kpis(MUN_ID)
 
 ## Indicadores por dimensão
 
-As tabelas apresentam, por dimensão, o valor mais recente de cada indicador com o respectivo ano, a posição do município no recorte, a minissérie temporal e a comparação com as medianas de referência. A seta à esquerda de cada linha expande a série histórica do indicador, comparada às medianas do PN-13 e de Mato Grosso. Na coluna "Posição", cada ponto representa um município do PN-13, o ponto escuro corresponde a `r NOME` e o traço pontilhado, à mediana de Mato Grosso.
+As tabelas apresentam, por dimensão, o valor mais recente de cada indicador com o respectivo ano, a posição do município no recorte, a minissérie temporal e a comparação com as medianas de referência. A seta à esquerda de cada linha expande a série histórica do indicador, comparada às medianas do PN-13 e de Mato Grosso. Na coluna "Posição", cada ponto representa um município do PN-13, o ponto escuro corresponde a `r NOME` e o traço pontilhado, à mediana de Mato Grosso. Municípios com o mesmo valor ocupam a mesma posição.
 
 ::: {.panel-tabset}
 
@@ -99,6 +101,10 @@ fonte_rodape()
 
 ```{r}
 #| include: false
+# Municípios que o relatório de cada área recomenda priorizar no campo (considerações finais dos cinco relatórios; Quadro 10 do consolidado da Fase II)
+PRIORIDADE <- list(economica = c(5106828, 5103437, 5103957, 5105200), infraestrutura = c(5105234, 5103957, 5105622, 5106828, 5106109),
+                   `setor-publico` = c(5105200, 5104609, 5103957, 5107602), sociodemografica = c(5103437, 5103957, 5105622, 5104609),
+                   ambiental = c(5103957, 5106109, 5106828, 5104609, 5105200))
 AREAS_PERFIL <- c(economica = "Econômica", infraestrutura = "Infraestrutura", `setor-publico` = "Setor Público",
                   sociodemografica = "Sociodemográfica", ambiental = "Ambiental")
 ORD_ST <- c("DOCUMENTADO", "REGIONAL", "INFERIDO", "CONTRAINDICADO", "NÃO AVALIADO")
@@ -123,12 +129,14 @@ bloco_rev <- function(a) {
                                cell = function(v) if (identical(v, "INFERIDO"))
                                  tagList(v, " ", span(class = "rotulo-hipotese", "hipótese de campo")) else v),
                              Base = colDef(minWidth = 160, style = list(fontSize = "0.82em", color = "#6b7280")))),
-    if (nrow(es) == 0) p(strong(sprintf("Nenhum dos %s estudos do corpus da área cita %s.", num(r$n_est, 0), NOME)),
-                         " Por essa razão, o município constitui prioridade para a pesquisa de campo nesta área.")
+    if (nrow(es) == 0 && a == "setor-publico" && MUN_ID == 5101605)
+      p(strong(sprintf("Um dos %s estudos do corpus da área refere-se ao município com a grafia \"Baron Melgaço\" e, por isso, não entra na contagem, feita pelo nome oficial.", num(r$n_est, 0))))
+    else if (nrow(es) == 0) p(strong(sprintf("Nenhum dos %s estudos do corpus da área cita %s.", num(r$n_est, 0), NOME)))
     else tagList(p(strong(sprintf("Estudos do corpus da área que citam %s (%d):", NOME, nrow(es)))),
                  tags$ul(lapply(seq_len(nrow(es)), function(j) tags$li(
                    paste0(es$autores[j], " (", es$ano[j], "). "),
                    if (nchar(es$url[j]) > 0) a(href = es$url[j], target = "_blank", rel = "noopener", es$titulo[j]) else es$titulo[j])))),
+    if (MUN_ID %in% PRIORIDADE[[a]]) p(sprintf("O relatório da área recomenda priorizar %s na pesquisa de campo, em razão da escassez de informação documentada sobre o município.", NOME)),
     p(class = "nota-fonte", "A matriz completa, as citações e o método encontram-se em ",
       a(href = paste0("../revisao/", a, ".html"), paste("Revisão de literatura — área", c(economica = "econômica", infraestrutura = "de infraestrutura", `setor-publico` = "do setor público", sociodemografica = "sociodemográfica", ambiental = "ambiental")[[a]])), "."))
 }
@@ -140,7 +148,7 @@ res_rev <- bind_rows(lapply(names(AREAS_PERFIL), function(a) {
 }))
 ```
 
-As FOFAs municipais das cinco áreas-chave cruzam os itens de cada matriz com a evidência disponível para `r NOME`. Os status derivam das revisões sistemática e complementar e da tipologia municipal de cada área. Ressalta-se que **nenhum deles resulta de verificação em campo**; por essa razão, os itens classificados como INFERIDO constituem hipóteses a serem verificadas na pesquisa de campo.
+As FOFAs municipais das cinco áreas-chave cruzam os itens de cada matriz com a evidência disponível para `r NOME`. Os status derivam das revisões sistemática e complementar e da tipologia municipal de cada área. Ressalta-se que **nenhum deles resulta de verificação em campo**; por essa razão, os itens classificados como INFERIDO constituem hipóteses a serem verificadas na pesquisa de campo. O status refere-se ao tema do item. Quando a proposição menciona outro território, a evidência trata do mesmo tema no município, e não do fato ocorrido naquele território. A coluna "Base" cita até três fontes por item.
 
 ```{r}
 reactable(res_rev, compact = TRUE, sortable = FALSE, pagination = FALSE,

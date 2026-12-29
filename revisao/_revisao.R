@@ -16,10 +16,16 @@ ler_rev <- function(f, area = NULL) {
   p <- if (is.null(area)) file.path(DIR_REV, f) else file.path(DIR_REV, area, f)
   cc <- if (f == "prisma.csv") list(character = "valor_texto") else NULL
   x <- tibble::as_tibble(data.table::fread(p, encoding = "UTF-8", colClasses = cc))
-  mutate(x, across(where(is.character), ~ ifelse(is.na(.x), "", .x)))
+  # fread mantém dobradas as aspas internas do CSV; aqui voltam a ser simples
+  # a coluna inteiramente vazia é lida como lógica (NA) e também vira texto vazio, para que a página não mostre "NA"
+  mutate(x, across(where(\(v) is.character(v) || (is.logical(v) && all(is.na(v)))),
+                   ~ gsub('""', '"', ifelse(is.na(.x), "", as.character(.x)), fixed = TRUE)))
 }
 
 meta_rev <- function(area) { m <- ler_rev("metadados.csv", area); setNames(m$valor, m$chave) }
+
+# "1 item", "2 itens"
+quantos <- function(n, um, varios) paste(num_br(n), if (n == 1) um else varios)
 
 num_br <- function(x) format(x, big.mark = ".", decimal.mark = ",", trim = TRUE, scientific = FALSE)
 pct_br <- function(x, d = 1) paste0(formatC(100 * x, format = "f", digits = d, decimal.mark = ","), "%")

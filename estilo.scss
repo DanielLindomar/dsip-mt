@@ -153,6 +153,9 @@ g.serie:hover circle.pt { fill: #1E2761; }
 
 /* Logomarcas (v0.3.1) */
 .navbar-brand .navbar-logo { max-height: 30px; width: auto; }
+/* o logotipo nunca é cortado; em tela estreita, sai o título ao lado dele */
+.navbar-brand.navbar-brand-logo { flex-shrink: 0; margin-right: .5rem; }
+@media (max-width: 420px), (min-width: 992px) and (max-width: 1180px) { .navbar-brand-container .navbar-title { display: none; } }
 .nav-footer-right img { margin-left: .6rem; vertical-align: middle; }
 @media (max-width: 576px) { .nav-footer-right img { height: 30px !important; } }
 .logos-realizacao { display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; margin: 1rem 0 1.5rem; }

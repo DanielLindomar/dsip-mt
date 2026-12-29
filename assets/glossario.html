@@ -52,6 +52,9 @@
 </script>
 <div id="dica-grafico" role="tooltip" aria-hidden="true"></div>
 <script>
+// O quarto-nav.js trata o href de todo link como texto; nos links dentro de SVG ele é um objeto, e o script parava com erro.
+if (window.SVGAnimatedString && !SVGAnimatedString.prototype.replace)
+  SVGAnimatedString.prototype.replace = function (a, b) { return this.baseVal.replace(a, b); };
 // Dica imediata para elementos com data-tip (pontos, barras e linhas dos gráficos SVG; selos).
 (function () {
   var dica = document.getElementById("dica-grafico");
