@@ -1,5 +1,4 @@
 {
- "projeto_gee": "dsip-mt",
  "data_execucao": "2026-12-21",
  "earthengine_api": "1.7.56",
  "malha": "IBGE (geobr), arquivo municipios_mt.gpkg da Fase I; 141 municípios; arestas planas em EPSG:4326; sem simplificação",
@@ -53,31 +52,5 @@
    2001,
    2025
   ]
- },
- "tarefas": [
-  {
-   "nome": "gee_mapbiomas_anual_mt",
-   "id": "L7T7RAPC2YIK2M6LRYWQKOMI",
-   "enviada": "2026-12-21T14:45:39",
-   "estado": "SUCCEEDED",
-   "eecu_segundos": 84117.984375,
-   "fim": "2026-12-21T19:44:32.678819Z"
-  },
-  {
-   "nome": "gee_mapbiomas_agua_mensal_pn13",
-   "id": "KSXZHUUAPLU5DCTYLDYGUY45",
-   "enviada": "2026-12-21T14:45:43",
-   "estado": "SUCCEEDED",
-   "eecu_segundos": 120244.484375,
-   "fim": "2026-12-21T21:16:43.999737Z"
-  },
-  {
-   "nome": "gee_modis_queimada_anual_mt",
-   "id": "T5DJP7E6LSKHCADZLACJQGPH",
-   "enviada": "2026-12-21T14:46:19",
-   "estado": "SUCCEEDED",
-   "eecu_segundos": 417.2886657714844,
-   "fim": "2026-12-21T21:42:44.425857Z"
-  }
- ]
+ }
 }

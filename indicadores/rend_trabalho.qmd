@@ -1,0 +1,14 @@
+---
+title: "Rendimento médio do trabalho"
+description: "D1 — R$ de dezembro de 2024 por mês. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "rend_trabalho"
+```
+
+{{< include _indicador.qmd >}}
+

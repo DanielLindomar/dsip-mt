@@ -1,0 +1,157 @@
+dim,tema,id
+D1,Produção e renda,pib_real
+D1,Produção e renda,pib_real_pc
+D1,Produção e renda,pib_pc_rel_mt
+D1,Produção e renda,sh_agro_va
+D1,Produção e renda,sh_ind_va
+D1,Produção e renda,sh_serv_va
+D1,Produção e renda,sh_adespss_va
+D1,Produção e renda,vaf_part_mt
+D1,Emprego e trabalho,empregos_formais
+D1,Emprego e trabalho,remun_real_media
+D1,Emprego e trabalho,perc_superior
+D1,Emprego e trabalho,saldo_anual
+D1,Emprego e trabalho,rend_trabalho
+D1,Emprego e trabalho,trabalho_sem_registro
+D1,Empresas,numero_empresas
+D1,Empresas,empresas_por_1000_hab
+D1,Empresas,empresas_ativas
+D1,Empresas,empresas_ativas_por_1000_hab
+D1,Empresas,sh_mei_pct
+D1,Empresas,aberturas_por_1000_hab
+D1,Agropecuária,vbp_real_brl
+D1,Agropecuária,rebanho_bovino
+D1,Agropecuária,agricultura_familiar
+D1,Agropecuária,orientacao_tecnica
+D1,Agropecuária,lavoura_pct
+D1,Agropecuária,pastagem_pct
+D1,Agropecuária,pastagem_baixo_vigor_pct
+D1,Crédito e financiamento,credito_rural_total
+D1,Crédito e financiamento,credito_real_brl
+D1,Crédito e financiamento,pronaf_pct
+D1,Crédito e financiamento,bndes_pc
+D1,Mineração,cfem_real
+D1,Mineração,mineracao_km2
+D1,Desenvolvimento local,isdel_geral
+D1,Desenvolvimento local,luz_media
+D2,Comércio exterior,valor_exp_fob_usd
+D2,Comércio exterior,n_destinos_exp
+D2,Bioeconomia e produção animal,valor_bioeconomia_brl2024
+D2,Bioeconomia e produção animal,valor_aquicultura_brl2024
+D2,Bioeconomia e produção animal,peixes_kg
+D2,Bioeconomia e produção animal,mel_kg
+D2,Bioeconomia e produção animal,leite_mil_l
+D2,Bioeconomia e produção animal,pescadores_1000
+D2,Bioeconomia e produção animal,organicos
+D2,Áreas protegidas e assentamentos,area_protegida_total_ha
+D2,Áreas protegidas e assentamentos,assentamentos
+D2,Turismo,leitos_hospedagem
+D2,Turismo,leitos_hospedagem_por_1000_hab
+D2,Turismo,ocupados_turismo
+D2,Turismo,empresas_cadastur
+D2,Turismo,empregos_turismo
+D2,Turismo,visitas_nacionais_est
+D3,População,populacao
+D3,População,cagr_pop_2010_2025
+D3,População,taxa_urbanizacao
+D3,População,envelhecimento
+D3,"Renda, pobreza e assistência social",renda_dpc
+D3,"Renda, pobreza e assistência social",renda_ate_meio_sm
+D3,"Renda, pobreza e assistência social",cad_pobreza
+D3,"Renda, pobreza e assistência social",perc_pop_bf
+D3,"Renda, pobreza e assistência social",transf_pc_real
+D3,"Renda, pobreza e assistência social",taxa_pobreza_pct
+D3,"Renda, pobreza e assistência social",gini
+D3,"Renda, pobreza e assistência social",idhm
+D3,Ocupação,taxa_desocupacao_pct
+D3,Ocupação,taxa_participacao_pct
+D3,Educação,creche_0a3
+D3,Educação,analfabetismo
+D3,Educação,superior_completo
+D3,Educação,ideb_iniciais
+D3,Educação,ideb_finais
+D3,Educação,escolas_quadra
+D3,Educação,tempo_integral
+D3,Condições de saúde,tmi_suavizado
+D3,Condições de saúde,maes_menos20
+D3,Condições de saúde,mort_cronicas
+D3,Condições de saúde,taxa_mort_ext_100k
+D3,Condições de saúde,dengue_media5
+D3,Condições de saúde,hanseniase_media3
+D3,Condições de saúde,tuberculose_media3
+D3,Condições de saúde,pm25_media
+D3,Rede de saúde,cobertura_aps
+D3,Rede de saúde,icsap
+D3,Rede de saúde,medicos_mil
+D3,Rede de saúde,leitos_sus_per_1000
+D3,Rede de saúde,leitos_uti
+D3,Rede de saúde,tempo_saude_min
+D3,Violência,taxa_homicidios_100k
+D3,Violência,obitos_agressao_media3
+D3,Moradia,moradias_mcmv
+D4,Desmatamento e uso da terra,perc_desmatado_acum
+D4,Desmatamento e uso da terra,incremento_desmat_km2
+D4,Desmatamento e uso da terra,perc_veg_natural_remanescente
+D4,Desmatamento e uso da terra,taxa_antropizacao
+D4,Desmatamento e uso da terra,pivo_ha
+D4,Desmatamento e uso da terra,agrotoxicos
+D4,Proteção e regularização ambiental,perc_territorio_protegido
+D4,Proteção e regularização ambiental,perc_imoveis_analisados
+D4,Proteção e regularização ambiental,perc_imoveis_conformes
+D4,Proteção e regularização ambiental,embargos_ibama
+D4,Fogo,densidade_focos_por_1000km2
+D4,Fogo,area_queimada_km2
+D4,Fogo,area_queimada_pct
+D4,Fogo,queimada_nativa_pct
+D4,Fogo,queimado_3x_pct
+D4,Água,superficie_agua_km2
+D4,Água,superficie_agua_pct
+D4,Água,agua_natural_km2
+D4,Água,agua_antropica_km2
+D4,Água,demanda_agua
+D4,Água,barragens
+D4,"Clima, emissões e desastres",chuva_anual_mm
+D4,"Clima, emissões e desastres",chuva_desvio_pct
+D4,"Clima, emissões e desastres",emissoes
+D4,"Clima, emissões e desastres",desastres
+D5,Saneamento,agua_rede_censo
+D5,Saneamento,esgoto_rede_censo
+D5,Saneamento,lixo_coletado_censo
+D5,Saneamento,residuos_inadequados
+D5,Saneamento,idx_atend_agua_total
+D5,Saneamento,idx_coleta_esgoto
+D5,Saneamento,idx_perda_distrib
+D5,"Rodovias, vias e frota",rodovias_pav_sinfra
+D5,"Rodovias, vias e frota",rodovias_km_sinfra
+D5,"Rodovias, vias e frota",perc_pavimentado
+D5,"Rodovias, vias e frota",via_pavimentada
+D5,"Rodovias, vias e frota",frota_100hab
+D5,Energia,consumo_per_capita_kwh
+D5,Energia,geracao_distribuida
+D5,Telecomunicações,ibc
+D5,Telecomunicações,cobertura_4g5g_pct
+D5,Telecomunicações,cobertura_5g
+D5,Telecomunicações,banda_larga
+D5,Telecomunicações,internet_domicilio
+D5,Telecomunicações,internet_rural
+D5,Telecomunicações,cobertura_area_agricultavel
+D5,Serviços bancários,agencias_bancarias
+D6,Receita e autonomia,receita_pc_real
+D6,Receita e autonomia,autonomia_fiscal_pct
+D6,Receita e autonomia,dep_transferencias_pct
+D6,Receita e autonomia,dep_fpm_pct
+D6,Receita e autonomia,dep_icms_pct
+D6,Receita e autonomia,iptu_pc
+D6,Receita e autonomia,iss_pc
+D6,Receita e autonomia,emendas_especiais_pc
+D6,Despesa,despesa_pc_real
+D6,Despesa,perc_desp_saude
+D6,Despesa,perc_desp_educacao
+D6,"Mínimos constitucionais, pessoal e dívida",minimo_ensino
+D6,"Mínimos constitucionais, pessoal e dívida",minimo_saude
+D6,"Mínimos constitucionais, pessoal e dívida",pessoal_rcl
+D6,"Mínimos constitucionais, pessoal e dívida",divida_rcl
+D6,Pessoal e serviços da prefeitura,pessoal_mil_hab
+D6,Pessoal e serviços da prefeitura,pessoal_sem_vinculo
+D6,Pessoal e serviços da prefeitura,servicos_online
+D6,Desenvolvimento municipal,ifdm_geral

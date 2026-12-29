@@ -4,23 +4,49 @@ lightbox: true
 ---
 
 ::: {.faixa-versao}
-Relatório Parcial I — versão congelada de 08/07/2026. Os números provêm das bases tratadas da Fase I.
+Versão preliminar, destinada à equipe do projeto. Os números do texto e da tabela são calculados a partir das bases tratadas da Fase I, disponíveis no final da página. O relatório e as figuras correspondem ao documento em PDF indicado na seção Documentos.
 :::
 
 ## Principais resultados
 
-A marca fiscal do recorte é a fragilidade da arrecadação própria: em 2023, a autonomia fiscal média era de 11,7% em média simples, o que equivale a dizer que cerca de 88 de cada cem reais arrecadados provinham de fora do município, ante 25,0% no Polo Metropolitano. As transferências correntes respondiam, em média, por 78,2% da receita municipal, das quais o Fundo de Participação dos Municípios (FPM) representava 21,7%. Os casos extremos são Curvelândia (autonomia de 5,3% e dependência de FPM de 35,5%) e Glória D'Oeste (autonomia de 5,5%). O desenvolvimento institucional é inferior à média estadual: o IFDM geral médio de 2023 (0,632) fica abaixo do estado (0,649) e do Polo Metropolitano (0,722), com o componente de saúde (0,554) como elo mais frágil. A amplitude interna repete-se, com Rondonópolis na 5ª posição estadual e Poconé na 133ª.
-
-Fonte do texto: Síntese Executiva dos Relatórios Parciais I, Projeto DSIP-MT (julho de 2026).
-
-## Indicadores da dimensão no Pantanal Norte
-
 ```{r}
 #| include: false
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
+# números do texto, calculados das bases publicadas (arquivos/dados)
+a_fin <- ano_ref("autonomia_fiscal_pct"); fin <- do_ano(base_site("d6_financas.csv"), a_fin)
+# "de 9 dos 13 municípios" ou "de todos os 13 municípios"
+de_n <- function(n, total) if (n == total) paste("todos os", total) else paste(n, "dos", total)
+sem_dado <- function(v) { x <- sort(fin$municipio[is.na(fin[[v]])]); if (length(x) > 1) paste(paste(head(x, -1), collapse = ", "), "e", tail(x, 1)) else x }
+frase_sem <- { a <- sem_dado("autonomia_fiscal_pct"); b <- sem_dado("perc_desp_saude")
+  p <- c(if (length(a)) paste("de autonomia fiscal para", a), if (length(b)) paste("de despesa por função para", b))
+  if (length(p)) paste0("Não há valor ", paste(p, collapse = ", nem "), ".") else "" }
+n_pn_fin <- sum(!is.na(do_grupo(fin)$autonomia_fiscal_pct)); n_mt_fin <- sum(!is.na(fin$autonomia_fiscal_pct))
+fr <- do_grupo(fin); fr <- fr[order(fr$autonomia_fiscal_pct), ]
+fpm <- range(SER$ano[SER$indicador == "dep_fpm_pct" & SER$id_municipio %in% PN])
+ifd <- do_ano_ref(ULT$ultimos[ULT$ultimos$indicador == "ifdm_geral", ], "ifdm_geral"); a_ifd <- ano_ref("ifdm_geral")
+ifd$grupo <- MUN$grupo[match(ifd$id_municipio, MUN$id_municipio)]; ifd$pos <- rank(-ifd$valor, ties.method = "min"); ifd_pn <- do_grupo(ifd); ifd_pn <- ifd_pn[order(ifd_pn$pos), ]
+nome <- function(i) MUN$municipio[match(i, MUN$id_municipio)]
+comp <- ler(ds("ifdm_medias_pn13.csv"))
+cac <- function(a) { d <- base_site("d6_financas.csv"); d$perc_desp_educacao[d$municipio == "Cáceres" & d$ano == a] }
+# variação da autonomia no último ano, com e sem o ITBI, nos mesmos municípios do recorte
+itbi <- { s <- base_site("d6_financas.csv"); s <- s[s$id_municipio %in% PN & s$ano %in% c(a_fin - 1, a_fin) & !is.na(s$autonomia_fiscal_pct), c("id_municipio", "ano", "autonomia_fiscal_pct", "receita_total_nom")]
+  s <- merge(s, base_site("complementares/ind__fiscal_impostos_icms.csv")[, c("id_municipio", "ano", "itbi_nominal")]); s <- s[s$id_municipio %in% names(which(table(s$id_municipio) == 2)), ]
+  s$sem <- s$autonomia_fiscal_pct - 100 * ifelse(is.na(s$itbi_nominal), 0, s$itbi_nominal) / s$receita_total_nom
+  m <- aggregate(cbind(autonomia_fiscal_pct, sem) ~ ano, s, mean); list(n = length(unique(s$id_municipio)), de = m[[2]][1], para = m[[2]][2], dif = diff(m[[2]]), dif_sem = diff(m[[3]])) }
+p_roo <- { d <- do_ano(base_site("d3_demografico.csv"), ano_ref("populacao")); 100 * d$populacao[d$id_municipio == 5107602] / soma(d, "populacao") }
+exigir("menor autonomia em Curvelândia" = fr$municipio[1] == "Curvelândia", "maior dependência do FPM em Curvelândia" = extremo_pn(fin, "dep_fpm_pct")$municipio == "Curvelândia",
+       "autonomia abaixo do Polo" = media(fin, "autonomia_fiscal_pct") < media(fin, "autonomia_fiscal_pct", "polo"), "IFDM abaixo do estado e do Polo" = media(ifd, "valor") < media(ifd, "valor", "mt") && media(ifd, "valor", "mt") < media(ifd, "valor", "polo"),
+       "saúde como menor componente do IFDM" = comp$ano == a_ifd && comp$ifdm_saude < min(comp$ifdm_emprego_renda, comp$ifdm_educacao), "IFDM de 13 municípios" = nrow(ifd_pn) == 13,
+       "ITBI responde por parte da alta da autonomia" = itbi$dif > 0 && itbi$dif_sem > 0 && itbi$dif_sem < itbi$dif)
 ```
 
-A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae e não integram os Relatórios Parciais I.
+A marca fiscal do recorte é a fragilidade da arrecadação própria: em `r a_fin`, a autonomia fiscal, dada pela participação dos impostos municipais na receita corrente bruta, era de `r pct(media(fin, "autonomia_fiscal_pct"))` em média simples, o que equivale a dizer que cerca de `r num(100 - media(fin, "autonomia_fiscal_pct"))` de cada cem reais arrecadados não provinham de impostos municipais, ante autonomia de `r pct(media(fin, "autonomia_fiscal_pct", "polo"))` no Polo Metropolitano. As transferências correntes respondiam, em média, por `r pct(media(fin, "dep_transferencias_pct"))` da receita corrente bruta, e o Fundo de Participação dos Municípios (FPM), isoladamente, por `r pct(media(fin, "dep_fpm_pct"))`. O caso extremo é Curvelândia, com a menor autonomia (`r pct(fr$autonomia_fiscal_pct[1])`) e a maior dependência do FPM (`r pct(fr$dep_fpm_pct[1])`) do recorte; a segunda menor autonomia é a de `r fr$municipio[2]` (`r pct(fr$autonomia_fiscal_pct[2])`). O desenvolvimento municipal medido pelo Índice FIRJAN de Desenvolvimento Municipal (IFDM) é inferior à média estadual: o IFDM geral médio de `r a_ifd` (`r num(media(ifd, "valor"), 3)`) fica abaixo do estado (`r num(media(ifd, "valor", "mt"), 3)`) e do Polo Metropolitano (`r num(media(ifd, "valor", "polo"), 3)`), com o componente de saúde (`r num(comp$ifdm_saude, 3)`) como elo mais frágil. A amplitude interna repete-se, com `r nome(ifd_pn$id_municipio[1])` na `r ifd_pn$pos[1]`ª posição estadual e `r nome(ifd_pn$id_municipio[13])` na `r ifd_pn$pos[13]`ª.
+
+Texto elaborado com base na Síntese Executiva dos Relatórios Parciais I do Projeto DSIP-MT, com os números calculados a partir das bases tratadas da Fase I e, quando há ano posterior, das [séries atualizadas](../dados/index.qmd#series-atualizadas). Os relatórios mantêm o ano de referência original, e por isso alguns valores desta página podem diferir dos seus.
+
+## Indicadores da dimensão no Pantanal Norte
+
+A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [COMPL]{.selo-compl} constituem dados complementares coletados em dezembro de 2026 nas fontes oficiais indicadas na nota de cada um e não integram os Relatórios Parciais I.
 
 ```{r}
 resumo_dimensao("D6")
@@ -29,8 +55,8 @@ resumo_dimensao("D6")
 
 ## Documentos
 
-- [Relatório Parcial I — Gestão pública (PGPM) (PDF, 27 páginas)](../arquivos/relatorios/D6_PGPM_Parcial_I_v1_20260614.pdf)
-- [Notas metodológicas — PGPM (PDF, 11 páginas)](../arquivos/relatorios/NOTAS_D6_PGPM.pdf)
+- `r link_pdf("D6_PGPM_Parcial_I_v1_20260614.pdf", "Relatório Parcial I — Gestão pública (PGPM)")`
+- `r link_pdf("NOTAS_D6_PGPM.pdf", "Notas metodológicas — PGPM")`
 
 ## Figuras do relatório
 
@@ -70,11 +96,15 @@ cat("```{=html}\n<div class=\"galeria\">\n", paste(itens, collapse = "\n"),
 
 Esta seção sintetiza as limitações registradas nas notas metodológicas da dimensão, cujo texto integral se encontra no documento em PDF correspondente.
 
-A declaração ao Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (Siconfi) é facultativa. Em 2023, 138 dos 141 municípios de Mato Grosso realizaram a declaração; Santo Antônio do Leverger não a efetuou, e o recorte apresenta, nesse ano, n = 12, sem imputação. Uma vez que Rondonópolis responde por cerca de 53% da população do recorte, as médias ponderadas refletem principalmente esse município, razão pela qual se reportam médias simples e ponderadas, com e sem Rondonópolis.
+As finanças provêm das declarações dos municípios ao Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (Siconfi), sem imputação de valores ausentes. Em `r a_fin`, a autonomia fiscal pôde ser calculada para `r de_n(n_mt_fin, 141)` municípios de Mato Grosso e para `r de_n(n_pn_fin, 13)` municípios do recorte. `r frase_sem` Uma vez que Rondonópolis responde por `r pct(p_roo, 0)` da população do recorte, as médias ponderadas refletem principalmente esse município, razão pela qual se utilizam médias simples.
 
-Os valores reais existem apenas a partir de 2002, limite do deflator INPC, e a despesa por função, somente a partir de 2013. As finanças e o Índice Firjan de Desenvolvimento Municipal (IFDM) apresentam cortes temporais distintos — finanças desde 1989, 2002 ou 2013, conforme o indicador, e IFDM de 2013 a 2023 —, de modo que o ano de cada indicador deve ser citado em tabelas e figuras. O IFDM, por constituir índice entre 0 e 1, é agregado por média simples, e nunca por média ponderada pela população. Constatou-se, posteriormente, que a dependência do Fundo de Participação dos Municípios (FPM) apresenta quebra de classificação em 2022 na base, razão pela qual este *site* apresenta a série apenas até 2021.
+Os valores reais, em reais de dezembro de 2024 (INPC), foram calculados a partir de 2002, e a despesa por função, a partir de 2013; a fonte tem dados anteriores, não calculados nesta versão. A população de 2023, usada nos valores por habitante, repete a do Censo 2022. As finanças e o Índice Firjan de Desenvolvimento Municipal (IFDM) apresentam cortes temporais distintos — finanças desde 1989, 2002 ou 2013, conforme o indicador, e IFDM de 2013 a 2023 —, de modo que o ano de cada indicador deve ser citado em tabelas e figuras. O IFDM mede o desenvolvimento socioeconômico do município, e não o desempenho da prefeitura. Por constituir índice entre 0 e 1, é agregado por média simples, e nunca por média ponderada pela população. A dependência do Fundo de Participação dos Municípios (FPM) é calculada com a cota-parte bruta, antes da retenção para o FUNDEB, e a série do recorte abrange os anos de `r fpm[1]` a `r fpm[2]`.
 
-A autonomia fiscal e os indicadores de dependência constituem razões da receita corrente e não mensuram a capacidade de investimento nem a qualidade do gasto. De modo análogo, a despesa por função reflete a execução orçamentária, e não os pisos legais; os percentuais de saúde e de educação não indicam, por si, o cumprimento dos mínimos constitucionais de 15% e 25%, respectivamente.
+Entre `r a_fin - 1` e `r a_fin`, a autonomia fiscal média dos `r itbi$n` municípios do recorte com valor nos dois anos passou de `r pct(itbi$de)` para `r pct(itbi$para)`. Do acréscimo de `r num(itbi$dif, 1)` ponto percentual, `r num(itbi$dif - itbi$dif_sem, 1)` provém do Imposto sobre a Transmissão de Bens Imóveis (ITBI), cuja arrecadação oscila com poucas transações de valor elevado, o que recomenda cautela na leitura dessa variação como tendência.
+
+A autonomia fiscal e os indicadores de dependência constituem razões da receita corrente e não mensuram a capacidade de investimento nem a qualidade do gasto. De modo análogo, a despesa por função reflete a execução orçamentária, e não os pisos legais; os percentuais de saúde e de educação não indicam, por si, o cumprimento dos mínimos constitucionais de 15% e 25%, respectivamente. Em Cáceres, a despesa em educação de 2022 a 2024 (`r pct(cac(2022))`, `r pct(cac(2023))` e `r pct(cac(2024))` da despesa total) inclui o ensino que o município declarou na função Cultura.
+
+O cumprimento dos mínimos constitucionais, a despesa com pessoal e a dívida consolidada constam da tabela com os percentuais declarados pelos próprios municípios ao Sistema de Informações sobre Orçamentos Públicos em Educação (SIOPE), ao Sistema de Informações sobre Orçamentos Públicos em Saúde (SIOPS) e ao Siconfi. O Tribunal de Contas, a quem cabe a apuração, pode chegar a valores diferentes.
 
 ## Dados desta dimensão
 
@@ -82,35 +112,7 @@ As bases tratadas da Fase I são disponibilizadas em formato CSV (UTF-8), e as r
 
 ```{r}
 #| results: asis
-dim_pref <- "d6_"
-dir_dados <- "../arquivos/dados"
-arqs <- sort(list.files(dir_dados, pattern = paste0("^", dim_pref, ".*\\.csv$")))
-
-cat_path <- file.path(dir_dados, "CATALOGO_BASES_TRATADAS.csv")
-cat_df <- if (file.exists(cat_path)) {
-  utils::read.csv(cat_path, fileEncoding = "UTF-8", stringsAsFactors = FALSE)
-} else NULL
-
-fmt_int <- function(x) format(x, big.mark = ".", decimal.mark = ",", scientific = FALSE, trim = TRUE)
-linhas <- vapply(arqs, function(a) {
-  info <- if (!is.null(cat_df)) cat_df[cat_df$arquivo == a, , drop = FALSE] else NULL
-  tam <- file.size(file.path(dir_dados, a)) / 1024^2
-  partes <- character(0)
-  if (!is.null(info) && nrow(info) == 1) {
-    partes <- c(partes, paste0(fmt_int(info$n_linhas), " linhas"))
-    if (nzchar(info$anos_min_max)) partes <- c(partes, info$anos_min_max)
-  }
-  partes <- c(partes, if (tam < 1) paste0(round(tam * 1024), " KB") else
-    paste0(format(round(tam, 1), nsmall = 1, decimal.mark = ","), " MB"))
-  paste0("- [", a, "](", dir_dados, "/", a, ") — ", paste(partes, collapse = "; "))
-}, character(1))
-
-dic <- paste0("dicionarios/dicionario_D6.csv")
-if (file.exists(file.path(dir_dados, dic))) {
-  linhas <- c(linhas, paste0("- [dicionario_D6.csv](", dir_dados, "/", dic,
-                             ") — dicionário de variáveis da dimensão"))
-}
-cat(paste(linhas, collapse = "\n"), "\n", sep = "")
+lista_bases("D6")
 ```
 
 A base `d6_ifdm.csv`, citada nas notas metodológicas, não é distribuída neste site.

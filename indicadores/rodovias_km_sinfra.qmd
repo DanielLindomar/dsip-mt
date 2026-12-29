@@ -1,0 +1,14 @@
+---
+title: "Extensão das rodovias estaduais e federais"
+description: "D5 — km. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "rodovias_km_sinfra"
+```
+
+{{< include _indicador.qmd >}}
+

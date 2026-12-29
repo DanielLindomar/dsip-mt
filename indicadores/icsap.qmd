@@ -1,0 +1,14 @@
+---
+title: "Internações por condições sensíveis à atenção primária"
+description: "D3 — % das internações. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "icsap"
+```
+
+{{< include _indicador.qmd >}}
+

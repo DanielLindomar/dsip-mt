@@ -1,0 +1,14 @@
+---
+title: "Produtores orgânicos cadastrados"
+description: "D2 — produtores. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "organicos"
+```
+
+{{< include _indicador.qmd >}}
+

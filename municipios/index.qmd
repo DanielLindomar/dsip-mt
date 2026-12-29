@@ -32,7 +32,7 @@ div(class = "cartoes", lapply(seq_len(nrow(m13)), cartao))
 
 ## Os 13 municípios lado a lado
 
-A tabela apresenta o último valor disponível de cada indicador-chave, e a ordenação pode ser alterada pelo cabeçalho das colunas.
+A tabela apresenta os indicadores-chave no ano de referência, indicado no cabeçalho de cada coluna. Quando o município não tem dado nesse ano, a célula traz o último valor disponível e o ano a que se refere. A ordenação pode ser alterada pelo cabeçalho das colunas.
 
 ```{r}
 ids <- IND$id[IND$kpi == 1]
@@ -44,9 +44,11 @@ for (id in ids) {
 }
 cols <- lapply(ids, function(id) {
   r <- info_ind(id)
-  colDef(name = paste0(r$rotulo, " (", ULT$ano_ref$ano_ref[ULT$ano_ref$indicador == id], ")"),
+  ar <- ano_ref(id)
+  anos <- sapply(tab$id_municipio, function(x) as.integer(ultimo(id, x)$ano))
+  colDef(name = if (is.na(ar)) r$rotulo else paste0(r$rotulo, " (", ar, ")"),
          align = "right", minWidth = 110,
-         cell = function(v) fmt_valor(v, r$fmt))
+         cell = function(v, i) paste0(fmt_valor(v, r$fmt), if (!is.na(v) && !is.na(ar) && !anos[i] %in% ar) paste0(" (", anos[i], ")")))
 })
 names(cols) <- sapply(ids, function(id) info_ind(id)$rotulo)
 cols$id_municipio <- colDef(show = FALSE)

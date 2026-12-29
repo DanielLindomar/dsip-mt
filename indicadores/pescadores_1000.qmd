@@ -1,0 +1,14 @@
+---
+title: "Pescadores com registro"
+description: "D2 — por 1.000 hab. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "pescadores_1000"
+```
+
+{{< include _indicador.qmd >}}
+

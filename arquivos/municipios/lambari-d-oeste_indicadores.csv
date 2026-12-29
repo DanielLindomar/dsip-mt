@@ -25,18 +25,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2023,16.49
 5105234,Lambari D'Oeste,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2024,32.18
 5105234,Lambari D'Oeste,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2025,23.38
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2013,23098156.66
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2014,38465593.02
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2015,27112564.72
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2016,19200289.23
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2017,25240992.67
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2018,38908080.09
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2019,11769427.76
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2020,17025824.61
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2021,37848418.17
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2022,22134299.38
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2023,21551835.99
-5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2024,12521209.23
+5105234,Lambari D'Oeste,D1,agricultura_familiar,Estabelecimentos da agricultura familiar,% dos estabelecimentos,2017,60.85
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2002,385.94
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2003,268.87
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2004,430.3
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2005,417.74
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2006,530.34
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2007,1828.86
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2008,0
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2009,68.78
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2010,458.82
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2011,1464.44
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2012,1388.81
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2013,2996.51
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2014,4897.59
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2015,3181.06
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2016,1220.75
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2017,2029.91
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2018,2459.13
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2019,743.48
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2020,540.9
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2021,563.67
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2022,85.52
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2023,177.26
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2024,460.41
+5105234,Lambari D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2025,3301.06
+5105234,Lambari D'Oeste,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2022,6568.74
+5105234,Lambari D'Oeste,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2023,4840.53
+5105234,Lambari D'Oeste,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2024,9157.77
+5105234,Lambari D'Oeste,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2025,10381.3
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2013,23098156.66
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2014,38465593.02
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2015,27112564.72
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2016,19200289.23
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2017,25240992.67
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2018,38908080.09
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2019,11769427.76
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2020,17025824.61
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2021,37848418.17
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2022,22134299.38
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2023,21551835.99
+5105234,Lambari D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2024,12521209.23
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2013,40745730.4
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2014,51146945.32
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2015,52614125.3
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2016,28904354.66
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2017,38711978.43
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2018,46077789.42
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2019,42252570.86
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2020,41337055.5
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2021,65371275.26
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2022,54999445.36
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2023,65044436.95
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2024,38399109.58
+5105234,Lambari D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2025,43474818.09
 5105234,Lambari D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2000,299
 5105234,Lambari D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2001,391
 5105234,Lambari D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2002,424
@@ -62,24 +104,25 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2022,1426
 5105234,Lambari D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2023,1424
 5105234,Lambari D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2024,1436
+5105234,Lambari D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2025,1605
 5105234,Lambari D'Oeste,D1,empresas_ativas,Empresas ativas (CNPJ),estabelecimentos ativos,2026,526
 5105234,Lambari D'Oeste,D1,empresas_ativas_por_1000_hab,Empresas ativas por mil habitantes,por 1.000 hab.,2026,112.8
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2006,10.18
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2007,10.88
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2008,12.73
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2009,13.44
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2010,13.44
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2011,13.29
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2012,12.25
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2013,11.16
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2014,12.09
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2015,12.14
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2016,12.18
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2017,12.74
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2018,11.39
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,12.74
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,14.06
-5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,14.41
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2006,10.18
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2007,10.88
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2008,12.73
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2009,13.44
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2010,13.44
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2011,13.29
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2012,12.25
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2013,11.16
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2014,12.09
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2015,12.14
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2016,12.18
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2017,12.74
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2018,11.39
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2019,12.74
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2020,14.06
+5105234,Lambari D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2021,14.41
 5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1985,0.0266
 5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1986,0.0267
 5105234,Lambari D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1987,0.0673
@@ -175,22 +218,23 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2023,0
 5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2024,0
 5105234,Lambari D'Oeste,D1,mineracao_km2,Área de mineração,km²,2025,0
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2006,36
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2007,53
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2008,64
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2009,68
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2010,73
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2011,73
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2012,68
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2013,63
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2014,69
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2015,70
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2016,71
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2017,75
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2018,69
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2019,78
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2020,87
-5105234,Lambari D'Oeste,D1,numero_empresas,Empresas formais,empresas,2021,90
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2006,36
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2007,53
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2008,64
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2009,68
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2010,73
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2011,73
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2012,68
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2013,63
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2014,69
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2015,70
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2016,71
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2017,75
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2018,69
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2019,78
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2020,87
+5105234,Lambari D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2021,90
+5105234,Lambari D'Oeste,D1,orientacao_tecnica,Estabelecimentos com orientação técnica,% dos estabelecimentos,2017,16.27
 5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,64.5942
 5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,64.8793
 5105234,Lambari D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,60.0669
@@ -277,6 +321,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2022,11.5007012622721
 5105234,Lambari D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2023,14.8174157303371
 5105234,Lambari D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2024,13.7186629526462
+5105234,Lambari D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2025,14.7040498442
 5105234,Lambari D'Oeste,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2002,119.8
 5105234,Lambari D'Oeste,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2003,123.1
 5105234,Lambari D'Oeste,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2004,120.3
@@ -343,6 +388,19 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2021,46601.2
 5105234,Lambari D'Oeste,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2022,62341.76
 5105234,Lambari D'Oeste,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2023,61756.63
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2013,12.04
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2014,10.86
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2015,12.88
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2016,9.97
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2017,12.62
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2018,9.55
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2019,11.39
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2020,12.99
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2021,14.86
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2022,16.9
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2023,15.63
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2024,16.45
+5105234,Lambari D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2025,15.66
 5105234,Lambari D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2000,96000
 5105234,Lambari D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2001,115024
 5105234,Lambari D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2002,112419
@@ -368,48 +426,53 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2022,186920
 5105234,Lambari D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2023,177888
 5105234,Lambari D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2024,159272
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2002,1856.67
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2003,1897.51
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2004,1856.76
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2005,2041.74
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2006,2278.09
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2007,2316.05
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2008,2423.03
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2009,2646.81
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2010,2427.21
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2011,2533.42
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2012,2762.87
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2013,2923.37
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2014,2980.09
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2015,2967.93
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2016,3103.58
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2017,3167.27
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2018,3118.62
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2019,3114.05
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2020,2909.58
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2021,2768.71
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2022,2882.94
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2023,2652.99
-5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2024,2847.81
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2007,-1581
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2008,-150
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2009,-87
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2010,-29
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2011,-225
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2012,29
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2013,4
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2014,47
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2015,-71
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2016,17
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2017,-44
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2018,-259
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2019,-19
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2020,7
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2021,125
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2022,60
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2023,0
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2024,21
-5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2025,383
+5105234,Lambari D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2025,159391
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2000,2028.91
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2001,1950.28
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2002,1856.67
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2003,1897.51
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2004,1856.76
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2005,2054.38
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2006,2285.07
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2007,2320.18
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2008,2437.64
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2009,2696.15
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2010,2497.93
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2011,2614.55
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2012,2826.46
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2013,3001.25
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2014,3088.55
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2015,3111.95
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2016,3246.06
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2017,3323.29
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2018,3259.3
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2019,3301.81
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2020,3085.52
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2021,2919.3
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2022,3071.6
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2023,3012.65
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2024,3209.92
+5105234,Lambari D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2025,3421.06
+5105234,Lambari D'Oeste,D1,rend_trabalho,Rendimento médio do trabalho,R$ de dezembro de 2024 por mês,2022,2339.23
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2007,-1581
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2008,-150
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2009,-87
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2010,-29
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2011,-225
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2012,29
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2013,4
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2014,47
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2015,-71
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2016,17
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2017,-44
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2018,-259
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2019,-19
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2020,7
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2021,125
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2022,60
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2023,0
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2024,21
+5105234,Lambari D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2025,51
 5105234,Lambari D'Oeste,D1,sh_adespss_va,Participação da administração pública no VAB,%,2002,16.1
 5105234,Lambari D'Oeste,D1,sh_adespss_va,Participação da administração pública no VAB,%,2003,12.58
 5105234,Lambari D'Oeste,D1,sh_adespss_va,Participação da administração pública no VAB,%,2004,10.79
@@ -491,97 +554,200 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D1,sh_serv_va,Participação dos serviços no VAB,%,2019,11.76
 5105234,Lambari D'Oeste,D1,sh_serv_va,Participação dos serviços no VAB,%,2020,11.78
 5105234,Lambari D'Oeste,D1,sh_serv_va,Participação dos serviços no VAB,%,2021,11.24
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,155756.87
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,175638.76
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,199094.76
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,168699.04
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,280906.46
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,218781.03
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,206329.14
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,226657.4
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,201959.16
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,198321.85
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,200585.79
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,248479.03
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,226760.93
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,212696.03
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,113884.53
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,137897.68
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,146761.41
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,222595.43
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,175200.87
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,194523.17
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,188193.24
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,222341.26
-5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,225503.99
-5105234,Lambari D'Oeste,D2,area_protegida_total_ha,Área protegida (UC + TI),hectares,2019,0
+5105234,Lambari D'Oeste,D1,trabalho_sem_registro,Trabalho sem registro,% dos ocupados,2022,27.7
+5105234,Lambari D'Oeste,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2022,0.1485
+5105234,Lambari D'Oeste,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2023,0.1401
+5105234,Lambari D'Oeste,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2024,0.1703
+5105234,Lambari D'Oeste,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2025,0.1653
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2000,33795.41
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2001,43396.98
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,80934.77
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,91165.84
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,104020.05
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,89010.77
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,144707.32
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,114018.73
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,108211.59
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,118961.88
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,106140.75
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,104602.56
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,104370.71
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,128250.36
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,118999.86
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,112188.4
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,60193
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,72184.95
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,77634.42
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,114767.59
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,91040.72
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,100198.47
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,98400.72
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,111842.99
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,113653.01
+5105234,Lambari D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2025,202340.09
+5105234,Lambari D'Oeste,D2,area_protegida_total_ha,Área protegida (UC e TI),hectares,2026,0
+5105234,Lambari D'Oeste,D2,assentamentos,Projetos de assentamento,projetos,2026,0
 5105234,Lambari D'Oeste,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2017,3
-5105234,Lambari D'Oeste,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2019,2
 5105234,Lambari D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2020,3
 5105234,Lambari D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2021,1
 5105234,Lambari D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2022,2
 5105234,Lambari D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2023,2
 5105234,Lambari D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2024,1
-5105234,Lambari D'Oeste,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2020,165
-5105234,Lambari D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2020,26.67
-5105234,Lambari D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2021,0
-5105234,Lambari D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2022,0
-5105234,Lambari D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2023,0
-5105234,Lambari D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2024,0
-5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2000,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2002,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2003,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2004,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2005,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2006,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2007,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2008,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2009,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2010,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2011,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2012,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2013,0
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2014,3003047
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2015,3072818
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2016,642985
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2017,442129
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2018,667719
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2019,703254
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2020,69735
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2021,79417
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2022,178189
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2023,362498
-5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2024,282000
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2002,492703
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2003,396061
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2004,376136
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2005,947323
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2006,564908
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2007,844936
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2008,1160875
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2009,1213804
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2010,981011
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2011,1360097
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2012,1547463
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2013,1291267
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2014,4271078
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2015,4572290
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2016,1917157
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2017,1472319
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2018,4377890
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2019,3056347
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2020,2473706
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2021,738925
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2022,3965790
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2023,1353605
-5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2024,1802000
-5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2000,0
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2013,3862
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2014,4178
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2015,4349
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2016,2961
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2017,3255
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2018,2455
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2019,2263
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2020,2042
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2021,1975
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2022,1977
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2023,1645
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2024,1404
+5105234,Lambari D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2025,806
+5105234,Lambari D'Oeste,D2,leitos_hospedagem,Leitos em meios de hospedagem,leitos,2026,0
+5105234,Lambari D'Oeste,D2,leitos_hospedagem_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2026,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2013,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2014,100
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2015,100
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2016,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2017,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2018,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2019,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2020,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2021,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2022,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2023,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2024,0
+5105234,Lambari D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2025,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2000,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2001,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2002,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2003,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2004,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2005,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2006,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2007,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2008,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2009,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2010,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2011,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2012,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2013,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2014,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2015,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2016,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2017,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2018,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2019,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2020,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2021,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2022,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2023,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2024,0
+5105234,Lambari D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2025,0
+5105234,Lambari D'Oeste,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2022,1.88
+5105234,Lambari D'Oeste,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2023,2.3
+5105234,Lambari D'Oeste,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2024,1.69
+5105234,Lambari D'Oeste,D2,organicos,Produtores orgânicos cadastrados,produtores,2026,0
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2014,214650
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2015,195285
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2016,43607
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2017,30605
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2018,39786
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2019,43764
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2020,5000
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2021,5650
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2022,13500
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2023,24800
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2024,18461
+5105234,Lambari D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2025,27272
+5105234,Lambari D'Oeste,D2,pescadores_1000,Pescadores com registro,por 1.000 hab.,2025,2.574
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2013,0
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2014,3003047
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2015,3072818
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2016,642985
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2017,442129
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2018,667719
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2019,703254
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2020,69735
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2021,79417
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2022,178189
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2023,362498
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2024,282000
+5105234,Lambari D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2025,412906
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2013,1291267
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2014,4271078
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2015,4572290
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2016,1917157
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2017,1472319
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2018,4377890
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2019,3056347
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2020,2473706
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2021,738925
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2022,3965790
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2023,1353605
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2024,1802000
+5105234,Lambari D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2025,3562154
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2000,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2001,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2002,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2003,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2004,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2005,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2006,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2007,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2008,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2009,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2010,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2011,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2012,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2013,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2014,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2015,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2016,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2017,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2018,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2019,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2020,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2021,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2022,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2023,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2024,0
+5105234,Lambari D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2025,0
 5105234,Lambari D'Oeste,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2017,4903
-5105234,Lambari D'Oeste,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2019,4903
+5105234,Lambari D'Oeste,D3,analfabetismo,Analfabetismo,% das pessoas de 15 anos ou mais,2022,15.06
+5105234,Lambari D'Oeste,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2023,30.71
+5105234,Lambari D'Oeste,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2024,28.7
+5105234,Lambari D'Oeste,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2025,23.47
 5105234,Lambari D'Oeste,D3,cagr_pop_2010_2025,Crescimento populacional 2010–2025,% ao ano,2025,-1.01
+5105234,Lambari D'Oeste,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2022,100
+5105234,Lambari D'Oeste,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2023,100
+5105234,Lambari D'Oeste,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2024,100
+5105234,Lambari D'Oeste,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2025,100
+5105234,Lambari D'Oeste,D3,creche_0a3,Crianças de 0 a 3 anos na escola ou creche,%,2022,8.85
+5105234,Lambari D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2018,20.51
+5105234,Lambari D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2019,40.45
+5105234,Lambari D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2020,186.15
+5105234,Lambari D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2021,242.63
+5105234,Lambari D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2022,258.49
+5105234,Lambari D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2023,280.81
+5105234,Lambari D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2024,852.78
+5105234,Lambari D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2025,1653.97
+5105234,Lambari D'Oeste,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2010,31.67
+5105234,Lambari D'Oeste,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2022,59.37
+5105234,Lambari D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2019,100
+5105234,Lambari D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2020,100
+5105234,Lambari D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2021,100
+5105234,Lambari D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2022,80
+5105234,Lambari D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2023,80
+5105234,Lambari D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2024,80
+5105234,Lambari D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2025,80
 5105234,Lambari D'Oeste,D3,gini,Índice de Gini,índice 0–1,1991,0.55
 5105234,Lambari D'Oeste,D3,gini,Índice de Gini,índice 0–1,2000,0.51
 5105234,Lambari D'Oeste,D3,gini,Índice de Gini,índice 0–1,2010,0.48
+5105234,Lambari D'Oeste,D3,icsap,Internações por condições sensíveis à atenção primária,% das internações,2025,11.89
 5105234,Lambari D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2005,2.9
 5105234,Lambari D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2007,3.2
 5105234,Lambari D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2009,4.1
@@ -592,6 +758,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2019,4.4
 5105234,Lambari D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2021,4.7
 5105234,Lambari D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2023,4.5
+5105234,Lambari D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2025,4.2
 5105234,Lambari D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2005,2.7
 5105234,Lambari D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2007,3.3
 5105234,Lambari D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2009,4
@@ -602,12 +769,57 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2019,5.4
 5105234,Lambari D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2021,5.1
 5105234,Lambari D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2023,5.4
+5105234,Lambari D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2025,5.1
+5105234,Lambari D'Oeste,D3,idhm,IDHM,índice 0–1,1991,0.262
 5105234,Lambari D'Oeste,D3,idhm,IDHM,índice 0–1,2000,0.472
 5105234,Lambari D'Oeste,D3,idhm,IDHM,índice 0–1,2010,0.627
 5105234,Lambari D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2010,0
 5105234,Lambari D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2015,0
 5105234,Lambari D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2020,0
 5105234,Lambari D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2023,0
+5105234,Lambari D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2024,0
+5105234,Lambari D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2025,0
+5105234,Lambari D'Oeste,D3,leitos_uti,Leitos de UTI,leitos,2015,0
+5105234,Lambari D'Oeste,D3,leitos_uti,Leitos de UTI,leitos,2020,0
+5105234,Lambari D'Oeste,D3,leitos_uti,Leitos de UTI,leitos,2023,0
+5105234,Lambari D'Oeste,D3,leitos_uti,Leitos de UTI,leitos,2024,0
+5105234,Lambari D'Oeste,D3,leitos_uti,Leitos de UTI,leitos,2025,0
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2000,40.35
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2001,30.85
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2002,40.3
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2003,26.56
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2004,25.29
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2005,26.89
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2006,27.03
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2007,22.22
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2008,28.21
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2009,25.29
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2010,22.54
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2011,27.69
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2012,17.11
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2013,26.25
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2014,18.52
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2015,18.97
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2016,18.42
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2017,22.67
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2018,23.96
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2019,14.67
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2020,13.51
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2021,13.58
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2022,20.63
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2023,9.21
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2024,20.69
+5105234,Lambari D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2025,18.84
+5105234,Lambari D'Oeste,D3,medicos_mil,Médicos,por 1.000 hab.,2015,0.52
+5105234,Lambari D'Oeste,D3,medicos_mil,Médicos,por 1.000 hab.,2020,0
+5105234,Lambari D'Oeste,D3,medicos_mil,Médicos,por 1.000 hab.,2023,0.42
+5105234,Lambari D'Oeste,D3,medicos_mil,Médicos,por 1.000 hab.,2024,0.64
+5105234,Lambari D'Oeste,D3,medicos_mil,Médicos,por 1.000 hab.,2025,0.64
+5105234,Lambari D'Oeste,D3,moradias_mcmv,"Moradias subsidiadas do Minha Casa, Minha Vida",por 1.000 domicílios,2026,18.57
+5105234,Lambari D'Oeste,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2019,238.1
+5105234,Lambari D'Oeste,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2022,277.7
+5105234,Lambari D'Oeste,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2025,338.9
+5105234,Lambari D'Oeste,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2025,42.3
 5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2013,7.92
 5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2014,8.11
 5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2015,7.94
@@ -617,34 +829,37 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2019,7.84
 5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2020,7.47
 5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,7.43
-5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,13.67
-5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,13.07
-5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,12.32
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,15.3032
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,18.5309
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,14.7876
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,18.7224
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,24.0703
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,19.606
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,25.1608
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,25.2055
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,18.8824
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,27.3786
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,15.4085
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,15.4042
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,21.7743
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,14.172
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,16.2085
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.8111
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,15.0609
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,14.5718
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,13.3158
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,16.1853
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,12.9021
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,16.0215
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,24.0978
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,14.5913
-5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,17.0843
+5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,14.05
+5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,13.49
+5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,12.7
+5105234,Lambari D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2025,10.79
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,17.1679
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,17.4785
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,17.4217
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,19.0552
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,22.3621
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,20.6974
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,28.903
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,25.1052
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,19.7284
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,26.707
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,14.9879
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,14.4721
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,20.6067
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,13.9736
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,16.5314
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,13.4094
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,17.1379
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,16.6272
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,17.1376
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,16.1669
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,15.1654
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,17.4519
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,23.2699
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,16.2111
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,19.8126
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2023,19.4176
+5105234,Lambari D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2024,29.8664
 5105234,Lambari D'Oeste,D3,populacao,População,habitantes,2000,4690
 5105234,Lambari D'Oeste,D3,populacao,População,habitantes,2001,4456
 5105234,Lambari D'Oeste,D3,populacao,População,habitantes,2002,4332
@@ -671,6 +886,9 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D3,populacao,População,habitantes,2023,4790
 5105234,Lambari D'Oeste,D3,populacao,População,habitantes,2024,4724
 5105234,Lambari D'Oeste,D3,populacao,População,habitantes,2025,4662
+5105234,Lambari D'Oeste,D3,renda_ate_meio_sm,População com renda de até meio salário mínimo por pessoa,% dos moradores,2022,24.04
+5105234,Lambari D'Oeste,D3,renda_dpc,Rendimento domiciliar por pessoa,R$ de dezembro de 2024 por mês,2022,1265.92
+5105234,Lambari D'Oeste,D3,superior_completo,Ensino superior completo,% das pessoas de 25 anos ou mais,2022,10.36
 5105234,Lambari D'Oeste,D3,taxa_desocupacao_pct,Taxa de desocupação (Censo 2022),% da força de trabalho,2022,3.7
 5105234,Lambari D'Oeste,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2018,0
 5105234,Lambari D'Oeste,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2019,0
@@ -700,45 +918,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2020,48.5
 5105234,Lambari D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2021,80.1
 5105234,Lambari D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,125.3
+5105234,Lambari D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2023,146.1
+5105234,Lambari D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2024,211.7
+5105234,Lambari D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2025,107.3
 5105234,Lambari D'Oeste,D3,taxa_participacao_pct,Taxa de participação na força de trabalho (Censo 2022),%,2022,56.3
-5105234,Lambari D'Oeste,D3,taxa_pobreza_pct,População em situação de pobreza,%,1991,85.12
-5105234,Lambari D'Oeste,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,65.33
-5105234,Lambari D'Oeste,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,35.53
+5105234,Lambari D'Oeste,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,1991,85.12
+5105234,Lambari D'Oeste,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2000,65.33
+5105234,Lambari D'Oeste,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2010,35.53
 5105234,Lambari D'Oeste,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,61.86
+5105234,Lambari D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2019,21.09
+5105234,Lambari D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2020,0
+5105234,Lambari D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2021,0
+5105234,Lambari D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2022,12.7
+5105234,Lambari D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2023,12.8
+5105234,Lambari D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2024,0.93
+5105234,Lambari D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2025,1.02
 5105234,Lambari D'Oeste,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,29.5133
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,14.5
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,8.9
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,18.3
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2005,14.8
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2006,21.4
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2007,28.3
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2008,41.3
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2009,35.3
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2010,25.4
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2011,9
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2012,18.9
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2013,13.6
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2014,19
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2015,15.6
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2016,21.3
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2017,19.1
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2018,8.1
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2019,8.1
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2020,4.1
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2021,4.3
-5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2022,9.2
-5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,243.18
-5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,284.2
-5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,275.43
-5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,284.94
-5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,280.89
-5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,246.05
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2002,14.5
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2003,8.9
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2004,18.3
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2005,18.5
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2006,25
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2007,35.3
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2008,45.5
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2009,39.2
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2010,25.4
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2011,9
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2012,18.9
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2013,13.6
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2014,19
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2015,15.6
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2016,21.3
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2017,19.1
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2018,8.1
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2019,8.1
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2020,8.2
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2021,8.7
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2022,13.8
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2023,18.2
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2024,30.5
+5105234,Lambari D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2025,44.3
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,507.55
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,540.25
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,532.78
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,542.75
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,540.04
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,490.6
 5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2019,470.75
 5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2020,454.41
-5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,462.34
-5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,930.6
-5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1430.93
-5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1502.62
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,457.74
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,1282.11
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1570.09
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1567.53
+5105234,Lambari D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2025,1362.62
+5105234,Lambari D'Oeste,D4,agrotoxicos,Estabelecimentos que usaram agrotóxico,% dos estabelecimentos,2017,70.52
 5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.2033
 5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,0.2053
 5105234,Lambari D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,0.1863
@@ -903,6 +1136,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,0.0524
 5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,0.5673
 5105234,Lambari D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.1702
+5105234,Lambari D'Oeste,D4,barragens,Barragens cadastradas,barragens,2026,0
 5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1981,1545.9099
 5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1982,1757.4094
 5105234,Lambari D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1983,1479.3404
@@ -993,6 +1227,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-33.9093
 5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-17.2957
 5105234,Lambari D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-5.9663
+5105234,Lambari D'Oeste,D4,demanda_agua,Demanda de água,m³/s,2020,0.173982
 5105234,Lambari D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,51.98
 5105234,Lambari D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,73.45
 5105234,Lambari D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,58.76
@@ -1015,29 +1250,85 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2022,6.22
 5105234,Lambari D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2023,10.17
 5105234,Lambari D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2024,14.69
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2001,12.6
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2002,30.5000000000001
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2003,8.6
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2004,3.89999999999996
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2005,24.1000000000001
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2006,4.19999999999982
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2007,1.60000000000018
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2008,1.8
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2009,1
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2010,0.799999999999955
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2011,1.20000000000005
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2012,0.699999999999818
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2013,0
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2014,0.5
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2015,2.10000000000014
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2016,1.39999999999986
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2017,1.10000000000014
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2018,0.5
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2019,0.5
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2020,0.399999999999864
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2021,0.700000000000046
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2022,0.600000000000136
-5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2023,2.29999999999995
+5105234,Lambari D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2025,0.57
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2000,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2001,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2002,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2003,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2004,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2005,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2006,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2007,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2008,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2009,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2010,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2011,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2012,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2013,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2014,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2015,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2016,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2017,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2018,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2019,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2020,1
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2021,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2022,0
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2023,2
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2024,1
+5105234,Lambari D'Oeste,D4,desastres,Registros de desastre,registros,2025,0
+5105234,Lambari D'Oeste,D4,embargos_ibama,Área embargada pelo Ibama,ha,2026,512.79
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2000,1417829.7
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2001,1412396.9
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2002,1778890.7
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2003,1573015.2
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2004,1439446
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2005,1574197.4
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2006,1324768.1
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2007,934559.2
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2008,788751.5
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2009,611213.2
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2010,755679.8
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2011,642137.6
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2012,533425.1
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2013,508357.1
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2014,645988.5
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2015,602738.8
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2016,719114.8
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2017,695584.4
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2018,727719.5
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2019,579529.8
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2020,672714.9
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2021,599929
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2022,935858.1
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2023,865056.9
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2024,578194.2
+5105234,Lambari D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2025,575631.9
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2001,12.6
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2002,30.5000000000001
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2003,8.6
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2004,3.89999999999996
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2005,24.1000000000001
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2006,4.19999999999982
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2007,1.60000000000018
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2008,1.8
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2009,1
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2010,0.799999999999955
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2011,1.20000000000005
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2012,0.699999999999818
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2013,0
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2014,0.5
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2015,2.10000000000014
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2016,1.39999999999986
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2017,1.10000000000014
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2018,0.5
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2019,0.5
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2020,0.399999999999864
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2021,0.700000000000046
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2022,0.600000000000136
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2023,2.29999999999995
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2024,0.67
+5105234,Lambari D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2025,1.34
 5105234,Lambari D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2000,61
 5105234,Lambari D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2001,61.71
 5105234,Lambari D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2002,63.43
@@ -1062,32 +1353,63 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2021,66.55
 5105234,Lambari D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2022,66.58
 5105234,Lambari D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2023,66.71
-5105234,Lambari D'Oeste,D4,perc_imoveis_conformes,Imóveis do CAR declarados conformes,%,2024,3.7
-5105234,Lambari D'Oeste,D4,perc_territorio_protegido,Território em UC ou TI,%,2019,0
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2000,28.97
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2001,28.26
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2002,26.53
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2003,26.05
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2004,25.83
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2005,24.46
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2006,24.23
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2007,24.14
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2008,24.04
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2009,23.98
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2010,23.93
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2011,23.87
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2012,23.83
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2013,23.83
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2014,23.8
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2015,23.68
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2016,23.6
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2017,23.54
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2018,23.51
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2019,23.48
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2020,23.46
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,23.42
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,23.39
-5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,23.26
+5105234,Lambari D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2024,66.75
+5105234,Lambari D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2025,66.82
+5105234,Lambari D'Oeste,D4,perc_imoveis_analisados,Imóveis do CAR com análise registrada,%,2026,47.2
+5105234,Lambari D'Oeste,D4,perc_imoveis_conformes,Imóveis do CAR analisados e em conformidade,%,2026,4.4
+5105234,Lambari D'Oeste,D4,perc_territorio_protegido,Território em UC ou TI,%,2026,0
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2000,28.97
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2001,28.26
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2002,26.53
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2003,26.05
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2004,25.83
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2005,24.46
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2006,24.23
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2007,24.14
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2008,24.04
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2009,23.98
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2010,23.93
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2011,23.87
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2012,23.83
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2013,23.83
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2014,23.8
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2015,23.68
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2016,23.6
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2017,23.54
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2018,23.51
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2019,23.48
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2020,23.46
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2021,23.42
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2022,23.39
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2023,23.26
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2024,23.22
+5105234,Lambari D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2025,23.14
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2000,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2001,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2002,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2003,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2004,32.46
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2005,32.46
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2006,50.32
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2007,50.32
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2008,50.32
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2009,49.89
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2010,49.89
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2011,27.36
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2012,21.58
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2013,70.32
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2014,65.23
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2015,53.31
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2016,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2017,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2018,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2019,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2020,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2021,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2022,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2023,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2024,0
+5105234,Lambari D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2025,4.23
 5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,5.39
 5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,2.9104
 5105234,Lambari D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,7.1808
@@ -1212,44 +1534,89 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.4753
 5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.4267
 5105234,Lambari D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.4876
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2000,56.41
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2001,56.44
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2002,58.37
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2003,58.76
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2004,57.81
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2005,58.45
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2006,58.55
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2007,59.22
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2008,59.55
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2009,59.73
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2010,59.73
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2011,60.5
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2012,60.34
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2013,60.49
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2014,60.84
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2015,59.79
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2016,59.19
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2017,59.31
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2018,58.98
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2019,58.55
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2020,58.23
-5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2021,60.31
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2000,49.07
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2001,49.59
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2002,51.02
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2003,52.32
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2004,53.19
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2005,54.09
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2006,54.8
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2007,55.16
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2008,55.41
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2009,55.53
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2010,55.73
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2011,55.92
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2012,55.65
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2013,55.62
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2014,55.67
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2015,55.68
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2016,55.56
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2017,55.56
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2018,55.68
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2019,55.66
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2020,55.61
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2021,55.5
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2022,55.92
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2023,56.36
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2024,55.64
+5105234,Lambari D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2025,55.85
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2000,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2001,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2002,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2003,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2004,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2005,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2006,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2007,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2008,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2009,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2010,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2011,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2012,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2013,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2014,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2015,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2016,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2017,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2018,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2019,0
+5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2020,0
 5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2021,0
 5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2022,0
 5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2023,0
 5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2024,0
 5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2025,0
-5105234,Lambari D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2026,0
+5105234,Lambari D'Oeste,D5,agua_rede_censo,Domicílios abastecidos pela rede geral de água,% dos domicílios,2022,66.22
+5105234,Lambari D'Oeste,D5,banda_larga,Banda larga fixa,acessos por 100 hab.,2025,15.8515658516
 5105234,Lambari D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2021,57.61
-5105234,Lambari D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,56.55
-5105234,Lambari D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,56.3
+5105234,Lambari D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,57.66
+5105234,Lambari D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,57.65
 5105234,Lambari D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2024,58.99
+5105234,Lambari D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2025,66.91
+5105234,Lambari D'Oeste,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2024,0
+5105234,Lambari D'Oeste,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2025,0
 5105234,Lambari D'Oeste,D5,cobertura_area_agricultavel,Área agricultável coberta por sinal móvel,%,2024,17.28
 5105234,Lambari D'Oeste,D5,consumo_per_capita_kwh,Consumo de energia por habitante,kWh por hab./ano,2023,2591.9
+5105234,Lambari D'Oeste,D5,esgoto_rede_censo,Domicílios ligados à rede de esgoto,% dos domicílios,2022,2.73
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2013,31.7867894457
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2014,34.4253679047
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2015,36.7608808739
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2016,38.3639169954
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2017,39.8675046713
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2018,40.5512460802
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2019,42.0356150956
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2020,43.6631102489
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2021,45.2769772654
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2022,60.7933194154
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2023,63.0688935282
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2024,65.516511431
+5105234,Lambari D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2025,69.5624195624
+5105234,Lambari D'Oeste,D5,geracao_distribuida,Geração distribuída de energia,W por hab.,2026,795.1673185571
 5105234,Lambari D'Oeste,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2021,44.37
 5105234,Lambari D'Oeste,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2022,48.14
 5105234,Lambari D'Oeste,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2023,50.16
 5105234,Lambari D'Oeste,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2024,41.32
+5105234,Lambari D'Oeste,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2025,42.47
 5105234,Lambari D'Oeste,D5,idx_atend_agua_total,População atendida com água,%,2005,19.8
 5105234,Lambari D'Oeste,D5,idx_atend_agua_total,População atendida com água,%,2006,22.6
 5105234,Lambari D'Oeste,D5,idx_atend_agua_total,População atendida com água,%,2008,64.4
@@ -1276,15 +1643,22 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D5,idx_perda_distrib,Perdas na distribuição de água,%,2020,65.6
 5105234,Lambari D'Oeste,D5,idx_perda_distrib,Perdas na distribuição de água,%,2021,65.6
 5105234,Lambari D'Oeste,D5,idx_perda_distrib,Perdas na distribuição de água,%,2022,65.6
-5105234,Lambari D'Oeste,D5,perc_domic_com_energia,Domicílios com energia elétrica,%,2026,99.23
-5105234,Lambari D'Oeste,D5,perc_pavimentado,Malha viária pavimentada,%,,24.5
+5105234,Lambari D'Oeste,D5,internet_domicilio,Domicílios com internet,% dos domicílios,2022,86
+5105234,Lambari D'Oeste,D5,internet_rural,Estabelecimentos agropecuários com internet,% dos estabelecimentos,2017,33.2547169811
+5105234,Lambari D'Oeste,D5,lixo_coletado_censo,Domicílios com coleta de lixo,% dos domicílios,2022,74.58
+5105234,Lambari D'Oeste,D5,perc_pavimentado,Malha principal mapeada: trecho pavimentado,%,,29.5
+5105234,Lambari D'Oeste,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2024,0
+5105234,Lambari D'Oeste,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2025,0
+5105234,Lambari D'Oeste,D5,rodovias_km_sinfra,Extensão das rodovias estaduais e federais,km,2026,130.2
+5105234,Lambari D'Oeste,D5,rodovias_pav_sinfra,Rodovias estaduais e federais pavimentadas,% da extensão,2026,20.13
+5105234,Lambari D'Oeste,D5,via_pavimentada,Domicílios em via pavimentada,% dos domicílios em setores urbanos,2022,80.11
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1993,0.57
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1994,2.98
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1995,1.86
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1996,1.18
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1997,1.04
-5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,2.15
-5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,2.86
+5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,2.53
+5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,4.4
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,3.87
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2003,9.22
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2004,5.9
@@ -1299,14 +1673,15 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2013,7.2
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2014,8.82
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,5.2
-5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2016,2.01
-5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,9.29
+5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,9.21
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2018,7.67
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2019,7.97
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2020,4.53
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2021,5.06
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2022,7.14
 5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2023,6.65
+5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2024,8.98
+5105234,Lambari D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2025,6.37
 5105234,Lambari D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1993,68.83
 5105234,Lambari D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1994,47.17
 5105234,Lambari D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1995,49.62
@@ -1336,13 +1711,28 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2021,26.77
 5105234,Lambari D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2022,26.69
 5105234,Lambari D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2023,25.78
-5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,99.3
-5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,178.65
-5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,199.82
-5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,206.51
-5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,99.69
-5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,98.14
-5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,96.21
+5105234,Lambari D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2024,24.23
+5105234,Lambari D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2025,25.01
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2013,27.86
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2014,28.16
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2015,23.63
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2016,22.77
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2017,24.03
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2018,25.04
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2019,26.15
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2020,26.43
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2021,30.14
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2022,23.79
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2023,23.34
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2024,25.47
+5105234,Lambari D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2025,28.96
+5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,93.54
+5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,84.72
+5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,92.64
+5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,94.37
+5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,93.99
+5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,97.05
+5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,94.67
 5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2002,95.37
 5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2003,90.45
 5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2004,92.39
@@ -1365,58 +1755,138 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2021,90.36
 5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2022,87.27
 5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2023,88.33
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2013,4544.05
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2014,5150.11
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2015,4631.34
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2016,5416.64
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2017,4988.65
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2018,5011.28
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2019,4948.11
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2020,5021.17
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2021,5585.4
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2022,9561.78
-5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2023,9290.7
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,28.52
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,25.86
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,24.11
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,26
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,26.98
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,24.62
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,26.31
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,21.33
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,21.64
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,24.4
-5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,24.06
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,26.75
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,31.64
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,27.33
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,24.42
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,26.98
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,29.71
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,29.53
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,29.19
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,29.08
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,25.02
-5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,23.73
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2002,2957.91
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2003,3494.26
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2004,4027
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2005,4202.97
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2006,5055.03
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2007,4465.27
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2008,5095.19
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2009,5126.75
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2010,4780.23
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2011,5248.5
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2012,5270.89
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2013,5234.08
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2014,5346.68
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2015,5275.28
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2016,5486.67
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2017,5338.01
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2018,5693.96
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2019,5835.9
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2020,6032.72
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2021,6623.17
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2022,10284.86
-5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2023,10486.1
+5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2024,85.38
+5105234,Lambari D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2025,87.23
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,4544.05
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,5150.11
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,4631.34
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,5416.64
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,4988.65
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,5011.28
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,4948.11
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,5021.17
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,5585.4
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,9561.78
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,9290.7
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,13335.76
+5105234,Lambari D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,11437.74
+5105234,Lambari D'Oeste,D6,divida_rcl,Dívida consolidada líquida,% da receita corrente líquida,2025,-18
+5105234,Lambari D'Oeste,D6,emendas_especiais_pc,Emendas em transferências especiais por habitante,R$ de dezembro de 2024 por hab.,2025,660.7
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2013,7.69
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2014,6.27
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2015,5.11
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2017,5.65
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2018,24.51
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2019,18.24
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2020,6.53
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2021,20.81
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2022,23.77
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2023,17.8
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2024,17.54
+5105234,Lambari D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2025,23.54
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2013,204.19
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2014,278.07
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2015,64.25
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2017,207.77
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2018,223.77
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2019,236.95
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2020,95.53
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2021,98.67
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2022,400.1
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2023,258.53
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2024,263.12
+5105234,Lambari D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2025,384.26
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2013,25.27
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2014,29.62
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2015,29.48
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2016,25.64
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2017,25.35
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2018,28.27
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2019,27.93
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2020,27.15
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2021,29.05
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2022,27.35
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2023,30.35
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2024,31.83
+5105234,Lambari D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2025,28.62
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2013,19.39
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2014,18.68
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2015,25.18
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2016,21.72
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2017,19.93
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2018,21.09
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2019,21.25
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2020,24.24
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2021,18.11
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2022,15.84
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2023,18.54
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2024,15.63
+5105234,Lambari D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2025,16.14
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,27.52
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,23.75
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,22.83
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,24.18
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,24.89
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,22.97
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,24.27
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,20.05
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,19.44
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,21.94
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,21.92
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2024,19.14
+5105234,Lambari D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2025,20.03
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,22.3
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,21.11
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,21.56
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,20.55
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,24.25
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,24.38
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,23.62
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,25.66
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,22.86
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,21.4
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,19.97
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2024,15.58
+5105234,Lambari D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2025,21.28
+5105234,Lambari D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2019,36.6
+5105234,Lambari D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2020,34.76
+5105234,Lambari D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2021,27.54
+5105234,Lambari D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2023,44.89
+5105234,Lambari D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2024,43.18
+5105234,Lambari D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2025,45.26
+5105234,Lambari D'Oeste,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2021,38.33
+5105234,Lambari D'Oeste,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2022,36.03
+5105234,Lambari D'Oeste,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2023,35.51
+5105234,Lambari D'Oeste,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2024,30.62
+5105234,Lambari D'Oeste,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2025,37.46
+5105234,Lambari D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2019,19.2
+5105234,Lambari D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2020,20.93
+5105234,Lambari D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2021,0
+5105234,Lambari D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2023,17.21
+5105234,Lambari D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2024,14.71
+5105234,Lambari D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2025,18.48
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2002,2957.91
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2003,3494.26
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2004,4027
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2005,4202.97
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2006,5055.03
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2007,4465.27
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2008,5095.19
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2009,5126.75
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2010,4780.23
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2011,5248.5
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2012,5270.89
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,5234.08
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,5346.68
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,5275.28
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,5486.67
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,5338.01
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,5693.96
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,5835.9
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,6032.72
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,6623.17
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,10284.86
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,10486.1
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,12412.98
+5105234,Lambari D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,12860.98
+5105234,Lambari D'Oeste,D6,servicos_online,Serviços oferecidos na página da prefeitura,"serviços, de 13",2024,4

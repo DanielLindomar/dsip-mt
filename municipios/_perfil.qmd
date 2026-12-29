@@ -20,7 +20,7 @@ navegacao_municipio(MUN_ID)
 ```
 
 ::: {.faixa-versao}
-Versão preliminar, destinada à equipe do projeto. Os indicadores provêm das bases tratadas da Fase I, congeladas em 08/07/2026, e cada valor é acompanhado do ano a que se refere.
+Versão preliminar, destinada à equipe do projeto. Os indicadores provêm das bases tratadas da Fase I e de dados complementares, e cada valor é acompanhado do ano a que se refere.
 :::
 
 :::: {.perfil-topo}
@@ -29,7 +29,7 @@ O município de **`r NOME`** (código IBGE `r MUN_ID`) integra o Pantanal Norte 
 
 A população estimada em `r pop$ano` é de **`r fmt_valor(pop$valor, "int")` habitantes**, o que corresponde a `r num(100 * pop$valor / pop$soma_pn, 1)`% da população do Pantanal Norte. O Produto Interno Bruto (PIB) real de `r pib$ano` alcançou **`r fmt_valor(pib$valor, "brl_mil")`**, a preços de 2024, equivalente a `r num(100 * pib$valor / pib$soma_pn, 1)`% do PIB do recorte. Em `r emp$ano`, registravam-se `r fmt_valor(emp$valor, "int")` vínculos formais de emprego no município. `r txt_tur`
 
-As comparações tomam como referência a **mediana dos 13 municípios** do recorte (PN-13) e a **mediana dos 141 municípios de Mato Grosso**. A cor verde indica situação mais favorável que a mediana do PN-13, e a vermelha, situação menos favorável; o cinza identifica indicadores de contexto, para os quais não se define sentido de melhor ou pior. O selo [OST]{.selo-ost} identifica os dados complementares obtidos no Observatório Setorial Territorial do Sebrae, e o selo [GEE]{.selo-gee}, os calculados pela equipe do projeto no Google Earth Engine a partir de mapas e modelos públicos, indicados na nota de cada indicador.
+As comparações tomam como referência a **mediana dos 13 municípios** do recorte (PN-13) e a **mediana dos municípios de Mato Grosso**, calculadas apenas com os municípios que têm dado no ano de referência de cada indicador. Quando `r NOME` não tem dado nesse ano, a página apresenta o último valor do município, com o ano a que se refere, sem posição no recorte nem comparação com a mediana. A cor verde indica situação mais favorável que a mediana do PN-13, e a vermelha, situação menos favorável; o cinza identifica indicadores de contexto, para os quais não se define sentido de melhor ou pior. O selo [OST]{.selo-ost} identifica os dados complementares obtidos no Observatório Setorial Territorial do Sebrae; o selo [GEE]{.selo-gee}, os calculados pela equipe do projeto no Google Earth Engine a partir de mapas e modelos públicos; e o selo [COMPL]{.selo-compl}, os coletados em dezembro de 2026 em fontes oficiais. A fonte consta da nota de cada indicador.
 
 [Baixar a ficha do município em PDF](../arquivos/fichas/`r M$slug`.pdf){.btn .btn-sm .btn-primary} [Baixar os indicadores em CSV](../arquivos/municipios/`r M$slug`_indicadores.csv){.btn .btn-sm .btn-outline-primary}
 :::
@@ -49,7 +49,7 @@ grade_kpis(MUN_ID)
 
 ## Indicadores por dimensão
 
-As tabelas apresentam, por dimensão, o valor mais recente de cada indicador, a posição do município no recorte, a minissérie temporal e a comparação com as medianas de referência. A seta à esquerda de cada linha expande a série histórica do indicador, comparada às medianas do PN-13 e de Mato Grosso. Na coluna "Posição", cada ponto representa um município do PN-13, o ponto escuro corresponde a `r NOME` e o traço pontilhado, à mediana de Mato Grosso.
+As tabelas apresentam, por dimensão, o valor mais recente de cada indicador com o respectivo ano, a posição do município no recorte, a minissérie temporal e a comparação com as medianas de referência. A seta à esquerda de cada linha expande a série histórica do indicador, comparada às medianas do PN-13 e de Mato Grosso. Na coluna "Posição", cada ponto representa um município do PN-13, o ponto escuro corresponde a `r NOME` e o traço pontilhado, à mediana de Mato Grosso.
 
 ::: {.panel-tabset}
 

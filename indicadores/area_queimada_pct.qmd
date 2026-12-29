@@ -1,6 +1,6 @@
 ---
 title: "Área queimada no ano (% do território)"
-description: "D4 — %. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+description: "D4 — %. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
 toc: false
 page-layout: full
 ---

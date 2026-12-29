@@ -1,0 +1,1552 @@
+id_municipio,municipio,ano,cad_familias_rua,situacao
+5100102,Acorizal,2015,0,ok
+5100102,Acorizal,2016,0,ok
+5100102,Acorizal,2017,0,ok
+5100102,Acorizal,2018,0,ok
+5100102,Acorizal,2019,0,ok
+5100102,Acorizal,2020,0,ok
+5100102,Acorizal,2021,0,ok
+5100102,Acorizal,2022,0,ok
+5100102,Acorizal,2023,0,ok
+5100102,Acorizal,2024,0,ok
+5100102,Acorizal,2025,0,ok
+5100201,Água Boa,2015,0,ok
+5100201,Água Boa,2016,0,ok
+5100201,Água Boa,2017,12,ok
+5100201,Água Boa,2018,21,ok
+5100201,Água Boa,2019,22,ok
+5100201,Água Boa,2020,23,ok
+5100201,Água Boa,2021,22,ok
+5100201,Água Boa,2022,18,ok
+5100201,Água Boa,2023,12,ok
+5100201,Água Boa,2024,18,ok
+5100201,Água Boa,2025,7,ok
+5100250,Alta Floresta,2015,40,ok
+5100250,Alta Floresta,2016,48,ok
+5100250,Alta Floresta,2017,49,ok
+5100250,Alta Floresta,2018,47,ok
+5100250,Alta Floresta,2019,42,ok
+5100250,Alta Floresta,2020,42,ok
+5100250,Alta Floresta,2021,25,ok
+5100250,Alta Floresta,2022,23,ok
+5100250,Alta Floresta,2023,21,ok
+5100250,Alta Floresta,2024,18,ok
+5100250,Alta Floresta,2025,30,ok
+5100300,Alto Araguaia,2015,0,ok
+5100300,Alto Araguaia,2016,0,ok
+5100300,Alto Araguaia,2017,0,ok
+5100300,Alto Araguaia,2018,"",menos de 5 (suprimido)
+5100300,Alto Araguaia,2019,"",menos de 5 (suprimido)
+5100300,Alto Araguaia,2020,"",menos de 5 (suprimido)
+5100300,Alto Araguaia,2021,"",menos de 5 (suprimido)
+5100300,Alto Araguaia,2022,0,ok
+5100300,Alto Araguaia,2023,"",menos de 5 (suprimido)
+5100300,Alto Araguaia,2024,"",menos de 5 (suprimido)
+5100300,Alto Araguaia,2025,"",menos de 5 (suprimido)
+5100359,Alto Boa Vista,2015,0,ok
+5100359,Alto Boa Vista,2016,0,ok
+5100359,Alto Boa Vista,2017,0,ok
+5100359,Alto Boa Vista,2018,0,ok
+5100359,Alto Boa Vista,2019,0,ok
+5100359,Alto Boa Vista,2020,0,ok
+5100359,Alto Boa Vista,2021,"",menos de 5 (suprimido)
+5100359,Alto Boa Vista,2022,"",menos de 5 (suprimido)
+5100359,Alto Boa Vista,2023,"",menos de 5 (suprimido)
+5100359,Alto Boa Vista,2024,"",menos de 5 (suprimido)
+5100359,Alto Boa Vista,2025,"",menos de 5 (suprimido)
+5100409,Alto Garças,2015,0,ok
+5100409,Alto Garças,2016,0,ok
+5100409,Alto Garças,2017,0,ok
+5100409,Alto Garças,2018,"",menos de 5 (suprimido)
+5100409,Alto Garças,2019,5,ok
+5100409,Alto Garças,2020,"",menos de 5 (suprimido)
+5100409,Alto Garças,2021,"",menos de 5 (suprimido)
+5100409,Alto Garças,2022,"",menos de 5 (suprimido)
+5100409,Alto Garças,2023,"",menos de 5 (suprimido)
+5100409,Alto Garças,2024,5,ok
+5100409,Alto Garças,2025,9,ok
+5100508,Alto Paraguai,2015,0,ok
+5100508,Alto Paraguai,2016,0,ok
+5100508,Alto Paraguai,2017,0,ok
+5100508,Alto Paraguai,2018,0,ok
+5100508,Alto Paraguai,2019,0,ok
+5100508,Alto Paraguai,2020,0,ok
+5100508,Alto Paraguai,2021,0,ok
+5100508,Alto Paraguai,2022,0,ok
+5100508,Alto Paraguai,2023,0,ok
+5100508,Alto Paraguai,2024,0,ok
+5100508,Alto Paraguai,2025,0,ok
+5100607,Alto Taquari,2015,0,ok
+5100607,Alto Taquari,2016,0,ok
+5100607,Alto Taquari,2017,0,ok
+5100607,Alto Taquari,2018,0,ok
+5100607,Alto Taquari,2019,0,ok
+5100607,Alto Taquari,2020,0,ok
+5100607,Alto Taquari,2021,0,ok
+5100607,Alto Taquari,2022,0,ok
+5100607,Alto Taquari,2023,0,ok
+5100607,Alto Taquari,2024,0,ok
+5100607,Alto Taquari,2025,0,ok
+5100805,Apiacás,2015,"",menos de 5 (suprimido)
+5100805,Apiacás,2016,"",menos de 5 (suprimido)
+5100805,Apiacás,2017,0,ok
+5100805,Apiacás,2018,"",menos de 5 (suprimido)
+5100805,Apiacás,2019,"",menos de 5 (suprimido)
+5100805,Apiacás,2020,"",menos de 5 (suprimido)
+5100805,Apiacás,2021,"",menos de 5 (suprimido)
+5100805,Apiacás,2022,0,ok
+5100805,Apiacás,2023,5,ok
+5100805,Apiacás,2024,7,ok
+5100805,Apiacás,2025,"",menos de 5 (suprimido)
+5101001,Araguaiana,2015,0,ok
+5101001,Araguaiana,2016,0,ok
+5101001,Araguaiana,2017,0,ok
+5101001,Araguaiana,2018,0,ok
+5101001,Araguaiana,2019,"",menos de 5 (suprimido)
+5101001,Araguaiana,2020,"",menos de 5 (suprimido)
+5101001,Araguaiana,2021,"",menos de 5 (suprimido)
+5101001,Araguaiana,2022,"",menos de 5 (suprimido)
+5101001,Araguaiana,2023,"",menos de 5 (suprimido)
+5101001,Araguaiana,2024,"",menos de 5 (suprimido)
+5101001,Araguaiana,2025,"",menos de 5 (suprimido)
+5101209,Araguainha,2015,0,ok
+5101209,Araguainha,2016,0,ok
+5101209,Araguainha,2017,0,ok
+5101209,Araguainha,2018,0,ok
+5101209,Araguainha,2019,0,ok
+5101209,Araguainha,2020,0,ok
+5101209,Araguainha,2021,0,ok
+5101209,Araguainha,2022,0,ok
+5101209,Araguainha,2023,0,ok
+5101209,Araguainha,2024,0,ok
+5101209,Araguainha,2025,0,ok
+5101258,Araputanga,2015,0,ok
+5101258,Araputanga,2016,0,ok
+5101258,Araputanga,2017,0,ok
+5101258,Araputanga,2018,0,ok
+5101258,Araputanga,2019,0,ok
+5101258,Araputanga,2020,"",menos de 5 (suprimido)
+5101258,Araputanga,2021,0,ok
+5101258,Araputanga,2022,"",menos de 5 (suprimido)
+5101258,Araputanga,2023,0,ok
+5101258,Araputanga,2024,0,ok
+5101258,Araputanga,2025,"",menos de 5 (suprimido)
+5101308,Arenápolis,2015,0,ok
+5101308,Arenápolis,2016,"",menos de 5 (suprimido)
+5101308,Arenápolis,2017,"",menos de 5 (suprimido)
+5101308,Arenápolis,2018,"",menos de 5 (suprimido)
+5101308,Arenápolis,2019,0,ok
+5101308,Arenápolis,2020,0,ok
+5101308,Arenápolis,2021,0,ok
+5101308,Arenápolis,2022,0,ok
+5101308,Arenápolis,2023,0,ok
+5101308,Arenápolis,2024,0,ok
+5101308,Arenápolis,2025,0,ok
+5101407,Aripuanã,2015,0,ok
+5101407,Aripuanã,2016,0,ok
+5101407,Aripuanã,2017,0,ok
+5101407,Aripuanã,2018,0,ok
+5101407,Aripuanã,2019,"",menos de 5 (suprimido)
+5101407,Aripuanã,2020,"",menos de 5 (suprimido)
+5101407,Aripuanã,2021,0,ok
+5101407,Aripuanã,2022,"",menos de 5 (suprimido)
+5101407,Aripuanã,2023,"",menos de 5 (suprimido)
+5101407,Aripuanã,2024,"",menos de 5 (suprimido)
+5101407,Aripuanã,2025,"",menos de 5 (suprimido)
+5101605,Barão de Melgaço,2015,0,ok
+5101605,Barão de Melgaço,2016,0,ok
+5101605,Barão de Melgaço,2017,0,ok
+5101605,Barão de Melgaço,2018,0,ok
+5101605,Barão de Melgaço,2019,0,ok
+5101605,Barão de Melgaço,2020,0,ok
+5101605,Barão de Melgaço,2021,0,ok
+5101605,Barão de Melgaço,2022,0,ok
+5101605,Barão de Melgaço,2023,"",menos de 5 (suprimido)
+5101605,Barão de Melgaço,2024,"",menos de 5 (suprimido)
+5101605,Barão de Melgaço,2025,"",menos de 5 (suprimido)
+5101704,Barra do Bugres,2015,0,ok
+5101704,Barra do Bugres,2016,0,ok
+5101704,Barra do Bugres,2017,0,ok
+5101704,Barra do Bugres,2018,0,ok
+5101704,Barra do Bugres,2019,"",menos de 5 (suprimido)
+5101704,Barra do Bugres,2020,"",menos de 5 (suprimido)
+5101704,Barra do Bugres,2021,"",menos de 5 (suprimido)
+5101704,Barra do Bugres,2022,0,ok
+5101704,Barra do Bugres,2023,0,ok
+5101704,Barra do Bugres,2024,9,ok
+5101704,Barra do Bugres,2025,12,ok
+5101803,Barra do Garças,2015,7,ok
+5101803,Barra do Garças,2016,7,ok
+5101803,Barra do Garças,2017,10,ok
+5101803,Barra do Garças,2018,12,ok
+5101803,Barra do Garças,2019,34,ok
+5101803,Barra do Garças,2020,57,ok
+5101803,Barra do Garças,2021,47,ok
+5101803,Barra do Garças,2022,43,ok
+5101803,Barra do Garças,2023,72,ok
+5101803,Barra do Garças,2024,122,ok
+5101803,Barra do Garças,2025,169,ok
+5101852,Bom Jesus do Araguaia,2015,0,ok
+5101852,Bom Jesus do Araguaia,2016,0,ok
+5101852,Bom Jesus do Araguaia,2017,0,ok
+5101852,Bom Jesus do Araguaia,2018,0,ok
+5101852,Bom Jesus do Araguaia,2019,0,ok
+5101852,Bom Jesus do Araguaia,2020,0,ok
+5101852,Bom Jesus do Araguaia,2021,0,ok
+5101852,Bom Jesus do Araguaia,2022,0,ok
+5101852,Bom Jesus do Araguaia,2023,0,ok
+5101852,Bom Jesus do Araguaia,2024,0,ok
+5101852,Bom Jesus do Araguaia,2025,0,ok
+5101902,Brasnorte,2015,0,ok
+5101902,Brasnorte,2016,0,ok
+5101902,Brasnorte,2017,0,ok
+5101902,Brasnorte,2018,0,ok
+5101902,Brasnorte,2019,"",menos de 5 (suprimido)
+5101902,Brasnorte,2020,"",menos de 5 (suprimido)
+5101902,Brasnorte,2021,"",menos de 5 (suprimido)
+5101902,Brasnorte,2022,"",menos de 5 (suprimido)
+5101902,Brasnorte,2023,"",menos de 5 (suprimido)
+5101902,Brasnorte,2024,"",menos de 5 (suprimido)
+5101902,Brasnorte,2025,7,ok
+5102504,Cáceres,2015,"",menos de 5 (suprimido)
+5102504,Cáceres,2016,"",menos de 5 (suprimido)
+5102504,Cáceres,2017,"",menos de 5 (suprimido)
+5102504,Cáceres,2018,16,ok
+5102504,Cáceres,2019,20,ok
+5102504,Cáceres,2020,34,ok
+5102504,Cáceres,2021,34,ok
+5102504,Cáceres,2022,45,ok
+5102504,Cáceres,2023,102,ok
+5102504,Cáceres,2024,116,ok
+5102504,Cáceres,2025,123,ok
+5102603,Campinápolis,2015,0,ok
+5102603,Campinápolis,2016,0,ok
+5102603,Campinápolis,2017,0,ok
+5102603,Campinápolis,2018,0,ok
+5102603,Campinápolis,2019,0,ok
+5102603,Campinápolis,2020,0,ok
+5102603,Campinápolis,2021,0,ok
+5102603,Campinápolis,2022,0,ok
+5102603,Campinápolis,2023,"",menos de 5 (suprimido)
+5102603,Campinápolis,2024,0,ok
+5102603,Campinápolis,2025,0,ok
+5102637,Campo Novo do Parecis,2015,"",menos de 5 (suprimido)
+5102637,Campo Novo do Parecis,2016,"",menos de 5 (suprimido)
+5102637,Campo Novo do Parecis,2017,13,ok
+5102637,Campo Novo do Parecis,2018,14,ok
+5102637,Campo Novo do Parecis,2019,17,ok
+5102637,Campo Novo do Parecis,2020,28,ok
+5102637,Campo Novo do Parecis,2021,28,ok
+5102637,Campo Novo do Parecis,2022,30,ok
+5102637,Campo Novo do Parecis,2023,64,ok
+5102637,Campo Novo do Parecis,2024,71,ok
+5102637,Campo Novo do Parecis,2025,64,ok
+5102678,Campo Verde,2015,32,ok
+5102678,Campo Verde,2016,31,ok
+5102678,Campo Verde,2017,24,ok
+5102678,Campo Verde,2018,11,ok
+5102678,Campo Verde,2019,8,ok
+5102678,Campo Verde,2020,10,ok
+5102678,Campo Verde,2021,27,ok
+5102678,Campo Verde,2022,35,ok
+5102678,Campo Verde,2023,36,ok
+5102678,Campo Verde,2024,34,ok
+5102678,Campo Verde,2025,30,ok
+5102686,Campos de Júlio,2015,0,ok
+5102686,Campos de Júlio,2016,0,ok
+5102686,Campos de Júlio,2017,0,ok
+5102686,Campos de Júlio,2018,"",menos de 5 (suprimido)
+5102686,Campos de Júlio,2019,0,ok
+5102686,Campos de Júlio,2020,0,ok
+5102686,Campos de Júlio,2021,0,ok
+5102686,Campos de Júlio,2022,0,ok
+5102686,Campos de Júlio,2023,0,ok
+5102686,Campos de Júlio,2024,"",menos de 5 (suprimido)
+5102686,Campos de Júlio,2025,"",menos de 5 (suprimido)
+5102694,Canabrava do Norte,2015,0,ok
+5102694,Canabrava do Norte,2016,0,ok
+5102694,Canabrava do Norte,2017,0,ok
+5102694,Canabrava do Norte,2018,0,ok
+5102694,Canabrava do Norte,2019,0,ok
+5102694,Canabrava do Norte,2020,0,ok
+5102694,Canabrava do Norte,2021,0,ok
+5102694,Canabrava do Norte,2022,0,ok
+5102694,Canabrava do Norte,2023,0,ok
+5102694,Canabrava do Norte,2024,0,ok
+5102694,Canabrava do Norte,2025,"",menos de 5 (suprimido)
+5102702,Canarana,2015,5,ok
+5102702,Canarana,2016,"",menos de 5 (suprimido)
+5102702,Canarana,2017,"",menos de 5 (suprimido)
+5102702,Canarana,2018,0,ok
+5102702,Canarana,2019,"",menos de 5 (suprimido)
+5102702,Canarana,2020,"",menos de 5 (suprimido)
+5102702,Canarana,2021,0,ok
+5102702,Canarana,2022,0,ok
+5102702,Canarana,2023,"",menos de 5 (suprimido)
+5102702,Canarana,2024,"",menos de 5 (suprimido)
+5102702,Canarana,2025,"",menos de 5 (suprimido)
+5102793,Carlinda,2015,0,ok
+5102793,Carlinda,2016,0,ok
+5102793,Carlinda,2017,"",menos de 5 (suprimido)
+5102793,Carlinda,2018,"",menos de 5 (suprimido)
+5102793,Carlinda,2019,"",menos de 5 (suprimido)
+5102793,Carlinda,2020,"",menos de 5 (suprimido)
+5102793,Carlinda,2021,0,ok
+5102793,Carlinda,2022,0,ok
+5102793,Carlinda,2023,0,ok
+5102793,Carlinda,2024,0,ok
+5102793,Carlinda,2025,"",menos de 5 (suprimido)
+5102850,Castanheira,2015,0,ok
+5102850,Castanheira,2016,0,ok
+5102850,Castanheira,2017,0,ok
+5102850,Castanheira,2018,"",menos de 5 (suprimido)
+5102850,Castanheira,2019,"",menos de 5 (suprimido)
+5102850,Castanheira,2020,"",menos de 5 (suprimido)
+5102850,Castanheira,2021,"",menos de 5 (suprimido)
+5102850,Castanheira,2022,0,ok
+5102850,Castanheira,2023,0,ok
+5102850,Castanheira,2024,0,ok
+5102850,Castanheira,2025,0,ok
+5103007,Chapada dos Guimarães,2015,"",menos de 5 (suprimido)
+5103007,Chapada dos Guimarães,2016,"",menos de 5 (suprimido)
+5103007,Chapada dos Guimarães,2017,5,ok
+5103007,Chapada dos Guimarães,2018,6,ok
+5103007,Chapada dos Guimarães,2019,12,ok
+5103007,Chapada dos Guimarães,2020,12,ok
+5103007,Chapada dos Guimarães,2021,11,ok
+5103007,Chapada dos Guimarães,2022,15,ok
+5103007,Chapada dos Guimarães,2023,16,ok
+5103007,Chapada dos Guimarães,2024,28,ok
+5103007,Chapada dos Guimarães,2025,31,ok
+5103056,Cláudia,2015,0,ok
+5103056,Cláudia,2016,0,ok
+5103056,Cláudia,2017,0,ok
+5103056,Cláudia,2018,0,ok
+5103056,Cláudia,2019,"",menos de 5 (suprimido)
+5103056,Cláudia,2020,"",menos de 5 (suprimido)
+5103056,Cláudia,2021,"",menos de 5 (suprimido)
+5103056,Cláudia,2022,"",menos de 5 (suprimido)
+5103056,Cláudia,2023,0,ok
+5103056,Cláudia,2024,0,ok
+5103056,Cláudia,2025,0,ok
+5103106,Cocalinho,2015,0,ok
+5103106,Cocalinho,2016,0,ok
+5103106,Cocalinho,2017,0,ok
+5103106,Cocalinho,2018,0,ok
+5103106,Cocalinho,2019,"",menos de 5 (suprimido)
+5103106,Cocalinho,2020,"",menos de 5 (suprimido)
+5103106,Cocalinho,2021,"",menos de 5 (suprimido)
+5103106,Cocalinho,2022,0,ok
+5103106,Cocalinho,2023,0,ok
+5103106,Cocalinho,2024,0,ok
+5103106,Cocalinho,2025,0,ok
+5103205,Colíder,2015,0,ok
+5103205,Colíder,2016,0,ok
+5103205,Colíder,2017,"",menos de 5 (suprimido)
+5103205,Colíder,2018,"",menos de 5 (suprimido)
+5103205,Colíder,2019,"",menos de 5 (suprimido)
+5103205,Colíder,2020,"",menos de 5 (suprimido)
+5103205,Colíder,2021,"",menos de 5 (suprimido)
+5103205,Colíder,2022,5,ok
+5103205,Colíder,2023,7,ok
+5103205,Colíder,2024,5,ok
+5103205,Colíder,2025,0,ok
+5103254,Colniza,2015,0,ok
+5103254,Colniza,2016,0,ok
+5103254,Colniza,2017,"",menos de 5 (suprimido)
+5103254,Colniza,2018,"",menos de 5 (suprimido)
+5103254,Colniza,2019,0,ok
+5103254,Colniza,2020,0,ok
+5103254,Colniza,2021,"",menos de 5 (suprimido)
+5103254,Colniza,2022,0,ok
+5103254,Colniza,2023,"",menos de 5 (suprimido)
+5103254,Colniza,2024,"",menos de 5 (suprimido)
+5103254,Colniza,2025,"",menos de 5 (suprimido)
+5103304,Comodoro,2015,0,ok
+5103304,Comodoro,2016,"",menos de 5 (suprimido)
+5103304,Comodoro,2017,0,ok
+5103304,Comodoro,2018,0,ok
+5103304,Comodoro,2019,"",menos de 5 (suprimido)
+5103304,Comodoro,2020,"",menos de 5 (suprimido)
+5103304,Comodoro,2021,0,ok
+5103304,Comodoro,2022,0,ok
+5103304,Comodoro,2023,8,ok
+5103304,Comodoro,2024,10,ok
+5103304,Comodoro,2025,9,ok
+5103353,Confresa,2015,"",menos de 5 (suprimido)
+5103353,Confresa,2016,0,ok
+5103353,Confresa,2017,0,ok
+5103353,Confresa,2018,"",menos de 5 (suprimido)
+5103353,Confresa,2019,"",menos de 5 (suprimido)
+5103353,Confresa,2020,"",menos de 5 (suprimido)
+5103353,Confresa,2021,0,ok
+5103353,Confresa,2022,6,ok
+5103353,Confresa,2023,10,ok
+5103353,Confresa,2024,19,ok
+5103353,Confresa,2025,17,ok
+5103361,Conquista D'Oeste,2015,"",menos de 5 (suprimido)
+5103361,Conquista D'Oeste,2016,"",menos de 5 (suprimido)
+5103361,Conquista D'Oeste,2017,0,ok
+5103361,Conquista D'Oeste,2018,0,ok
+5103361,Conquista D'Oeste,2019,0,ok
+5103361,Conquista D'Oeste,2020,0,ok
+5103361,Conquista D'Oeste,2021,0,ok
+5103361,Conquista D'Oeste,2022,0,ok
+5103361,Conquista D'Oeste,2023,0,ok
+5103361,Conquista D'Oeste,2024,0,ok
+5103361,Conquista D'Oeste,2025,0,ok
+5103379,Cotriguaçu,2015,0,ok
+5103379,Cotriguaçu,2016,0,ok
+5103379,Cotriguaçu,2017,0,ok
+5103379,Cotriguaçu,2018,0,ok
+5103379,Cotriguaçu,2019,0,ok
+5103379,Cotriguaçu,2020,"",menos de 5 (suprimido)
+5103379,Cotriguaçu,2021,"",menos de 5 (suprimido)
+5103379,Cotriguaçu,2022,"",menos de 5 (suprimido)
+5103379,Cotriguaçu,2023,"",menos de 5 (suprimido)
+5103379,Cotriguaçu,2024,"",menos de 5 (suprimido)
+5103379,Cotriguaçu,2025,"",menos de 5 (suprimido)
+5103403,Cuiabá,2015,312,ok
+5103403,Cuiabá,2016,366,ok
+5103403,Cuiabá,2017,402,ok
+5103403,Cuiabá,2018,465,ok
+5103403,Cuiabá,2019,523,ok
+5103403,Cuiabá,2020,567,ok
+5103403,Cuiabá,2021,703,ok
+5103403,Cuiabá,2022,780,ok
+5103403,Cuiabá,2023,1209,ok
+5103403,Cuiabá,2024,1515,ok
+5103403,Cuiabá,2025,1725,ok
+5103437,Curvelândia,2015,0,ok
+5103437,Curvelândia,2016,0,ok
+5103437,Curvelândia,2017,0,ok
+5103437,Curvelândia,2018,"",menos de 5 (suprimido)
+5103437,Curvelândia,2019,"",menos de 5 (suprimido)
+5103437,Curvelândia,2020,"",menos de 5 (suprimido)
+5103437,Curvelândia,2021,0,ok
+5103437,Curvelândia,2022,0,ok
+5103437,Curvelândia,2023,0,ok
+5103437,Curvelândia,2024,0,ok
+5103437,Curvelândia,2025,0,ok
+5103452,Denise,2015,0,ok
+5103452,Denise,2016,0,ok
+5103452,Denise,2017,"",menos de 5 (suprimido)
+5103452,Denise,2018,"",menos de 5 (suprimido)
+5103452,Denise,2019,0,ok
+5103452,Denise,2020,"",menos de 5 (suprimido)
+5103452,Denise,2021,0,ok
+5103452,Denise,2022,0,ok
+5103452,Denise,2023,0,ok
+5103452,Denise,2024,0,ok
+5103452,Denise,2025,0,ok
+5103502,Diamantino,2015,"",menos de 5 (suprimido)
+5103502,Diamantino,2016,"",menos de 5 (suprimido)
+5103502,Diamantino,2017,"",menos de 5 (suprimido)
+5103502,Diamantino,2018,"",menos de 5 (suprimido)
+5103502,Diamantino,2019,5,ok
+5103502,Diamantino,2020,6,ok
+5103502,Diamantino,2021,"",menos de 5 (suprimido)
+5103502,Diamantino,2022,"",menos de 5 (suprimido)
+5103502,Diamantino,2023,0,ok
+5103502,Diamantino,2024,"",menos de 5 (suprimido)
+5103502,Diamantino,2025,"",menos de 5 (suprimido)
+5103601,Dom Aquino,2015,0,ok
+5103601,Dom Aquino,2016,0,ok
+5103601,Dom Aquino,2017,0,ok
+5103601,Dom Aquino,2018,0,ok
+5103601,Dom Aquino,2019,0,ok
+5103601,Dom Aquino,2020,0,ok
+5103601,Dom Aquino,2021,0,ok
+5103601,Dom Aquino,2022,0,ok
+5103601,Dom Aquino,2023,"",menos de 5 (suprimido)
+5103601,Dom Aquino,2024,"",menos de 5 (suprimido)
+5103601,Dom Aquino,2025,0,ok
+5103700,Feliz Natal,2015,0,ok
+5103700,Feliz Natal,2016,0,ok
+5103700,Feliz Natal,2017,0,ok
+5103700,Feliz Natal,2018,"",menos de 5 (suprimido)
+5103700,Feliz Natal,2019,"",menos de 5 (suprimido)
+5103700,Feliz Natal,2020,"",menos de 5 (suprimido)
+5103700,Feliz Natal,2021,"",menos de 5 (suprimido)
+5103700,Feliz Natal,2022,"",menos de 5 (suprimido)
+5103700,Feliz Natal,2023,"",menos de 5 (suprimido)
+5103700,Feliz Natal,2024,0,ok
+5103700,Feliz Natal,2025,0,ok
+5103809,Figueirópolis D'Oeste,2015,0,ok
+5103809,Figueirópolis D'Oeste,2016,0,ok
+5103809,Figueirópolis D'Oeste,2017,0,ok
+5103809,Figueirópolis D'Oeste,2018,0,ok
+5103809,Figueirópolis D'Oeste,2019,0,ok
+5103809,Figueirópolis D'Oeste,2020,0,ok
+5103809,Figueirópolis D'Oeste,2021,0,ok
+5103809,Figueirópolis D'Oeste,2022,0,ok
+5103809,Figueirópolis D'Oeste,2023,0,ok
+5103809,Figueirópolis D'Oeste,2024,0,ok
+5103809,Figueirópolis D'Oeste,2025,0,ok
+5103858,Gaúcha do Norte,2015,0,ok
+5103858,Gaúcha do Norte,2016,0,ok
+5103858,Gaúcha do Norte,2017,0,ok
+5103858,Gaúcha do Norte,2018,"",menos de 5 (suprimido)
+5103858,Gaúcha do Norte,2019,"",menos de 5 (suprimido)
+5103858,Gaúcha do Norte,2020,"",menos de 5 (suprimido)
+5103858,Gaúcha do Norte,2021,0,ok
+5103858,Gaúcha do Norte,2022,0,ok
+5103858,Gaúcha do Norte,2023,0,ok
+5103858,Gaúcha do Norte,2024,0,ok
+5103858,Gaúcha do Norte,2025,0,ok
+5103908,General Carneiro,2015,0,ok
+5103908,General Carneiro,2016,0,ok
+5103908,General Carneiro,2017,0,ok
+5103908,General Carneiro,2018,0,ok
+5103908,General Carneiro,2019,"",menos de 5 (suprimido)
+5103908,General Carneiro,2020,"",menos de 5 (suprimido)
+5103908,General Carneiro,2021,0,ok
+5103908,General Carneiro,2022,0,ok
+5103908,General Carneiro,2023,"",menos de 5 (suprimido)
+5103908,General Carneiro,2024,0,ok
+5103908,General Carneiro,2025,0,ok
+5103957,Glória D'Oeste,2015,"",menos de 5 (suprimido)
+5103957,Glória D'Oeste,2016,"",menos de 5 (suprimido)
+5103957,Glória D'Oeste,2017,"",menos de 5 (suprimido)
+5103957,Glória D'Oeste,2018,"",menos de 5 (suprimido)
+5103957,Glória D'Oeste,2019,0,ok
+5103957,Glória D'Oeste,2020,"",menos de 5 (suprimido)
+5103957,Glória D'Oeste,2021,0,ok
+5103957,Glória D'Oeste,2022,0,ok
+5103957,Glória D'Oeste,2023,0,ok
+5103957,Glória D'Oeste,2024,0,ok
+5103957,Glória D'Oeste,2025,0,ok
+5104104,Guarantã do Norte,2015,0,ok
+5104104,Guarantã do Norte,2016,"",menos de 5 (suprimido)
+5104104,Guarantã do Norte,2017,"",menos de 5 (suprimido)
+5104104,Guarantã do Norte,2018,6,ok
+5104104,Guarantã do Norte,2019,11,ok
+5104104,Guarantã do Norte,2020,9,ok
+5104104,Guarantã do Norte,2021,"",menos de 5 (suprimido)
+5104104,Guarantã do Norte,2022,5,ok
+5104104,Guarantã do Norte,2023,5,ok
+5104104,Guarantã do Norte,2024,8,ok
+5104104,Guarantã do Norte,2025,14,ok
+5104203,Guiratinga,2015,0,ok
+5104203,Guiratinga,2016,0,ok
+5104203,Guiratinga,2017,0,ok
+5104203,Guiratinga,2018,0,ok
+5104203,Guiratinga,2019,0,ok
+5104203,Guiratinga,2020,"",menos de 5 (suprimido)
+5104203,Guiratinga,2021,"",menos de 5 (suprimido)
+5104203,Guiratinga,2022,0,ok
+5104203,Guiratinga,2023,0,ok
+5104203,Guiratinga,2024,"",menos de 5 (suprimido)
+5104203,Guiratinga,2025,"",menos de 5 (suprimido)
+5104500,Indiavaí,2015,0,ok
+5104500,Indiavaí,2016,0,ok
+5104500,Indiavaí,2017,0,ok
+5104500,Indiavaí,2018,0,ok
+5104500,Indiavaí,2019,0,ok
+5104500,Indiavaí,2020,0,ok
+5104500,Indiavaí,2021,0,ok
+5104500,Indiavaí,2022,0,ok
+5104500,Indiavaí,2023,0,ok
+5104500,Indiavaí,2024,0,ok
+5104500,Indiavaí,2025,0,ok
+5104526,Ipiranga do Norte,2015,0,ok
+5104526,Ipiranga do Norte,2016,0,ok
+5104526,Ipiranga do Norte,2017,0,ok
+5104526,Ipiranga do Norte,2018,0,ok
+5104526,Ipiranga do Norte,2019,"",menos de 5 (suprimido)
+5104526,Ipiranga do Norte,2020,"",menos de 5 (suprimido)
+5104526,Ipiranga do Norte,2021,"",menos de 5 (suprimido)
+5104526,Ipiranga do Norte,2022,"",menos de 5 (suprimido)
+5104526,Ipiranga do Norte,2023,"",menos de 5 (suprimido)
+5104526,Ipiranga do Norte,2024,"",menos de 5 (suprimido)
+5104526,Ipiranga do Norte,2025,"",menos de 5 (suprimido)
+5104542,Itanhangá,2015,0,ok
+5104542,Itanhangá,2016,0,ok
+5104542,Itanhangá,2017,0,ok
+5104542,Itanhangá,2018,"",menos de 5 (suprimido)
+5104542,Itanhangá,2019,"",menos de 5 (suprimido)
+5104542,Itanhangá,2020,"",menos de 5 (suprimido)
+5104542,Itanhangá,2021,0,ok
+5104542,Itanhangá,2022,0,ok
+5104542,Itanhangá,2023,0,ok
+5104542,Itanhangá,2024,0,ok
+5104542,Itanhangá,2025,"",menos de 5 (suprimido)
+5104559,Itaúba,2015,0,ok
+5104559,Itaúba,2016,0,ok
+5104559,Itaúba,2017,0,ok
+5104559,Itaúba,2018,0,ok
+5104559,Itaúba,2019,"",menos de 5 (suprimido)
+5104559,Itaúba,2020,"",menos de 5 (suprimido)
+5104559,Itaúba,2021,0,ok
+5104559,Itaúba,2022,0,ok
+5104559,Itaúba,2023,0,ok
+5104559,Itaúba,2024,0,ok
+5104559,Itaúba,2025,0,ok
+5104609,Itiquira,2015,0,ok
+5104609,Itiquira,2016,0,ok
+5104609,Itiquira,2017,0,ok
+5104609,Itiquira,2018,"",menos de 5 (suprimido)
+5104609,Itiquira,2019,"",menos de 5 (suprimido)
+5104609,Itiquira,2020,"",menos de 5 (suprimido)
+5104609,Itiquira,2021,"",menos de 5 (suprimido)
+5104609,Itiquira,2022,0,ok
+5104609,Itiquira,2023,"",menos de 5 (suprimido)
+5104609,Itiquira,2024,"",menos de 5 (suprimido)
+5104609,Itiquira,2025,"",menos de 5 (suprimido)
+5104807,Jaciara,2015,"",menos de 5 (suprimido)
+5104807,Jaciara,2016,"",menos de 5 (suprimido)
+5104807,Jaciara,2017,"",menos de 5 (suprimido)
+5104807,Jaciara,2018,8,ok
+5104807,Jaciara,2019,9,ok
+5104807,Jaciara,2020,10,ok
+5104807,Jaciara,2021,11,ok
+5104807,Jaciara,2022,12,ok
+5104807,Jaciara,2023,25,ok
+5104807,Jaciara,2024,58,ok
+5104807,Jaciara,2025,52,ok
+5104906,Jangada,2015,0,ok
+5104906,Jangada,2016,0,ok
+5104906,Jangada,2017,0,ok
+5104906,Jangada,2018,0,ok
+5104906,Jangada,2019,"",menos de 5 (suprimido)
+5104906,Jangada,2020,"",menos de 5 (suprimido)
+5104906,Jangada,2021,0,ok
+5104906,Jangada,2022,0,ok
+5104906,Jangada,2023,0,ok
+5104906,Jangada,2024,0,ok
+5104906,Jangada,2025,0,ok
+5105002,Jauru,2015,0,ok
+5105002,Jauru,2016,0,ok
+5105002,Jauru,2017,0,ok
+5105002,Jauru,2018,0,ok
+5105002,Jauru,2019,0,ok
+5105002,Jauru,2020,0,ok
+5105002,Jauru,2021,0,ok
+5105002,Jauru,2022,0,ok
+5105002,Jauru,2023,0,ok
+5105002,Jauru,2024,0,ok
+5105002,Jauru,2025,0,ok
+5105101,Juara,2015,5,ok
+5105101,Juara,2016,8,ok
+5105101,Juara,2017,6,ok
+5105101,Juara,2018,7,ok
+5105101,Juara,2019,10,ok
+5105101,Juara,2020,10,ok
+5105101,Juara,2021,"",menos de 5 (suprimido)
+5105101,Juara,2022,"",menos de 5 (suprimido)
+5105101,Juara,2023,"",menos de 5 (suprimido)
+5105101,Juara,2024,"",menos de 5 (suprimido)
+5105101,Juara,2025,"",menos de 5 (suprimido)
+5105150,Juína,2015,12,ok
+5105150,Juína,2016,12,ok
+5105150,Juína,2017,14,ok
+5105150,Juína,2018,16,ok
+5105150,Juína,2019,15,ok
+5105150,Juína,2020,15,ok
+5105150,Juína,2021,10,ok
+5105150,Juína,2022,"",menos de 5 (suprimido)
+5105150,Juína,2023,"",menos de 5 (suprimido)
+5105150,Juína,2024,"",menos de 5 (suprimido)
+5105150,Juína,2025,6,ok
+5105176,Juruena,2015,0,ok
+5105176,Juruena,2016,0,ok
+5105176,Juruena,2017,0,ok
+5105176,Juruena,2018,0,ok
+5105176,Juruena,2019,0,ok
+5105176,Juruena,2020,"",menos de 5 (suprimido)
+5105176,Juruena,2021,"",menos de 5 (suprimido)
+5105176,Juruena,2022,"",menos de 5 (suprimido)
+5105176,Juruena,2023,"",menos de 5 (suprimido)
+5105176,Juruena,2024,"",menos de 5 (suprimido)
+5105176,Juruena,2025,"",menos de 5 (suprimido)
+5105200,Juscimeira,2015,0,ok
+5105200,Juscimeira,2016,0,ok
+5105200,Juscimeira,2017,0,ok
+5105200,Juscimeira,2018,0,ok
+5105200,Juscimeira,2019,0,ok
+5105200,Juscimeira,2020,0,ok
+5105200,Juscimeira,2021,"",menos de 5 (suprimido)
+5105200,Juscimeira,2022,0,ok
+5105200,Juscimeira,2023,0,ok
+5105200,Juscimeira,2024,0,ok
+5105200,Juscimeira,2025,0,ok
+5105234,Lambari D'Oeste,2015,0,ok
+5105234,Lambari D'Oeste,2016,0,ok
+5105234,Lambari D'Oeste,2017,0,ok
+5105234,Lambari D'Oeste,2018,0,ok
+5105234,Lambari D'Oeste,2019,0,ok
+5105234,Lambari D'Oeste,2020,0,ok
+5105234,Lambari D'Oeste,2021,0,ok
+5105234,Lambari D'Oeste,2022,0,ok
+5105234,Lambari D'Oeste,2023,0,ok
+5105234,Lambari D'Oeste,2024,0,ok
+5105234,Lambari D'Oeste,2025,0,ok
+5105259,Lucas do Rio Verde,2015,0,ok
+5105259,Lucas do Rio Verde,2016,5,ok
+5105259,Lucas do Rio Verde,2017,9,ok
+5105259,Lucas do Rio Verde,2018,25,ok
+5105259,Lucas do Rio Verde,2019,38,ok
+5105259,Lucas do Rio Verde,2020,46,ok
+5105259,Lucas do Rio Verde,2021,32,ok
+5105259,Lucas do Rio Verde,2022,50,ok
+5105259,Lucas do Rio Verde,2023,114,ok
+5105259,Lucas do Rio Verde,2024,217,ok
+5105259,Lucas do Rio Verde,2025,257,ok
+5105309,Luciara,2015,0,ok
+5105309,Luciara,2016,0,ok
+5105309,Luciara,2017,0,ok
+5105309,Luciara,2018,0,ok
+5105309,Luciara,2019,0,ok
+5105309,Luciara,2020,0,ok
+5105309,Luciara,2021,0,ok
+5105309,Luciara,2022,0,ok
+5105309,Luciara,2023,0,ok
+5105309,Luciara,2024,0,ok
+5105309,Luciara,2025,0,ok
+5105507,Vila Bela da Santíssima Trindade,2015,0,ok
+5105507,Vila Bela da Santíssima Trindade,2016,0,ok
+5105507,Vila Bela da Santíssima Trindade,2017,0,ok
+5105507,Vila Bela da Santíssima Trindade,2018,0,ok
+5105507,Vila Bela da Santíssima Trindade,2019,0,ok
+5105507,Vila Bela da Santíssima Trindade,2020,0,ok
+5105507,Vila Bela da Santíssima Trindade,2021,0,ok
+5105507,Vila Bela da Santíssima Trindade,2022,"",menos de 5 (suprimido)
+5105507,Vila Bela da Santíssima Trindade,2023,"",menos de 5 (suprimido)
+5105507,Vila Bela da Santíssima Trindade,2024,"",menos de 5 (suprimido)
+5105507,Vila Bela da Santíssima Trindade,2025,0,ok
+5105580,Marcelândia,2015,0,ok
+5105580,Marcelândia,2016,0,ok
+5105580,Marcelândia,2017,0,ok
+5105580,Marcelândia,2018,"",menos de 5 (suprimido)
+5105580,Marcelândia,2019,0,ok
+5105580,Marcelândia,2020,0,ok
+5105580,Marcelândia,2021,"",menos de 5 (suprimido)
+5105580,Marcelândia,2022,0,ok
+5105580,Marcelândia,2023,0,ok
+5105580,Marcelândia,2024,0,ok
+5105580,Marcelândia,2025,0,ok
+5105606,Matupá,2015,"",menos de 5 (suprimido)
+5105606,Matupá,2016,"",menos de 5 (suprimido)
+5105606,Matupá,2017,"",menos de 5 (suprimido)
+5105606,Matupá,2018,"",menos de 5 (suprimido)
+5105606,Matupá,2019,5,ok
+5105606,Matupá,2020,"",menos de 5 (suprimido)
+5105606,Matupá,2021,6,ok
+5105606,Matupá,2022,7,ok
+5105606,Matupá,2023,11,ok
+5105606,Matupá,2024,14,ok
+5105606,Matupá,2025,15,ok
+5105622,Mirassol D'Oeste,2015,0,ok
+5105622,Mirassol D'Oeste,2016,"",menos de 5 (suprimido)
+5105622,Mirassol D'Oeste,2017,"",menos de 5 (suprimido)
+5105622,Mirassol D'Oeste,2018,"",menos de 5 (suprimido)
+5105622,Mirassol D'Oeste,2019,"",menos de 5 (suprimido)
+5105622,Mirassol D'Oeste,2020,"",menos de 5 (suprimido)
+5105622,Mirassol D'Oeste,2021,0,ok
+5105622,Mirassol D'Oeste,2022,0,ok
+5105622,Mirassol D'Oeste,2023,"",menos de 5 (suprimido)
+5105622,Mirassol D'Oeste,2024,"",menos de 5 (suprimido)
+5105622,Mirassol D'Oeste,2025,"",menos de 5 (suprimido)
+5105903,Nobres,2015,0,ok
+5105903,Nobres,2016,0,ok
+5105903,Nobres,2017,0,ok
+5105903,Nobres,2018,"",menos de 5 (suprimido)
+5105903,Nobres,2019,0,ok
+5105903,Nobres,2020,0,ok
+5105903,Nobres,2021,0,ok
+5105903,Nobres,2022,0,ok
+5105903,Nobres,2023,0,ok
+5105903,Nobres,2024,0,ok
+5105903,Nobres,2025,0,ok
+5106000,Nortelândia,2015,0,ok
+5106000,Nortelândia,2016,0,ok
+5106000,Nortelândia,2017,0,ok
+5106000,Nortelândia,2018,0,ok
+5106000,Nortelândia,2019,"",menos de 5 (suprimido)
+5106000,Nortelândia,2020,"",menos de 5 (suprimido)
+5106000,Nortelândia,2021,"",menos de 5 (suprimido)
+5106000,Nortelândia,2022,0,ok
+5106000,Nortelândia,2023,"",menos de 5 (suprimido)
+5106000,Nortelândia,2024,"",menos de 5 (suprimido)
+5106000,Nortelândia,2025,"",menos de 5 (suprimido)
+5106109,Nossa Senhora do Livramento,2015,0,ok
+5106109,Nossa Senhora do Livramento,2016,0,ok
+5106109,Nossa Senhora do Livramento,2017,0,ok
+5106109,Nossa Senhora do Livramento,2018,0,ok
+5106109,Nossa Senhora do Livramento,2019,0,ok
+5106109,Nossa Senhora do Livramento,2020,0,ok
+5106109,Nossa Senhora do Livramento,2021,"",menos de 5 (suprimido)
+5106109,Nossa Senhora do Livramento,2022,0,ok
+5106109,Nossa Senhora do Livramento,2023,"",menos de 5 (suprimido)
+5106109,Nossa Senhora do Livramento,2024,"",menos de 5 (suprimido)
+5106109,Nossa Senhora do Livramento,2025,"",menos de 5 (suprimido)
+5106158,Nova Bandeirantes,2015,0,ok
+5106158,Nova Bandeirantes,2016,0,ok
+5106158,Nova Bandeirantes,2017,0,ok
+5106158,Nova Bandeirantes,2018,0,ok
+5106158,Nova Bandeirantes,2019,"",menos de 5 (suprimido)
+5106158,Nova Bandeirantes,2020,"",menos de 5 (suprimido)
+5106158,Nova Bandeirantes,2021,"",menos de 5 (suprimido)
+5106158,Nova Bandeirantes,2022,"",menos de 5 (suprimido)
+5106158,Nova Bandeirantes,2023,"",menos de 5 (suprimido)
+5106158,Nova Bandeirantes,2024,7,ok
+5106158,Nova Bandeirantes,2025,7,ok
+5106174,Nova Nazaré,2015,0,ok
+5106174,Nova Nazaré,2016,0,ok
+5106174,Nova Nazaré,2017,0,ok
+5106174,Nova Nazaré,2018,0,ok
+5106174,Nova Nazaré,2019,0,ok
+5106174,Nova Nazaré,2020,"",menos de 5 (suprimido)
+5106174,Nova Nazaré,2021,0,ok
+5106174,Nova Nazaré,2022,"",menos de 5 (suprimido)
+5106174,Nova Nazaré,2023,0,ok
+5106174,Nova Nazaré,2024,0,ok
+5106174,Nova Nazaré,2025,"",menos de 5 (suprimido)
+5106182,Nova Lacerda,2015,0,ok
+5106182,Nova Lacerda,2016,0,ok
+5106182,Nova Lacerda,2017,0,ok
+5106182,Nova Lacerda,2018,0,ok
+5106182,Nova Lacerda,2019,0,ok
+5106182,Nova Lacerda,2020,0,ok
+5106182,Nova Lacerda,2021,0,ok
+5106182,Nova Lacerda,2022,"",menos de 5 (suprimido)
+5106182,Nova Lacerda,2023,"",menos de 5 (suprimido)
+5106182,Nova Lacerda,2024,"",menos de 5 (suprimido)
+5106182,Nova Lacerda,2025,"",menos de 5 (suprimido)
+5106190,Nova Santa Helena,2015,0,ok
+5106190,Nova Santa Helena,2016,0,ok
+5106190,Nova Santa Helena,2017,0,ok
+5106190,Nova Santa Helena,2018,0,ok
+5106190,Nova Santa Helena,2019,"",menos de 5 (suprimido)
+5106190,Nova Santa Helena,2020,"",menos de 5 (suprimido)
+5106190,Nova Santa Helena,2021,0,ok
+5106190,Nova Santa Helena,2022,0,ok
+5106190,Nova Santa Helena,2023,0,ok
+5106190,Nova Santa Helena,2024,0,ok
+5106190,Nova Santa Helena,2025,0,ok
+5106208,Nova Brasilândia,2015,0,ok
+5106208,Nova Brasilândia,2016,0,ok
+5106208,Nova Brasilândia,2017,"",menos de 5 (suprimido)
+5106208,Nova Brasilândia,2018,0,ok
+5106208,Nova Brasilândia,2019,0,ok
+5106208,Nova Brasilândia,2020,0,ok
+5106208,Nova Brasilândia,2021,0,ok
+5106208,Nova Brasilândia,2022,0,ok
+5106208,Nova Brasilândia,2023,0,ok
+5106208,Nova Brasilândia,2024,0,ok
+5106208,Nova Brasilândia,2025,0,ok
+5106216,Nova Canaã do Norte,2015,0,ok
+5106216,Nova Canaã do Norte,2016,0,ok
+5106216,Nova Canaã do Norte,2017,0,ok
+5106216,Nova Canaã do Norte,2018,0,ok
+5106216,Nova Canaã do Norte,2019,0,ok
+5106216,Nova Canaã do Norte,2020,0,ok
+5106216,Nova Canaã do Norte,2021,0,ok
+5106216,Nova Canaã do Norte,2022,0,ok
+5106216,Nova Canaã do Norte,2023,0,ok
+5106216,Nova Canaã do Norte,2024,"",menos de 5 (suprimido)
+5106216,Nova Canaã do Norte,2025,"",menos de 5 (suprimido)
+5106224,Nova Mutum,2015,0,ok
+5106224,Nova Mutum,2016,0,ok
+5106224,Nova Mutum,2017,"",menos de 5 (suprimido)
+5106224,Nova Mutum,2018,8,ok
+5106224,Nova Mutum,2019,15,ok
+5106224,Nova Mutum,2020,15,ok
+5106224,Nova Mutum,2021,17,ok
+5106224,Nova Mutum,2022,9,ok
+5106224,Nova Mutum,2023,8,ok
+5106224,Nova Mutum,2024,13,ok
+5106224,Nova Mutum,2025,14,ok
+5106232,Nova Olímpia,2015,0,ok
+5106232,Nova Olímpia,2016,0,ok
+5106232,Nova Olímpia,2017,0,ok
+5106232,Nova Olímpia,2018,"",menos de 5 (suprimido)
+5106232,Nova Olímpia,2019,"",menos de 5 (suprimido)
+5106232,Nova Olímpia,2020,5,ok
+5106232,Nova Olímpia,2021,"",menos de 5 (suprimido)
+5106232,Nova Olímpia,2022,"",menos de 5 (suprimido)
+5106232,Nova Olímpia,2023,"",menos de 5 (suprimido)
+5106232,Nova Olímpia,2024,"",menos de 5 (suprimido)
+5106232,Nova Olímpia,2025,0,ok
+5106240,Nova Ubiratã,2015,0,ok
+5106240,Nova Ubiratã,2016,0,ok
+5106240,Nova Ubiratã,2017,"",menos de 5 (suprimido)
+5106240,Nova Ubiratã,2018,"",menos de 5 (suprimido)
+5106240,Nova Ubiratã,2019,"",menos de 5 (suprimido)
+5106240,Nova Ubiratã,2020,"",menos de 5 (suprimido)
+5106240,Nova Ubiratã,2021,"",menos de 5 (suprimido)
+5106240,Nova Ubiratã,2022,"",menos de 5 (suprimido)
+5106240,Nova Ubiratã,2023,"",menos de 5 (suprimido)
+5106240,Nova Ubiratã,2024,5,ok
+5106240,Nova Ubiratã,2025,"",menos de 5 (suprimido)
+5106257,Nova Xavantina,2015,0,ok
+5106257,Nova Xavantina,2016,0,ok
+5106257,Nova Xavantina,2017,"",menos de 5 (suprimido)
+5106257,Nova Xavantina,2018,"",menos de 5 (suprimido)
+5106257,Nova Xavantina,2019,"",menos de 5 (suprimido)
+5106257,Nova Xavantina,2020,"",menos de 5 (suprimido)
+5106257,Nova Xavantina,2021,0,ok
+5106257,Nova Xavantina,2022,"",menos de 5 (suprimido)
+5106257,Nova Xavantina,2023,5,ok
+5106257,Nova Xavantina,2024,6,ok
+5106257,Nova Xavantina,2025,8,ok
+5106265,Novo Mundo,2015,0,ok
+5106265,Novo Mundo,2016,0,ok
+5106265,Novo Mundo,2017,0,ok
+5106265,Novo Mundo,2018,0,ok
+5106265,Novo Mundo,2019,"",menos de 5 (suprimido)
+5106265,Novo Mundo,2020,"",menos de 5 (suprimido)
+5106265,Novo Mundo,2021,"",menos de 5 (suprimido)
+5106265,Novo Mundo,2022,0,ok
+5106265,Novo Mundo,2023,0,ok
+5106265,Novo Mundo,2024,"",menos de 5 (suprimido)
+5106265,Novo Mundo,2025,0,ok
+5106273,Novo Horizonte do Norte,2015,"",menos de 5 (suprimido)
+5106273,Novo Horizonte do Norte,2016,"",menos de 5 (suprimido)
+5106273,Novo Horizonte do Norte,2017,"",menos de 5 (suprimido)
+5106273,Novo Horizonte do Norte,2018,"",menos de 5 (suprimido)
+5106273,Novo Horizonte do Norte,2019,"",menos de 5 (suprimido)
+5106273,Novo Horizonte do Norte,2020,0,ok
+5106273,Novo Horizonte do Norte,2021,0,ok
+5106273,Novo Horizonte do Norte,2022,0,ok
+5106273,Novo Horizonte do Norte,2023,0,ok
+5106273,Novo Horizonte do Norte,2024,0,ok
+5106273,Novo Horizonte do Norte,2025,0,ok
+5106281,Novo São Joaquim,2015,0,ok
+5106281,Novo São Joaquim,2016,0,ok
+5106281,Novo São Joaquim,2017,0,ok
+5106281,Novo São Joaquim,2018,0,ok
+5106281,Novo São Joaquim,2019,0,ok
+5106281,Novo São Joaquim,2020,0,ok
+5106281,Novo São Joaquim,2021,0,ok
+5106281,Novo São Joaquim,2022,0,ok
+5106281,Novo São Joaquim,2023,0,ok
+5106281,Novo São Joaquim,2024,0,ok
+5106281,Novo São Joaquim,2025,0,ok
+5106299,Paranaíta,2015,0,ok
+5106299,Paranaíta,2016,0,ok
+5106299,Paranaíta,2017,0,ok
+5106299,Paranaíta,2018,0,ok
+5106299,Paranaíta,2019,"",menos de 5 (suprimido)
+5106299,Paranaíta,2020,"",menos de 5 (suprimido)
+5106299,Paranaíta,2021,"",menos de 5 (suprimido)
+5106299,Paranaíta,2022,"",menos de 5 (suprimido)
+5106299,Paranaíta,2023,0,ok
+5106299,Paranaíta,2024,0,ok
+5106299,Paranaíta,2025,0,ok
+5106307,Paranatinga,2015,0,ok
+5106307,Paranatinga,2016,0,ok
+5106307,Paranatinga,2017,"",menos de 5 (suprimido)
+5106307,Paranatinga,2018,"",menos de 5 (suprimido)
+5106307,Paranatinga,2019,"",menos de 5 (suprimido)
+5106307,Paranatinga,2020,6,ok
+5106307,Paranatinga,2021,5,ok
+5106307,Paranatinga,2022,"",menos de 5 (suprimido)
+5106307,Paranatinga,2023,"",menos de 5 (suprimido)
+5106307,Paranatinga,2024,5,ok
+5106307,Paranatinga,2025,9,ok
+5106315,Novo Santo Antônio,2015,0,ok
+5106315,Novo Santo Antônio,2016,0,ok
+5106315,Novo Santo Antônio,2017,0,ok
+5106315,Novo Santo Antônio,2018,0,ok
+5106315,Novo Santo Antônio,2019,0,ok
+5106315,Novo Santo Antônio,2020,"",menos de 5 (suprimido)
+5106315,Novo Santo Antônio,2021,0,ok
+5106315,Novo Santo Antônio,2022,0,ok
+5106315,Novo Santo Antônio,2023,0,ok
+5106315,Novo Santo Antônio,2024,0,ok
+5106315,Novo Santo Antônio,2025,0,ok
+5106372,Pedra Preta,2015,0,ok
+5106372,Pedra Preta,2016,0,ok
+5106372,Pedra Preta,2017,0,ok
+5106372,Pedra Preta,2018,"",menos de 5 (suprimido)
+5106372,Pedra Preta,2019,"",menos de 5 (suprimido)
+5106372,Pedra Preta,2020,"",menos de 5 (suprimido)
+5106372,Pedra Preta,2021,0,ok
+5106372,Pedra Preta,2022,0,ok
+5106372,Pedra Preta,2023,"",menos de 5 (suprimido)
+5106372,Pedra Preta,2024,0,ok
+5106372,Pedra Preta,2025,"",menos de 5 (suprimido)
+5106422,Peixoto de Azevedo,2015,0,ok
+5106422,Peixoto de Azevedo,2016,0,ok
+5106422,Peixoto de Azevedo,2017,"",menos de 5 (suprimido)
+5106422,Peixoto de Azevedo,2018,"",menos de 5 (suprimido)
+5106422,Peixoto de Azevedo,2019,8,ok
+5106422,Peixoto de Azevedo,2020,8,ok
+5106422,Peixoto de Azevedo,2021,10,ok
+5106422,Peixoto de Azevedo,2022,11,ok
+5106422,Peixoto de Azevedo,2023,19,ok
+5106422,Peixoto de Azevedo,2024,32,ok
+5106422,Peixoto de Azevedo,2025,39,ok
+5106455,Planalto da Serra,2015,"",menos de 5 (suprimido)
+5106455,Planalto da Serra,2016,"",menos de 5 (suprimido)
+5106455,Planalto da Serra,2017,"",menos de 5 (suprimido)
+5106455,Planalto da Serra,2018,"",menos de 5 (suprimido)
+5106455,Planalto da Serra,2019,"",menos de 5 (suprimido)
+5106455,Planalto da Serra,2020,"",menos de 5 (suprimido)
+5106455,Planalto da Serra,2021,0,ok
+5106455,Planalto da Serra,2022,0,ok
+5106455,Planalto da Serra,2023,"",menos de 5 (suprimido)
+5106455,Planalto da Serra,2024,"",menos de 5 (suprimido)
+5106455,Planalto da Serra,2025,0,ok
+5106505,Poconé,2015,0,ok
+5106505,Poconé,2016,0,ok
+5106505,Poconé,2017,0,ok
+5106505,Poconé,2018,0,ok
+5106505,Poconé,2019,"",menos de 5 (suprimido)
+5106505,Poconé,2020,"",menos de 5 (suprimido)
+5106505,Poconé,2021,0,ok
+5106505,Poconé,2022,0,ok
+5106505,Poconé,2023,0,ok
+5106505,Poconé,2024,0,ok
+5106505,Poconé,2025,0,ok
+5106653,Pontal do Araguaia,2015,0,ok
+5106653,Pontal do Araguaia,2016,0,ok
+5106653,Pontal do Araguaia,2017,0,ok
+5106653,Pontal do Araguaia,2018,0,ok
+5106653,Pontal do Araguaia,2019,0,ok
+5106653,Pontal do Araguaia,2020,0,ok
+5106653,Pontal do Araguaia,2021,0,ok
+5106653,Pontal do Araguaia,2022,0,ok
+5106653,Pontal do Araguaia,2023,0,ok
+5106653,Pontal do Araguaia,2024,0,ok
+5106653,Pontal do Araguaia,2025,"",menos de 5 (suprimido)
+5106703,Ponte Branca,2015,0,ok
+5106703,Ponte Branca,2016,0,ok
+5106703,Ponte Branca,2017,0,ok
+5106703,Ponte Branca,2018,0,ok
+5106703,Ponte Branca,2019,0,ok
+5106703,Ponte Branca,2020,0,ok
+5106703,Ponte Branca,2021,0,ok
+5106703,Ponte Branca,2022,0,ok
+5106703,Ponte Branca,2023,0,ok
+5106703,Ponte Branca,2024,0,ok
+5106703,Ponte Branca,2025,0,ok
+5106752,Pontes e Lacerda,2015,"",menos de 5 (suprimido)
+5106752,Pontes e Lacerda,2016,"",menos de 5 (suprimido)
+5106752,Pontes e Lacerda,2017,"",menos de 5 (suprimido)
+5106752,Pontes e Lacerda,2018,9,ok
+5106752,Pontes e Lacerda,2019,9,ok
+5106752,Pontes e Lacerda,2020,11,ok
+5106752,Pontes e Lacerda,2021,11,ok
+5106752,Pontes e Lacerda,2022,15,ok
+5106752,Pontes e Lacerda,2023,15,ok
+5106752,Pontes e Lacerda,2024,27,ok
+5106752,Pontes e Lacerda,2025,38,ok
+5106778,Porto Alegre do Norte,2015,0,ok
+5106778,Porto Alegre do Norte,2016,0,ok
+5106778,Porto Alegre do Norte,2017,0,ok
+5106778,Porto Alegre do Norte,2018,"",menos de 5 (suprimido)
+5106778,Porto Alegre do Norte,2019,"",menos de 5 (suprimido)
+5106778,Porto Alegre do Norte,2020,"",menos de 5 (suprimido)
+5106778,Porto Alegre do Norte,2021,"",menos de 5 (suprimido)
+5106778,Porto Alegre do Norte,2022,"",menos de 5 (suprimido)
+5106778,Porto Alegre do Norte,2023,0,ok
+5106778,Porto Alegre do Norte,2024,0,ok
+5106778,Porto Alegre do Norte,2025,"",menos de 5 (suprimido)
+5106802,Porto dos Gaúchos,2015,0,ok
+5106802,Porto dos Gaúchos,2016,0,ok
+5106802,Porto dos Gaúchos,2017,0,ok
+5106802,Porto dos Gaúchos,2018,"",menos de 5 (suprimido)
+5106802,Porto dos Gaúchos,2019,"",menos de 5 (suprimido)
+5106802,Porto dos Gaúchos,2020,"",menos de 5 (suprimido)
+5106802,Porto dos Gaúchos,2021,"",menos de 5 (suprimido)
+5106802,Porto dos Gaúchos,2022,0,ok
+5106802,Porto dos Gaúchos,2023,0,ok
+5106802,Porto dos Gaúchos,2024,0,ok
+5106802,Porto dos Gaúchos,2025,0,ok
+5106828,Porto Esperidião,2015,0,ok
+5106828,Porto Esperidião,2016,0,ok
+5106828,Porto Esperidião,2017,"",menos de 5 (suprimido)
+5106828,Porto Esperidião,2018,"",menos de 5 (suprimido)
+5106828,Porto Esperidião,2019,"",menos de 5 (suprimido)
+5106828,Porto Esperidião,2020,"",menos de 5 (suprimido)
+5106828,Porto Esperidião,2021,"",menos de 5 (suprimido)
+5106828,Porto Esperidião,2022,"",menos de 5 (suprimido)
+5106828,Porto Esperidião,2023,"",menos de 5 (suprimido)
+5106828,Porto Esperidião,2024,"",menos de 5 (suprimido)
+5106828,Porto Esperidião,2025,"",menos de 5 (suprimido)
+5106851,Porto Estrela,2015,0,ok
+5106851,Porto Estrela,2016,0,ok
+5106851,Porto Estrela,2017,0,ok
+5106851,Porto Estrela,2018,0,ok
+5106851,Porto Estrela,2019,0,ok
+5106851,Porto Estrela,2020,0,ok
+5106851,Porto Estrela,2021,0,ok
+5106851,Porto Estrela,2022,0,ok
+5106851,Porto Estrela,2023,0,ok
+5106851,Porto Estrela,2024,0,ok
+5106851,Porto Estrela,2025,0,ok
+5107008,Poxoréu,2015,0,ok
+5107008,Poxoréu,2016,0,ok
+5107008,Poxoréu,2017,"",menos de 5 (suprimido)
+5107008,Poxoréu,2018,"",menos de 5 (suprimido)
+5107008,Poxoréu,2019,0,ok
+5107008,Poxoréu,2020,"",menos de 5 (suprimido)
+5107008,Poxoréu,2021,"",menos de 5 (suprimido)
+5107008,Poxoréu,2022,"",menos de 5 (suprimido)
+5107008,Poxoréu,2023,10,ok
+5107008,Poxoréu,2024,14,ok
+5107008,Poxoréu,2025,16,ok
+5107040,Primavera do Leste,2015,0,ok
+5107040,Primavera do Leste,2016,"",menos de 5 (suprimido)
+5107040,Primavera do Leste,2017,28,ok
+5107040,Primavera do Leste,2018,54,ok
+5107040,Primavera do Leste,2019,120,ok
+5107040,Primavera do Leste,2020,116,ok
+5107040,Primavera do Leste,2021,99,ok
+5107040,Primavera do Leste,2022,129,ok
+5107040,Primavera do Leste,2023,206,ok
+5107040,Primavera do Leste,2024,217,ok
+5107040,Primavera do Leste,2025,201,ok
+5107065,Querência,2015,0,ok
+5107065,Querência,2016,0,ok
+5107065,Querência,2017,"",menos de 5 (suprimido)
+5107065,Querência,2018,"",menos de 5 (suprimido)
+5107065,Querência,2019,"",menos de 5 (suprimido)
+5107065,Querência,2020,"",menos de 5 (suprimido)
+5107065,Querência,2021,"",menos de 5 (suprimido)
+5107065,Querência,2022,"",menos de 5 (suprimido)
+5107065,Querência,2023,6,ok
+5107065,Querência,2024,5,ok
+5107065,Querência,2025,6,ok
+5107107,São José dos Quatro Marcos,2015,"",menos de 5 (suprimido)
+5107107,São José dos Quatro Marcos,2016,"",menos de 5 (suprimido)
+5107107,São José dos Quatro Marcos,2017,"",menos de 5 (suprimido)
+5107107,São José dos Quatro Marcos,2018,0,ok
+5107107,São José dos Quatro Marcos,2019,"",menos de 5 (suprimido)
+5107107,São José dos Quatro Marcos,2020,"",menos de 5 (suprimido)
+5107107,São José dos Quatro Marcos,2021,"",menos de 5 (suprimido)
+5107107,São José dos Quatro Marcos,2022,"",menos de 5 (suprimido)
+5107107,São José dos Quatro Marcos,2023,"",menos de 5 (suprimido)
+5107107,São José dos Quatro Marcos,2024,"",menos de 5 (suprimido)
+5107107,São José dos Quatro Marcos,2025,"",menos de 5 (suprimido)
+5107156,Reserva do Cabaçal,2015,0,ok
+5107156,Reserva do Cabaçal,2016,0,ok
+5107156,Reserva do Cabaçal,2017,"",menos de 5 (suprimido)
+5107156,Reserva do Cabaçal,2018,"",menos de 5 (suprimido)
+5107156,Reserva do Cabaçal,2019,"",menos de 5 (suprimido)
+5107156,Reserva do Cabaçal,2020,"",menos de 5 (suprimido)
+5107156,Reserva do Cabaçal,2021,"",menos de 5 (suprimido)
+5107156,Reserva do Cabaçal,2022,0,ok
+5107156,Reserva do Cabaçal,2023,0,ok
+5107156,Reserva do Cabaçal,2024,0,ok
+5107156,Reserva do Cabaçal,2025,0,ok
+5107180,Ribeirão Cascalheira,2015,0,ok
+5107180,Ribeirão Cascalheira,2016,0,ok
+5107180,Ribeirão Cascalheira,2017,0,ok
+5107180,Ribeirão Cascalheira,2018,0,ok
+5107180,Ribeirão Cascalheira,2019,"",menos de 5 (suprimido)
+5107180,Ribeirão Cascalheira,2020,"",menos de 5 (suprimido)
+5107180,Ribeirão Cascalheira,2021,0,ok
+5107180,Ribeirão Cascalheira,2022,0,ok
+5107180,Ribeirão Cascalheira,2023,0,ok
+5107180,Ribeirão Cascalheira,2024,0,ok
+5107180,Ribeirão Cascalheira,2025,0,ok
+5107198,Ribeirãozinho,2015,0,ok
+5107198,Ribeirãozinho,2016,0,ok
+5107198,Ribeirãozinho,2017,0,ok
+5107198,Ribeirãozinho,2018,0,ok
+5107198,Ribeirãozinho,2019,0,ok
+5107198,Ribeirãozinho,2020,0,ok
+5107198,Ribeirãozinho,2021,0,ok
+5107198,Ribeirãozinho,2022,0,ok
+5107198,Ribeirãozinho,2023,0,ok
+5107198,Ribeirãozinho,2024,0,ok
+5107198,Ribeirãozinho,2025,0,ok
+5107206,Rio Branco,2015,0,ok
+5107206,Rio Branco,2016,0,ok
+5107206,Rio Branco,2017,0,ok
+5107206,Rio Branco,2018,0,ok
+5107206,Rio Branco,2019,0,ok
+5107206,Rio Branco,2020,0,ok
+5107206,Rio Branco,2021,0,ok
+5107206,Rio Branco,2022,0,ok
+5107206,Rio Branco,2023,0,ok
+5107206,Rio Branco,2024,0,ok
+5107206,Rio Branco,2025,0,ok
+5107248,Santa Carmem,2015,0,ok
+5107248,Santa Carmem,2016,0,ok
+5107248,Santa Carmem,2017,0,ok
+5107248,Santa Carmem,2018,0,ok
+5107248,Santa Carmem,2019,"",menos de 5 (suprimido)
+5107248,Santa Carmem,2020,"",menos de 5 (suprimido)
+5107248,Santa Carmem,2021,0,ok
+5107248,Santa Carmem,2022,0,ok
+5107248,Santa Carmem,2023,0,ok
+5107248,Santa Carmem,2024,0,ok
+5107248,Santa Carmem,2025,0,ok
+5107263,Santo Afonso,2015,"",menos de 5 (suprimido)
+5107263,Santo Afonso,2016,0,ok
+5107263,Santo Afonso,2017,0,ok
+5107263,Santo Afonso,2018,0,ok
+5107263,Santo Afonso,2019,0,ok
+5107263,Santo Afonso,2020,0,ok
+5107263,Santo Afonso,2021,0,ok
+5107263,Santo Afonso,2022,0,ok
+5107263,Santo Afonso,2023,0,ok
+5107263,Santo Afonso,2024,0,ok
+5107263,Santo Afonso,2025,0,ok
+5107297,São José do Povo,2015,0,ok
+5107297,São José do Povo,2016,0,ok
+5107297,São José do Povo,2017,0,ok
+5107297,São José do Povo,2018,0,ok
+5107297,São José do Povo,2019,0,ok
+5107297,São José do Povo,2020,0,ok
+5107297,São José do Povo,2021,0,ok
+5107297,São José do Povo,2022,0,ok
+5107297,São José do Povo,2023,0,ok
+5107297,São José do Povo,2024,0,ok
+5107297,São José do Povo,2025,0,ok
+5107305,São José do Rio Claro,2015,0,ok
+5107305,São José do Rio Claro,2016,0,ok
+5107305,São José do Rio Claro,2017,0,ok
+5107305,São José do Rio Claro,2018,"",menos de 5 (suprimido)
+5107305,São José do Rio Claro,2019,"",menos de 5 (suprimido)
+5107305,São José do Rio Claro,2020,"",menos de 5 (suprimido)
+5107305,São José do Rio Claro,2021,"",menos de 5 (suprimido)
+5107305,São José do Rio Claro,2022,0,ok
+5107305,São José do Rio Claro,2023,"",menos de 5 (suprimido)
+5107305,São José do Rio Claro,2024,"",menos de 5 (suprimido)
+5107305,São José do Rio Claro,2025,"",menos de 5 (suprimido)
+5107354,São José do Xingu,2015,0,ok
+5107354,São José do Xingu,2016,0,ok
+5107354,São José do Xingu,2017,"",menos de 5 (suprimido)
+5107354,São José do Xingu,2018,"",menos de 5 (suprimido)
+5107354,São José do Xingu,2019,"",menos de 5 (suprimido)
+5107354,São José do Xingu,2020,0,ok
+5107354,São José do Xingu,2021,0,ok
+5107354,São José do Xingu,2022,0,ok
+5107354,São José do Xingu,2023,0,ok
+5107354,São José do Xingu,2024,0,ok
+5107354,São José do Xingu,2025,"",menos de 5 (suprimido)
+5107404,São Pedro da Cipa,2015,0,ok
+5107404,São Pedro da Cipa,2016,0,ok
+5107404,São Pedro da Cipa,2017,"",menos de 5 (suprimido)
+5107404,São Pedro da Cipa,2018,"",menos de 5 (suprimido)
+5107404,São Pedro da Cipa,2019,0,ok
+5107404,São Pedro da Cipa,2020,0,ok
+5107404,São Pedro da Cipa,2021,"",menos de 5 (suprimido)
+5107404,São Pedro da Cipa,2022,"",menos de 5 (suprimido)
+5107404,São Pedro da Cipa,2023,"",menos de 5 (suprimido)
+5107404,São Pedro da Cipa,2024,"",menos de 5 (suprimido)
+5107404,São Pedro da Cipa,2025,"",menos de 5 (suprimido)
+5107578,Rondolândia,2015,"",menos de 5 (suprimido)
+5107578,Rondolândia,2016,"",menos de 5 (suprimido)
+5107578,Rondolândia,2017,"",menos de 5 (suprimido)
+5107578,Rondolândia,2018,"",menos de 5 (suprimido)
+5107578,Rondolândia,2019,"",menos de 5 (suprimido)
+5107578,Rondolândia,2020,"",menos de 5 (suprimido)
+5107578,Rondolândia,2021,"",menos de 5 (suprimido)
+5107578,Rondolândia,2022,"",menos de 5 (suprimido)
+5107578,Rondolândia,2023,"",menos de 5 (suprimido)
+5107578,Rondolândia,2024,"",menos de 5 (suprimido)
+5107578,Rondolândia,2025,"",menos de 5 (suprimido)
+5107602,Rondonópolis,2015,48,ok
+5107602,Rondonópolis,2016,287,ok
+5107602,Rondonópolis,2017,330,ok
+5107602,Rondonópolis,2018,532,ok
+5107602,Rondonópolis,2019,630,ok
+5107602,Rondonópolis,2020,638,ok
+5107602,Rondonópolis,2021,600,ok
+5107602,Rondonópolis,2022,470,ok
+5107602,Rondonópolis,2023,377,ok
+5107602,Rondonópolis,2024,305,ok
+5107602,Rondonópolis,2025,232,ok
+5107701,Rosário Oeste,2015,0,ok
+5107701,Rosário Oeste,2016,0,ok
+5107701,Rosário Oeste,2017,0,ok
+5107701,Rosário Oeste,2018,0,ok
+5107701,Rosário Oeste,2019,"",menos de 5 (suprimido)
+5107701,Rosário Oeste,2020,"",menos de 5 (suprimido)
+5107701,Rosário Oeste,2021,"",menos de 5 (suprimido)
+5107701,Rosário Oeste,2022,"",menos de 5 (suprimido)
+5107701,Rosário Oeste,2023,"",menos de 5 (suprimido)
+5107701,Rosário Oeste,2024,"",menos de 5 (suprimido)
+5107701,Rosário Oeste,2025,0,ok
+5107743,Santa Cruz do Xingu,2015,0,ok
+5107743,Santa Cruz do Xingu,2016,0,ok
+5107743,Santa Cruz do Xingu,2017,0,ok
+5107743,Santa Cruz do Xingu,2018,0,ok
+5107743,Santa Cruz do Xingu,2019,0,ok
+5107743,Santa Cruz do Xingu,2020,0,ok
+5107743,Santa Cruz do Xingu,2021,0,ok
+5107743,Santa Cruz do Xingu,2022,0,ok
+5107743,Santa Cruz do Xingu,2023,"",menos de 5 (suprimido)
+5107743,Santa Cruz do Xingu,2024,"",menos de 5 (suprimido)
+5107743,Santa Cruz do Xingu,2025,"",menos de 5 (suprimido)
+5107750,Salto do Céu,2015,0,ok
+5107750,Salto do Céu,2016,0,ok
+5107750,Salto do Céu,2017,0,ok
+5107750,Salto do Céu,2018,0,ok
+5107750,Salto do Céu,2019,0,ok
+5107750,Salto do Céu,2020,0,ok
+5107750,Salto do Céu,2021,0,ok
+5107750,Salto do Céu,2022,0,ok
+5107750,Salto do Céu,2023,0,ok
+5107750,Salto do Céu,2024,0,ok
+5107750,Salto do Céu,2025,0,ok
+5107768,Santa Rita do Trivelato,2015,0,ok
+5107768,Santa Rita do Trivelato,2016,0,ok
+5107768,Santa Rita do Trivelato,2017,0,ok
+5107768,Santa Rita do Trivelato,2018,0,ok
+5107768,Santa Rita do Trivelato,2019,0,ok
+5107768,Santa Rita do Trivelato,2020,0,ok
+5107768,Santa Rita do Trivelato,2021,0,ok
+5107768,Santa Rita do Trivelato,2022,0,ok
+5107768,Santa Rita do Trivelato,2023,0,ok
+5107768,Santa Rita do Trivelato,2024,0,ok
+5107768,Santa Rita do Trivelato,2025,0,ok
+5107776,Santa Terezinha,2015,0,ok
+5107776,Santa Terezinha,2016,0,ok
+5107776,Santa Terezinha,2017,0,ok
+5107776,Santa Terezinha,2018,0,ok
+5107776,Santa Terezinha,2019,0,ok
+5107776,Santa Terezinha,2020,0,ok
+5107776,Santa Terezinha,2021,0,ok
+5107776,Santa Terezinha,2022,0,ok
+5107776,Santa Terezinha,2023,0,ok
+5107776,Santa Terezinha,2024,0,ok
+5107776,Santa Terezinha,2025,"",menos de 5 (suprimido)
+5107792,Santo Antônio do Leste,2015,0,ok
+5107792,Santo Antônio do Leste,2016,0,ok
+5107792,Santo Antônio do Leste,2017,0,ok
+5107792,Santo Antônio do Leste,2018,0,ok
+5107792,Santo Antônio do Leste,2019,0,ok
+5107792,Santo Antônio do Leste,2020,0,ok
+5107792,Santo Antônio do Leste,2021,0,ok
+5107792,Santo Antônio do Leste,2022,0,ok
+5107792,Santo Antônio do Leste,2023,0,ok
+5107792,Santo Antônio do Leste,2024,0,ok
+5107792,Santo Antônio do Leste,2025,0,ok
+5107800,Santo Antônio do Leverger,2015,0,ok
+5107800,Santo Antônio do Leverger,2016,0,ok
+5107800,Santo Antônio do Leverger,2017,0,ok
+5107800,Santo Antônio do Leverger,2018,0,ok
+5107800,Santo Antônio do Leverger,2019,"",menos de 5 (suprimido)
+5107800,Santo Antônio do Leverger,2020,"",menos de 5 (suprimido)
+5107800,Santo Antônio do Leverger,2021,"",menos de 5 (suprimido)
+5107800,Santo Antônio do Leverger,2022,0,ok
+5107800,Santo Antônio do Leverger,2023,0,ok
+5107800,Santo Antônio do Leverger,2024,"",menos de 5 (suprimido)
+5107800,Santo Antônio do Leverger,2025,"",menos de 5 (suprimido)
+5107859,São Félix do Araguaia,2015,0,ok
+5107859,São Félix do Araguaia,2016,0,ok
+5107859,São Félix do Araguaia,2017,0,ok
+5107859,São Félix do Araguaia,2018,0,ok
+5107859,São Félix do Araguaia,2019,0,ok
+5107859,São Félix do Araguaia,2020,"",menos de 5 (suprimido)
+5107859,São Félix do Araguaia,2021,0,ok
+5107859,São Félix do Araguaia,2022,0,ok
+5107859,São Félix do Araguaia,2023,0,ok
+5107859,São Félix do Araguaia,2024,0,ok
+5107859,São Félix do Araguaia,2025,0,ok
+5107875,Sapezal,2015,8,ok
+5107875,Sapezal,2016,7,ok
+5107875,Sapezal,2017,9,ok
+5107875,Sapezal,2018,9,ok
+5107875,Sapezal,2019,8,ok
+5107875,Sapezal,2020,8,ok
+5107875,Sapezal,2021,5,ok
+5107875,Sapezal,2022,"",menos de 5 (suprimido)
+5107875,Sapezal,2023,5,ok
+5107875,Sapezal,2024,17,ok
+5107875,Sapezal,2025,17,ok
+5107883,Serra Nova Dourada,2015,0,ok
+5107883,Serra Nova Dourada,2016,0,ok
+5107883,Serra Nova Dourada,2017,0,ok
+5107883,Serra Nova Dourada,2018,0,ok
+5107883,Serra Nova Dourada,2019,0,ok
+5107883,Serra Nova Dourada,2020,0,ok
+5107883,Serra Nova Dourada,2021,0,ok
+5107883,Serra Nova Dourada,2022,0,ok
+5107883,Serra Nova Dourada,2023,0,ok
+5107883,Serra Nova Dourada,2024,0,ok
+5107883,Serra Nova Dourada,2025,0,ok
+5107909,Sinop,2015,"",menos de 5 (suprimido)
+5107909,Sinop,2016,18,ok
+5107909,Sinop,2017,298,ok
+5107909,Sinop,2018,454,ok
+5107909,Sinop,2019,442,ok
+5107909,Sinop,2020,409,ok
+5107909,Sinop,2021,348,ok
+5107909,Sinop,2022,279,ok
+5107909,Sinop,2023,211,ok
+5107909,Sinop,2024,149,ok
+5107909,Sinop,2025,223,ok
+5107925,Sorriso,2015,9,ok
+5107925,Sorriso,2016,11,ok
+5107925,Sorriso,2017,10,ok
+5107925,Sorriso,2018,18,ok
+5107925,Sorriso,2019,29,ok
+5107925,Sorriso,2020,42,ok
+5107925,Sorriso,2021,37,ok
+5107925,Sorriso,2022,45,ok
+5107925,Sorriso,2023,68,ok
+5107925,Sorriso,2024,74,ok
+5107925,Sorriso,2025,105,ok
+5107941,Tabaporã,2015,0,ok
+5107941,Tabaporã,2016,0,ok
+5107941,Tabaporã,2017,0,ok
+5107941,Tabaporã,2018,0,ok
+5107941,Tabaporã,2019,"",menos de 5 (suprimido)
+5107941,Tabaporã,2020,"",menos de 5 (suprimido)
+5107941,Tabaporã,2021,0,ok
+5107941,Tabaporã,2022,0,ok
+5107941,Tabaporã,2023,0,ok
+5107941,Tabaporã,2024,0,ok
+5107941,Tabaporã,2025,0,ok
+5107958,Tangará da Serra,2015,0,ok
+5107958,Tangará da Serra,2016,0,ok
+5107958,Tangará da Serra,2017,9,ok
+5107958,Tangará da Serra,2018,10,ok
+5107958,Tangará da Serra,2019,15,ok
+5107958,Tangará da Serra,2020,19,ok
+5107958,Tangará da Serra,2021,18,ok
+5107958,Tangará da Serra,2022,17,ok
+5107958,Tangará da Serra,2023,82,ok
+5107958,Tangará da Serra,2024,89,ok
+5107958,Tangará da Serra,2025,95,ok
+5108006,Tapurah,2015,0,ok
+5108006,Tapurah,2016,0,ok
+5108006,Tapurah,2017,"",menos de 5 (suprimido)
+5108006,Tapurah,2018,"",menos de 5 (suprimido)
+5108006,Tapurah,2019,"",menos de 5 (suprimido)
+5108006,Tapurah,2020,13,ok
+5108006,Tapurah,2021,11,ok
+5108006,Tapurah,2022,15,ok
+5108006,Tapurah,2023,9,ok
+5108006,Tapurah,2024,5,ok
+5108006,Tapurah,2025,"",menos de 5 (suprimido)
+5108055,Terra Nova do Norte,2015,0,ok
+5108055,Terra Nova do Norte,2016,0,ok
+5108055,Terra Nova do Norte,2017,0,ok
+5108055,Terra Nova do Norte,2018,0,ok
+5108055,Terra Nova do Norte,2019,0,ok
+5108055,Terra Nova do Norte,2020,0,ok
+5108055,Terra Nova do Norte,2021,0,ok
+5108055,Terra Nova do Norte,2022,"",menos de 5 (suprimido)
+5108055,Terra Nova do Norte,2023,0,ok
+5108055,Terra Nova do Norte,2024,"",menos de 5 (suprimido)
+5108055,Terra Nova do Norte,2025,"",menos de 5 (suprimido)
+5108105,Tesouro,2015,0,ok
+5108105,Tesouro,2016,0,ok
+5108105,Tesouro,2017,0,ok
+5108105,Tesouro,2018,0,ok
+5108105,Tesouro,2019,0,ok
+5108105,Tesouro,2020,0,ok
+5108105,Tesouro,2021,0,ok
+5108105,Tesouro,2022,0,ok
+5108105,Tesouro,2023,0,ok
+5108105,Tesouro,2024,0,ok
+5108105,Tesouro,2025,0,ok
+5108204,Torixoréu,2015,0,ok
+5108204,Torixoréu,2016,0,ok
+5108204,Torixoréu,2017,0,ok
+5108204,Torixoréu,2018,0,ok
+5108204,Torixoréu,2019,0,ok
+5108204,Torixoréu,2020,0,ok
+5108204,Torixoréu,2021,0,ok
+5108204,Torixoréu,2022,0,ok
+5108204,Torixoréu,2023,0,ok
+5108204,Torixoréu,2024,0,ok
+5108204,Torixoréu,2025,0,ok
+5108303,União do Sul,2015,0,ok
+5108303,União do Sul,2016,0,ok
+5108303,União do Sul,2017,"",menos de 5 (suprimido)
+5108303,União do Sul,2018,"",menos de 5 (suprimido)
+5108303,União do Sul,2019,"",menos de 5 (suprimido)
+5108303,União do Sul,2020,"",menos de 5 (suprimido)
+5108303,União do Sul,2021,"",menos de 5 (suprimido)
+5108303,União do Sul,2022,0,ok
+5108303,União do Sul,2023,0,ok
+5108303,União do Sul,2024,0,ok
+5108303,União do Sul,2025,0,ok
+5108352,Vale de São Domingos,2015,0,ok
+5108352,Vale de São Domingos,2016,0,ok
+5108352,Vale de São Domingos,2017,0,ok
+5108352,Vale de São Domingos,2018,0,ok
+5108352,Vale de São Domingos,2019,0,ok
+5108352,Vale de São Domingos,2020,0,ok
+5108352,Vale de São Domingos,2021,0,ok
+5108352,Vale de São Domingos,2022,0,ok
+5108352,Vale de São Domingos,2023,0,ok
+5108352,Vale de São Domingos,2024,0,ok
+5108352,Vale de São Domingos,2025,0,ok
+5108402,Várzea Grande,2015,"",menos de 5 (suprimido)
+5108402,Várzea Grande,2016,7,ok
+5108402,Várzea Grande,2017,51,ok
+5108402,Várzea Grande,2018,86,ok
+5108402,Várzea Grande,2019,112,ok
+5108402,Várzea Grande,2020,123,ok
+5108402,Várzea Grande,2021,112,ok
+5108402,Várzea Grande,2022,122,ok
+5108402,Várzea Grande,2023,154,ok
+5108402,Várzea Grande,2024,201,ok
+5108402,Várzea Grande,2025,329,ok
+5108501,Vera,2015,0,ok
+5108501,Vera,2016,0,ok
+5108501,Vera,2017,0,ok
+5108501,Vera,2018,"",menos de 5 (suprimido)
+5108501,Vera,2019,"",menos de 5 (suprimido)
+5108501,Vera,2020,"",menos de 5 (suprimido)
+5108501,Vera,2021,"",menos de 5 (suprimido)
+5108501,Vera,2022,0,ok
+5108501,Vera,2023,0,ok
+5108501,Vera,2024,0,ok
+5108501,Vera,2025,0,ok
+5108600,Vila Rica,2015,0,ok
+5108600,Vila Rica,2016,"",menos de 5 (suprimido)
+5108600,Vila Rica,2017,"",menos de 5 (suprimido)
+5108600,Vila Rica,2018,0,ok
+5108600,Vila Rica,2019,0,ok
+5108600,Vila Rica,2020,0,ok
+5108600,Vila Rica,2021,0,ok
+5108600,Vila Rica,2022,0,ok
+5108600,Vila Rica,2023,0,ok
+5108600,Vila Rica,2024,0,ok
+5108600,Vila Rica,2025,"",menos de 5 (suprimido)
+5108808,Nova Guarita,2015,0,ok
+5108808,Nova Guarita,2016,0,ok
+5108808,Nova Guarita,2017,0,ok
+5108808,Nova Guarita,2018,0,ok
+5108808,Nova Guarita,2019,0,ok
+5108808,Nova Guarita,2020,0,ok
+5108808,Nova Guarita,2021,0,ok
+5108808,Nova Guarita,2022,0,ok
+5108808,Nova Guarita,2023,0,ok
+5108808,Nova Guarita,2024,0,ok
+5108808,Nova Guarita,2025,"",menos de 5 (suprimido)
+5108857,Nova Marilândia,2015,0,ok
+5108857,Nova Marilândia,2016,0,ok
+5108857,Nova Marilândia,2017,0,ok
+5108857,Nova Marilândia,2018,0,ok
+5108857,Nova Marilândia,2019,0,ok
+5108857,Nova Marilândia,2020,0,ok
+5108857,Nova Marilândia,2021,0,ok
+5108857,Nova Marilândia,2022,0,ok
+5108857,Nova Marilândia,2023,0,ok
+5108857,Nova Marilândia,2024,0,ok
+5108857,Nova Marilândia,2025,0,ok
+5108907,Nova Maringá,2015,0,ok
+5108907,Nova Maringá,2016,0,ok
+5108907,Nova Maringá,2017,0,ok
+5108907,Nova Maringá,2018,"",menos de 5 (suprimido)
+5108907,Nova Maringá,2019,0,ok
+5108907,Nova Maringá,2020,0,ok
+5108907,Nova Maringá,2021,0,ok
+5108907,Nova Maringá,2022,0,ok
+5108907,Nova Maringá,2023,0,ok
+5108907,Nova Maringá,2024,0,ok
+5108907,Nova Maringá,2025,0,ok
+5108956,Nova Monte Verde,2015,0,ok
+5108956,Nova Monte Verde,2016,0,ok
+5108956,Nova Monte Verde,2017,0,ok
+5108956,Nova Monte Verde,2018,0,ok
+5108956,Nova Monte Verde,2019,0,ok
+5108956,Nova Monte Verde,2020,"",menos de 5 (suprimido)
+5108956,Nova Monte Verde,2021,"",menos de 5 (suprimido)
+5108956,Nova Monte Verde,2022,"",menos de 5 (suprimido)
+5108956,Nova Monte Verde,2023,"",menos de 5 (suprimido)
+5108956,Nova Monte Verde,2024,"",menos de 5 (suprimido)
+5108956,Nova Monte Verde,2025,0,ok

@@ -1,6 +1,6 @@
 ---
 title: "ISDEL — desenvolvimento econômico local"
-description: "D1 — índice 0–1. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+description: "D1 — índice 0–1. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
 toc: false
 page-layout: full
 ---

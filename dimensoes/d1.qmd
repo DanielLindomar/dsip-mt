@@ -4,23 +4,33 @@ lightbox: true
 ---
 
 ::: {.faixa-versao}
-Relatório Parcial I — versão congelada de 08/07/2026. Os números provêm das bases tratadas da Fase I.
+Versão preliminar, destinada à equipe do projeto. Os números do texto e da tabela são calculados a partir das bases tratadas da Fase I, disponíveis no final da página. O relatório e as figuras correspondem ao documento em PDF indicado na seção Documentos.
 :::
 
 ## Principais resultados
 
-Em 2023, os 13 municípios geraram um Produto Interno Bruto (PIB) real de R\$ 27,2 bilhões a preços de 2024, o equivalente a 9,6% do total estadual. O PIB *per capita* do recorte (R\$ 57.404) corresponde a 74% da média de Mato Grosso, gargalo de competitividade que motiva o diagnóstico. A heterogeneidade interna é acentuada: Rondonópolis responde, sozinho, por 63,3% do PIB regional, e a razão entre o maior e o menor PIB municipal alcança 144 vezes. O mercado de trabalho formal registrou 128.538 vínculos em 2024 (10,6% do estado), com remuneração média real (R\$ 3.183) equivalente a 91% da média estadual. As exportações somaram USD 3,29 bilhões em 2024 (13,4% das exportações estaduais), pauta concentrada em *commodities* agropecuárias e originada, em 90,4%, em Rondonópolis. A estrutura empresarial, com 13.554 empresas formais em 2021 (11,4% do estado), é dominada por micro e pequenas empresas, com limitada capacidade de geração de emprego qualificado.
-
-Fonte do texto: Síntese Executiva dos Relatórios Parciais I, Projeto DSIP-MT (julho de 2026).
-
-## Indicadores da dimensão no Pantanal Norte
-
 ```{r}
 #| include: false
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
+# números do texto, calculados das bases publicadas (arquivos/dados)
+a_pib <- ano_ref("pib_real"); a_emp <- ano_ref("empregos_formais"); a_exp <- ano_ref("valor_exp_fob_usd"); a_cem <- ano_ref("numero_empresas")
+pib <- do_ano(base_site("d1_pib_vab.csv"), a_pib); pop <- do_ano(base_site("d3_demografico.csv"), a_pib)
+emp <- do_ano(base_site("d1_emprego_rais.csv"), a_emp); cex <- do_ano(base_site("d2_comercio_exterior.csv"), a_exp); cem <- do_ano(base_site("d1_empresas.csv"), a_cem)
+pc <- function(g) 1000 * soma(pib, "pib_real", g) / soma(pop, "populacao", g)
+part <- function(x, v) 100 * soma(x, v) / soma(x, v, "mt")
+rem <- function(g) pond(emp, "remun_real_media", "vinculos_com_remuneracao", g)
+roo <- function(x, v) 100 * x[[v]][x$id_municipio == 5107602] / soma(x, v)
+pib_pn <- do_grupo(pib)$pib_real
+exigir("13 municípios com PIB" = sum(!is.na(pib_pn)) == 13, "PIB per capita abaixo da média do estado" = pc("pn") < pc("mt"), "remuneração abaixo da média do estado" = rem("pn") < rem("mt"))
 ```
 
-A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae, e os identificados pelo selo [GEE]{.selo-gee}, dados complementares calculados pela equipe do projeto no Google Earth Engine; nem uns nem outros integram os Relatórios Parciais I. O método e as ressalvas dos segundos encontram-se na seção [Uso da terra, mineração e luzes noturnas](#uso-terra).
+Em `r a_pib`, os 13 municípios geraram um Produto Interno Bruto (PIB) real de R\$ `r bi(1000 * soma(pib, "pib_real"))` a preços de 2024, o equivalente a `r pct(part(pib, "pib_real"))` do total estadual. O PIB *per capita* do recorte (R\$ `r num(pc("pn"))`) corresponde a `r pct(100 * pc("pn") / pc("mt"), 0)` da média de Mato Grosso, gargalo de competitividade que motiva o diagnóstico. A heterogeneidade interna é acentuada: Rondonópolis responde, sozinho, por `r pct(roo(pib, "pib_real"))` do PIB regional, e a razão entre o maior e o menor PIB municipal alcança `r num(max(pib_pn) / min(pib_pn))` vezes. O mercado de trabalho formal registrou `r num(soma(emp, "empregos_formais"))` vínculos em `r a_emp` (`r pct(part(emp, "empregos_formais"))` do estado), com remuneração média real (R\$ `r num(rem("pn"))`) equivalente a `r pct(100 * rem("pn") / rem("mt"), 0)` da média estadual. As exportações somaram US\$ `r bi(soma(cex, "valor_exp_fob_usd"), 2)` em `r a_exp` (`r pct(part(cex, "valor_exp_fob_usd"))` das exportações estaduais), pauta concentrada em *commodities* agropecuárias e declarada, em `r pct(roo(cex, "valor_exp_fob_usd"))`, por empresas com domicílio fiscal em Rondonópolis. A estrutura empresarial, com `r num(soma(cem, "numero_empresas"))` empresas e outras organizações formais em `r a_cem` (`r pct(part(cem, "numero_empresas"))` do estado), tem porte médio pequeno, o que limita a capacidade de geração de emprego qualificado.
+
+Texto elaborado com base na Síntese Executiva dos Relatórios Parciais I do Projeto DSIP-MT, com os números calculados a partir das bases tratadas da Fase I e, quando há ano posterior, das [séries atualizadas](../dados/index.qmd#series-atualizadas). Os relatórios mantêm o ano de referência original, e por isso alguns valores desta página podem diferir dos seus.
+
+## Indicadores da dimensão no Pantanal Norte
+
+A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae; os identificados pelo selo [GEE]{.selo-gee}, dados complementares calculados pela equipe do projeto no Google Earth Engine; e os identificados pelo selo [COMPL]{.selo-compl}, dados coletados em dezembro de 2026 nas fontes oficiais indicadas na nota de cada um. Nenhum deles integra os Relatórios Parciais I. O método e as ressalvas dos indicadores calculados no Google Earth Engine encontram-se na seção [Uso da terra, mineração e luzes noturnas](#uso-terra).
 
 ```{r}
 resumo_dimensao("D1")
@@ -167,8 +177,8 @@ Como o produto anual mudou de versão em 2022, verificou-se se a mudança teria 
 
 ## Documentos
 
-- [Relatório Parcial I — Perfil econômico-produtivo setorial (PESM) (PDF, 59 páginas)](../arquivos/relatorios/D1_PESM_Parcial_I_v2_20260614.pdf)
-- [Notas metodológicas — PESM (PDF, 23 páginas)](../arquivos/relatorios/NOTAS_D1_PESM.pdf)
+- `r link_pdf("D1_PESM_Parcial_I_v2_20260614.pdf", "Relatório Parcial I — Perfil econômico-produtivo setorial (PESM)")`
+- `r link_pdf("NOTAS_D1_PESM.pdf", "Notas metodológicas — PESM")`
 
 ## Figuras do relatório
 
@@ -210,9 +220,9 @@ Esta seção sintetiza as limitações registradas nas notas metodológicas da d
 
 O Produto Interno Bruto (PIB) municipal do IBGE é divulgado apenas a preços correntes, de modo que os valores reais resultam da deflação por um índice nacional, procedimento que pode introduzir ruído em municípios de estrutura produtiva especializada. Além disso, o Valor Adicionado Bruto setorial encontra-se disponível somente até 2021, razão pela qual as participações setoriais, o índice de Herfindahl-Hirschman (HHI), o quociente locacional e a tipologia não são calculados para 2022 e 2023.
 
-A Relação Anual de Informações Sociais (RAIS) abrange apenas o emprego formal. Por conseguinte, indicadores como o PIB por trabalhador e o Valor Bruto da Produção (VBP) por trabalhador agropecuário tendem a ser superestimados em economias com elevada informalidade e prestam-se à comparação relativa entre municípios, e não à estimação de magnitudes absolutas. De forma análoga, as estimativas populacionais intercensitárias (2011–2021) podem desviar o PIB *per capita* entre 5% e 15% nos municípios com menos de 10.000 habitantes.
+A Relação Anual de Informações Sociais (RAIS) abrange apenas o emprego formal. Por conseguinte, indicadores como o PIB por trabalhador e o Valor Bruto da Produção (VBP) por trabalhador agropecuário tendem a ser superestimados em economias com elevada informalidade e prestam-se à comparação relativa entre municípios, e não à estimação de magnitudes absolutas. A partir de 2023, os órgãos públicos declaram pelo eSocial, e a remuneração falta em parte dos vínculos da administração pública, o que recomenda cautela na comparação com os anos anteriores. Em 2025, a remuneração média de Cáceres está elevada por pagamentos atípicos registrados em outubro na educação pública estadual: sem eles, passaria de R\$ 4.826 para R\$ 4.499 por mês, e a do recorte, de R\$ 3.691 para R\$ 3.647. As estimativas populacionais intercensitárias (2011–2021) podem desviar o PIB *per capita* entre 5% e 15% nos municípios com menos de 10.000 habitantes.
 
-As exportações (Comex Stat) são expressas em dólares correntes, sem deflação, de modo que as comparações ao longo do tempo sofrem o efeito da taxa de câmbio e devem basear-se em variações relativas ou participações. Observa-se, ainda, que o crédito rural (SICOR) tem início em 2013 e que o número de empresas (CEMPRE) está disponível até 2021 na base congelada, de forma que séries mais longas dependem de novas coletas. Por fim, a variável raça/cor da RAIS apresenta cerca de 75% de valores ausentes, o que inviabiliza o cálculo de diferenciais salariais segundo esse atributo.
+As exportações (Comex Stat) consideram o domicílio fiscal da empresa, e não o local de produção, e são expressas em dólares correntes, sem deflação, de modo que as comparações ao longo do tempo sofrem o efeito da taxa de câmbio e devem basear-se em variações relativas ou participações. O crédito rural (SICOR) tem início em 2013 e é apresentado em duas medidas: o crédito de todas as fontes de recursos e o crédito com recursos públicos ou equalizáveis, adotado nos Relatórios Parciais I, que não representa o total. O número de empresas e outras organizações formais (CEMPRE) segue até 2021, pois a metodologia da fonte mudou em 2022 e os dois períodos não são comparáveis; os valores posteriores constam das [séries atualizadas](../dados/index.qmd#series-atualizadas). O valor bruto da produção agropecuária não inclui a venda nem o abate de animais. O crédito com recursos públicos de 2025 cobre apenas de janeiro a agosto e consta da base, mas não do indicador. Por fim, a variável raça/cor da RAIS apresenta cerca de 75% de valores ausentes, o que inviabiliza o cálculo de diferenciais salariais segundo esse atributo.
 
 ## Dados desta dimensão
 
@@ -220,35 +230,7 @@ As bases tratadas da Fase I são disponibilizadas em formato CSV (UTF-8), e as r
 
 ```{r}
 #| results: asis
-dim_pref <- "d1_"
-dir_dados <- "../arquivos/dados"
-arqs <- sort(list.files(dir_dados, pattern = paste0("^", dim_pref, ".*\\.csv$")))
-
-cat_path <- file.path(dir_dados, "CATALOGO_BASES_TRATADAS.csv")
-cat_df <- if (file.exists(cat_path)) {
-  utils::read.csv(cat_path, fileEncoding = "UTF-8", stringsAsFactors = FALSE)
-} else NULL
-
-fmt_int <- function(x) format(x, big.mark = ".", decimal.mark = ",", scientific = FALSE, trim = TRUE)
-linhas <- vapply(arqs, function(a) {
-  info <- if (!is.null(cat_df)) cat_df[cat_df$arquivo == a, , drop = FALSE] else NULL
-  tam <- file.size(file.path(dir_dados, a)) / 1024^2
-  partes <- character(0)
-  if (!is.null(info) && nrow(info) == 1) {
-    partes <- c(partes, paste0(fmt_int(info$n_linhas), " linhas"))
-    if (nzchar(info$anos_min_max)) partes <- c(partes, info$anos_min_max)
-  }
-  partes <- c(partes, if (tam < 1) paste0(round(tam * 1024), " KB") else
-    paste0(format(round(tam, 1), nsmall = 1, decimal.mark = ","), " MB"))
-  paste0("- [", a, "](", dir_dados, "/", a, ") — ", paste(partes, collapse = "; "))
-}, character(1))
-
-dic <- paste0("dicionarios/dicionario_D1.csv")
-if (file.exists(file.path(dir_dados, dic))) {
-  linhas <- c(linhas, paste0("- [dicionario_D1.csv](", dir_dados, "/", dic,
-                             ") — dicionário de variáveis da dimensão"))
-}
-cat(paste(linhas, collapse = "\n"), "\n", sep = "")
+lista_bases("D1")
 ```
 
 Os indicadores de cada município encontram-se em [Municípios](../municipios/index.qmd).

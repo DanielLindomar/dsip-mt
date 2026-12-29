@@ -1,0 +1,14 @@
+---
+title: "Demanda de água"
+description: "D4 — m³/s. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "demanda_agua"
+```
+
+{{< include _indicador.qmd >}}
+

@@ -1,0 +1,14 @@
+---
+title: "Área irrigada por pivô central"
+description: "D4 — ha. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "pivo_ha"
+```
+
+{{< include _indicador.qmd >}}
+

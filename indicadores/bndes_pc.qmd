@@ -1,0 +1,14 @@
+---
+title: "Operações automáticas do BNDES por habitante"
+description: "D1 — R$ de dezembro de 2024 por hab. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "bndes_pc"
+```
+
+{{< include _indicador.qmd >}}
+

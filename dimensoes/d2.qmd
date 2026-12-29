@@ -4,23 +4,31 @@ lightbox: true
 ---
 
 ::: {.faixa-versao}
-Relatório Parcial I — versão congelada de 08/07/2026. Os números provêm das bases tratadas da Fase I.
+Versão preliminar, destinada à equipe do projeto. Os números do texto e da tabela são calculados a partir das bases tratadas da Fase I, disponíveis no final da página. O relatório e as figuras correspondem ao documento em PDF indicado na seção Documentos.
 :::
 
 ## Principais resultados
 
-A balança comercial do recorte foi superavitária em USD 2.326,4 milhões em 2024, mas apenas 7 dos 13 municípios registraram exportação nesse ano e, sem Rondonópolis, o Pantanal Norte exporta apenas USD 317,3 milhões. A Zona de Processamento de Exportação (ZPE) de Cáceres revela-se mais potencial que realidade, pois Cáceres é apenas o 5º exportador do recorte (USD 11,2 milhões). A bioeconomia é a vocação mais distintiva: o valor da produção bioeconômica alcançou R\$ 228,4 milhões em 2024 e, em média por município (R\$ 17,6 milhões), o recorte supera o Resto de Mato Grosso (R\$ 15,0 milhões) e o Polo Metropolitano (R\$ 12,5 milhões), com destaque para a aquicultura (R\$ 68,2 milhões, 13,5% da produção estadual). O território reúne ainda cerca de 497.664 hectares de áreas protegidas (2019) e um ativo coletivo subaproveitado, a Indicação de Procedência "Pantanal" para o mel, concedida pelo INPI em 2015, cuja área delimitada, o bioma Pantanal, alcança parte do território dos 13 municípios, o equivalente a 57% da área do recorte.
-
-Fonte do texto: Síntese Executiva dos Relatórios Parciais I, Projeto DSIP-MT (julho de 2026).
-
-## Indicadores da dimensão no Pantanal Norte
-
 ```{r}
 #| include: false
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
+# números do texto, calculados das bases publicadas (arquivos/dados)
+a_are <- ano_ref("area_protegida_total_ha"); a_exp <- ano_ref("valor_exp_fob_usd"); a_bio <- ano_ref("valor_bioeconomia_brl2024")
+cex <- do_ano(base_site("d2_comercio_exterior.csv"), a_exp); bio <- do_ano(base_site("d2_bioeconomia.csv"), a_bio); ig <- base_site("d2_ig_ativos.csv")
+bal <- soma(cex, "valor_exp_fob_usd") - soma(cex, "valor_imp_fob_usd"); n_exp <- sum(do_grupo(cex)$valor_exp_fob_usd > 0, na.rm = TRUE)
+rk <- do_grupo(cex); rk <- rk[order(-rk$valor_exp_fob_usd), ]; cac <- which(rk$municipio == "Cáceres")
+mbio <- function(g) media(bio, "valor_bioeconomia_brl2024", g)
+exigir("saldo comercial positivo" = bal > 0, "Cáceres fora dos três primeiros exportadores" = cac > 3, "Rondonópolis com a maior parte das exportações" = rk$valor_exp_fob_usd[1] / soma(cex, "valor_exp_fob_usd") > 0.75 && rk$municipio[1] == "Rondonópolis",
+       "média da bioeconomia maior no recorte" = mbio("pn") > mbio("resto") && mbio("pn") > mbio("polo"), "ativos com uma linha por município" = nrow(do_grupo(ig)) == 13)
 ```
 
-A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae e não integram os Relatórios Parciais I.
+A balança comercial das empresas com domicílio fiscal no recorte foi superavitária em US\$ `r mi(bal)` em `r a_exp`, mas apenas `r n_exp` dos 13 municípios tiveram exportação registrada nesse ano: a estatística segue o domicílio fiscal da empresa, e não o local de produção. A Zona de Processamento de Exportação (ZPE) de Cáceres revela-se mais potencial que realidade, pois as empresas sediadas em Cáceres ficam em `r cac`º lugar no recorte (US\$ `r mi(rk$valor_exp_fob_usd[cac])`). A bioeconomia é a vocação mais distintiva: o valor da produção bioeconômica alcançou R\$ `r mi(soma(bio, "valor_bioeconomia_brl2024"))` em `r a_bio` e, em média por município (R\$ `r mi(mbio("pn"))`), o recorte supera o Resto de Mato Grosso (R\$ `r mi(mbio("resto"))`) e o Polo Metropolitano (R\$ `r mi(mbio("polo"))`), com destaque para a aquicultura (R\$ `r mi(soma(bio, "valor_aquicultura_brl2024"))`, `r pct(100 * soma(bio, "valor_aquicultura_brl2024") / soma(bio, "valor_aquicultura_brl2024", "mt"))` da produção estadual). O território reúne ainda cerca de `r num(soma(ig, "area_protegida_total_ha") / 1000)` mil hectares em unidades de conservação e terras indígenas (`r a_are`; `r frase_sobreposicao()`) e um ativo coletivo subaproveitado, a Indicação de Procedência "Pantanal" para o mel, concedida pelo INPI em 2015, cuja área delimitada, o bioma Pantanal, alcança parte do território dos 13 municípios, o equivalente a 57% da área do recorte.
+
+Texto elaborado com base na Síntese Executiva dos Relatórios Parciais I do Projeto DSIP-MT, com os números calculados a partir das bases tratadas da Fase I e, quando há ano posterior, das [séries atualizadas](../dados/index.qmd#series-atualizadas). Os relatórios mantêm o ano de referência original, e por isso alguns valores desta página podem diferir dos seus.
+
+## Indicadores da dimensão no Pantanal Norte
+
+A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae, e os identificados pelo selo [COMPL]{.selo-compl}, dados coletados em dezembro de 2026 nas fontes oficiais indicadas na nota de cada um; nem uns nem outros integram os Relatórios Parciais I.
 
 ```{r}
 resumo_dimensao("D2")
@@ -29,8 +37,8 @@ resumo_dimensao("D2")
 
 ## Documentos
 
-- [Relatório Parcial I — Áreas de especial interesse (AEISM) (PDF, 28 páginas)](../arquivos/relatorios/D2_AEISM_Parcial_I_v1_20260614.pdf)
-- [Notas metodológicas — AEISM (PDF, 11 páginas)](../arquivos/relatorios/NOTAS_D2_AEISM.pdf)
+- `r link_pdf("D2_AEISM_Parcial_I_v1_20260614.pdf", "Relatório Parcial I — Áreas de especial interesse (AEISM)")`
+- `r link_pdf("NOTAS_D2_AEISM.pdf", "Notas metodológicas — AEISM")`
 
 ## Figuras do relatório
 
@@ -70,9 +78,9 @@ cat("```{=html}\n<div class=\"galeria\">\n", paste(itens, collapse = "\n"),
 
 Esta seção sintetiza as limitações registradas nas notas metodológicas da dimensão, cujo texto integral se encontra no documento em PDF correspondente.
 
-As exportações concentram-se em Rondonópolis, que responde por cerca de 90% do valor exportado pelo recorte; por essa razão, totais e médias são reportados com e sem esse município. Ademais, as exportações são expressas em dólares FOB correntes, sem deflação, de modo que as comparações temporais exigem a indicação do ano e o uso de participações ou variações relativas. Cumpre destacar, ainda, que os produtos exportados são identificados pelo código SH4, sem a descrição oficial correspondente, e que a Zona de Processamento de Exportação (ZPE) de Cáceres é captada apenas pelo comércio exterior do município, uma vez que a atividade operacional da zona não é mensurada nas bases atuais.
+As exportações são atribuídas ao município do domicílio fiscal da empresa, que pode não ser o da produção. As empresas sediadas em Rondonópolis respondem por `r pct(100 * rk$valor_exp_fob_usd[1] / soma(cex, "valor_exp_fob_usd"), 0)` do valor exportado pelo recorte em `r a_exp`; por essa razão, os totais e as médias refletem principalmente esse município. O município sem registro de exportação no ano entra com zero nas medianas e na posição. Ademais, as exportações são expressas em dólares FOB correntes, sem deflação, de modo que as comparações temporais exigem a indicação do ano e o uso de participações ou variações relativas. Cumpre destacar, ainda, que os produtos exportados são identificados pelo código SH4, sem a descrição oficial correspondente, e que a Zona de Processamento de Exportação (ZPE) de Cáceres é captada apenas pelo comércio exterior do município, uma vez que a atividade operacional da zona não é mensurada nas bases atuais.
 
-A cobertura temporal da bioeconomia varia segundo o componente — extrativismo desde 2002, silvicultura desde 2005 e aquicultura desde 2013 —, razão pela qual as comparações temporais restringem-se à janela comum, iniciada em 2013. As unidades de conservação e as terras indígenas constituem retrato de 2019, expresso em hectares absolutos e não em percentual do território, de modo que as unidades criadas ou extintas após esse ano não estão refletidas. A Indicação Geográfica dispõe de um único registro, a Indicação de Procedência "Pantanal", de natureza qualitativa e sem série municipal. Por fim, o turismo e o regime de loja franca (*free shop*) não foram objeto de coleta na Fase I e permanecem como pendências da agenda de campo, sem estimativa de valores.
+A cobertura temporal da bioeconomia varia segundo o componente — extrativismo e silvicultura desde 2002 e aquicultura desde 2013 —, razão pela qual as comparações temporais restringem-se à janela comum, iniciada em 2013. O extrativismo inclui madeira em tora, lenha e carvão vegetal de mata nativa, e os valores estão em reais de dezembro de 2024 (INPC). As unidades de conservação (julho de 2026) e as terras indígenas (agosto de 2026) constituem retrato de uma data, expresso em hectares absolutos e não em percentual do território, e não permitem medir mudança em relação ao valor do Relatório Parcial I, que se refere a 2019. Na área protegida em conjunto, `r frase_sobreposicao()`. A Indicação Geográfica dispõe de um único registro, a Indicação de Procedência "Pantanal", de natureza qualitativa e sem série municipal. Por fim, o turismo e o regime de loja franca (*free shop*) não foram objeto de coleta na Fase I. Os indicadores de turismo apresentados nesta página são dados complementares do Ministério do Turismo, obtidos diretamente ou por meio do Observatório do Sebrae, e do IBGE, e o regime de loja franca permanece sem dados.
 
 ## Dados desta dimensão
 
@@ -80,35 +88,7 @@ As bases tratadas da Fase I são disponibilizadas em formato CSV (UTF-8), e as r
 
 ```{r}
 #| results: asis
-dim_pref <- "d2_"
-dir_dados <- "../arquivos/dados"
-arqs <- sort(list.files(dir_dados, pattern = paste0("^", dim_pref, ".*\\.csv$")))
-
-cat_path <- file.path(dir_dados, "CATALOGO_BASES_TRATADAS.csv")
-cat_df <- if (file.exists(cat_path)) {
-  utils::read.csv(cat_path, fileEncoding = "UTF-8", stringsAsFactors = FALSE)
-} else NULL
-
-fmt_int <- function(x) format(x, big.mark = ".", decimal.mark = ",", scientific = FALSE, trim = TRUE)
-linhas <- vapply(arqs, function(a) {
-  info <- if (!is.null(cat_df)) cat_df[cat_df$arquivo == a, , drop = FALSE] else NULL
-  tam <- file.size(file.path(dir_dados, a)) / 1024^2
-  partes <- character(0)
-  if (!is.null(info) && nrow(info) == 1) {
-    partes <- c(partes, paste0(fmt_int(info$n_linhas), " linhas"))
-    if (nzchar(info$anos_min_max)) partes <- c(partes, info$anos_min_max)
-  }
-  partes <- c(partes, if (tam < 1) paste0(round(tam * 1024), " KB") else
-    paste0(format(round(tam, 1), nsmall = 1, decimal.mark = ","), " MB"))
-  paste0("- [", a, "](", dir_dados, "/", a, ") — ", paste(partes, collapse = "; "))
-}, character(1))
-
-dic <- paste0("dicionarios/dicionario_D2.csv")
-if (file.exists(file.path(dir_dados, dic))) {
-  linhas <- c(linhas, paste0("- [dicionario_D2.csv](", dir_dados, "/", dic,
-                             ") — dicionário de variáveis da dimensão"))
-}
-cat(paste(linhas, collapse = "\n"), "\n", sep = "")
+lista_bases("D2")
 ```
 
 Os indicadores de cada município encontram-se em [Municípios](../municipios/index.qmd).

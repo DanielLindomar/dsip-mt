@@ -4,23 +4,42 @@ lightbox: true
 ---
 
 ::: {.faixa-versao}
-Relatório Parcial I — versão congelada de 08/07/2026. Os números provêm das bases tratadas da Fase I.
+Versão preliminar, destinada à equipe do projeto. Os números do texto e da tabela são calculados a partir das bases tratadas da Fase I, disponíveis no final da página. O relatório e as figuras correspondem ao documento em PDF indicado na seção Documentos.
 :::
 
 ## Principais resultados
 
-O abastecimento de água atendia, em 2022, 76,1% da população em média simples, patamar próximo da média estadual (76,5%), mas com forte desigualdade interna, de 100% em Lambari D'Oeste e Rondonópolis a cerca de 40% em Porto Esperidião. A coleta de esgoto é a maior carência do recorte: apenas 5 dos 13 municípios reportaram coleta ao SNIS em 2022 e, mesmo entre esses, a cobertura média é de 49,8%. As perdas de distribuição de água (36,1% em média simples) superam a média estadual (29,1%). A energia elétrica apresenta o quadro mais favorável, com acesso domiciliar de 98,5% em média simples, e o perfil de consumo é marcadamente rural (25,3% do consumo no setor rural, ante 0,6% no Polo Metropolitano). A malha rodoviária é comparativamente bem pavimentada (82,5% em média simples, ante 66,1% no Resto de Mato Grosso), mas a densidade por habitante é menor (21,1 km por mil habitantes, ante 25,4), com mínimo em Barão de Melgaço.
-
-Fonte do texto: Síntese Executiva dos Relatórios Parciais I, Projeto DSIP-MT (julho de 2026).
-
-## Indicadores da dimensão no Pantanal Norte
-
 ```{r}
 #| include: false
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
+# números do texto, calculados das bases publicadas (arquivos/dados)
+a_san <- ano_ref("idx_atend_agua_total"); a_ene <- ano_ref("consumo_per_capita_kwh")
+san <- do_ano(base_site("d5_saneamento.csv"), a_san); ene <- base_site("d5_energia.csv"); rod <- base_site("d5_rodovias.csv")
+rod$perc_pavimentado[rod$km_total %in% 0] <- NA   # sem rodovia dessas classes no mapa, a razão não se calcula
+san_n <- base_site("d5_saneamento.csv") |> filter(!is.na(idx_atend_agua_total)) |> count(ano)
+agua <- do_grupo(san); agua <- agua[order(agua$idx_atend_agua_total), ]; tot <- sort(agua$municipio[agua$idx_atend_agua_total %in% 100])
+n_esg <- sum(!is.na(do_grupo(san)$idx_coleta_esgoto)); min_rod <- extremo_pn(rod, "densidade_km_por_1000hab", which.min)
+e_roo <- 100 * ene$consumo_total_kwh[ene$id_municipio == 5107602] / soma(ene, "consumo_total_kwh")
+# medidas acrescentadas: Censo 2022 (esgoto) e malha estadual e federal da Sinfra-MT
+dom <- base_site("complementares/ind__censo2022_infraestrutura_domicilios.csv"); sin <- base_site("complementares/serie__d5_rodovias_sinfra.csv")
+a_sin <- max(sin$ano); sin <- do_ano(sin, a_sin); e_dom <- do_grupo(dom); e_ron <- e_dom$esgoto_rede_pct[e_dom$id_municipio == 5107602]; e_out <- max(e_dom$esgoto_rede_pct[e_dom$id_municipio != 5107602])
+psin <- function(g) 100 * soma(sin, "km_pavimentado_sinfra", g) / soma(sin, "km_total_sinfra", g)
+sin_min <- extremo_pn(sin, "perc_pavimentado_sinfra", which.min); sin_max <- extremo_pn(sin, "perc_pavimentado_sinfra")
+exigir("Censo e Sinfra nos 13 municípios" = nrow(e_dom) == 13 && !anyNA(e_dom$esgoto_rede_pct) && nrow(do_grupo(sin)) == 13, "rede de esgoto concentrada em Rondonópolis" = e_ron > 80 && e_out < 25,
+       "malha estadual e federal menos pavimentada que a principal, e acima do Resto de MT" = psin("pn") < media(rod, "perc_pavimentado") - 20 && psin("pn") > psin("resto") + 3)
+exigir("saneamento no mesmo ano" = a_san == ano_ref("idx_coleta_esgoto") && a_san == ano_ref("idx_perda_distrib"), "água próxima da média estadual" = abs(media(san, "idx_atend_agua_total") - media(san, "idx_atend_agua_total", "mt")) < 3,
+       "dois municípios com 100% de água" = length(tot) == 2, "água informada nos 13 municípios" = !anyNA(agua$idx_atend_agua_total), "perdas acima da média estadual" = media(san, "idx_perda_distrib") > media(san, "idx_perda_distrib", "mt"),
+       "consumo rural acima do Polo" = media(ene, "sh_consumo_rural") > media(ene, "sh_consumo_rural", "polo"), "pavimentação acima do Resto de MT" = media(rod, "perc_pavimentado") > media(rod, "perc_pavimentado", "resto"),
+       "densidade abaixo do Resto de MT" = media(rod, "densidade_km_por_1000hab") < media(rod, "densidade_km_por_1000hab", "resto"))
 ```
 
-A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae e não integram os Relatórios Parciais I.
+O abastecimento de água atendia, em `r a_san`, `r pct(media(san, "idx_atend_agua_total"))` da população em média simples, patamar próximo da média estadual (`r pct(media(san, "idx_atend_agua_total", "mt"))`), mas com forte desigualdade interna, de 100% em `r tot[1]` e `r tot[2]` a `r pct(agua$idx_atend_agua_total[1])` em `r agua$municipio[1]`. A coleta de esgoto é a maior carência do recorte: apenas `r n_esg` dos 13 municípios informaram coleta ao SNIS em `r a_san` e, entre esses, o índice médio de coleta, que relaciona o esgoto coletado à água consumida, é de `r pct(media(san, "idx_coleta_esgoto"))`. O Censo 2022 confirma a carência: `r pct(pond(dom, "esgoto_rede_pct", "domicilios_total"))` dos domicílios do recorte estavam ligados à rede geral ou pluvial, proporção que reflete Rondonópolis (`r pct(e_ron)`), pois em nenhum outro município ela passa de `r pct(e_out)`. As perdas de distribuição de água (`r pct(media(san, "idx_perda_distrib"))` em média simples) superam a média estadual (`r pct(media(san, "idx_perda_distrib", "mt"))`); o índice inclui vazamentos, erro de medição e consumo estimado. O consumo de energia elétrica tem perfil marcadamente rural: em `r a_ene`, o setor rural respondia por `r pct(media(ene, "sh_consumo_rural"))` do consumo, em média simples, ante `r pct(media(ene, "sh_consumo_rural", "polo"))` no Polo Metropolitano. A malha rodoviária principal é comparativamente bem pavimentada (`r pct(media(rod, "perc_pavimentado"))` em média simples, ante `r pct(media(rod, "perc_pavimentado", "resto"))` no Resto de Mato Grosso), mas a extensão por habitante é menor (`r num(media(rod, "densidade_km_por_1000hab"), 1)` km por mil habitantes, ante `r num(media(rod, "densidade_km_por_1000hab", "resto"), 1)`), com o menor valor em `r min_rod$municipio`. No conjunto das rodovias estaduais e federais, que inclui as de menor hierarquia, a parcela pavimentada é menor: `r pct(psin("pn"))` da extensão do recorte em `r a_sin`, ante `r pct(psin("resto"))` no Resto de Mato Grosso, com variação de `r pct(sin_min$perc_pavimentado_sinfra)` em `r sin_min$municipio` a `r pct(sin_max$perc_pavimentado_sinfra)` em `r sin_max$municipio`.
+
+Texto elaborado com base na Síntese Executiva dos Relatórios Parciais I do Projeto DSIP-MT, com os números calculados a partir das bases tratadas da Fase I e, quando há ano posterior, das [séries atualizadas](../dados/index.qmd#series-atualizadas). Os relatórios mantêm o ano de referência original, e por isso alguns valores desta página podem diferir dos seus.
+
+## Indicadores da dimensão no Pantanal Norte
+
+A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae, e os identificados pelo selo [COMPL]{.selo-compl}, dados coletados em dezembro de 2026 nas fontes oficiais indicadas na nota de cada um; nem uns nem outros integram os Relatórios Parciais I.
 
 ```{r}
 resumo_dimensao("D5")
@@ -29,8 +48,8 @@ resumo_dimensao("D5")
 
 ## Documentos
 
-- [Relatório Parcial I — Infraestrutura (PIM) (PDF, 25 páginas)](../arquivos/relatorios/D5_PIM_Parcial_I_v1_20260614.pdf)
-- [Notas metodológicas — PIM (PDF, 13 páginas)](../arquivos/relatorios/NOTAS_D5_PIM.pdf)
+- `r link_pdf("D5_PIM_Parcial_I_v1_20260614.pdf", "Relatório Parcial I — Infraestrutura (PIM)")`
+- `r link_pdf("NOTAS_D5_PIM.pdf", "Notas metodológicas — PIM")`
 
 ## Figuras do relatório
 
@@ -70,11 +89,11 @@ cat("```{=html}\n<div class=\"galeria\">\n", paste(itens, collapse = "\n"),
 
 Esta seção sintetiza as limitações registradas nas notas metodológicas da dimensão, cujo texto integral se encontra no documento em PDF correspondente.
 
-O Sistema Nacional de Informações sobre Saneamento (SNIS) baseia-se em adesão voluntária. Por essa razão, a ausência de dado, sobretudo em esgotamento sanitário, é tratada como achado — município sem sistema informado —, e os agregados consideram apenas os municípios que reportam. O saneamento constitui, além disso, corte transversal de 2022, sem série comparável para todos os municípios, de modo que não se inferem tendências longitudinais. Observa-se, ainda, que o índice de atendimento urbano de água está vazio para o recorte em 2022, razão pela qual se utiliza o índice de atendimento total.
+O Sistema Nacional de Informações sobre Saneamento (SNIS) baseia-se em adesão voluntária. Por essa razão, a ausência de dado, sobretudo em esgotamento sanitário, indica que a informação não foi prestada ao SNIS e não permite concluir que o serviço inexista. No Censo Demográfico 2022, em 7 dos 8 municípios sem essa informação, menos de 4% dos domicílios estavam ligados à rede geral ou pluvial; a exceção é Barão de Melgaço (13,7%). Os agregados consideram apenas os municípios que reportam. A série do atendimento de água vai de `r min(san_n$ano)` a `r max(san_n$ano)`, mas o número de municípios informantes varia ao longo dela (`r san_n$n[1]` municípios de Mato Grosso com dado de atendimento de água no primeiro ano e `r san_n$n[nrow(san_n)]` no último), o que limita a leitura de tendências; por isso, o texto e a tabela descrevem o ano de `r a_san`. Observa-se, ainda, que o índice de atendimento urbano de água está vazio em 2022 para todo o estado, razão pela qual se utiliza o índice de atendimento total. O SNIS encerrou-se em 2022, e o sistema que o sucedeu, o Sinisa, adota outro método, de modo que a série não tem continuidade.
 
-O consumo de energia abrange apenas 2023, e o acesso domiciliar constitui retrato da ANEEL (ano-fonte 2026); nenhum dos dois forma, portanto, série temporal. Uma vez que Rondonópolis responde por cerca de 62% do consumo de energia do recorte e distorce a média ponderada, reportam-se a média simples, a média ponderada e os valores sem esse município. A malha rodoviária, por sua vez, provém do OpenStreetMap, base colaborativa e estática que pode subestimar a extensão em áreas remotas; os valores devem, assim, ser lidos como ordem de grandeza, e o município sem segmento mapeado consta com 0 km.
+O índice de coleta de esgoto (IN015) relaciona o volume de esgoto coletado ao volume de água consumida e não representa a parcela da população atendida. O consumo de energia, extraído do Anuário Estatístico de Mato Grosso 2025 (SEPLAG e Energisa), abrange apenas `r a_ene` e não forma série temporal. O acesso domiciliar à energia elétrica consta da base somente pelo Censo Demográfico 2010 (`r pct(media(ene, "perc_domic_com_energia"))` dos domicílios, em média simples no recorte) e, pela distância no tempo, não figura entre os indicadores. Uma vez que Rondonópolis responde por `r pct(e_roo, 0)` do consumo de energia do recorte, a média ponderada reflete principalmente esse município, razão pela qual se utiliza a média simples. A malha rodoviária, por sua vez, provém do OpenStreetMap, base colaborativa e estática que pode subestimar a extensão em áreas remotas. O recorte adotado abrange apenas as rodovias principais, sem as estradas vicinais; a via de mão única, como cada pista de estrada duplicada, conta uma vez por sentido (27,6% da extensão do recorte e 62,0% em Rondonópolis, medidas dentro do limite municipal), e os valores devem ser lidos como ordem de grandeza. A malha estadual e federal da Secretaria de Estado de Infraestrutura e Logística (Sinfra-MT) constitui conjunto mais amplo, em que cada estrada conta uma só vez; por isso, as duas medidas não se somam nem se comparam diretamente. Em Poconé e Nossa Senhora do Livramento, o percentual dessa malha é aproximado, pois depende do limite adotado entre os dois municípios.
 
-Em energia e rodovias, a ausência de dado foi convertida em zero, o que pode confundir infraestrutura inexistente com dado faltante. Por fim, o painel replica os retratos de energia e de rodovias em todos os anos, de modo que a análise longitudinal fica restrita às variáveis de saneamento.
+O município sem rodovia dessas classes no mapa consta da base com 0 km, valor que não comprova a inexistência de estradas; nesse caso, o percentual pavimentado não se calcula, e o município não entra nas médias e medianas desse indicador. Por fim, o consumo de energia e as rodovias são retratos de um só ano, repetidos em todos os anos do painel da dimensão, no qual apenas as variáveis de saneamento têm série anual, com a limitação já indicada.
 
 ## Dados desta dimensão
 
@@ -82,35 +101,7 @@ As bases tratadas da Fase I são disponibilizadas em formato CSV (UTF-8), e as r
 
 ```{r}
 #| results: asis
-dim_pref <- "d5_"
-dir_dados <- "../arquivos/dados"
-arqs <- sort(list.files(dir_dados, pattern = paste0("^", dim_pref, ".*\\.csv$")))
-
-cat_path <- file.path(dir_dados, "CATALOGO_BASES_TRATADAS.csv")
-cat_df <- if (file.exists(cat_path)) {
-  utils::read.csv(cat_path, fileEncoding = "UTF-8", stringsAsFactors = FALSE)
-} else NULL
-
-fmt_int <- function(x) format(x, big.mark = ".", decimal.mark = ",", scientific = FALSE, trim = TRUE)
-linhas <- vapply(arqs, function(a) {
-  info <- if (!is.null(cat_df)) cat_df[cat_df$arquivo == a, , drop = FALSE] else NULL
-  tam <- file.size(file.path(dir_dados, a)) / 1024^2
-  partes <- character(0)
-  if (!is.null(info) && nrow(info) == 1) {
-    partes <- c(partes, paste0(fmt_int(info$n_linhas), " linhas"))
-    if (nzchar(info$anos_min_max)) partes <- c(partes, info$anos_min_max)
-  }
-  partes <- c(partes, if (tam < 1) paste0(round(tam * 1024), " KB") else
-    paste0(format(round(tam, 1), nsmall = 1, decimal.mark = ","), " MB"))
-  paste0("- [", a, "](", dir_dados, "/", a, ") — ", paste(partes, collapse = "; "))
-}, character(1))
-
-dic <- paste0("dicionarios/dicionario_D5.csv")
-if (file.exists(file.path(dir_dados, dic))) {
-  linhas <- c(linhas, paste0("- [dicionario_D5.csv](", dir_dados, "/", dic,
-                             ") — dicionário de variáveis da dimensão"))
-}
-cat(paste(linhas, collapse = "\n"), "\n", sep = "")
+lista_bases("D5", "agencias_bancarias_estban.csv")
 ```
 
 Os indicadores de cada município encontram-se em [Municípios](../municipios/index.qmd).

@@ -22,16 +22,23 @@ suppressPackageStartupMessages({
   library(dplyr); library(readxl); library(jsonlite); library(data.table)
 })
 
-DRIVE <- "C:/Users/lindo/Meu Drive (lindomar.pegorini@unemat.br)/_RESEARCH/(26-27) PROJETO SUDECO"
+# Pasta do projeto: variável DSIP_PROJETO ou _local/pasta_do_projeto.txt, que fica fora do repositório
+DRIVE <- Sys.getenv("DSIP_PROJETO")
+if (!nzchar(DRIVE) && file.exists("_local/pasta_do_projeto.txt")) {
+  DRIVE <- trimws(readLines("_local/pasta_do_projeto.txt", n = 1, encoding = "UTF-8", warn = FALSE))
+}
+if (!nzchar(DRIVE) || !dir.exists(DRIVE)) {
+  stop("Informe a pasta do projeto em DSIP_PROJETO ou em _local/pasta_do_projeto.txt.")
+}
 FOFA  <- file.path(DRIVE, "06_Pesquisa/02_Revisao_FOFA")
 
 AREAS <- tibble::tribble(
   ~slug,              ~nome,              ~de_area,            ~dim_fase_i,  ~pasta,                                                   ~extracao,                       ~data_drive,
-  "economica",        "Econômica",        "econômica",         "D1 · PESM",  "04_Entrega_Area_Economica",                              "03_Extracao_FOFA",              "24/09/2026",
-  "infraestrutura",   "Infraestrutura",   "de infraestrutura", "D5 · PIM",   "05_Infraestrutura/04_Entrega_Area_Infraestrutura",       "05_Infraestrutura/03_Extracao", "07/10/2026",
-  "setor-publico",    "Setor Público",    "do setor público",  "D6 · PGPM",  "06_Setor_Publico/04_Entrega_Area_Setor_Publico",         "06_Setor_Publico/03_Extracao",  "07/10/2026",
-  "sociodemografica", "Sociodemográfica", "sociodemográfica",  "D3 · PSDM",  "07_Sociodemografica/04_Entrega_Area_Sociodemografica",   "07_Sociodemografica/03_Extracao", "07/10/2026",
-  "ambiental",        "Ambiental",        "ambiental",         "D4 · PAM",   "08_Ambiental/04_Entrega_Area_Ambiental",                 "08_Ambiental/03_Extracao",      "07/10/2026")
+  "economica",        "Econômica",        "econômica",         "D1 · PESM",  "04_Entrega_Area_Economica",                              "03_Extracao_FOFA",              "29/12/2026",
+  "infraestrutura",   "Infraestrutura",   "de infraestrutura", "D5 · PIM",   "05_Infraestrutura/04_Entrega_Area_Infraestrutura",       "05_Infraestrutura/03_Extracao", "29/12/2026",
+  "setor-publico",    "Setor Público",    "do setor público",  "D6 · PGPM",  "06_Setor_Publico/04_Entrega_Area_Setor_Publico",         "06_Setor_Publico/03_Extracao",  "29/12/2026",
+  "sociodemografica", "Sociodemográfica", "sociodemográfica",  "D3 · PSDM",  "07_Sociodemografica/04_Entrega_Area_Sociodemografica",   "07_Sociodemografica/03_Extracao", "29/12/2026",
+  "ambiental",        "Ambiental",        "ambiental",         "D4 · PAM",   "08_Ambiental/04_Entrega_Area_Ambiental",                 "08_Ambiental/03_Extracao",      "29/12/2026")
 
 OUT_RAIZ <- "dados_site/revisao"
 ARQ_RAIZ <- "arquivos/revisao"
@@ -528,11 +535,11 @@ resumo <- bind_rows(lapply(seq_len(nrow(AREAS)), function(i) preparar_area(AREAS
 # Transcrito dos registros de execução (pasta 06_Pesquisa/02_Revisao_FOFA): LEIA-ME de cada pacote,
 # REGISTRO_EXECUCAO_INFRAESTRUTURA_20260924.md (decisão 31) e REGISTRO_DECISOES_CONJUNTAS_20260930.md (C6 a C8).
 OBS <- c(
-  economica = "Pacote deliberado pela coordenação em 21/09/2026, regerado (classe B da errata) em 23/09/2026 e reverificado em 24/09/2026.",
-  infraestrutura = "Quadros FOFA validados em 30/09/2026; pacote deliberado pela coordenação em 01/10/2026 (decisão 31); documentos revisados e PDFs exportados pela coordenação.",
-  `setor-publico` = "Executada em conjunto com as áreas sociodemográfica e ambiental (Fase B). Quadros FOFA validados em 04/10/2026; pacote deliberado em 07/10/2026 (decisão C8).",
-  sociodemografica = "Executada em conjunto com as áreas do setor público e ambiental (Fase B). Quadros FOFA validados em 04/10/2026; pacote deliberado em 07/10/2026 (decisão C8).",
-  ambiental = "Executada em conjunto com as áreas do setor público e sociodemográfica (Fase B). Quadros FOFA validados em 04/10/2026; pacote deliberado em 07/10/2026 (decisão C8). Dos 897 estudos, 214 lidos pelo texto completo, numa amostra estratificada, e os demais pelo resumo.")
+  economica = "Pacote concluído em 23/09/2026 e conferido em 24/09/2026.",
+  infraestrutura = "Quadros FOFA validados em 30/09/2026; pacote aprovado pela coordenação em 01/10/2026.",
+  `setor-publico` = "Revisão realizada em conjunto com as áreas sociodemográfica e ambiental. Quadros FOFA validados em 04/10/2026; pacote aprovado pela coordenação em 07/10/2026.",
+  sociodemografica = "Revisão realizada em conjunto com as áreas do setor público e ambiental. Quadros FOFA validados em 04/10/2026; pacote aprovado pela coordenação em 07/10/2026.",
+  ambiental = "Revisão realizada em conjunto com as áreas do setor público e sociodemográfica. Quadros FOFA validados em 04/10/2026; pacote aprovado pela coordenação em 07/10/2026. Dos 897 estudos, 214 foram lidos pelo texto completo, em amostra estratificada, e os demais, pelo resumo.")
 situacao <- resumo |> mutate(situacao = "Concluída", observacao = unname(OBS[slug]))
 data.table::fwrite(situacao, file.path(OUT_RAIZ, "situacao_areas.csv"), na = "")
 print(as.data.frame(resumo[, c("area", "brutos", "triados", "registros", "estudos", "itens", "complementar", "arquivos")]))

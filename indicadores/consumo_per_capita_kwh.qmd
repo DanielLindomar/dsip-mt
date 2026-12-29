@@ -1,6 +1,6 @@
 ---
 title: "Consumo de energia por habitante"
-description: "D5 — kWh por hab./ano. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+description: "D5 — kWh por hab./ano. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
 toc: false
 page-layout: full
 ---

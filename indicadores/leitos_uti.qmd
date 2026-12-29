@@ -1,0 +1,14 @@
+---
+title: "Leitos de UTI"
+description: "D3 — leitos. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "leitos_uti"
+```
+
+{{< include _indicador.qmd >}}
+

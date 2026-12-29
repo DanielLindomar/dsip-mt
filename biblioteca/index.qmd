@@ -11,13 +11,14 @@ paginas <- function(f) tryCatch(pdftools::pdf_info(f)$pages, error = function(e)
 item <- function(arquivo, titulo, descricao) {
   f <- file.path(dir_rel, arquivo)
   if (!file.exists(f)) return(NULL)
-  meta <- sprintf("PDF · %s págs. · %s MB", paginas(f), num(file.size(f) / 1024^2, 1))
+  mb <- file.size(f) / 1024^2
+  meta <- sprintf("PDF · %s págs. · %s", paginas(f), if (mb < 0.1) paste(num(mb * 1024), "KB") else paste(num(mb, 1), "MB"))
   a(class = "cartao", href = paste0("../arquivos/relatorios/", arquivo),
     h4(titulo), p(descricao), p(class = "nota-fonte", meta))
 }
 ```
 
-Esta seção reúne os documentos entregues pelo projeto, em versão congelada. Os arquivos em PDF constituem as versões de referência para citação.
+Esta seção reúne os documentos entregues pelo projeto. Os arquivos em PDF constituem as versões de referência para citação.
 
 ## Síntese
 
@@ -42,7 +43,7 @@ div(class = "cartoes", lapply(rel, function(x) item(x[1], x[2], "Relatório Parc
 
 ## Notas metodológicas
 
-As notas metodológicas descrevem as fontes, os tratamentos, os deflatores, a construção de cada variável, as correções aplicadas e as limitações de cada dimensão.
+As notas metodológicas descrevem as fontes, os tratamentos, os deflatores, a construção de cada variável e as limitações de cada dimensão.
 
 ```{r}
 notas <- list(c("NOTAS_D1_PESM.pdf", "Notas D1 · PESM"), c("NOTAS_D2_AEISM.pdf", "Notas D2 · AEISM"),
@@ -83,4 +84,4 @@ div(class = "cartoes",
 
 ## Como citar
 
-> UNIVERSIDADE DO ESTADO DE MATO GROSSO. Projeto Desenvolvimento Sustentável e Inclusivo do Pantanal Norte Mato-grossense (DSIP-MT). *Título do relatório*. Convênio 984799/2025 SUDECO–UNEMAT. Versão de 08/07/2026. Disponível em: https://daniellindomar.github.io/dsip-mt/. Acesso em: dia mês ano.
+> UNIVERSIDADE DO ESTADO DE MATO GROSSO. Projeto Desenvolvimento Sustentável e Inclusivo do Pantanal Norte Mato-grossense (DSIP-MT). *Título do relatório*. Convênio 984799/2025 SUDECO–UNEMAT. Versão com a *data indicada na capa*. Disponível em: https://daniellindomar.github.io/dsip-mt/. Acesso em: dia mês ano.

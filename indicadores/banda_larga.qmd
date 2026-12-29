@@ -1,0 +1,14 @@
+---
+title: "Banda larga fixa"
+description: "D5 — acessos por 100 hab. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "banda_larga"
+```
+
+{{< include _indicador.qmd >}}
+

@@ -1,0 +1,14 @@
+---
+title: "Domicílios em via pavimentada"
+description: "D5 — % dos domicílios em setores urbanos. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "via_pavimentada"
+```
+
+{{< include _indicador.qmd >}}
+

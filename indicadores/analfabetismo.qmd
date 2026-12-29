@@ -1,0 +1,14 @@
+---
+title: "Analfabetismo"
+description: "D3 — % das pessoas de 15 anos ou mais. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "analfabetismo"
+```
+
+{{< include _indicador.qmd >}}
+

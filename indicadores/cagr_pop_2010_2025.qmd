@@ -1,6 +1,6 @@
 ---
 title: "Crescimento populacional 2010–2025"
-description: "D3 — % ao ano. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+description: "D3 — % ao ano. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
 toc: false
 page-layout: full
 ---

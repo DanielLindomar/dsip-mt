@@ -1,0 +1,142 @@
+id_municipio,municipio,ano,rpps_no_arquivo,isp_classe,isp_gestao,isp_financas,isp_atuaria,rpps_ativos,rpps_aposentados,rpps_pensionistas,isp_situacao
+5100102,Acorizal,2025,1,D,C,C,C,141,23,6,""
+5100201,Água Boa,2025,1,B,B,A,A,615,132,45,""
+5100250,Alta Floresta,2025,1,B,B,A,B,894,325,61,""
+5100300,Alto Araguaia,2025,1,B,B,A,A,583,190,54,""
+5100359,Alto Boa Vista,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5100409,Alto Garças,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5100508,Alto Paraguai,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5100607,Alto Taquari,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5100805,Apiacás,2025,1,C,B,B,B,242,80,5,""
+5101001,Araguaiana,2025,1,D,B,C,C,165,38,4,""
+5101209,Araguainha,2025,1,D,B,C,C,103,78,10,""
+5101258,Araputanga,2025,1,B,B,B,A,457,123,28,""
+5101308,Arenápolis,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5101407,Aripuanã,2025,1,B,B,A,A,797,139,19,""
+5101605,Barão de Melgaço,2025,1,B,B,A,B,147,52,15,""
+5101704,Barra do Bugres,2025,1,B,B,A,B,578,199,43,""
+5101803,Barra do Garças,2025,1,B,B,A,A,1223,499,144,""
+5101852,Bom Jesus do Araguaia,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5101902,Brasnorte,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5102504,Cáceres,2025,1,B,A,A,B,1838,375,82,""
+5102603,Campinápolis,2025,1,C,B,B,B,438,108,23,""
+5102637,Campo Novo do Parecis,2025,1,C,B,B,B,934,232,50,""
+5102678,Campo Verde,2025,1,B,B,A,B,987,179,55,""
+5102686,Campos de Júlio,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5102694,Canabrava do Norte,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5102702,Canarana,2025,1,C,B,B,C,655,136,39,""
+5102793,Carlinda,2025,1,C,B,B,B,196,86,18,""
+5102850,Castanheira,2025,1,D,B,C,C,192,60,7,""
+5103007,Chapada dos Guimarães,2025,1,D,C,C,B,342,163,34,""
+5103056,Cláudia,2025,1,B,B,B,A,328,76,11,""
+5103106,Cocalinho,2025,1,C,C,B,B,245,93,26,""
+5103205,Colíder,2025,1,C,B,B,B,583,217,52,""
+5103254,Colniza,2025,1,B,B,A,B,651,65,20,""
+5103304,Comodoro,2025,1,C,B,B,B,608,178,45,""
+5103353,Confresa,2025,1,B,B,A,A,653,46,18,""
+5103361,Conquista D'Oeste,2025,1,B,B,A,B,166,28,5,""
+5103379,Cotriguaçu,2025,1,B,B,A,B,280,64,10,""
+5103403,Cuiabá,2025,1,C,A,B,C,12417,4396,1002,""
+5103437,Curvelândia,2025,1,C,B,B,B,147,25,4,""
+5103452,Denise,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5103502,Diamantino,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5103601,Dom Aquino,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5103700,Feliz Natal,2025,1,B,B,A,A,345,70,23,""
+5103809,Figueirópolis D'Oeste,2025,1,C,C,A,B,167,17,2,""
+5103858,Gaúcha do Norte,2025,1,B,B,A,B,204,19,2,""
+5103908,General Carneiro,2025,1,C,B,B,B,152,52,12,""
+5103957,Glória D'Oeste,2025,1,D,C,C,C,110,15,8,""
+5104104,Guarantã do Norte,2025,1,C,B,B,B,557,180,38,""
+5104203,Guiratinga,2025,1,D,B,C,C,259,165,32,""
+5104500,Indiavaí,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5104526,Ipiranga do Norte,2025,1,B,B,A,B,268,25,9,""
+5104542,Itanhangá,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5104559,Itaúba,2025,1,B,B,A,B,220,32,6,""
+5104609,Itiquira,2025,1,B,B,A,B,768,106,24,""
+5104807,Jaciara,2025,1,C,B,B,B,631,229,47,""
+5104906,Jangada,2025,1,C,B,C,B,169,26,4,""
+5105002,Jauru,2025,1,B,B,A,B,257,82,33,""
+5105101,Juara,2025,1,C,B,B,B,695,195,47,""
+5105150,Juína,2025,1,C,B,B,B,855,259,45,""
+5105176,Juruena,2025,1,D,C,B,C,247,36,11,""
+5105200,Juscimeira,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5105234,Lambari D'Oeste,2025,1,D,C,C,C,143,36,6,""
+5105259,Lucas do Rio Verde,2025,1,A,A,A,A,2192,226,61,""
+5105309,Luciara,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5105507,Vila Bela da Santíssima Trindade,2025,1,B,B,A,B,630,97,34,""
+5105580,Marcelândia,2025,1,C,B,B,B,335,147,36,""
+5105606,Matupá,2025,1,B,B,A,B,571,106,23,""
+5105622,Mirassol D'Oeste,2025,1,D,B,C,C,534,125,11,""
+5105903,Nobres,2025,1,C,A,B,C,395,122,28,""
+5106000,Nortelândia,2025,1,C,B,B,C,252,51,18,""
+5106109,Nossa Senhora do Livramento,2025,1,C,B,B,B,293,55,15,""
+5106158,Nova Bandeirantes,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5106174,Nova Nazaré,2025,1,B,B,A,B,225,17,7,""
+5106182,Nova Lacerda,2025,1,C,B,B,B,272,26,7,""
+5106190,Nova Santa Helena,2025,1,C,B,B,B,188,28,7,""
+5106208,Nova Brasilândia,2025,1,C,B,C,B,198,57,14,""
+5106216,Nova Canaã do Norte,2025,1,B,B,B,A,303,118,25,""
+5106224,Nova Mutum,2025,1,A,A,A,A,1829,137,32,""
+5106232,Nova Olímpia,2025,1,B,B,A,B,390,144,33,""
+5106240,Nova Ubiratã,2025,1,C,B,B,B,433,83,28,""
+5106257,Nova Xavantina,2025,1,B,B,B,A,599,160,47,""
+5106265,Novo Mundo,2025,1,C,C,B,A,222,49,12,""
+5106273,Novo Horizonte do Norte,2025,1,D,C,B,C,161,49,6,""
+5106281,Novo São Joaquim,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5106299,Paranaíta,2025,1,B,B,B,A,378,107,11,""
+5106307,Paranatinga,2025,1,B,B,A,B,634,82,30,""
+5106315,Novo Santo Antônio,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5106372,Pedra Preta,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5106422,Peixoto de Azevedo,2025,1,B,B,A,B,817,167,39,""
+5106455,Planalto da Serra,2025,1,C,B,B,B,152,33,10,""
+5106505,Poconé,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5106653,Pontal do Araguaia,2025,1,C,B,C,B,154,45,10,""
+5106703,Ponte Branca,2025,1,C,B,B,B,102,29,13,""
+5106752,Pontes e Lacerda,2025,1,B,B,A,B,886,210,48,""
+5106778,Porto Alegre do Norte,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5106802,Porto dos Gaúchos,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5106828,Porto Esperidião,2025,1,C,B,B,B,277,89,18,""
+5106851,Porto Estrela,2025,1,B,B,A,B,184,20,6,""
+5107008,Poxoréu,2025,1,C,B,B,B,384,152,34,""
+5107040,Primavera do Leste,2025,1,B,B,A,B,2237,308,68,""
+5107065,Querência,2025,1,B,B,A,B,667,49,14,""
+5107107,São José dos Quatro Marcos,2025,1,C,B,B,B,397,126,30,""
+5107156,Reserva do Cabaçal,2025,1,C,B,B,B,159,32,9,""
+5107180,Ribeirão Cascalheira,2025,1,C,C,B,B,211,52,13,""
+5107198,Ribeirãozinho,2025,1,D,C,C,C,129,139,1,""
+5107206,Rio Branco,2025,1,C,C,B,B,129,76,23,""
+5107248,Santa Carmem,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5107263,Santo Afonso,2025,1,C,B,B,B,141,22,10,""
+5107297,São José do Povo,2025,1,C,B,B,B,175,60,12,""
+5107305,São José do Rio Claro,2025,1,C,B,B,B,437,131,41,""
+5107354,São José do Xingu,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5107404,São Pedro da Cipa,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5107578,Rondolândia,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5107602,Rondonópolis,2025,1,B,B,A,B,2421,1053,203,""
+5107701,Rosário Oeste,2025,1,C,C,C,A,283,113,30,""
+5107743,Santa Cruz do Xingu,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5107750,Salto do Céu,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5107768,Santa Rita do Trivelato,2025,1,B,B,A,B,209,15,8,""
+5107776,Santa Terezinha,2025,1,D,C,C,B,236,53,8,""
+5107792,Santo Antônio do Leste,2025,1,B,B,A,B,226,32,9,""
+5107800,Santo Antônio do Leverger,2025,1,C,C,C,A,293,105,30,""
+5107859,São Félix do Araguaia,2025,1,C,B,B,B,307,74,9,""
+5107875,Sapezal,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5107883,Serra Nova Dourada,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5107909,Sinop,2025,1,A,A,A,A,2869,803,152,""
+5107925,Sorriso,2025,1,C,B,C,B,1943,339,55,""
+5107941,Tabaporã,2025,1,B,B,A,B,378,51,13,""
+5107958,Tangará da Serra,2025,1,C,B,B,B,1994,377,72,""
+5108006,Tapurah,2025,1,C,B,C,A,316,88,17,""
+5108055,Terra Nova do Norte,2025,1,C,B,B,B,368,98,24,""
+5108105,Tesouro,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5108204,Torixoréu,2025,1,C,B,C,B,84,97,22,""
+5108303,União do Sul,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5108352,Vale de São Domingos,2025,1,B,B,A,B,164,22,3,""
+5108402,Várzea Grande,2025,1,B,B,B,A,3825,1308,265,""
+5108501,Vera,2025,1,C,B,B,B,315,102,27,""
+5108600,Vila Rica,2025,1,B,B,A,B,405,160,20,""
+5108808,Nova Guarita,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5108857,Nova Marilândia,2025,1,B,B,A,B,142,16,9,""
+5108907,Nova Maringá,2025,0,"","","","","","","",sem linha no arquivo do ISP 2026: não se aplica se o município não tem regime próprio (não confirmado)
+5108956,Nova Monte Verde,2025,1,C,B,B,B,211,52,5,""

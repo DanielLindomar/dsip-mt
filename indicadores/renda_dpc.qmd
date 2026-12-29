@@ -1,0 +1,14 @@
+---
+title: "Rendimento domiciliar por pessoa"
+description: "D3 — R$ de dezembro de 2024 por mês. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "renda_dpc"
+```
+
+{{< include _indicador.qmd >}}
+

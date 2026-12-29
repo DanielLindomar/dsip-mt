@@ -1,6 +1,6 @@
 ---
 title: "Empresas ativas (CNPJ)"
-description: "D1 — estabelecimentos ativos. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+description: "D1 — estabelecimentos ativos. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
 toc: false
 page-layout: full
 ---

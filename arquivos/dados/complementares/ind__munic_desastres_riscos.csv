@@ -1,0 +1,424 @@
+id_municipio,municipio,ano,seca_4a,seca_4a_texto,plano_seca,plano_seca_texto,alagamento_4a,alagamento_4a_texto,inundacao_gradual_4a,inundacao_gradual_4a_texto,enxurrada_4a,enxurrada_4a_texto,deslizamento_4a,deslizamento_4a_texto,queimada_natural_4a,queimada_natural_4a_texto,plano_reducao_riscos,plano_reducao_riscos_texto,defesa_civil_compdec,defesa_civil_compdec_texto,conselho_defesa_civil,conselho_defesa_civil_texto,carta_geotecnica,carta_geotecnica_texto,mapeamento_enchente,mapeamento_enchente_texto,contingencia_enchente,contingencia_enchente_texto,alerta_enchente,alerta_enchente_texto,cadastro_risco_enchente,cadastro_risco_enchente_texto,recurso_loa,recurso_loa_texto
+5100102,Acorizal,2017,0,Não,0,Não,"",Não sabe,"",Não sabe,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5100102,Acorizal,2020,"",Não sabe,"",Não sabe,"",Não sabe,"",Não sabe,"",Não sabe,"",Não sabe,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5100102,Acorizal,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,"",-
+5100201,Água Boa,2017,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",""
+5100201,Água Boa,2020,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5100201,Água Boa,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5100250,Alta Floresta,2017,1,Sim,"",Não sabe,"",Não sabe,"",Não sabe,"",Não sabe,"",Não sabe,"","","",-,1,Sim,"","","",-,0,Não,1,Sim,0,Não,0,Não,"",""
+5100250,Alta Floresta,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5100250,Alta Floresta,2025,1,Sim,0,Não,1,Sim,"",Não sabe informar,"",Não sabe informar,0,Não,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5100300,Alto Araguaia,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5100300,Alto Araguaia,2020,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5100300,Alto Araguaia,2025,1,Sim,0,Não,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5100359,Alto Boa Vista,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5100359,Alto Boa Vista,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5100359,Alto Boa Vista,2025,0,Não,0,Não,"",Não sabe informar,"",Não sabe informar,0,Não,"",Não sabe informar,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5100409,Alto Garças,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5100409,Alto Garças,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5100409,Alto Garças,2025,"",Não sabe informar,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5100508,Alto Paraguai,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5100508,Alto Paraguai,2020,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",1,Sim,0,Não,"","",1,Sim,0,Não,0,Não,0,Não,0,Não,"",-
+5100508,Alto Paraguai,2025,0,Não,0,Não,0,Não,1,Sim,0,Não,"",Não sabe informar,1,Sim,0,Não,"",-,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5100607,Alto Taquari,2017,0,Não,0,Não,"",Não sabe,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",""
+5100607,Alto Taquari,2020,1,Sim,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","",1,Sim,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5100607,Alto Taquari,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5100805,Apiacás,2017,0,Não,0,Não,1,Sim,"",Não sabe,0,Não,"",Não sabe,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,1,Sim,0,Não,"",""
+5100805,Apiacás,2020,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5100805,Apiacás,2025,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5101001,Araguaiana,2017,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,1,Sim,0,Não,0,Não,0,Não,"",""
+5101001,Araguaiana,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5101001,Araguaiana,2025,1,Sim,0,Não,"",Não sabe informar,"",Não sabe informar,"",Não sabe informar,0,Não,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5101209,Araguainha,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5101209,Araguainha,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5101209,Araguainha,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"",-,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5101258,Araputanga,2017,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,1,Sim,0,Não,0,Não,0,Não,"",""
+5101258,Araputanga,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5101258,Araputanga,2025,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,"",-
+5101308,Arenápolis,2017,0,Não,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,"","",0,Não,1,Sim,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5101308,Arenápolis,2020,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5101308,Arenápolis,2025,1,Sim,1,Sim,"",Não sabe informar,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,"",-
+5101407,Aripuanã,2017,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5101407,Aripuanã,2020,0,Não,0,Não,0,Não,1,Sim,1,Sim,1,Sim,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5101407,Aripuanã,2025,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim
+5101605,Barão de Melgaço,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5101605,Barão de Melgaço,2020,"",Não informou,"",Não informou,"",Não informou,"",Não informou,"",Não informou,"",Não informou,"","","",Não informou,"",Não informou,"","","",Não informou,"",Não informou,"",Não informou,"",Não informou,"",Não informou,"",Não informou
+5101605,Barão de Melgaço,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5101704,Barra do Bugres,2017,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",""
+5101704,Barra do Bugres,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,"",Não sabe,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5101704,Barra do Bugres,2025,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5101803,Barra do Garças,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5101803,Barra do Garças,2020,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,"","",0,Não,1,Sim,"","",0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não
+5101803,Barra do Garças,2025,1,Sim,1,Sim,"",Não sabe informar,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não
+5101852,Bom Jesus do Araguaia,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5101852,Bom Jesus do Araguaia,2020,1,Sim,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5101852,Bom Jesus do Araguaia,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5101902,Brasnorte,2017,0,Não,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",""
+5101902,Brasnorte,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5101902,Brasnorte,2025,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5102504,Cáceres,2017,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,0,Não,1,Sim,0,Não,0,Não,"",""
+5102504,Cáceres,2020,1,Sim,"",Não sabe,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5102504,Cáceres,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não
+5102603,Campinápolis,2017,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5102603,Campinápolis,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5102603,Campinápolis,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5102637,Campo Novo do Parecis,2017,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5102637,Campo Novo do Parecis,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,"",Não sabe,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5102637,Campo Novo do Parecis,2025,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5102678,Campo Verde,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",1,Sim,"",-,"",-,"",-,"",-,"",""
+5102678,Campo Verde,2020,0,Não,0,Não,0,Não,"",Não sabe,0,Não,0,Não,"","",0,Não,0,Não,"","",1,Sim,0,Não,0,Não,0,Não,0,Não,"",-
+5102678,Campo Verde,2025,1,Sim,0,Não,0,Não,"",Não sabe informar,0,Não,1,Sim,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,1,Sim
+5102686,Campos de Júlio,2017,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5102686,Campos de Júlio,2020,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5102686,Campos de Júlio,2025,1,Sim,0,Não,"",Não sabe informar,1,Sim,"",Não sabe informar,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5102694,Canabrava do Norte,2017,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5102694,Canabrava do Norte,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5102694,Canabrava do Norte,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5102702,Canarana,2017,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5102702,Canarana,2020,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5102702,Canarana,2025,1,Sim,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5102793,Carlinda,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5102793,Carlinda,2020,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5102793,Carlinda,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5102850,Castanheira,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5102850,Castanheira,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5102850,Castanheira,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103007,Chapada dos Guimarães,2017,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,1,Sim,0,Não,0,Não,"",""
+5103007,Chapada dos Guimarães,2020,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não
+5103007,Chapada dos Guimarães,2025,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não
+5103056,Cláudia,2017,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103056,Cláudia,2020,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5103056,Cláudia,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103106,Cocalinho,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103106,Cocalinho,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103106,Cocalinho,2025,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103205,Colíder,2017,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,"","","",-,0,Não,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103205,Colíder,2020,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",-
+5103205,Colíder,2025,0,Não,0,Não,1,Sim,"",Não sabe informar,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim
+5103254,Colniza,2017,0,Não,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,"","","",-,"",-,"","","",-,1,Sim,0,Não,0,Não,0,Não,"",""
+5103254,Colniza,2020,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103254,Colniza,2025,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103304,Comodoro,2017,"",Não sabe,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",""
+5103304,Comodoro,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não
+5103304,Comodoro,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,"",Não sabe informar,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,0,Não,1,Sim,0,Não
+5103353,Confresa,2017,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5103353,Confresa,2020,1,Sim,0,Não,0,Não,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103353,Confresa,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103361,Conquista D'Oeste,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103361,Conquista D'Oeste,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103361,Conquista D'Oeste,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103379,Cotriguaçu,2017,0,Não,"",Não sabe,0,Não,0,Não,"",Não sabe,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103379,Cotriguaçu,2020,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103379,Cotriguaçu,2025,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103403,Cuiabá,2017,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",1,Sim,1,Sim,"","",1,Sim,1,Sim,1,Sim,0,Não,0,Não,"",""
+5103403,Cuiabá,2020,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,"","",1,Sim,1,Sim,"","",1,Sim,1,Sim,0,Não,0,Não,0,Não,1,Sim
+5103403,Cuiabá,2025,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,0,Não
+5103437,Curvelândia,2017,0,Não,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103437,Curvelândia,2020,1,Sim,0,Não,0,Não,"",Não sabe,0,Não,0,Não,"","","",Não informou,0,Não,"","","",Não informou,0,Não,0,Não,0,Não,0,Não,"",-
+5103437,Curvelândia,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103452,Denise,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103452,Denise,2020,1,Sim,0,Não,0,Não,"",Não sabe,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103452,Denise,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103502,Diamantino,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103502,Diamantino,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,"",Não informou,"",Não informou,"",Não informou,"",Não informou,"",-
+5103502,Diamantino,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5103601,Dom Aquino,2017,0,Não,0,Não,0,Não,"",Não sabe,0,Não,0,Não,"","","",-,"",-,"","","",-,0,Não,0,Não,0,Não,0,Não,"",""
+5103601,Dom Aquino,2020,0,Não,0,Não,0,Não,"",Não sabe,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103601,Dom Aquino,2025,1,Sim,0,Não,0,Não,"",Não sabe informar,"",Não sabe informar,"",Não sabe informar,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103700,Feliz Natal,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5103700,Feliz Natal,2020,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103700,Feliz Natal,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5103809,Figueirópolis D'Oeste,2017,"",Não sabe,0,Não,"",Não sabe,"",Não sabe,"",Não sabe,"",Não sabe,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103809,Figueirópolis D'Oeste,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103809,Figueirópolis D'Oeste,2025,1,Sim,0,Não,0,Não,"",Não sabe informar,1,Sim,"",Não sabe informar,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103858,Gaúcha do Norte,2017,1,Sim,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103858,Gaúcha do Norte,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103858,Gaúcha do Norte,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103908,General Carneiro,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5103908,General Carneiro,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5103908,General Carneiro,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5103957,Glória D'Oeste,2017,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","","",-,1,Sim,"","","",-,1,Sim,0,Não,0,Não,0,Não,"",""
+5103957,Glória D'Oeste,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não
+5103957,Glória D'Oeste,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,"",-
+5104104,Guarantã do Norte,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5104104,Guarantã do Norte,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5104104,Guarantã do Norte,2025,0,Não,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,"",Não sabe informar,0,Não,1,Sim,1,Sim,0,Não,0,Não,1,Sim,0,Não,1,Sim,"",-
+5104203,Guiratinga,2017,0,Não,0,Não,0,Não,"",Não sabe,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5104203,Guiratinga,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5104203,Guiratinga,2025,1,Sim,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5104500,Indiavaí,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5104500,Indiavaí,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5104500,Indiavaí,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5104526,Ipiranga do Norte,2017,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5104526,Ipiranga do Norte,2020,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5104526,Ipiranga do Norte,2025,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,0,Não,"",Não sabe informar,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5104542,Itanhangá,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",""
+5104542,Itanhangá,2020,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5104542,Itanhangá,2025,1,Sim,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5104559,Itaúba,2017,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",""
+5104559,Itaúba,2020,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"","","",Recusa,"",Recusa,"","","",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa
+5104559,Itaúba,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"",-,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5104609,Itiquira,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5104609,Itiquira,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5104609,Itiquira,2025,1,Sim,0,Não,0,Não,"",Não sabe informar,"",Não sabe informar,"",Não sabe informar,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,"",-
+5104807,Jaciara,2017,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,"","",1,Sim,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",""
+5104807,Jaciara,2020,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",1,Sim,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5104807,Jaciara,2025,1,Sim,"",Não sabe informar,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não
+5104906,Jangada,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5104906,Jangada,2020,"",Não sabe,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5104906,Jangada,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5105002,Jauru,2017,"",Não sabe,"",Não sabe,1,Sim,1,Sim,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5105002,Jauru,2020,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,"","",1,Sim,1,Sim,"","",0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não
+5105002,Jauru,2025,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não
+5105101,Juara,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5105101,Juara,2020,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5105101,Juara,2025,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,"",-
+5105150,Juína,2017,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5105150,Juína,2020,0,Não,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5105150,Juína,2025,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,1,Sim,0,Não,1,Sim,1,Sim
+5105176,Juruena,2017,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5105176,Juruena,2020,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5105176,Juruena,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5105200,Juscimeira,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5105200,Juscimeira,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5105200,Juscimeira,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5105234,Lambari D'Oeste,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5105234,Lambari D'Oeste,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5105234,Lambari D'Oeste,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5105259,Lucas do Rio Verde,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5105259,Lucas do Rio Verde,2020,0,Não,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5105259,Lucas do Rio Verde,2025,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5105309,Luciara,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5105309,Luciara,2020,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",-
+5105309,Luciara,2025,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5105507,Vila Bela da Santíssima Trindade,2017,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5105507,Vila Bela da Santíssima Trindade,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",1,Sim,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5105507,Vila Bela da Santíssima Trindade,2025,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5105580,Marcelândia,2017,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5105580,Marcelândia,2020,0,Não,0,Não,"",Não sabe,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5105580,Marcelândia,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5105606,Matupá,2017,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5105606,Matupá,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5105606,Matupá,2025,0,Não,0,Não,0,Não,"",Não sabe informar,1,Sim,0,Não,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não
+5105622,Mirassol D'Oeste,2017,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5105622,Mirassol D'Oeste,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5105622,Mirassol D'Oeste,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5105903,Nobres,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5105903,Nobres,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5105903,Nobres,2025,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não
+5106000,Nortelândia,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106000,Nortelândia,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106000,Nortelândia,2025,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,1,Sim
+5106109,Nossa Senhora do Livramento,2017,1,Sim,0,Não,0,Não,1,Sim,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106109,Nossa Senhora do Livramento,2020,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106109,Nossa Senhora do Livramento,2025,1,Sim,0,Não,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim
+5106158,Nova Bandeirantes,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106158,Nova Bandeirantes,2020,0,Não,0,Não,"",Não sabe,"",Não sabe,"",Não sabe,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106158,Nova Bandeirantes,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106174,Nova Nazaré,2017,1,Sim,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106174,Nova Nazaré,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106174,Nova Nazaré,2025,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106182,Nova Lacerda,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106182,Nova Lacerda,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",1,Sim,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não
+5106182,Nova Lacerda,2025,"",Não sabe informar,0,Não,0,Não,"",Não sabe informar,"",Não sabe informar,0,Não,"",Não sabe informar,0,Não,"",-,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106190,Nova Santa Helena,2017,1,Sim,0,Não,0,Não,1,Sim,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106190,Nova Santa Helena,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106190,Nova Santa Helena,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"",Não sabe informar,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106208,Nova Brasilândia,2017,0,Não,0,Não,0,Não,0,Não,0,Não,"",Não sabe,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106208,Nova Brasilândia,2020,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106208,Nova Brasilândia,2025,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106216,Nova Canaã do Norte,2017,0,Não,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","",1,Sim,1,Sim,"","",0,Não,0,Não,0,Não,1,Sim,0,Não,"",""
+5106216,Nova Canaã do Norte,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",1,Sim,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106216,Nova Canaã do Norte,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106224,Nova Mutum,2017,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",""
+5106224,Nova Mutum,2020,0,Não,0,Não,0,Não,0,Não,0,Não,"",Não sabe,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106224,Nova Mutum,2025,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106232,Nova Olímpia,2017,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,1,Sim,0,Não,1,Sim,0,Não,"",""
+5106232,Nova Olímpia,2020,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,1,Sim,1,Sim
+5106232,Nova Olímpia,2025,"",Não sabe informar,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não
+5106240,Nova Ubiratã,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106240,Nova Ubiratã,2020,1,Sim,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106240,Nova Ubiratã,2025,1,Sim,0,Não,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim
+5106257,Nova Xavantina,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,0,Não,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106257,Nova Xavantina,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106257,Nova Xavantina,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim
+5106265,Novo Mundo,2017,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106265,Novo Mundo,2020,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não
+5106265,Novo Mundo,2025,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106273,Novo Horizonte do Norte,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106273,Novo Horizonte do Norte,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",1,Sim,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106273,Novo Horizonte do Norte,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"",-,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106281,Novo São Joaquim,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106281,Novo São Joaquim,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não
+5106281,Novo São Joaquim,2025,"",Não sabe informar,0,Não,1,Sim,0,Não,1,Sim,"",Não sabe informar,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106299,Paranaíta,2017,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,1,Sim,0,Não,0,Não,0,Não,"",""
+5106299,Paranaíta,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",1,Sim,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5106299,Paranaíta,2025,1,Sim,"",Não sabe informar,0,Não,0,Não,"",Não sabe informar,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106307,Paranatinga,2017,0,Não,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,1,Sim,0,Não,0,Não,1,Sim,"",""
+5106307,Paranatinga,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não
+5106307,Paranatinga,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim
+5106315,Novo Santo Antônio,2017,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",1,Sim,1,Sim,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5106315,Novo Santo Antônio,2020,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106315,Novo Santo Antônio,2025,"",Não sabe informar,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5106372,Pedra Preta,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106372,Pedra Preta,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106372,Pedra Preta,2025,"",Não sabe informar,"",Não sabe informar,1,Sim,1,Sim,1,Sim,0,Não,"",Não sabe informar,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,"",-
+5106422,Peixoto de Azevedo,2017,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",""
+5106422,Peixoto de Azevedo,2020,0,Não,0,Não,1,Sim,1,Sim,"",Não sabe,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5106422,Peixoto de Azevedo,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5106455,Planalto da Serra,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106455,Planalto da Serra,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106455,Planalto da Serra,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106505,Poconé,2017,"",Não sabe,"",Não sabe,"",Não sabe,"",Não sabe,"",Não sabe,"",Não sabe,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106505,Poconé,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5106505,Poconé,2025,1,Sim,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106653,Pontal do Araguaia,2017,0,Não,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106653,Pontal do Araguaia,2020,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,1,Sim,"",-
+5106653,Pontal do Araguaia,2025,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,"",Não sabe informar,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106703,Ponte Branca,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106703,Ponte Branca,2020,1,Sim,0,Não,0,Não,0,Não,1,Sim,1,Sim,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106703,Ponte Branca,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5106752,Pontes e Lacerda,2017,"",Não sabe,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",1,Sim,0,Não,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",""
+5106752,Pontes e Lacerda,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",1,Sim,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5106752,Pontes e Lacerda,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106778,Porto Alegre do Norte,2017,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106778,Porto Alegre do Norte,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106778,Porto Alegre do Norte,2025,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não
+5106802,Porto dos Gaúchos,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106802,Porto dos Gaúchos,2020,1,Sim,0,Não,0,Não,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5106802,Porto dos Gaúchos,2025,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106828,Porto Esperidião,2017,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,1,Sim,0,Não,0,Não,0,Não,"",""
+5106828,Porto Esperidião,2020,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não
+5106828,Porto Esperidião,2025,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não
+5106851,Porto Estrela,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5106851,Porto Estrela,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5106851,Porto Estrela,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107008,Poxoréu,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5107008,Poxoréu,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107008,Poxoréu,2025,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,"",Não sabe informar,"",Não sabe informar,0,Não,"",-,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107040,Primavera do Leste,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,1,Sim,"","",0,Não,1,Sim,"","",1,Sim,0,Não,0,Não,0,Não,0,Não,"",""
+5107040,Primavera do Leste,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",1,Sim,0,Não,0,Não,0,Não,0,Não,1,Sim
+5107040,Primavera do Leste,2025,0,Não,"",Não sabe informar,"",Não sabe informar,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não
+5107065,Querência,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,0,Não,1,Sim,0,Não,0,Não,"",""
+5107065,Querência,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107065,Querência,2025,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107107,São José dos Quatro Marcos,2017,0,Não,"",Não sabe,1,Sim,1,Sim,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107107,São José dos Quatro Marcos,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,"",Não sabe,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5107107,São José dos Quatro Marcos,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5107156,Reserva do Cabaçal,2017,0,Não,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,"","",0,Não,"",-,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",""
+5107156,Reserva do Cabaçal,2020,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5107156,Reserva do Cabaçal,2025,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,"",-
+5107180,Ribeirão Cascalheira,2017,1,Sim,"",Não sabe,"",Não sabe,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107180,Ribeirão Cascalheira,2020,0,Não,0,Não,0,Não,0,Não,1,Sim,1,Sim,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107180,Ribeirão Cascalheira,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107198,Ribeirãozinho,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5107198,Ribeirãozinho,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107198,Ribeirãozinho,2025,1,Sim,0,Não,0,Não,0,Não,"",Não sabe informar,"",Não sabe informar,1,Sim,0,Não,"",-,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107206,Rio Branco,2017,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107206,Rio Branco,2020,1,Sim,0,Não,1,Sim,1,Sim,"",Não sabe,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5107206,Rio Branco,2025,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,"",-
+5107248,Santa Carmem,2017,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,"","","",-,"",-,"","","",-,0,Não,0,Não,0,Não,0,Não,"",""
+5107248,Santa Carmem,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107248,Santa Carmem,2025,1,Sim,"",Não sabe informar,0,Não,1,Sim,1,Sim,0,Não,"",Não sabe informar,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5107263,Santo Afonso,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107263,Santo Afonso,2020,"",Não sabe,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107263,Santo Afonso,2025,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107297,São José do Povo,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107297,São José do Povo,2020,0,Não,0,Não,0,Não,0,Não,"",Não sabe,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107297,São José do Povo,2025,0,Não,0,Não,0,Não,0,Não,"",Não sabe informar,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107305,São José do Rio Claro,2017,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107305,São José do Rio Claro,2020,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5107305,São José do Rio Claro,2025,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5107354,São José do Xingu,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107354,São José do Xingu,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5107354,São José do Xingu,2025,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107404,São Pedro da Cipa,2017,0,Não,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5107404,São Pedro da Cipa,2020,"",Não sabe,"",Não sabe,0,Não,1,Sim,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107404,São Pedro da Cipa,2025,"",Não sabe informar,"",Não sabe informar,"",Não sabe informar,"",Não sabe informar,1,Sim,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107578,Rondolândia,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107578,Rondolândia,2020,1,Sim,"",Não sabe,"",Não sabe,0,Não,0,Não,"",Não sabe,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não
+5107578,Rondolândia,2025,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5107602,Rondonópolis,2017,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,1,Sim,"","",1,Sim,1,Sim,0,Não,0,Não,1,Sim,"",""
+5107602,Rondonópolis,2020,"",Não sabe,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",1,Sim,1,Sim,0,Não,0,Não,1,Sim,1,Sim
+5107602,Rondonópolis,2025,"",Não sabe informar,1,Sim,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,0,Não
+5107701,Rosário Oeste,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",1,Sim,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5107701,Rosário Oeste,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",1,Sim,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107701,Rosário Oeste,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5107743,Santa Cruz do Xingu,2017,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,"","","",-,1,Sim,"","","",-,0,Não,0,Não,0,Não,0,Não,"",""
+5107743,Santa Cruz do Xingu,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107743,Santa Cruz do Xingu,2025,1,Sim,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5107750,Salto do Céu,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5107750,Salto do Céu,2020,1,Sim,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5107750,Salto do Céu,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim
+5107768,Santa Rita do Trivelato,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5107768,Santa Rita do Trivelato,2020,"",Não sabe,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107768,Santa Rita do Trivelato,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107776,Santa Terezinha,2017,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",1,Sim,1,Sim,0,Não,0,Não,0,Não,"",""
+5107776,Santa Terezinha,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não
+5107776,Santa Terezinha,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,"",-
+5107792,Santo Antônio do Leste,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",1,Sim,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5107792,Santo Antônio do Leste,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",1,Sim,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107792,Santo Antônio do Leste,2025,0,Não,"",Não sabe informar,1,Sim,0,Não,0,Não,"",Não sabe informar,"",Não sabe informar,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5107800,Santo Antônio do Leverger,2017,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",""
+5107800,Santo Antônio do Leverger,2020,"",Não informou,"",Não informou,"",Não informou,"",Não informou,"",Não informou,"",Não informou,"","","",Não informou,"",Não informou,"","","",Não informou,"",Não informou,"",Não informou,"",Não informou,"",Não informou,"",Não informou
+5107800,Santo Antônio do Leverger,2025,1,Sim,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,1,Sim,1,Sim,0,Não
+5107859,São Félix do Araguaia,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5107859,São Félix do Araguaia,2020,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107859,São Félix do Araguaia,2025,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim
+5107875,Sapezal,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107875,Sapezal,2020,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,1,Sim,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não
+5107875,Sapezal,2025,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não
+5107883,Serra Nova Dourada,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107883,Serra Nova Dourada,2020,"",Não sabe,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107883,Serra Nova Dourada,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107909,Sinop,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,0,Não,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107909,Sinop,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107909,Sinop,2025,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não
+5107925,Sorriso,2017,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5107925,Sorriso,2020,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5107925,Sorriso,2025,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não
+5107941,Tabaporã,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5107941,Tabaporã,2020,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107941,Tabaporã,2025,1,Sim,0,Não,"",Não sabe informar,"",Não sabe informar,0,Não,0,Não,"",Não sabe informar,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5107958,Tangará da Serra,2017,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",""
+5107958,Tangará da Serra,2020,1,Sim,1,Sim,0,Não,1,Sim,1,Sim,0,Não,"","",1,Sim,1,Sim,"","",1,Sim,1,Sim,0,Não,0,Não,0,Não,1,Sim
+5107958,Tangará da Serra,2025,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não
+5108006,Tapurah,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,"",-,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5108006,Tapurah,2020,0,Não,0,Não,"",Não sabe,1,Sim,0,Não,1,Sim,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108006,Tapurah,2025,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,"",Não sabe informar,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108055,Terra Nova do Norte,2017,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5108055,Terra Nova do Norte,2020,1,Sim,0,Não,1,Sim,"",Não sabe,"",Não sabe,"",Não sabe,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108055,Terra Nova do Norte,2025,1,Sim,0,Não,1,Sim,1,Sim,0,Não,"",Não sabe informar,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108105,Tesouro,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5108105,Tesouro,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108105,Tesouro,2025,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5108204,Torixoréu,2017,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5108204,Torixoréu,2020,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108204,Torixoréu,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5108303,União do Sul,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5108303,União do Sul,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108303,União do Sul,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108352,Vale de São Domingos,2017,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,"",-,"",-,"",-,"",-,"",""
+5108352,Vale de São Domingos,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108352,Vale de São Domingos,2025,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5108402,Várzea Grande,2017,"",Não sabe,0,Não,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,1,Sim,"","",1,Sim,1,Sim,0,Não,0,Não,0,Não,"",""
+5108402,Várzea Grande,2020,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,1,Sim,"","",0,Não,1,Sim,"","",1,Sim,1,Sim,1,Sim,0,Não,1,Sim,0,Não
+5108402,Várzea Grande,2025,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,1,Sim,0,Não,1,Sim
+5108501,Vera,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5108501,Vera,2020,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108501,Vera,2025,"",Não sabe informar,1,Sim,"",Não sabe informar,"",Não sabe informar,"",Não sabe informar,"",Não sabe informar,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108600,Vila Rica,2017,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,"","","",-,1,Sim,"","","",-,1,Sim,0,Não,0,Não,0,Não,"",""
+5108600,Vila Rica,2020,0,Não,"",Não sabe,1,Sim,1,Sim,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5108600,Vila Rica,2025,1,Sim,0,Não,1,Sim,1,Sim,1,Sim,0,Não,0,Não,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim
+5108808,Nova Guarita,2017,1,Sim,"",Não sabe,0,Não,0,Não,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5108808,Nova Guarita,2020,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,"","",0,Não,0,Não,"","",0,Não,0,Não,0,Não,0,Não,0,Não,"",-
+5108808,Nova Guarita,2025,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108857,Nova Marilândia,2017,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5108857,Nova Marilândia,2020,1,Sim,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,0,Não,"","",0,Não,1,Sim,0,Não,0,Não,0,Não,"",-
+5108857,Nova Marilândia,2025,"",Não sabe informar,0,Não,0,Não,0,Não,0,Não,0,Não,"",Não sabe informar,0,Não,"",-,0,Não,0,Não,1,Sim,0,Não,0,Não,0,Não,"",-
+5108907,Nova Maringá,2017,0,Não,0,Não,0,Não,0,Não,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,"",-,"",-,"",-,"",-,"",""
+5108907,Nova Maringá,2020,0,Não,0,Não,0,Não,0,Não,"",Não sabe,0,Não,"","","",Não informou,0,Não,"","","",Não informou,"",Não informou,"",Não informou,"",Não informou,"",Não informou,"",-
+5108907,Nova Maringá,2025,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa,"",Recusa
+5108956,Nova Monte Verde,2017,0,Não,"",Não sabe,0,Não,1,Sim,0,Não,0,Não,"","","",-,"",-,"","","",-,"",-,"",-,"",-,"",-,"",""
+5108956,Nova Monte Verde,2020,0,Não,0,Não,1,Sim,1,Sim,1,Sim,0,Não,"","",0,Não,1,Sim,"","",0,Não,0,Não,0,Não,0,Não,0,Não,0,Não
+5108956,Nova Monte Verde,2025,1,Sim,0,Não,0,Não,"",Não sabe informar,0,Não,0,Não,1,Sim,0,Não,1,Sim,1,Sim,0,Não,0,Não,0,Não,0,Não,0,Não,0,Não

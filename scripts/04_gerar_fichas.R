@@ -7,7 +7,8 @@
 # =============================================================================
 raiz <- normalizePath(".", winslash = "/")
 quarto <- Sys.which("quarto")
-if (!nzchar(quarto)) quarto <- "C:/Users/lindo/AppData/Local/Programs/Quarto/bin/quarto.exe"
+if (!nzchar(quarto)) quarto <- file.path(Sys.getenv("LOCALAPPDATA"), "Programs/Quarto/bin/quarto.exe")
+stopifnot(file.exists(quarto))
 mun <- data.table::fread("dados_site/municipios.csv", encoding = "UTF-8")
 mun <- mun[mun$pn13 == TRUE, ]
 tmp <- file.path(tempdir(), "dsip_ficha"); dir.create(tmp, showWarnings = FALSE)

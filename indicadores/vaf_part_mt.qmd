@@ -1,0 +1,14 @@
+---
+title: "Participação no valor adicionado fiscal do estado"
+description: "D1 — % de Mato Grosso. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "vaf_part_mt"
+```
+
+{{< include _indicador.qmd >}}
+

@@ -1,0 +1,14 @@
+---
+title: "Produção de leite"
+description: "D2 — mil litros. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "leite_mil_l"
+```
+
+{{< include _indicador.qmd >}}
+

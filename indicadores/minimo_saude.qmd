@@ -1,0 +1,14 @@
+---
+title: "Aplicação de receita própria em saúde"
+description: "D6 — % da receita de impostos e transferências. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "minimo_saude"
+```
+
+{{< include _indicador.qmd >}}
+

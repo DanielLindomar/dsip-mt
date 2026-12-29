@@ -1,0 +1,14 @@
+---
+title: "Crianças de 0 a 3 anos na escola ou creche"
+description: "D3 — %. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "creche_0a3"
+```
+
+{{< include _indicador.qmd >}}
+

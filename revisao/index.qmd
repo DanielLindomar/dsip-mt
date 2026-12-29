@@ -11,7 +11,7 @@ MM  <- lapply(sit$slug, meta_rev); names(MM) <- sit$slug
 ```
 
 ::: {.faixa-versao}
-Situação em 07/10/2026: as cinco áreas-chave encontram-se concluídas, e os respectivos pacotes de entrega, publicados no repositório do projeto — a área econômica em setembro e as áreas de infraestrutura, setor público, sociodemográfica e ambiental em 07/10/2026.
+Situação em 29/12/2026: as cinco áreas-chave encontram-se concluídas, e a versão vigente dos respectivos pacotes de entrega foi publicada no repositório do projeto em 29/12/2026.
 :::
 
 ## Método
@@ -68,7 +68,7 @@ reactable(
     dimensao_fase_i = colDef(name = "Dimensão (Fase I)", minWidth = 90),
     situacao = colDef(name = "Situação", minWidth = 90),
     data_validacao = colDef(name = "Matriz validada em", minWidth = 95),
-    data_drive = colDef(name = "Pacote publicado em", minWidth = 95),
+    data_drive = colDef(name = "Versão vigente publicada em", minWidth = 95),
     arquivos = colDef(name = "Arquivos do pacote", minWidth = 80, align = "right", format = colFormat(separators = TRUE, locales = "pt-BR")),
     observacao = colDef(name = "Observação", minWidth = 330, style = list(fontSize = "0.82rem"))))
 ```

@@ -1,565 +1,565 @@
 id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_estabelecimentos,n_hospitais,n_ubs,leitos_totais,leitos_sus_total,leitos_sus_per_1000,estab_per_10k,beneficiarios_ans,perc_cobertura_ans
-5100102,Acorizal,resto_mt,Demais MT,FALSE,2010,6,0,5,0,0,0,10.88,,
-5100102,Acorizal,resto_mt,Demais MT,FALSE,2015,8,0,5,0,0,0,14.92,,
-5100102,Acorizal,resto_mt,Demais MT,FALSE,2020,9,0,5,0,0,0,16.87,737,13.8
-5100102,Acorizal,resto_mt,Demais MT,FALSE,2023,10,0,5,0,0,0,19.94,975,19.4
-5100201,Água Boa,resto_mt,Demais MT,FALSE,2010,48,3,15,111,50,2.4,23.01,,
-5100201,Água Boa,resto_mt,Demais MT,FALSE,2015,45,2,22,98,50,2.12,19.11,,
-5100201,Água Boa,resto_mt,Demais MT,FALSE,2020,64,2,30,87,62,2.37,24.42,2785,10.6
-5100201,Água Boa,resto_mt,Demais MT,FALSE,2023,76,2,39,92,77,2.64,26.01,3927,13.4
-5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2010,69,6,31,116,72,1.46,14.03,,
-5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2015,79,5,39,110,74,1.48,15.8,,
-5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2020,139,5,47,217,121,2.33,26.75,3727,7.2
-5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2023,188,6,65,168,69,1.18,32.07,4728,8.1
-5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2010,13,3,8,106,87,5.56,8.31,,
-5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2015,22,3,11,106,87,4.97,12.56,,
-5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2020,39,4,15,98,34,1.75,20.12,2143,11.1
-5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2023,42,3,12,76,23,1.34,24.43,2103,12.2
-5100359,Alto Boa Vista,resto_mt,Demais MT,FALSE,2010,8,0,3,0,0,0,15.25,,
-5100359,Alto Boa Vista,resto_mt,Demais MT,FALSE,2015,9,0,4,0,0,0,14.64,,
-5100359,Alto Boa Vista,resto_mt,Demais MT,FALSE,2020,7,0,3,0,0,0,10.09,140,2
-5100359,Alto Boa Vista,resto_mt,Demais MT,FALSE,2023,9,0,5,0,0,0,15.75,125,2.2
-5100409,Alto Garças,resto_mt,Demais MT,FALSE,2010,11,0,5,0,0,0,10.63,,
-5100409,Alto Garças,resto_mt,Demais MT,FALSE,2015,11,0,5,0,0,0,9.8,,
-5100409,Alto Garças,resto_mt,Demais MT,FALSE,2020,17,1,6,0,0,0,13.99,1423,11.7
-5100409,Alto Garças,resto_mt,Demais MT,FALSE,2023,18,1,5,0,0,0,13.79,1738,13.3
-5100508,Alto Paraguai,resto_mt,Demais MT,FALSE,2010,7,0,5,0,0,0,6.95,,
-5100508,Alto Paraguai,resto_mt,Demais MT,FALSE,2015,10,1,6,0,0,0,9.34,,
-5100508,Alto Paraguai,resto_mt,Demais MT,FALSE,2020,11,1,7,0,0,0,9.59,269,2.3
-5100508,Alto Paraguai,resto_mt,Demais MT,FALSE,2023,11,1,6,0,0,0,13.73,289,3.6
-5100607,Alto Taquari,resto_mt,Demais MT,FALSE,2010,11,1,3,13,13,1.61,13.63,,
-5100607,Alto Taquari,resto_mt,Demais MT,FALSE,2015,11,1,3,31,25,2.58,11.37,,
-5100607,Alto Taquari,resto_mt,Demais MT,FALSE,2020,16,1,6,31,25,2.25,14.37,3037,27.3
-5100607,Alto Taquari,resto_mt,Demais MT,FALSE,2023,17,1,6,25,20,1.83,15.59,3010,27.6
-5100805,Apiacás,resto_mt,Demais MT,FALSE,2010,8,1,3,28,28,3.27,9.34,,
-5100805,Apiacás,resto_mt,Demais MT,FALSE,2015,11,1,3,28,28,2.98,11.7,,
-5100805,Apiacás,resto_mt,Demais MT,FALSE,2020,11,1,4,32,32,3.11,10.7,96,0.9
-5100805,Apiacás,resto_mt,Demais MT,FALSE,2023,10,1,4,32,32,3.73,11.64,120,1.4
-5101001,Araguaiana,resto_mt,Demais MT,FALSE,2010,4,1,2,15,0,0,12.51,,
-5101001,Araguaiana,resto_mt,Demais MT,FALSE,2015,5,1,2,12,12,3.89,16.22,,
-5101001,Araguaiana,resto_mt,Demais MT,FALSE,2020,7,1,3,12,12,3.86,22.52,69,2.2
-5101001,Araguaiana,resto_mt,Demais MT,FALSE,2023,9,1,2,12,12,3.16,23.72,87,2.3
+5100102,Acorizal,resto_mt,Demais MT,FALSE,2010,6,0,4,0,0,0,10.88,,
+5100102,Acorizal,resto_mt,Demais MT,FALSE,2015,8,0,4,0,0,0,14.92,,
+5100102,Acorizal,resto_mt,Demais MT,FALSE,2020,9,0,4,0,0,0,16.87,737,13.8
+5100102,Acorizal,resto_mt,Demais MT,FALSE,2023,10,0,4,0,0,0,19.94,975,19.4
+5100201,Água Boa,resto_mt,Demais MT,FALSE,2010,48,3,11,111,50,2.4,23.01,,
+5100201,Água Boa,resto_mt,Demais MT,FALSE,2015,45,2,12,98,50,2.12,19.11,,
+5100201,Água Boa,resto_mt,Demais MT,FALSE,2020,64,2,11,87,62,2.37,24.42,2785,10.6
+5100201,Água Boa,resto_mt,Demais MT,FALSE,2023,76,2,13,92,77,2.64,26.01,3927,13.4
+5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2010,69,6,24,116,72,1.46,14.03,,
+5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2015,79,5,24,110,74,1.48,15.8,,
+5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2020,139,5,25,217,121,2.33,26.75,3727,7.2
+5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2023,188,6,26,168,69,1.18,32.07,4728,8.1
+5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2010,13,3,6,106,87,5.56,8.31,,
+5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2015,22,3,7,106,87,4.97,12.56,,
+5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2020,39,4,7,98,34,1.75,20.12,2143,11.1
+5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2023,42,3,7,76,23,1.34,24.43,2103,12.2
+5100359,Alto Boa Vista,resto_mt,Demais MT,FALSE,2010,8,0,2,0,0,0,15.25,,
+5100359,Alto Boa Vista,resto_mt,Demais MT,FALSE,2015,9,0,2,0,0,0,14.64,,
+5100359,Alto Boa Vista,resto_mt,Demais MT,FALSE,2020,7,0,2,0,0,0,10.09,140,2
+5100359,Alto Boa Vista,resto_mt,Demais MT,FALSE,2023,9,0,3,0,0,0,15.75,125,2.2
+5100409,Alto Garças,resto_mt,Demais MT,FALSE,2010,11,0,4,0,0,0,10.63,,
+5100409,Alto Garças,resto_mt,Demais MT,FALSE,2015,11,0,4,0,0,0,9.8,,
+5100409,Alto Garças,resto_mt,Demais MT,FALSE,2020,17,1,3,0,0,0,13.99,1423,11.7
+5100409,Alto Garças,resto_mt,Demais MT,FALSE,2023,18,1,3,0,0,0,13.79,1738,13.3
+5100508,Alto Paraguai,resto_mt,Demais MT,FALSE,2010,7,0,4,0,0,0,6.95,,
+5100508,Alto Paraguai,resto_mt,Demais MT,FALSE,2015,10,1,5,0,0,0,9.34,,
+5100508,Alto Paraguai,resto_mt,Demais MT,FALSE,2020,11,1,6,0,0,0,9.59,269,2.3
+5100508,Alto Paraguai,resto_mt,Demais MT,FALSE,2023,11,1,5,0,0,0,13.73,289,3.6
+5100607,Alto Taquari,resto_mt,Demais MT,FALSE,2010,11,1,1,13,13,1.61,13.63,,
+5100607,Alto Taquari,resto_mt,Demais MT,FALSE,2015,11,1,2,31,25,2.58,11.37,,
+5100607,Alto Taquari,resto_mt,Demais MT,FALSE,2020,16,1,3,31,25,2.25,14.37,3037,27.3
+5100607,Alto Taquari,resto_mt,Demais MT,FALSE,2023,17,1,3,25,20,1.83,15.59,3010,27.6
+5100805,Apiacás,resto_mt,Demais MT,FALSE,2010,8,1,2,28,28,3.27,9.34,,
+5100805,Apiacás,resto_mt,Demais MT,FALSE,2015,11,1,2,28,28,2.98,11.7,,
+5100805,Apiacás,resto_mt,Demais MT,FALSE,2020,11,1,3,32,32,3.11,10.7,96,0.9
+5100805,Apiacás,resto_mt,Demais MT,FALSE,2023,10,1,3,32,32,3.73,11.64,120,1.4
+5101001,Araguaiana,resto_mt,Demais MT,FALSE,2010,4,1,1,15,0,0,12.51,,
+5101001,Araguaiana,resto_mt,Demais MT,FALSE,2015,5,1,1,12,12,3.89,16.22,,
+5101001,Araguaiana,resto_mt,Demais MT,FALSE,2020,7,1,2,12,12,3.86,22.52,69,2.2
+5101001,Araguaiana,resto_mt,Demais MT,FALSE,2023,9,1,1,12,12,3.16,23.72,87,2.3
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2010,2,0,1,0,0,0,18.25,,
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2015,3,0,1,0,0,0,30.74,,
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2020,3,0,1,0,0,0,31.71,26,2.7
-5101209,Araguainha,resto_mt,Demais MT,FALSE,2023,4,0,2,0,0,0,39.6,24,2.4
-5101258,Araputanga,resto_mt,Demais MT,FALSE,2010,17,1,8,19,16,1.04,11.08,,
-5101258,Araputanga,resto_mt,Demais MT,FALSE,2015,19,2,9,19,16,1,11.84,,
-5101258,Araputanga,resto_mt,Demais MT,FALSE,2020,22,1,9,19,16,0.94,12.98,1768,10.4
-5101258,Araputanga,resto_mt,Demais MT,FALSE,2023,27,1,11,19,16,1.08,18.26,1776,12
-5101308,Arenápolis,resto_mt,Demais MT,FALSE,2010,17,1,5,24,23,2.23,16.48,,
-5101308,Arenápolis,resto_mt,Demais MT,FALSE,2015,21,2,6,34,33,3.4,21.65,,
-5101308,Arenápolis,resto_mt,Demais MT,FALSE,2020,20,1,6,43,43,4.53,21.05,1394,14.7
-5101308,Arenápolis,resto_mt,Demais MT,FALSE,2023,23,1,6,41,41,3.88,21.75,1392,13.2
-5101407,Aripuanã,resto_mt,Demais MT,FALSE,2010,30,1,11,30,30,1.61,16.08,,
-5101407,Aripuanã,resto_mt,Demais MT,FALSE,2015,30,2,10,33,33,1.6,14.52,,
-5101407,Aripuanã,resto_mt,Demais MT,FALSE,2020,32,3,5,37,33,1.45,14.09,752,3.3
-5101407,Aripuanã,resto_mt,Demais MT,FALSE,2023,40,3,11,37,33,1.34,16.24,2101,8.5
-5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2010,11,1,9,12,12,1.58,14.49,,
-5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2015,10,1,5,12,12,1.59,13.29,,
-5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2020,12,1,6,12,12,1.47,14.7,153,1.9
-5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2023,12,1,6,12,12,1.65,16.54,131,1.8
-5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2010,23,1,14,86,86,2.7,7.23,,
-5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2015,33,1,15,88,83,2.46,9.79,,
-5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2020,38,2,17,0,0,0,10.76,4622,13.1
-5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2023,55,3,20,40,40,1.36,18.71,5100,17.3
-5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2010,109,5,48,125,63,1.11,19.27,,
-5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2015,127,4,50,121,85,1.46,21.75,,
-5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2020,188,4,43,136,95,1.55,30.75,10842,17.7
-5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2023,228,5,45,132,75,1.08,32.94,12102,17.5
+5101209,Araguainha,resto_mt,Demais MT,FALSE,2023,4,0,1,0,0,0,39.6,24,2.4
+5101258,Araputanga,resto_mt,Demais MT,FALSE,2010,17,1,6,19,16,1.04,11.08,,
+5101258,Araputanga,resto_mt,Demais MT,FALSE,2015,19,2,6,19,16,1,11.84,,
+5101258,Araputanga,resto_mt,Demais MT,FALSE,2020,22,1,5,19,16,0.94,12.98,1768,10.4
+5101258,Araputanga,resto_mt,Demais MT,FALSE,2023,27,1,5,19,16,1.08,18.26,1776,12
+5101308,Arenápolis,resto_mt,Demais MT,FALSE,2010,17,1,4,24,23,2.23,16.48,,
+5101308,Arenápolis,resto_mt,Demais MT,FALSE,2015,21,2,5,34,33,3.4,21.65,,
+5101308,Arenápolis,resto_mt,Demais MT,FALSE,2020,20,1,5,43,43,4.53,21.05,1394,14.7
+5101308,Arenápolis,resto_mt,Demais MT,FALSE,2023,23,1,5,41,41,3.88,21.75,1392,13.2
+5101407,Aripuanã,resto_mt,Demais MT,FALSE,2010,30,1,10,30,30,1.61,16.08,,
+5101407,Aripuanã,resto_mt,Demais MT,FALSE,2015,30,2,9,33,33,1.6,14.52,,
+5101407,Aripuanã,resto_mt,Demais MT,FALSE,2020,32,3,4,37,33,1.45,14.09,752,3.3
+5101407,Aripuanã,resto_mt,Demais MT,FALSE,2023,40,3,7,37,33,1.34,16.24,2101,8.5
+5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2010,11,1,8,12,12,1.58,14.49,,
+5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2015,10,1,4,12,12,1.59,13.29,,
+5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2020,12,1,5,12,12,1.47,14.7,153,1.9
+5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2023,12,1,5,12,12,1.65,16.54,131,1.8
+5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2010,23,1,8,86,86,2.7,7.23,,
+5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2015,33,1,9,88,83,2.46,9.79,,
+5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2020,38,2,13,0,0,0,10.76,4622,13.1
+5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2023,55,3,10,40,40,1.36,18.71,5100,17.3
+5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2010,109,5,21,125,63,1.11,19.27,,
+5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2015,127,4,27,121,85,1.46,21.75,,
+5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2020,188,4,26,136,95,1.55,30.75,10842,17.7
+5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2023,228,5,26,132,75,1.08,32.94,12102,17.5
 5101852,Bom Jesus do Araguaia,resto_mt,Demais MT,FALSE,2010,3,0,1,0,0,0,5.65,,
-5101852,Bom Jesus do Araguaia,resto_mt,Demais MT,FALSE,2015,10,1,4,0,0,0,16.62,,
-5101852,Bom Jesus do Araguaia,resto_mt,Demais MT,FALSE,2020,12,0,6,0,0,0,17.89,74,1.1
-5101852,Bom Jesus do Araguaia,resto_mt,Demais MT,FALSE,2023,12,0,7,0,0,0,16.48,105,1.4
-5101902,Brasnorte,resto_mt,Demais MT,FALSE,2010,15,1,10,31,31,2.02,9.77,,
-5101902,Brasnorte,resto_mt,Demais MT,FALSE,2015,28,2,10,31,31,1.74,15.72,,
-5101902,Brasnorte,resto_mt,Demais MT,FALSE,2020,37,2,10,31,31,1.54,18.37,654,3.2
-5101902,Brasnorte,resto_mt,Demais MT,FALSE,2023,38,2,13,40,40,2.35,22.35,980,5.8
-5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2010,92,5,31,237,212,2.41,10.46,,
-5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2015,116,5,28,266,211,2.33,12.82,,
-5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2020,181,7,38,304,229,2.41,19.08,10252,10.8
-5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2023,238,6,50,399,357,3.98,26.54,8877,9.9
-5102603,Campinápolis,resto_mt,Demais MT,FALSE,2010,6,1,4,21,21,1.47,4.19,,
-5102603,Campinápolis,resto_mt,Demais MT,FALSE,2015,10,1,4,21,21,1.39,6.62,,
-5102603,Campinápolis,resto_mt,Demais MT,FALSE,2020,10,1,4,24,24,1.42,5.91,461,2.7
-5102603,Campinápolis,resto_mt,Demais MT,FALSE,2023,19,1,4,25,25,1.63,12.38,501,3.3
-5102637,Campo Novo do Parecis,resto_mt,Demais MT,FALSE,2010,27,3,14,29,24,0.87,9.79,,
-5102637,Campo Novo do Parecis,resto_mt,Demais MT,FALSE,2015,30,3,14,32,31,0.97,9.38,,
-5102637,Campo Novo do Parecis,resto_mt,Demais MT,FALSE,2020,55,3,21,41,33,0.91,15.22,8945,24.7
-5102637,Campo Novo do Parecis,resto_mt,Demais MT,FALSE,2023,109,3,32,34,33,0.72,23.75,10233,22.3
-5102678,Campo Verde,resto_mt,Demais MT,FALSE,2010,46,2,17,44,36,1.14,14.56,,
-5102678,Campo Verde,resto_mt,Demais MT,FALSE,2015,53,3,23,46,37,0.97,13.95,,
-5102678,Campo Verde,resto_mt,Demais MT,FALSE,2020,85,4,34,88,50,1.09,18.58,6382,14
-5102678,Campo Verde,resto_mt,Demais MT,FALSE,2023,96,4,32,78,62,1.39,21.53,7615,17.1
-5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2010,10,0,2,17,17,3.3,19.4,,
-5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2015,20,0,5,17,17,2.76,32.49,,
-5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2020,31,1,9,17,17,2.4,43.85,2876,40.7
-5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2023,30,1,7,17,17,1.93,34.01,2438,27.6
-5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2010,5,0,4,0,0,0,10.45,,
-5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2015,8,0,4,0,0,0,17.1,,
-5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2020,11,0,4,0,0,0,23.27,35,0.7
-5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2023,13,1,3,5,5,1.11,28.99,39,0.9
-5102702,Canarana,resto_mt,Demais MT,FALSE,2010,23,2,11,40,17,0.91,12.26,,
-5102702,Canarana,resto_mt,Demais MT,FALSE,2015,39,4,13,53,31,1.53,19.3,,
-5102702,Canarana,resto_mt,Demais MT,FALSE,2020,58,3,20,60,41,1.88,26.55,1939,8.9
-5102702,Canarana,resto_mt,Demais MT,FALSE,2023,64,3,17,50,31,1.2,24.75,2579,10
-5102793,Carlinda,resto_mt,Demais MT,FALSE,2010,16,1,12,20,20,1.82,14.56,,
-5102793,Carlinda,resto_mt,Demais MT,FALSE,2015,13,0,8,0,0,0,12.54,,
-5102793,Carlinda,resto_mt,Demais MT,FALSE,2020,16,1,8,1,1,0.1,15.69,132,1.3
-5102793,Carlinda,resto_mt,Demais MT,FALSE,2023,19,1,9,0,0,0,18.39,210,2
-5102850,Castanheira,resto_mt,Demais MT,FALSE,2010,11,0,5,0,0,0,13.36,,
-5102850,Castanheira,resto_mt,Demais MT,FALSE,2015,17,1,6,0,0,0,20.23,,
-5102850,Castanheira,resto_mt,Demais MT,FALSE,2020,18,1,6,0,0,0,20.57,109,1.2
-5102850,Castanheira,resto_mt,Demais MT,FALSE,2023,19,1,6,0,0,0,25.31,130,1.7
-5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2010,12,1,10,40,40,2.24,6.73,,
-5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2015,17,2,13,35,35,1.87,9.09,,
-5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2020,25,2,18,0,0,0,12.85,1691,8.7
-5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2023,29,2,18,1,0,0,15.27,1692,8.9
-5103056,Cláudia,resto_mt,Demais MT,FALSE,2010,9,1,5,23,14,1.27,8.16,,
-5103056,Cláudia,resto_mt,Demais MT,FALSE,2015,13,1,7,23,14,1.21,11.26,,
-5103056,Cláudia,resto_mt,Demais MT,FALSE,2020,15,1,8,34,33,2.69,12.25,758,6.2
-5103056,Cláudia,resto_mt,Demais MT,FALSE,2023,16,1,8,33,33,3.44,16.68,956,10
-5103106,Cocalinho,resto_mt,Demais MT,FALSE,2010,5,1,3,16,16,2.91,9.11,,
-5103106,Cocalinho,resto_mt,Demais MT,FALSE,2015,8,1,4,16,16,2.89,14.47,,
-5103106,Cocalinho,resto_mt,Demais MT,FALSE,2020,12,1,4,16,16,2.82,21.12,163,2.9
-5103106,Cocalinho,resto_mt,Demais MT,FALSE,2023,15,1,6,17,17,2.73,24.12,241,3.9
-5103205,Colíder,resto_mt,Demais MT,FALSE,2010,48,3,25,128,81,2.63,15.6,,
-5103205,Colíder,resto_mt,Demais MT,FALSE,2015,55,3,27,130,91,2.85,17.24,,
-5103205,Colíder,resto_mt,Demais MT,FALSE,2020,68,4,30,139,100,2.97,20.21,1776,5.3
-5103205,Colíder,resto_mt,Demais MT,FALSE,2023,73,4,25,132,71,2.26,23.27,2232,7.1
-5103254,Colniza,resto_mt,Demais MT,FALSE,2010,14,1,8,21,21,0.8,5.31,,
-5103254,Colniza,resto_mt,Demais MT,FALSE,2015,19,4,8,40,28,0.83,5.66,,
-5103254,Colniza,resto_mt,Demais MT,FALSE,2020,17,2,7,28,28,0.7,4.26,155,0.4
-5103254,Colniza,resto_mt,Demais MT,FALSE,2023,40,3,10,39,34,1.32,15.52,152,0.6
-5103304,Comodoro,resto_mt,Demais MT,FALSE,2010,24,2,10,42,31,1.71,13.2,,
-5103304,Comodoro,resto_mt,Demais MT,FALSE,2015,25,2,10,42,31,1.59,12.8,,
-5103304,Comodoro,resto_mt,Demais MT,FALSE,2020,35,2,14,42,31,1.48,16.66,929,4.4
-5103304,Comodoro,resto_mt,Demais MT,FALSE,2023,48,2,17,42,31,1.7,26.32,1104,6.1
-5103353,Confresa,resto_mt,Demais MT,FALSE,2010,21,1,13,43,43,1.71,8.36,,
-5103353,Confresa,resto_mt,Demais MT,FALSE,2015,21,1,10,48,48,1.69,7.41,,
-5103353,Confresa,resto_mt,Demais MT,FALSE,2020,46,3,19,69,62,1.97,14.6,980,3.1
-5103353,Confresa,resto_mt,Demais MT,FALSE,2023,64,3,21,78,71,2.02,18.25,1440,4.1
-5103361,Conquista D'Oeste,resto_mt,Demais MT,FALSE,2010,8,0,3,0,0,0,23.63,,
+5101852,Bom Jesus do Araguaia,resto_mt,Demais MT,FALSE,2015,10,1,2,0,0,0,16.62,,
+5101852,Bom Jesus do Araguaia,resto_mt,Demais MT,FALSE,2020,12,0,4,0,0,0,17.89,74,1.1
+5101852,Bom Jesus do Araguaia,resto_mt,Demais MT,FALSE,2023,12,0,4,0,0,0,16.48,105,1.4
+5101902,Brasnorte,resto_mt,Demais MT,FALSE,2010,15,1,9,31,31,2.02,9.77,,
+5101902,Brasnorte,resto_mt,Demais MT,FALSE,2015,28,2,9,31,31,1.74,15.72,,
+5101902,Brasnorte,resto_mt,Demais MT,FALSE,2020,37,2,9,31,31,1.54,18.37,654,3.2
+5101902,Brasnorte,resto_mt,Demais MT,FALSE,2023,38,2,12,40,40,2.35,22.35,980,5.8
+5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2010,92,5,21,237,212,2.41,10.46,,
+5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2015,116,5,15,266,211,2.33,12.82,,
+5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2020,181,7,22,304,229,2.41,19.08,10252,10.8
+5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2023,238,6,22,399,357,3.98,26.54,8877,9.9
+5102603,Campinápolis,resto_mt,Demais MT,FALSE,2010,6,1,3,21,21,1.47,4.19,,
+5102603,Campinápolis,resto_mt,Demais MT,FALSE,2015,10,1,3,21,21,1.39,6.62,,
+5102603,Campinápolis,resto_mt,Demais MT,FALSE,2020,10,1,3,24,24,1.42,5.91,461,2.7
+5102603,Campinápolis,resto_mt,Demais MT,FALSE,2023,19,1,3,25,25,1.63,12.38,501,3.3
+5102637,Campo Novo do Parecis,resto_mt,Demais MT,FALSE,2010,27,3,7,29,24,0.87,9.79,,
+5102637,Campo Novo do Parecis,resto_mt,Demais MT,FALSE,2015,30,3,7,32,31,0.97,9.38,,
+5102637,Campo Novo do Parecis,resto_mt,Demais MT,FALSE,2020,55,3,10,41,33,0.91,15.22,8945,24.7
+5102637,Campo Novo do Parecis,resto_mt,Demais MT,FALSE,2023,109,3,11,34,33,0.72,23.75,10233,22.3
+5102678,Campo Verde,resto_mt,Demais MT,FALSE,2010,46,2,14,44,36,1.14,14.56,,
+5102678,Campo Verde,resto_mt,Demais MT,FALSE,2015,53,3,16,46,37,0.97,13.95,,
+5102678,Campo Verde,resto_mt,Demais MT,FALSE,2020,85,4,16,88,50,1.09,18.58,6382,14
+5102678,Campo Verde,resto_mt,Demais MT,FALSE,2023,96,4,16,78,62,1.39,21.53,7615,17.1
+5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2010,10,0,1,17,17,3.3,19.4,,
+5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2015,20,0,3,17,17,2.76,32.49,,
+5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2020,31,1,2,17,17,2.4,43.85,2876,40.7
+5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2023,30,1,3,17,17,1.93,34.01,2438,27.6
+5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2010,5,0,3,0,0,0,10.45,,
+5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2015,8,0,3,0,0,0,17.1,,
+5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2020,11,0,2,0,0,0,23.27,35,0.7
+5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2023,13,1,2,5,5,1.11,28.99,39,0.9
+5102702,Canarana,resto_mt,Demais MT,FALSE,2010,23,2,9,40,17,0.91,12.26,,
+5102702,Canarana,resto_mt,Demais MT,FALSE,2015,39,4,8,53,31,1.53,19.3,,
+5102702,Canarana,resto_mt,Demais MT,FALSE,2020,58,3,11,60,41,1.88,26.55,1939,8.9
+5102702,Canarana,resto_mt,Demais MT,FALSE,2023,64,3,8,50,31,1.2,24.75,2579,10
+5102793,Carlinda,resto_mt,Demais MT,FALSE,2010,16,1,11,20,20,1.82,14.56,,
+5102793,Carlinda,resto_mt,Demais MT,FALSE,2015,13,0,7,0,0,0,12.54,,
+5102793,Carlinda,resto_mt,Demais MT,FALSE,2020,16,1,6,1,1,0.1,15.69,132,1.3
+5102793,Carlinda,resto_mt,Demais MT,FALSE,2023,19,1,5,0,0,0,18.39,210,2
+5102850,Castanheira,resto_mt,Demais MT,FALSE,2010,11,0,4,0,0,0,13.36,,
+5102850,Castanheira,resto_mt,Demais MT,FALSE,2015,17,1,5,0,0,0,20.23,,
+5102850,Castanheira,resto_mt,Demais MT,FALSE,2020,18,1,4,0,0,0,20.57,109,1.2
+5102850,Castanheira,resto_mt,Demais MT,FALSE,2023,19,1,4,0,0,0,25.31,130,1.7
+5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2010,12,1,9,40,40,2.24,6.73,,
+5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2015,17,2,11,35,35,1.87,9.09,,
+5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2020,25,2,12,0,0,0,12.85,1691,8.7
+5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2023,29,2,12,1,0,0,15.27,1692,8.9
+5103056,Cláudia,resto_mt,Demais MT,FALSE,2010,9,1,4,23,14,1.27,8.16,,
+5103056,Cláudia,resto_mt,Demais MT,FALSE,2015,13,1,4,23,14,1.21,11.26,,
+5103056,Cláudia,resto_mt,Demais MT,FALSE,2020,15,1,4,34,33,2.69,12.25,758,6.2
+5103056,Cláudia,resto_mt,Demais MT,FALSE,2023,16,1,4,33,33,3.44,16.68,956,10
+5103106,Cocalinho,resto_mt,Demais MT,FALSE,2010,5,1,2,16,16,2.91,9.11,,
+5103106,Cocalinho,resto_mt,Demais MT,FALSE,2015,8,1,3,16,16,2.89,14.47,,
+5103106,Cocalinho,resto_mt,Demais MT,FALSE,2020,12,1,3,16,16,2.82,21.12,163,2.9
+5103106,Cocalinho,resto_mt,Demais MT,FALSE,2023,15,1,3,17,17,2.73,24.12,241,3.9
+5103205,Colíder,resto_mt,Demais MT,FALSE,2010,48,3,18,128,81,2.63,15.6,,
+5103205,Colíder,resto_mt,Demais MT,FALSE,2015,55,3,19,130,91,2.85,17.24,,
+5103205,Colíder,resto_mt,Demais MT,FALSE,2020,68,4,15,139,100,2.97,20.21,1776,5.3
+5103205,Colíder,resto_mt,Demais MT,FALSE,2023,73,4,9,132,71,2.26,23.27,2232,7.1
+5103254,Colniza,resto_mt,Demais MT,FALSE,2010,14,1,7,21,21,0.8,5.31,,
+5103254,Colniza,resto_mt,Demais MT,FALSE,2015,19,4,7,40,28,0.83,5.66,,
+5103254,Colniza,resto_mt,Demais MT,FALSE,2020,17,2,6,28,28,0.7,4.26,155,0.4
+5103254,Colniza,resto_mt,Demais MT,FALSE,2023,40,3,8,39,34,1.32,15.52,152,0.6
+5103304,Comodoro,resto_mt,Demais MT,FALSE,2010,24,2,9,42,31,1.71,13.2,,
+5103304,Comodoro,resto_mt,Demais MT,FALSE,2015,25,2,9,42,31,1.59,12.8,,
+5103304,Comodoro,resto_mt,Demais MT,FALSE,2020,35,2,12,42,31,1.48,16.66,929,4.4
+5103304,Comodoro,resto_mt,Demais MT,FALSE,2023,48,2,12,42,31,1.7,26.32,1104,6.1
+5103353,Confresa,resto_mt,Demais MT,FALSE,2010,21,1,10,43,43,1.71,8.36,,
+5103353,Confresa,resto_mt,Demais MT,FALSE,2015,21,1,7,48,48,1.69,7.41,,
+5103353,Confresa,resto_mt,Demais MT,FALSE,2020,46,3,8,69,62,1.97,14.6,980,3.1
+5103353,Confresa,resto_mt,Demais MT,FALSE,2023,64,3,8,78,71,2.02,18.25,1440,4.1
+5103361,Conquista D'Oeste,resto_mt,Demais MT,FALSE,2010,8,0,2,0,0,0,23.63,,
 5103361,Conquista D'Oeste,resto_mt,Demais MT,FALSE,2015,11,1,2,0,0,0,29.44,,
 5103361,Conquista D'Oeste,resto_mt,Demais MT,FALSE,2020,10,1,2,0,0,0,24.38,118,2.9
 5103361,Conquista D'Oeste,resto_mt,Demais MT,FALSE,2023,13,1,2,0,0,0,34.57,137,3.6
-5103379,Cotriguaçu,resto_mt,Demais MT,FALSE,2010,11,1,7,34,34,2.27,7.34,,
-5103379,Cotriguaçu,resto_mt,Demais MT,FALSE,2015,14,2,7,32,30,1.69,7.9,,
-5103379,Cotriguaçu,resto_mt,Demais MT,FALSE,2020,19,2,8,34,34,1.68,9.39,113,0.6
-5103379,Cotriguaçu,resto_mt,Demais MT,FALSE,2023,18,2,7,34,34,3.09,16.35,164,1.5
-5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2010,1254,43,308,1932,1203,2.18,22.75,,
-5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2015,1425,45,344,2379,1411,2.43,24.55,,
-5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2020,1676,47,404,2399,1365,2.21,27.11,224883,36.4
-5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2023,2034,52,542,2489,1581,2.43,31.25,241520,37.1
-5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2010,3,0,2,0,0,0,6.17,,
-5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2015,4,0,2,0,0,0,7.99,,
-5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2020,7,0,3,0,0,0,13.36,103,2
-5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2023,10,0,6,0,0,0,20.4,111,2.3
-5103452,Denise,resto_mt,Demais MT,FALSE,2010,10,1,7,24,24,2.82,11.73,,
-5103452,Denise,resto_mt,Demais MT,FALSE,2015,12,1,7,24,24,2.67,13.37,,
-5103452,Denise,resto_mt,Demais MT,FALSE,2020,15,1,7,0,0,0,15.72,1766,18.5
-5103452,Denise,resto_mt,Demais MT,FALSE,2023,14,1,6,0,0,0,19.96,1958,27.9
-5103502,Diamantino,resto_mt,Demais MT,FALSE,2010,27,2,12,51,43,2.11,13.27,,
-5103502,Diamantino,resto_mt,Demais MT,FALSE,2015,31,2,14,51,51,2.42,14.72,,
-5103502,Diamantino,resto_mt,Demais MT,FALSE,2020,41,1,22,48,38,1.71,18.49,3265,14.7
-5103502,Diamantino,resto_mt,Demais MT,FALSE,2023,58,2,29,30,30,1.37,26.43,3464,15.8
-5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2010,9,1,6,20,15,1.84,11.01,,
-5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2015,10,1,6,20,15,1.87,12.45,,
-5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2020,10,1,5,20,15,1.84,12.26,546,6.7
-5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2023,13,1,7,20,15,1.91,16.51,487,6.2
-5103700,Feliz Natal,resto_mt,Demais MT,FALSE,2010,11,0,5,0,0,0,10.06,,
-5103700,Feliz Natal,resto_mt,Demais MT,FALSE,2015,18,1,6,0,0,0,14.08,,
-5103700,Feliz Natal,resto_mt,Demais MT,FALSE,2020,21,1,7,0,0,0,14.46,625,4.3
-5103700,Feliz Natal,resto_mt,Demais MT,FALSE,2023,20,1,9,0,0,0,19.01,832,7.9
-5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2010,2,0,2,0,0,0,5.27,,
-5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2015,5,0,2,0,0,0,14.09,,
-5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2020,8,0,3,0,0,0,23.17,54,1.6
-5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2023,7,0,3,0,0,0,21.96,72,2.3
-5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2010,10,1,7,12,12,1.91,15.89,,
-5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2015,23,1,5,17,17,2.42,32.69,,
-5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2020,24,1,6,17,17,2.18,30.84,355,4.6
-5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2023,28,1,5,17,17,1.97,32.4,510,5.9
-5103908,General Carneiro,resto_mt,Demais MT,FALSE,2010,5,1,3,14,14,2.78,9.95,,
-5103908,General Carneiro,resto_mt,Demais MT,FALSE,2015,12,1,6,15,15,2.82,22.56,,
-5103908,General Carneiro,resto_mt,Demais MT,FALSE,2020,10,1,3,15,15,2.68,17.88,171,3.1
-5103908,General Carneiro,resto_mt,Demais MT,FALSE,2023,10,1,3,15,15,2.48,16.56,227,3.8
-5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2010,4,0,3,0,0,0,12.76,,
-5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2015,4,0,2,0,0,0,13.23,,
-5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2020,8,2,3,7,7,2.33,26.6,55,1.8
-5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2023,6,0,3,0,0,0,20.65,82,2.8
-5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2010,28,2,14,51,36,1.12,8.69,,
-5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2015,31,2,15,51,36,1.06,9.14,,
-5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2020,43,2,16,50,35,0.97,11.9,1093,3
-5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2023,50,2,20,61,36,1.16,16.12,1326,4.3
-5104203,Guiratinga,resto_mt,Demais MT,FALSE,2010,19,1,7,21,17,1.22,13.64,,
-5104203,Guiratinga,resto_mt,Demais MT,FALSE,2015,21,1,7,23,19,1.31,14.49,,
-5104203,Guiratinga,resto_mt,Demais MT,FALSE,2020,14,1,7,23,19,1.25,9.18,380,2.5
-5104203,Guiratinga,resto_mt,Demais MT,FALSE,2023,21,1,7,23,19,1.73,19.15,630,5.7
-5104500,Indiavaí,resto_mt,Demais MT,FALSE,2010,3,0,2,0,0,0,12.52,,
-5104500,Indiavaí,resto_mt,Demais MT,FALSE,2015,4,0,2,0,0,0,15.73,,
-5104500,Indiavaí,resto_mt,Demais MT,FALSE,2020,6,0,2,0,0,0,21.59,43,1.5
-5104500,Indiavaí,resto_mt,Demais MT,FALSE,2023,7,1,2,0,0,0,31.63,65,2.9
-5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2010,7,0,4,0,0,0,13.66,,
-5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2015,7,0,3,0,0,0,10.56,,
-5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2020,12,0,4,0,0,0,15.15,761,9.6
-5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2023,15,0,5,0,0,0,19.19,1160,14.8
-5104542,Itanhangá,resto_mt,Demais MT,FALSE,2010,6,0,5,0,0,0,11.37,,
-5104542,Itanhangá,resto_mt,Demais MT,FALSE,2015,8,0,5,0,0,0,13.11,,
-5104542,Itanhangá,resto_mt,Demais MT,FALSE,2020,12,0,6,0,0,0,17.43,283,4.1
-5104542,Itanhangá,resto_mt,Demais MT,FALSE,2023,15,0,7,0,0,0,19.9,320,4.2
-5104559,Itaúba,resto_mt,Demais MT,FALSE,2010,5,1,3,16,16,3.5,10.93,,
-5104559,Itaúba,resto_mt,Demais MT,FALSE,2015,6,1,3,16,16,3.99,14.95,,
-5104559,Itaúba,resto_mt,Demais MT,FALSE,2020,8,1,2,16,16,4.32,21.6,254,6.9
-5104559,Itaúba,resto_mt,Demais MT,FALSE,2023,8,1,2,16,16,3.19,15.94,395,7.9
-5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2010,16,2,5,21,21,1.83,13.94,,
-5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2015,24,2,6,36,36,2.89,19.24,,
-5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2020,29,2,8,38,36,2.66,21.4,818,6
-5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2023,27,2,8,37,37,3.02,22.07,909,7.4
-5104807,Jaciara,resto_mt,Demais MT,FALSE,2010,36,2,19,61,30,1.17,14.04,,
-5104807,Jaciara,resto_mt,Demais MT,FALSE,2015,46,3,19,61,30,1.14,17.42,,
-5104807,Jaciara,resto_mt,Demais MT,FALSE,2020,55,3,21,60,40,1.44,19.78,5861,21.1
-5104807,Jaciara,resto_mt,Demais MT,FALSE,2023,64,4,22,58,58,2.03,22.4,5488,19.2
+5103379,Cotriguaçu,resto_mt,Demais MT,FALSE,2010,11,1,6,34,34,2.27,7.34,,
+5103379,Cotriguaçu,resto_mt,Demais MT,FALSE,2015,14,2,6,32,30,1.69,7.9,,
+5103379,Cotriguaçu,resto_mt,Demais MT,FALSE,2020,19,2,5,34,34,1.68,9.39,113,0.6
+5103379,Cotriguaçu,resto_mt,Demais MT,FALSE,2023,18,2,5,34,34,3.09,16.35,164,1.5
+5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2010,1254,43,92,1932,1203,2.18,22.75,,
+5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2015,1425,45,87,2379,1411,2.43,24.55,,
+5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2020,1676,47,92,2399,1365,2.21,27.11,224883,36.4
+5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2023,2034,52,90,2489,1581,2.43,31.25,241520,37.1
+5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2010,3,0,1,0,0,0,6.17,,
+5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2015,4,0,1,0,0,0,7.99,,
+5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2020,7,0,2,0,0,0,13.36,103,2
+5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2023,10,0,4,0,0,0,20.4,111,2.3
+5103452,Denise,resto_mt,Demais MT,FALSE,2010,10,1,5,24,24,2.82,11.73,,
+5103452,Denise,resto_mt,Demais MT,FALSE,2015,12,1,4,24,24,2.67,13.37,,
+5103452,Denise,resto_mt,Demais MT,FALSE,2020,15,1,4,0,0,0,15.72,1766,18.5
+5103452,Denise,resto_mt,Demais MT,FALSE,2023,14,1,4,0,0,0,19.96,1958,27.9
+5103502,Diamantino,resto_mt,Demais MT,FALSE,2010,27,2,9,51,43,2.11,13.27,,
+5103502,Diamantino,resto_mt,Demais MT,FALSE,2015,31,2,9,51,51,2.42,14.72,,
+5103502,Diamantino,resto_mt,Demais MT,FALSE,2020,41,1,11,48,38,1.71,18.49,3265,14.7
+5103502,Diamantino,resto_mt,Demais MT,FALSE,2023,58,2,12,30,30,1.37,26.43,3464,15.8
+5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2010,9,1,4,20,15,1.84,11.01,,
+5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2015,10,1,4,20,15,1.87,12.45,,
+5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2020,10,1,4,20,15,1.84,12.26,546,6.7
+5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2023,13,1,6,20,15,1.91,16.51,487,6.2
+5103700,Feliz Natal,resto_mt,Demais MT,FALSE,2010,11,0,3,0,0,0,10.06,,
+5103700,Feliz Natal,resto_mt,Demais MT,FALSE,2015,18,1,3,0,0,0,14.08,,
+5103700,Feliz Natal,resto_mt,Demais MT,FALSE,2020,21,1,4,0,0,0,14.46,625,4.3
+5103700,Feliz Natal,resto_mt,Demais MT,FALSE,2023,20,1,5,0,0,0,19.01,832,7.9
+5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2010,2,0,1,0,0,0,5.27,,
+5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2015,5,0,1,0,0,0,14.09,,
+5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2020,8,0,1,0,0,0,23.17,54,1.6
+5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2023,7,0,1,0,0,0,21.96,72,2.3
+5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2010,10,1,6,12,12,1.91,15.89,,
+5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2015,23,1,4,17,17,2.42,32.69,,
+5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2020,24,1,5,17,17,2.18,30.84,355,4.6
+5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2023,28,1,4,17,17,1.97,32.4,510,5.9
+5103908,General Carneiro,resto_mt,Demais MT,FALSE,2010,5,1,2,14,14,2.78,9.95,,
+5103908,General Carneiro,resto_mt,Demais MT,FALSE,2015,12,1,5,15,15,2.82,22.56,,
+5103908,General Carneiro,resto_mt,Demais MT,FALSE,2020,10,1,2,15,15,2.68,17.88,171,3.1
+5103908,General Carneiro,resto_mt,Demais MT,FALSE,2023,10,1,2,15,15,2.48,16.56,227,3.8
+5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2010,4,0,2,0,0,0,12.76,,
+5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2015,4,0,1,0,0,0,13.23,,
+5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2020,8,2,2,7,7,2.33,26.6,55,1.8
+5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2023,6,0,2,0,0,0,20.65,82,2.8
+5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2010,28,2,11,51,36,1.12,8.69,,
+5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2015,31,2,10,51,36,1.06,9.14,,
+5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2020,43,2,9,50,35,0.97,11.9,1093,3
+5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2023,50,2,10,61,36,1.16,16.12,1326,4.3
+5104203,Guiratinga,resto_mt,Demais MT,FALSE,2010,19,1,6,21,17,1.22,13.64,,
+5104203,Guiratinga,resto_mt,Demais MT,FALSE,2015,21,1,6,23,19,1.31,14.49,,
+5104203,Guiratinga,resto_mt,Demais MT,FALSE,2020,14,1,6,23,19,1.25,9.18,380,2.5
+5104203,Guiratinga,resto_mt,Demais MT,FALSE,2023,21,1,6,23,19,1.73,19.15,630,5.7
+5104500,Indiavaí,resto_mt,Demais MT,FALSE,2010,3,0,1,0,0,0,12.52,,
+5104500,Indiavaí,resto_mt,Demais MT,FALSE,2015,4,0,1,0,0,0,15.73,,
+5104500,Indiavaí,resto_mt,Demais MT,FALSE,2020,6,0,1,0,0,0,21.59,43,1.5
+5104500,Indiavaí,resto_mt,Demais MT,FALSE,2023,7,1,1,0,0,0,31.63,65,2.9
+5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2010,7,0,3,0,0,0,13.66,,
+5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2015,7,0,2,0,0,0,10.56,,
+5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2020,12,0,3,0,0,0,15.15,761,9.6
+5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2023,15,0,4,0,0,0,19.19,1160,14.8
+5104542,Itanhangá,resto_mt,Demais MT,FALSE,2010,6,0,3,0,0,0,11.37,,
+5104542,Itanhangá,resto_mt,Demais MT,FALSE,2015,8,0,4,0,0,0,13.11,,
+5104542,Itanhangá,resto_mt,Demais MT,FALSE,2020,12,0,5,0,0,0,17.43,283,4.1
+5104542,Itanhangá,resto_mt,Demais MT,FALSE,2023,15,0,6,0,0,0,19.9,320,4.2
+5104559,Itaúba,resto_mt,Demais MT,FALSE,2010,5,1,2,16,16,3.5,10.93,,
+5104559,Itaúba,resto_mt,Demais MT,FALSE,2015,6,1,2,16,16,3.99,14.95,,
+5104559,Itaúba,resto_mt,Demais MT,FALSE,2020,8,1,1,16,16,4.32,21.6,254,6.9
+5104559,Itaúba,resto_mt,Demais MT,FALSE,2023,8,1,1,16,16,3.19,15.94,395,7.9
+5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2010,16,2,4,21,21,1.83,13.94,,
+5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2015,24,2,5,36,36,2.89,19.24,,
+5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2020,29,2,5,38,36,2.66,21.4,818,6
+5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2023,27,2,5,37,37,3.02,22.07,909,7.4
+5104807,Jaciara,resto_mt,Demais MT,FALSE,2010,36,2,12,61,30,1.17,14.04,,
+5104807,Jaciara,resto_mt,Demais MT,FALSE,2015,46,3,8,61,30,1.14,17.42,,
+5104807,Jaciara,resto_mt,Demais MT,FALSE,2020,55,3,8,60,40,1.44,19.78,5861,21.1
+5104807,Jaciara,resto_mt,Demais MT,FALSE,2023,64,4,8,58,58,2.03,22.4,5488,19.2
 5104906,Jangada,resto_mt,Demais MT,FALSE,2010,6,0,4,0,0,0,7.8,,
 5104906,Jangada,resto_mt,Demais MT,FALSE,2015,7,0,4,0,0,0,8.83,,
-5104906,Jangada,resto_mt,Demais MT,FALSE,2020,12,0,6,0,0,0,14.2,256,3
-5104906,Jangada,resto_mt,Demais MT,FALSE,2023,15,1,7,0,0,0,20.2,423,5.7
-5105002,Jauru,resto_mt,Demais MT,FALSE,2010,13,1,7,38,33,3.16,12.43,,
+5104906,Jangada,resto_mt,Demais MT,FALSE,2020,12,0,5,0,0,0,14.2,256,3
+5104906,Jangada,resto_mt,Demais MT,FALSE,2023,15,1,4,0,0,0,20.2,423,5.7
+5105002,Jauru,resto_mt,Demais MT,FALSE,2010,13,1,6,38,33,3.16,12.43,,
 5105002,Jauru,resto_mt,Demais MT,FALSE,2015,14,1,6,38,33,3.57,15.15,,
-5105002,Jauru,resto_mt,Demais MT,FALSE,2020,16,1,7,38,33,3.85,18.64,531,6.2
-5105002,Jauru,resto_mt,Demais MT,FALSE,2023,14,1,7,38,33,3.94,16.73,564,6.7
-5105101,Juara,resto_mt,Demais MT,FALSE,2010,49,3,17,85,58,1.77,14.94,,
-5105101,Juara,resto_mt,Demais MT,FALSE,2015,57,3,18,106,37,1.1,16.96,,
-5105101,Juara,resto_mt,Demais MT,FALSE,2020,72,4,28,67,35,1,20.5,2081,5.9
-5105101,Juara,resto_mt,Demais MT,FALSE,2023,91,5,28,69,37,1.06,26.07,2840,8.1
-5105150,Juína,resto_mt,Demais MT,FALSE,2010,33,4,17,140,66,1.68,8.41,,
-5105150,Juína,resto_mt,Demais MT,FALSE,2015,64,7,20,161,83,2.09,16.13,,
-5105150,Juína,resto_mt,Demais MT,FALSE,2020,68,7,27,161,88,2.14,16.54,1940,4.7
-5105150,Juína,resto_mt,Demais MT,FALSE,2023,102,6,36,125,87,1.9,22.24,2239,4.9
-5105176,Juruena,resto_mt,Demais MT,FALSE,2010,11,1,4,20,20,1.79,9.82,,
-5105176,Juruena,resto_mt,Demais MT,FALSE,2015,17,1,5,20,20,1.44,12.2,,
-5105176,Juruena,resto_mt,Demais MT,FALSE,2020,22,1,5,20,20,1.22,13.47,239,1.5
-5105176,Juruena,resto_mt,Demais MT,FALSE,2023,25,1,4,19,19,1.86,24.48,257,2.5
-5105200,Juscimeira,pantanal_norte,Pantanal-13,TRUE,2010,12,1,9,17,13,1.14,10.5,,
-5105200,Juscimeira,pantanal_norte,Pantanal-13,TRUE,2015,15,1,10,17,13,1.17,13.5,,
-5105200,Juscimeira,pantanal_norte,Pantanal-13,TRUE,2020,18,2,11,33,31,2.77,16.11,1059,9.5
-5105200,Juscimeira,pantanal_norte,Pantanal-13,TRUE,2023,17,1,11,15,15,1.31,14.81,1154,10.1
+5105002,Jauru,resto_mt,Demais MT,FALSE,2020,16,1,5,38,33,3.85,18.64,531,6.2
+5105002,Jauru,resto_mt,Demais MT,FALSE,2023,14,1,5,38,33,3.94,16.73,564,6.7
+5105101,Juara,resto_mt,Demais MT,FALSE,2010,49,3,13,85,58,1.77,14.94,,
+5105101,Juara,resto_mt,Demais MT,FALSE,2015,57,3,13,106,37,1.1,16.96,,
+5105101,Juara,resto_mt,Demais MT,FALSE,2020,72,4,16,67,35,1,20.5,2081,5.9
+5105101,Juara,resto_mt,Demais MT,FALSE,2023,91,5,10,69,37,1.06,26.07,2840,8.1
+5105150,Juína,resto_mt,Demais MT,FALSE,2010,33,4,15,140,66,1.68,8.41,,
+5105150,Juína,resto_mt,Demais MT,FALSE,2015,64,7,15,161,83,2.09,16.13,,
+5105150,Juína,resto_mt,Demais MT,FALSE,2020,68,7,15,161,88,2.14,16.54,1940,4.7
+5105150,Juína,resto_mt,Demais MT,FALSE,2023,102,6,15,125,87,1.9,22.24,2239,4.9
+5105176,Juruena,resto_mt,Demais MT,FALSE,2010,11,1,3,20,20,1.79,9.82,,
+5105176,Juruena,resto_mt,Demais MT,FALSE,2015,17,1,4,20,20,1.44,12.2,,
+5105176,Juruena,resto_mt,Demais MT,FALSE,2020,22,1,3,20,20,1.22,13.47,239,1.5
+5105176,Juruena,resto_mt,Demais MT,FALSE,2023,25,1,3,19,19,1.86,24.48,257,2.5
+5105200,Juscimeira,pantanal_norte,Pantanal-13,TRUE,2010,12,1,6,17,13,1.14,10.5,,
+5105200,Juscimeira,pantanal_norte,Pantanal-13,TRUE,2015,15,1,7,17,13,1.17,13.5,,
+5105200,Juscimeira,pantanal_norte,Pantanal-13,TRUE,2020,18,2,7,33,31,2.77,16.11,1059,9.5
+5105200,Juscimeira,pantanal_norte,Pantanal-13,TRUE,2023,17,1,8,15,15,1.31,14.81,1154,10.1
 5105234,Lambari D'Oeste,pantanal_norte,Pantanal-13,TRUE,2010,3,0,2,0,0,0,5.52,,
-5105234,Lambari D'Oeste,pantanal_norte,Pantanal-13,TRUE,2015,6,0,4,0,0,0,10.4,,
+5105234,Lambari D'Oeste,pantanal_norte,Pantanal-13,TRUE,2015,6,0,3,0,0,0,10.4,,
 5105234,Lambari D'Oeste,pantanal_norte,Pantanal-13,TRUE,2020,6,0,3,0,0,0,9.7,289,4.7
-5105234,Lambari D'Oeste,pantanal_norte,Pantanal-13,TRUE,2023,8,1,5,0,0,0,16.7,225,4.7
-5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2010,65,1,23,38,25,0.55,14.27,,
-5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2015,99,1,25,79,50,0.87,17.28,,
-5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2020,195,2,32,123,66,0.98,28.84,20824,30.8
-5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2023,238,3,44,171,140,1.67,28.4,21841,26.1
-5105309,Luciara,resto_mt,Demais MT,FALSE,2010,3,0,2,0,0,0,13.49,,
-5105309,Luciara,resto_mt,Demais MT,FALSE,2015,4,0,2,0,0,0,19.1,,
-5105309,Luciara,resto_mt,Demais MT,FALSE,2020,5,0,2,0,0,0,24.3,51,2.5
-5105309,Luciara,resto_mt,Demais MT,FALSE,2023,7,0,3,0,0,0,27.9,38,1.5
-5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2010,12,1,9,28,24,1.66,8.28,,
-5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2015,15,1,10,28,24,1.57,9.82,,
-5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2020,25,1,14,49,42,2.58,15.36,540,3.3
-5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2023,18,1,7,58,51,3.04,10.73,374,2.2
-5105580,Marcelândia,resto_mt,Demais MT,FALSE,2010,8,1,5,22,22,1.83,6.66,,
-5105580,Marcelândia,resto_mt,Demais MT,FALSE,2015,10,1,5,22,22,2.03,9.21,,
-5105580,Marcelândia,resto_mt,Demais MT,FALSE,2020,16,1,6,12,12,1.16,15.53,442,4.3
-5105580,Marcelândia,resto_mt,Demais MT,FALSE,2023,15,1,7,23,23,2.02,13.16,783,6.9
-5105606,Matupá,resto_mt,Demais MT,FALSE,2010,20,2,7,58,26,1.83,14.11,,
-5105606,Matupá,resto_mt,Demais MT,FALSE,2015,22,2,9,40,26,1.68,14.26,,
-5105606,Matupá,resto_mt,Demais MT,FALSE,2020,25,2,10,45,27,1.61,14.89,954,5.7
-5105606,Matupá,resto_mt,Demais MT,FALSE,2023,36,2,14,45,27,1.34,17.92,1354,6.7
-5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2010,29,2,11,63,51,2.02,11.46,,
-5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2015,38,2,13,84,39,1.48,14.41,,
-5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2020,60,2,15,90,68,2.43,21.47,2773,9.9
-5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2023,82,2,21,82,71,2.65,30.61,2587,9.7
+5105234,Lambari D'Oeste,pantanal_norte,Pantanal-13,TRUE,2023,8,1,3,0,0,0,16.7,225,4.7
+5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2010,65,1,11,38,25,0.55,14.27,,
+5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2015,99,1,14,79,50,0.87,17.28,,
+5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2020,195,2,19,123,66,0.98,28.84,20824,30.8
+5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2023,238,3,20,171,140,1.67,28.4,21841,26.1
+5105309,Luciara,resto_mt,Demais MT,FALSE,2010,3,0,1,0,0,0,13.49,,
+5105309,Luciara,resto_mt,Demais MT,FALSE,2015,4,0,1,0,0,0,19.1,,
+5105309,Luciara,resto_mt,Demais MT,FALSE,2020,5,0,1,0,0,0,24.3,51,2.5
+5105309,Luciara,resto_mt,Demais MT,FALSE,2023,7,0,2,0,0,0,27.9,38,1.5
+5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2010,12,1,8,28,24,1.66,8.28,,
+5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2015,15,1,9,28,24,1.57,9.82,,
+5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2020,25,1,13,49,42,2.58,15.36,540,3.3
+5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2023,18,1,6,58,51,3.04,10.73,374,2.2
+5105580,Marcelândia,resto_mt,Demais MT,FALSE,2010,8,1,4,22,22,1.83,6.66,,
+5105580,Marcelândia,resto_mt,Demais MT,FALSE,2015,10,1,4,22,22,2.03,9.21,,
+5105580,Marcelândia,resto_mt,Demais MT,FALSE,2020,16,1,4,12,12,1.16,15.53,442,4.3
+5105580,Marcelândia,resto_mt,Demais MT,FALSE,2023,15,1,4,23,23,2.02,13.16,783,6.9
+5105606,Matupá,resto_mt,Demais MT,FALSE,2010,20,2,6,58,26,1.83,14.11,,
+5105606,Matupá,resto_mt,Demais MT,FALSE,2015,22,2,7,40,26,1.68,14.26,,
+5105606,Matupá,resto_mt,Demais MT,FALSE,2020,25,2,7,45,27,1.61,14.89,954,5.7
+5105606,Matupá,resto_mt,Demais MT,FALSE,2023,36,2,8,45,27,1.34,17.92,1354,6.7
+5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2010,29,2,6,63,51,2.02,11.46,,
+5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2015,38,2,8,84,39,1.48,14.41,,
+5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2020,60,2,9,90,68,2.43,21.47,2773,9.9
+5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2023,82,2,9,82,71,2.65,30.61,2587,9.7
 5105903,Nobres,resto_mt,Demais MT,FALSE,2010,11,1,6,43,36,2.4,7.33,,
-5105903,Nobres,resto_mt,Demais MT,FALSE,2015,17,1,9,43,36,2.41,11.36,,
-5105903,Nobres,resto_mt,Demais MT,FALSE,2020,21,1,9,43,36,2.35,13.7,1282,8.4
-5105903,Nobres,resto_mt,Demais MT,FALSE,2023,38,1,19,43,36,2.32,24.53,1599,10.3
-5106000,Nortelândia,resto_mt,Demais MT,FALSE,2010,7,1,4,25,20,3.11,10.88,,
-5106000,Nortelândia,resto_mt,Demais MT,FALSE,2015,10,1,5,35,30,4.96,16.53,,
-5106000,Nortelândia,resto_mt,Demais MT,FALSE,2020,10,1,4,0,0,0,16.88,834,14.1
-5106000,Nortelândia,resto_mt,Demais MT,FALSE,2023,11,1,5,30,30,5.04,18.47,794,13.3
-5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2010,5,1,3,17,17,1.46,4.31,,
-5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2015,12,1,7,14,14,1.23,10.53,,
-5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2020,11,1,6,16,16,1.22,8.39,333,2.5
-5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2023,12,1,6,16,16,1.24,9.27,434,3.4
-5106158,Nova Bandeirantes,resto_mt,Demais MT,FALSE,2010,18,1,7,15,15,1.29,15.46,,
-5106158,Nova Bandeirantes,resto_mt,Demais MT,FALSE,2015,19,1,7,15,15,1.09,13.84,,
-5106158,Nova Bandeirantes,resto_mt,Demais MT,FALSE,2020,23,1,11,14,14,0.89,14.66,110,0.7
-5106158,Nova Bandeirantes,resto_mt,Demais MT,FALSE,2023,27,1,12,14,14,1.03,19.8,160,1.2
-5106174,Nova Nazaré,resto_mt,Demais MT,FALSE,2010,5,0,2,0,0,0,16.51,,
-5106174,Nova Nazaré,resto_mt,Demais MT,FALSE,2015,5,0,3,0,0,0,14.32,,
-5106174,Nova Nazaré,resto_mt,Demais MT,FALSE,2020,10,0,3,0,0,0,25.43,32,0.8
-5106174,Nova Nazaré,resto_mt,Demais MT,FALSE,2023,8,0,3,0,0,0,19.05,54,1.3
-5106182,Nova Lacerda,resto_mt,Demais MT,FALSE,2010,4,0,3,0,0,0,7.36,,
-5106182,Nova Lacerda,resto_mt,Demais MT,FALSE,2015,10,0,3,0,0,0,16.52,,
-5106182,Nova Lacerda,resto_mt,Demais MT,FALSE,2020,13,0,5,6,6,0.89,19.26,105,1.6
-5106182,Nova Lacerda,resto_mt,Demais MT,FALSE,2023,13,0,6,0,0,0,19.49,156,2.3
-5106190,Nova Santa Helena,resto_mt,Demais MT,FALSE,2010,5,0,4,0,0,0,14.42,,
-5106190,Nova Santa Helena,resto_mt,Demais MT,FALSE,2015,8,0,4,0,0,0,22.43,,
-5106190,Nova Santa Helena,resto_mt,Demais MT,FALSE,2020,8,0,4,0,0,0,21.41,137,3.7
-5106190,Nova Santa Helena,resto_mt,Demais MT,FALSE,2023,7,0,3,0,0,0,16.51,224,5.3
-5106208,Nova Brasilândia,resto_mt,Demais MT,FALSE,2010,10,1,5,22,17,3.71,21.8,,
-5106208,Nova Brasilândia,resto_mt,Demais MT,FALSE,2015,12,0,7,13,13,3.23,29.78,,
-5106208,Nova Brasilândia,resto_mt,Demais MT,FALSE,2020,11,0,6,13,13,3.42,28.91,180,4.7
-5106208,Nova Brasilândia,resto_mt,Demais MT,FALSE,2023,10,0,5,13,13,3.31,25.43,236,6
+5105903,Nobres,resto_mt,Demais MT,FALSE,2015,17,1,7,43,36,2.41,11.36,,
+5105903,Nobres,resto_mt,Demais MT,FALSE,2020,21,1,6,43,36,2.35,13.7,1282,8.4
+5105903,Nobres,resto_mt,Demais MT,FALSE,2023,38,1,6,43,36,2.32,24.53,1599,10.3
+5106000,Nortelândia,resto_mt,Demais MT,FALSE,2010,7,1,3,25,20,3.11,10.88,,
+5106000,Nortelândia,resto_mt,Demais MT,FALSE,2015,10,1,4,35,30,4.96,16.53,,
+5106000,Nortelândia,resto_mt,Demais MT,FALSE,2020,10,1,3,0,0,0,16.88,834,14.1
+5106000,Nortelândia,resto_mt,Demais MT,FALSE,2023,11,1,3,30,30,5.04,18.47,794,13.3
+5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2010,5,1,2,17,17,1.46,4.31,,
+5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2015,12,1,6,14,14,1.23,10.53,,
+5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2020,11,1,5,16,16,1.22,8.39,333,2.5
+5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2023,12,1,5,16,16,1.24,9.27,434,3.4
+5106158,Nova Bandeirantes,resto_mt,Demais MT,FALSE,2010,18,1,6,15,15,1.29,15.46,,
+5106158,Nova Bandeirantes,resto_mt,Demais MT,FALSE,2015,19,1,6,15,15,1.09,13.84,,
+5106158,Nova Bandeirantes,resto_mt,Demais MT,FALSE,2020,23,1,7,14,14,0.89,14.66,110,0.7
+5106158,Nova Bandeirantes,resto_mt,Demais MT,FALSE,2023,27,1,8,14,14,1.03,19.8,160,1.2
+5106174,Nova Nazaré,resto_mt,Demais MT,FALSE,2010,5,0,1,0,0,0,16.51,,
+5106174,Nova Nazaré,resto_mt,Demais MT,FALSE,2015,5,0,2,0,0,0,14.32,,
+5106174,Nova Nazaré,resto_mt,Demais MT,FALSE,2020,10,0,2,0,0,0,25.43,32,0.8
+5106174,Nova Nazaré,resto_mt,Demais MT,FALSE,2023,8,0,2,0,0,0,19.05,54,1.3
+5106182,Nova Lacerda,resto_mt,Demais MT,FALSE,2010,4,0,2,0,0,0,7.36,,
+5106182,Nova Lacerda,resto_mt,Demais MT,FALSE,2015,10,0,2,0,0,0,16.52,,
+5106182,Nova Lacerda,resto_mt,Demais MT,FALSE,2020,13,0,3,6,6,0.89,19.26,105,1.6
+5106182,Nova Lacerda,resto_mt,Demais MT,FALSE,2023,13,0,4,0,0,0,19.49,156,2.3
+5106190,Nova Santa Helena,resto_mt,Demais MT,FALSE,2010,5,0,3,0,0,0,14.42,,
+5106190,Nova Santa Helena,resto_mt,Demais MT,FALSE,2015,8,0,3,0,0,0,22.43,,
+5106190,Nova Santa Helena,resto_mt,Demais MT,FALSE,2020,8,0,2,0,0,0,21.41,137,3.7
+5106190,Nova Santa Helena,resto_mt,Demais MT,FALSE,2023,7,0,1,0,0,0,16.51,224,5.3
+5106208,Nova Brasilândia,resto_mt,Demais MT,FALSE,2010,10,1,4,22,17,3.71,21.8,,
+5106208,Nova Brasilândia,resto_mt,Demais MT,FALSE,2015,12,0,5,13,13,3.23,29.78,,
+5106208,Nova Brasilândia,resto_mt,Demais MT,FALSE,2020,11,0,4,13,13,3.42,28.91,180,4.7
+5106208,Nova Brasilândia,resto_mt,Demais MT,FALSE,2023,10,0,4,13,13,3.31,25.43,236,6
 5106216,Nova Canaã do Norte,resto_mt,Demais MT,FALSE,2010,9,1,6,27,21,1.73,7.42,,
 5106216,Nova Canaã do Norte,resto_mt,Demais MT,FALSE,2015,12,0,7,0,0,0,9.7,,
-5106216,Nova Canaã do Norte,resto_mt,Demais MT,FALSE,2020,18,1,9,0,0,0,14.03,228,1.8
-5106216,Nova Canaã do Norte,resto_mt,Demais MT,FALSE,2023,19,0,11,5,5,0.43,16.23,467,4
-5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2010,50,1,20,41,34,1.07,15.8,,
-5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2015,71,4,25,44,29,0.73,17.88,,
-5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2020,150,3,38,141,105,2.24,32.04,12544,26.8
-5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2023,218,3,45,196,152,2.72,39.04,14186,25.4
-5106232,Nova Olímpia,resto_mt,Demais MT,FALSE,2010,17,2,8,45,21,1.2,9.71,,
-5106232,Nova Olímpia,resto_mt,Demais MT,FALSE,2015,18,3,8,52,28,1.48,9.49,,
-5106232,Nova Olímpia,resto_mt,Demais MT,FALSE,2020,21,1,7,52,35,1.7,10.21,4085,19.9
-5106232,Nova Olímpia,resto_mt,Demais MT,FALSE,2023,31,1,12,58,38,2.32,18.96,4946,30.2
-5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2010,18,0,11,0,0,0,19.53,,
-5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2015,18,1,12,0,0,0,16.67,,
-5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2020,19,0,12,0,0,0,15.45,1021,8.3
-5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2023,22,0,13,0,0,0,19.08,1292,11.2
-5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2010,12,2,6,46,25,1.27,6.11,,
-5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2015,12,1,6,25,25,1.23,5.88,,
-5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2020,20,1,8,34,34,1.62,9.55,3205,15.3
-5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2023,28,1,8,25,25,1.03,11.5,4035,16.6
-5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2010,7,0,6,0,0,0,9.55,,
-5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2015,9,0,5,0,0,0,10.76,,
-5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2020,9,0,5,0,0,0,9.61,92,1
-5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2023,12,1,5,0,0,0,18.4,145,2.2
+5106216,Nova Canaã do Norte,resto_mt,Demais MT,FALSE,2020,18,1,7,0,0,0,14.03,228,1.8
+5106216,Nova Canaã do Norte,resto_mt,Demais MT,FALSE,2023,19,0,8,5,5,0.43,16.23,467,4
+5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2010,50,1,8,41,34,1.07,15.8,,
+5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2015,71,4,13,44,29,0.73,17.88,,
+5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2020,150,3,13,141,105,2.24,32.04,12544,26.8
+5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2023,218,3,13,196,152,2.72,39.04,14186,25.4
+5106232,Nova Olímpia,resto_mt,Demais MT,FALSE,2010,17,2,5,45,21,1.2,9.71,,
+5106232,Nova Olímpia,resto_mt,Demais MT,FALSE,2015,18,3,6,52,28,1.48,9.49,,
+5106232,Nova Olímpia,resto_mt,Demais MT,FALSE,2020,21,1,6,52,35,1.7,10.21,4085,19.9
+5106232,Nova Olímpia,resto_mt,Demais MT,FALSE,2023,31,1,7,58,38,2.32,18.96,4946,30.2
+5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2010,18,0,10,0,0,0,19.53,,
+5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2015,18,1,11,0,0,0,16.67,,
+5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2020,19,0,10,0,0,0,15.45,1021,8.3
+5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2023,22,0,11,0,0,0,19.08,1292,11.2
+5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2010,12,2,5,46,25,1.27,6.11,,
+5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2015,12,1,5,25,25,1.23,5.88,,
+5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2020,20,1,5,34,34,1.62,9.55,3205,15.3
+5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2023,28,1,5,25,25,1.03,11.5,4035,16.6
+5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2010,7,0,5,0,0,0,9.55,,
+5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2015,9,0,3,0,0,0,10.76,,
+5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2020,9,0,3,0,0,0,9.61,92,1
+5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2023,12,1,4,0,0,0,18.4,145,2.2
 5106273,Novo Horizonte do Norte,resto_mt,Demais MT,FALSE,2010,3,1,2,17,17,4.53,8,,
-5106273,Novo Horizonte do Norte,resto_mt,Demais MT,FALSE,2015,8,1,4,17,17,4.42,20.81,,
-5106273,Novo Horizonte do Norte,resto_mt,Demais MT,FALSE,2020,10,1,3,16,16,3.95,24.69,55,1.4
-5106273,Novo Horizonte do Norte,resto_mt,Demais MT,FALSE,2023,13,1,3,13,10,2.99,38.82,77,2.3
-5106281,Novo São Joaquim,resto_mt,Demais MT,FALSE,2010,8,1,6,26,26,4.3,13.24,,
-5106281,Novo São Joaquim,resto_mt,Demais MT,FALSE,2015,9,1,6,26,26,4.88,16.91,,
-5106281,Novo São Joaquim,resto_mt,Demais MT,FALSE,2020,11,1,6,26,26,5.27,22.28,287,5.8
-5106281,Novo São Joaquim,resto_mt,Demais MT,FALSE,2023,11,1,6,28,28,4.05,15.9,270,3.9
-5106299,Paranaíta,resto_mt,Demais MT,FALSE,2010,13,1,5,26,18,1.68,12.17,,
-5106299,Paranaíta,resto_mt,Demais MT,FALSE,2015,19,1,8,30,30,2.77,17.52,,
-5106299,Paranaíta,resto_mt,Demais MT,FALSE,2020,20,1,8,33,27,2.4,17.79,266,2.4
-5106299,Paranaíta,resto_mt,Demais MT,FALSE,2023,23,1,7,43,43,3.68,19.71,272,2.3
-5106307,Paranatinga,resto_mt,Demais MT,FALSE,2010,11,2,7,35,26,1.35,5.7,,
-5106307,Paranatinga,resto_mt,Demais MT,FALSE,2015,18,2,8,35,35,1.67,8.57,,
-5106307,Paranatinga,resto_mt,Demais MT,FALSE,2020,31,3,8,35,35,1.53,13.56,1334,5.8
-5106307,Paranatinga,resto_mt,Demais MT,FALSE,2023,36,2,10,35,35,1.32,13.62,2000,7.6
+5106273,Novo Horizonte do Norte,resto_mt,Demais MT,FALSE,2015,8,1,3,17,17,4.42,20.81,,
+5106273,Novo Horizonte do Norte,resto_mt,Demais MT,FALSE,2020,10,1,2,16,16,3.95,24.69,55,1.4
+5106273,Novo Horizonte do Norte,resto_mt,Demais MT,FALSE,2023,13,1,2,13,10,2.99,38.82,77,2.3
+5106281,Novo São Joaquim,resto_mt,Demais MT,FALSE,2010,8,1,5,26,26,4.3,13.24,,
+5106281,Novo São Joaquim,resto_mt,Demais MT,FALSE,2015,9,1,5,26,26,4.88,16.91,,
+5106281,Novo São Joaquim,resto_mt,Demais MT,FALSE,2020,11,1,5,26,26,5.27,22.28,287,5.8
+5106281,Novo São Joaquim,resto_mt,Demais MT,FALSE,2023,11,1,5,28,28,4.05,15.9,270,3.9
+5106299,Paranaíta,resto_mt,Demais MT,FALSE,2010,13,1,4,26,18,1.68,12.17,,
+5106299,Paranaíta,resto_mt,Demais MT,FALSE,2015,19,1,4,30,30,2.77,17.52,,
+5106299,Paranaíta,resto_mt,Demais MT,FALSE,2020,20,1,4,33,27,2.4,17.79,266,2.4
+5106299,Paranaíta,resto_mt,Demais MT,FALSE,2023,23,1,4,43,43,3.68,19.71,272,2.3
+5106307,Paranatinga,resto_mt,Demais MT,FALSE,2010,11,2,5,35,26,1.35,5.7,,
+5106307,Paranatinga,resto_mt,Demais MT,FALSE,2015,18,2,5,35,35,1.67,8.57,,
+5106307,Paranatinga,resto_mt,Demais MT,FALSE,2020,31,3,6,35,35,1.53,13.56,1334,5.8
+5106307,Paranatinga,resto_mt,Demais MT,FALSE,2023,36,2,7,35,35,1.32,13.62,2000,7.6
 5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2010,2,0,1,0,0,0,9.98,,
-5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2015,4,0,2,0,0,0,16.88,,
-5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2020,4,0,2,0,0,0,14.79,15,0.6
-5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2023,4,0,2,0,0,0,19.85,10,0.5
-5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2010,12,1,6,28,28,1.78,7.62,,
-5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2015,14,1,6,28,28,1.68,8.4,,
-5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2020,18,1,6,32,32,1.83,10.32,1960,11.2
-5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2023,21,1,6,32,32,1.77,11.62,2633,14.6
+5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2015,4,0,1,0,0,0,16.88,,
+5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2020,4,0,1,0,0,0,14.79,15,0.6
+5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2023,4,0,1,0,0,0,19.85,10,0.5
+5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2010,12,1,5,28,28,1.78,7.62,,
+5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2015,14,1,5,28,28,1.68,8.4,,
+5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2020,18,1,5,32,32,1.83,10.32,1960,11.2
+5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2023,21,1,5,32,32,1.77,11.62,2633,14.6
 5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2010,19,1,7,66,66,2.14,6.17,,
-5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2015,25,1,8,61,61,1.86,7.62,,
-5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2020,29,1,10,73,63,1.78,8.21,747,2.1
-5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2023,39,2,12,79,69,2.11,11.92,1231,3.8
-5106455,Planalto da Serra,resto_mt,Demais MT,FALSE,2010,4,0,3,0,0,0,14.67,,
-5106455,Planalto da Serra,resto_mt,Demais MT,FALSE,2015,8,0,5,0,0,0,30.22,,
-5106455,Planalto da Serra,resto_mt,Demais MT,FALSE,2020,8,0,4,0,0,0,30.2,79,3
-5106455,Planalto da Serra,resto_mt,Demais MT,FALSE,2023,8,0,4,0,0,0,25.27,138,4.4
-5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2010,20,2,10,66,60,1.89,6.29,,
-5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2015,27,3,12,66,60,1.87,8.4,,
-5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2020,30,3,15,66,60,1.8,9,2409,7.2
-5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2023,36,3,17,63,60,1.92,11.53,2711,8.7
-5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2010,6,0,4,0,0,0,11.12,,
-5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2015,8,0,4,0,0,0,13.05,,
-5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2020,11,0,4,0,0,0,16.07,502,7.3
-5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2023,11,0,4,0,0,0,15.87,603,8.7
-5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2010,5,1,2,21,21,11.88,28.28,,
-5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2015,6,1,2,21,21,12.98,37.08,,
-5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2020,8,1,2,21,21,13.55,51.61,65,4.2
-5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2023,8,1,2,17,17,8.47,39.84,53,2.6
-5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2010,43,4,16,82,50,1.21,10.38,,
-5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2015,54,2,20,79,58,1.34,12.49,,
-5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2020,76,3,35,81,30,0.66,16.6,4491,9.8
-5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2023,107,4,50,89,74,1.42,20.57,4612,8.9
-5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2010,13,1,6,18,18,1.67,12.1,,
-5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2015,14,1,7,18,18,1.54,11.99,,
-5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2020,12,1,6,18,18,1.42,9.46,324,2.6
-5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2023,13,1,6,18,18,1.48,10.72,553,4.6
-5106802,Porto dos Gaúchos,resto_mt,Demais MT,FALSE,2010,11,1,5,22,22,4.04,20.19,,
-5106802,Porto dos Gaúchos,resto_mt,Demais MT,FALSE,2015,11,1,6,22,22,4.12,20.62,,
-5106802,Porto dos Gaúchos,resto_mt,Demais MT,FALSE,2020,12,2,6,23,23,4.29,22.38,302,5.6
-5106802,Porto dos Gaúchos,resto_mt,Demais MT,FALSE,2023,14,2,5,23,23,4.11,25.03,492,8.8
-5106828,Porto Esperidião,pantanal_norte,Pantanal-13,TRUE,2010,8,0,6,0,0,0,7.25,,
-5106828,Porto Esperidião,pantanal_norte,Pantanal-13,TRUE,2015,14,0,6,0,0,0,12.21,,
-5106828,Porto Esperidião,pantanal_norte,Pantanal-13,TRUE,2020,14,1,6,4,4,0.33,11.57,231,1.9
-5106828,Porto Esperidião,pantanal_norte,Pantanal-13,TRUE,2023,15,1,6,4,4,0.39,14.7,252,2.5
+5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2015,25,1,7,61,61,1.86,7.62,,
+5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2020,29,1,8,73,63,1.78,8.21,747,2.1
+5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2023,39,2,9,79,69,2.11,11.92,1231,3.8
+5106455,Planalto da Serra,resto_mt,Demais MT,FALSE,2010,4,0,2,0,0,0,14.67,,
+5106455,Planalto da Serra,resto_mt,Demais MT,FALSE,2015,8,0,4,0,0,0,30.22,,
+5106455,Planalto da Serra,resto_mt,Demais MT,FALSE,2020,8,0,3,0,0,0,30.2,79,3
+5106455,Planalto da Serra,resto_mt,Demais MT,FALSE,2023,8,0,3,0,0,0,25.27,138,4.4
+5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2010,20,2,8,66,60,1.89,6.29,,
+5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2015,27,3,8,66,60,1.87,8.4,,
+5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2020,30,3,9,66,60,1.8,9,2409,7.2
+5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2023,36,3,9,63,60,1.92,11.53,2711,8.7
+5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2010,6,0,3,0,0,0,11.12,,
+5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2015,8,0,3,0,0,0,13.05,,
+5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2020,11,0,3,0,0,0,16.07,502,7.3
+5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2023,11,0,3,0,0,0,15.87,603,8.7
+5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2010,5,1,1,21,21,11.88,28.28,,
+5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2015,6,1,1,21,21,12.98,37.08,,
+5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2020,8,1,1,21,21,13.55,51.61,65,4.2
+5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2023,8,1,1,17,17,8.47,39.84,53,2.6
+5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2010,43,4,12,82,50,1.21,10.38,,
+5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2015,54,2,11,79,58,1.34,12.49,,
+5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2020,76,3,12,81,30,0.66,16.6,4491,9.8
+5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2023,107,4,11,89,74,1.42,20.57,4612,8.9
+5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2010,13,1,5,18,18,1.67,12.1,,
+5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2015,14,1,6,18,18,1.54,11.99,,
+5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2020,12,1,5,18,18,1.42,9.46,324,2.6
+5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2023,13,1,5,18,18,1.48,10.72,553,4.6
+5106802,Porto dos Gaúchos,resto_mt,Demais MT,FALSE,2010,11,1,4,22,22,4.04,20.19,,
+5106802,Porto dos Gaúchos,resto_mt,Demais MT,FALSE,2015,11,1,5,22,22,4.12,20.62,,
+5106802,Porto dos Gaúchos,resto_mt,Demais MT,FALSE,2020,12,2,5,23,23,4.29,22.38,302,5.6
+5106802,Porto dos Gaúchos,resto_mt,Demais MT,FALSE,2023,14,2,4,23,23,4.11,25.03,492,8.8
+5106828,Porto Esperidião,pantanal_norte,Pantanal-13,TRUE,2010,8,0,5,0,0,0,7.25,,
+5106828,Porto Esperidião,pantanal_norte,Pantanal-13,TRUE,2015,14,0,5,0,0,0,12.21,,
+5106828,Porto Esperidião,pantanal_norte,Pantanal-13,TRUE,2020,14,1,5,4,4,0.33,11.57,231,1.9
+5106828,Porto Esperidião,pantanal_norte,Pantanal-13,TRUE,2023,15,1,5,4,4,0.39,14.7,252,2.5
 5106851,Porto Estrela,resto_mt,Demais MT,FALSE,2010,7,0,5,0,0,0,19.18,,
-5106851,Porto Estrela,resto_mt,Demais MT,FALSE,2015,7,0,4,0,0,0,22.17,,
-5106851,Porto Estrela,resto_mt,Demais MT,FALSE,2020,11,0,6,0,0,0,38.23,144,5
-5106851,Porto Estrela,resto_mt,Demais MT,FALSE,2023,11,0,6,0,0,0,34.12,114,3.5
+5106851,Porto Estrela,resto_mt,Demais MT,FALSE,2015,7,0,3,0,0,0,22.17,,
+5106851,Porto Estrela,resto_mt,Demais MT,FALSE,2020,11,0,5,0,0,0,38.23,144,5
+5106851,Porto Estrela,resto_mt,Demais MT,FALSE,2023,11,0,5,0,0,0,34.12,114,3.5
 5107008,Poxoréu,resto_mt,Demais MT,FALSE,2010,12,1,5,91,77,4.38,6.82,,
-5107008,Poxoréu,resto_mt,Demais MT,FALSE,2015,16,2,7,96,82,4.99,9.73,,
-5107008,Poxoréu,resto_mt,Demais MT,FALSE,2020,19,2,8,100,81,5.09,11.94,756,4.7
-5107008,Poxoréu,resto_mt,Demais MT,FALSE,2023,22,2,9,80,67,2.88,9.45,937,4
-5107040,Primavera do Leste,resto_mt,Demais MT,FALSE,2010,81,4,20,86,52,1,15.56,,
-5107040,Primavera do Leste,resto_mt,Demais MT,FALSE,2015,111,7,24,149,59,1.03,19.33,,
-5107040,Primavera do Leste,resto_mt,Demais MT,FALSE,2020,153,8,32,225,131,2.08,24.25,17077,27.1
-5107040,Primavera do Leste,resto_mt,Demais MT,FALSE,2023,197,8,49,228,123,1.44,23.14,20340,23.9
+5107008,Poxoréu,resto_mt,Demais MT,FALSE,2015,16,2,5,96,82,4.99,9.73,,
+5107008,Poxoréu,resto_mt,Demais MT,FALSE,2020,19,2,6,100,81,5.09,11.94,756,4.7
+5107008,Poxoréu,resto_mt,Demais MT,FALSE,2023,22,2,7,80,67,2.88,9.45,937,4
+5107040,Primavera do Leste,resto_mt,Demais MT,FALSE,2010,81,4,10,86,52,1,15.56,,
+5107040,Primavera do Leste,resto_mt,Demais MT,FALSE,2015,111,7,11,149,59,1.03,19.33,,
+5107040,Primavera do Leste,resto_mt,Demais MT,FALSE,2020,153,8,17,225,131,2.08,24.25,17077,27.1
+5107040,Primavera do Leste,resto_mt,Demais MT,FALSE,2023,197,8,17,228,123,1.44,23.14,20340,23.9
 5107065,Querência,resto_mt,Demais MT,FALSE,2010,18,2,5,27,23,1.76,13.81,,
-5107065,Querência,resto_mt,Demais MT,FALSE,2015,35,2,9,31,26,1.67,22.44,,
-5107065,Querência,resto_mt,Demais MT,FALSE,2020,42,2,14,31,26,1.45,23.42,2450,13.7
-5107065,Querência,resto_mt,Demais MT,FALSE,2023,50,2,17,34,29,1.08,18.68,3159,11.8
-5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2010,15,1,9,30,24,1.26,7.9,,
-5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2015,24,2,10,55,49,2.63,12.89,,
-5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2020,24,2,7,38,35,1.86,12.73,903,4.8
-5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2023,30,3,13,32,23,1.29,16.81,938,5.3
-5107156,Reserva do Cabaçal,resto_mt,Demais MT,FALSE,2010,4,0,3,0,0,0,15.55,,
-5107156,Reserva do Cabaçal,resto_mt,Demais MT,FALSE,2015,4,0,3,0,0,0,15.21,,
-5107156,Reserva do Cabaçal,resto_mt,Demais MT,FALSE,2020,4,0,2,0,0,0,14.58,42,1.5
-5107156,Reserva do Cabaçal,resto_mt,Demais MT,FALSE,2023,5,0,3,0,0,0,23.56,54,2.5
+5107065,Querência,resto_mt,Demais MT,FALSE,2015,35,2,8,31,26,1.67,22.44,,
+5107065,Querência,resto_mt,Demais MT,FALSE,2020,42,2,10,31,26,1.45,23.42,2450,13.7
+5107065,Querência,resto_mt,Demais MT,FALSE,2023,50,2,11,34,29,1.08,18.68,3159,11.8
+5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2010,15,1,6,30,24,1.26,7.9,,
+5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2015,24,2,6,55,49,2.63,12.89,,
+5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2020,24,2,5,38,35,1.86,12.73,903,4.8
+5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2023,30,3,5,32,23,1.29,16.81,938,5.3
+5107156,Reserva do Cabaçal,resto_mt,Demais MT,FALSE,2010,4,0,1,0,0,0,15.55,,
+5107156,Reserva do Cabaçal,resto_mt,Demais MT,FALSE,2015,4,0,2,0,0,0,15.21,,
+5107156,Reserva do Cabaçal,resto_mt,Demais MT,FALSE,2020,4,0,1,0,0,0,14.58,42,1.5
+5107156,Reserva do Cabaçal,resto_mt,Demais MT,FALSE,2023,5,0,1,0,0,0,23.56,54,2.5
 5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2010,15,1,3,28,28,3.15,16.89,,
 5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2015,17,1,3,28,28,2.93,17.78,,
-5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2020,21,1,5,47,44,4.26,20.33,298,2.9
-5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2023,26,1,7,47,43,4.26,25.77,366,3.6
-5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2010,6,1,3,15,15,6.82,27.29,,
-5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2015,6,1,3,15,15,6.55,26.2,,
-5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2020,7,1,3,15,15,6.19,28.9,187,7.7
-5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2023,7,1,3,15,15,5.78,27,210,8.1
-5107206,Rio Branco,resto_mt,Demais MT,FALSE,2010,5,1,3,20,20,3.94,9.86,,
-5107206,Rio Branco,resto_mt,Demais MT,FALSE,2015,7,1,3,20,20,3.97,13.88,,
-5107206,Rio Branco,resto_mt,Demais MT,FALSE,2020,7,1,3,18,18,3.5,13.59,240,4.7
-5107206,Rio Branco,resto_mt,Demais MT,FALSE,2023,7,1,3,18,18,3.97,15.44,220,4.9
-5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2010,7,0,5,0,0,0,17.14,,
-5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2015,9,0,5,0,0,0,20.97,,
-5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2020,12,1,5,0,0,0,26.3,457,10
-5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2023,13,1,4,0,0,0,24.19,576,10.7
-5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2010,4,0,3,0,0,0,13.37,,
-5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2015,5,0,3,0,0,0,16.46,,
-5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2020,5,0,3,0,0,0,15.85,154,4.9
-5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2023,8,0,4,0,0,0,31.76,140,5.6
+5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2020,21,1,3,47,44,4.26,20.33,298,2.9
+5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2023,26,1,5,47,43,4.26,25.77,366,3.6
+5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2010,6,1,2,15,15,6.82,27.29,,
+5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2015,6,1,2,15,15,6.55,26.2,,
+5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2020,7,1,2,15,15,6.19,28.9,187,7.7
+5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2023,7,1,2,15,15,5.78,27,210,8.1
+5107206,Rio Branco,resto_mt,Demais MT,FALSE,2010,5,1,2,20,20,3.94,9.86,,
+5107206,Rio Branco,resto_mt,Demais MT,FALSE,2015,7,1,2,20,20,3.97,13.88,,
+5107206,Rio Branco,resto_mt,Demais MT,FALSE,2020,7,1,2,18,18,3.5,13.59,240,4.7
+5107206,Rio Branco,resto_mt,Demais MT,FALSE,2023,7,1,2,18,18,3.97,15.44,220,4.9
+5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2010,7,0,2,0,0,0,17.14,,
+5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2015,9,0,2,0,0,0,20.97,,
+5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2020,12,1,3,0,0,0,26.3,457,10
+5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2023,13,1,2,0,0,0,24.19,576,10.7
+5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2010,4,0,2,0,0,0,13.37,,
+5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2015,5,0,2,0,0,0,16.46,,
+5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2020,5,0,2,0,0,0,15.85,154,4.9
+5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2023,8,0,2,0,0,0,31.76,140,5.6
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2010,2,0,2,0,0,0,5.57,,
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2015,4,0,2,0,0,0,10.46,,
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2020,4,0,2,0,0,0,8.99,60,1.3
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2023,4,0,2,0,0,0,13.91,70,2.4
-5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2010,14,2,9,43,39,2.28,8.18,,
-5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2015,19,2,10,37,25,1.31,9.97,,
-5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2020,31,1,14,22,22,1.05,14.75,1073,5.1
-5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2023,31,2,12,22,22,1.48,20.79,1276,8.6
-5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2010,6,1,3,18,16,3.05,11.45,,
-5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2015,7,0,3,0,0,0,13.02,,
-5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2020,9,0,4,0,0,0,16.01,122,2.2
-5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2023,10,2,3,0,0,0,16.77,189,3.2
+5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2010,14,2,6,43,39,2.28,8.18,,
+5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2015,19,2,7,37,25,1.31,9.97,,
+5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2020,31,1,8,22,22,1.05,14.75,1073,5.1
+5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2023,31,2,7,22,22,1.48,20.79,1276,8.6
+5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2010,6,1,2,18,16,3.05,11.45,,
+5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2015,7,0,2,0,0,0,13.02,,
+5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2020,9,0,3,0,0,0,16.01,122,2.2
+5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2023,10,2,2,0,0,0,16.77,189,3.2
 5107404,São Pedro da Cipa,resto_mt,Demais MT,FALSE,2010,3,0,2,0,0,0,7.22,,
 5107404,São Pedro da Cipa,resto_mt,Demais MT,FALSE,2015,5,0,3,0,0,0,11.25,,
 5107404,São Pedro da Cipa,resto_mt,Demais MT,FALSE,2020,6,0,3,0,0,0,12.58,376,7.9
 5107404,São Pedro da Cipa,resto_mt,Demais MT,FALSE,2023,7,0,3,0,0,0,16.7,393,9.4
 5107578,Rondolândia,resto_mt,Demais MT,FALSE,2010,1,0,1,0,0,0,2.77,,
 5107578,Rondolândia,resto_mt,Demais MT,FALSE,2015,5,0,1,0,0,0,13.19,,
-5107578,Rondolândia,resto_mt,Demais MT,FALSE,2020,9,0,4,0,0,0,22.3,16,0.4
-5107578,Rondolândia,resto_mt,Demais MT,FALSE,2023,11,0,4,0,0,0,31.38,5,0.1
-5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2010,340,7,61,462,373,1.91,17.39,,
-5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2015,466,10,70,494,395,1.83,21.64,,
-5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2020,588,13,121,724,594,2.52,24.91,48145,20.4
-5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2023,797,12,186,758,526,2.15,32.54,59830,24.4
-5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2010,10,1,6,64,56,3.17,5.66,,
-5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2015,12,1,8,64,56,3.26,6.99,,
-5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2020,18,1,9,64,56,3.28,10.55,745,4.4
-5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2023,24,1,11,80,80,5.18,15.53,941,6.1
+5107578,Rondolândia,resto_mt,Demais MT,FALSE,2020,9,0,3,0,0,0,22.3,16,0.4
+5107578,Rondolândia,resto_mt,Demais MT,FALSE,2023,11,0,3,0,0,0,31.38,5,0.1
+5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2010,340,7,42,462,373,1.91,17.39,,
+5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2015,466,10,43,494,395,1.83,21.64,,
+5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2020,588,13,61,724,594,2.52,24.91,48145,20.4
+5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2023,797,12,67,758,526,2.15,32.54,59830,24.4
+5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2010,10,1,5,64,56,3.17,5.66,,
+5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2015,12,1,6,64,56,3.26,6.99,,
+5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2020,18,1,7,64,56,3.28,10.55,745,4.4
+5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2023,24,1,6,80,80,5.18,15.53,941,6.1
 5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2010,2,0,2,0,0,0,10.53,,
-5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2015,5,1,2,0,0,0,21.89,,
-5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2020,6,1,2,0,0,0,22.79,50,1.9
-5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2023,8,1,3,9,4,1.5,30.06,67,2.5
+5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2015,5,1,1,0,0,0,21.89,,
+5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2020,6,1,1,0,0,0,22.79,50,1.9
+5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2023,8,1,1,9,4,1.5,30.06,67,2.5
 5107750,Salto do Céu,resto_mt,Demais MT,FALSE,2010,5,1,2,14,14,3.58,12.79,,
 5107750,Salto do Céu,resto_mt,Demais MT,FALSE,2015,8,1,4,14,14,4,22.84,,
 5107750,Salto do Céu,resto_mt,Demais MT,FALSE,2020,10,1,2,14,14,4.25,30.35,22,0.7
-5107750,Salto do Céu,resto_mt,Demais MT,FALSE,2023,11,1,5,14,14,3.81,29.9,46,1.3
-5107768,Santa Rita do Trivelato,resto_mt,Demais MT,FALSE,2010,5,0,3,0,0,0,20.07,,
-5107768,Santa Rita do Trivelato,resto_mt,Demais MT,FALSE,2015,11,0,5,0,0,0,36.23,,
-5107768,Santa Rita do Trivelato,resto_mt,Demais MT,FALSE,2020,12,0,4,0,0,0,34.23,404,11.5
-5107768,Santa Rita do Trivelato,resto_mt,Demais MT,FALSE,2023,14,1,4,0,0,0,42.74,739,22.6
+5107750,Salto do Céu,resto_mt,Demais MT,FALSE,2023,11,1,4,14,14,3.81,29.9,46,1.3
+5107768,Santa Rita do Trivelato,resto_mt,Demais MT,FALSE,2010,5,0,1,0,0,0,20.07,,
+5107768,Santa Rita do Trivelato,resto_mt,Demais MT,FALSE,2015,11,0,2,0,0,0,36.23,,
+5107768,Santa Rita do Trivelato,resto_mt,Demais MT,FALSE,2020,12,0,3,0,0,0,34.23,404,11.5
+5107768,Santa Rita do Trivelato,resto_mt,Demais MT,FALSE,2023,14,1,3,0,0,0,42.74,739,22.6
 5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2010,4,1,2,17,17,2.3,5.41,,
 5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2015,6,1,2,22,22,2.79,7.61,,
-5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2020,8,1,3,22,22,2.6,9.46,71,0.8
-5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2023,9,1,3,22,22,2.9,11.85,106,1.4
-5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2010,4,0,3,0,0,0,10.66,,
-5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2015,7,0,3,0,0,0,15.25,,
-5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2020,7,0,3,0,0,0,13.12,161,3
-5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2023,11,0,7,0,0,0,26.84,145,3.5
-5107800,Santo Antônio do Leverger,pantanal_norte,Pantanal-13,TRUE,2010,19,1,15,25,25,1.35,10.29,,
-5107800,Santo Antônio do Leverger,pantanal_norte,Pantanal-13,TRUE,2015,17,1,10,21,21,1.09,8.83,,
-5107800,Santo Antônio do Leverger,pantanal_norte,Pantanal-13,TRUE,2020,13,1,9,21,21,1.24,7.65,1097,6.5
-5107800,Santo Antônio do Leverger,pantanal_norte,Pantanal-13,TRUE,2023,15,1,8,21,21,1.38,9.84,1281,8.4
-5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2010,16,1,9,40,40,3.76,15.06,,
-5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2015,19,1,9,44,44,3.96,17.08,,
-5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2020,21,1,11,40,40,3.38,17.73,456,3.9
-5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2023,24,1,11,32,32,2.35,17.62,639,4.7
-5107875,Sapezal,resto_mt,Demais MT,FALSE,2010,22,1,10,52,43,2.38,12.16,,
-5107875,Sapezal,resto_mt,Demais MT,FALSE,2015,33,2,8,52,43,1.9,14.56,,
-5107875,Sapezal,resto_mt,Demais MT,FALSE,2020,49,2,11,54,35,1.31,18.36,7782,29.2
-5107875,Sapezal,resto_mt,Demais MT,FALSE,2023,65,2,16,53,34,1.17,22.46,9501,32.8
+5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2020,8,1,2,22,22,2.6,9.46,71,0.8
+5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2023,9,1,2,22,22,2.9,11.85,106,1.4
+5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2010,4,0,2,0,0,0,10.66,,
+5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2015,7,0,2,0,0,0,15.25,,
+5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2020,7,0,2,0,0,0,13.12,161,3
+5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2023,11,0,2,0,0,0,26.84,145,3.5
+5107800,Santo Antônio do Leverger,pantanal_norte,Pantanal-13,TRUE,2010,19,1,14,25,25,1.35,10.29,,
+5107800,Santo Antônio do Leverger,pantanal_norte,Pantanal-13,TRUE,2015,17,1,9,21,21,1.09,8.83,,
+5107800,Santo Antônio do Leverger,pantanal_norte,Pantanal-13,TRUE,2020,13,1,8,21,21,1.24,7.65,1097,6.5
+5107800,Santo Antônio do Leverger,pantanal_norte,Pantanal-13,TRUE,2023,15,1,7,21,21,1.38,9.84,1281,8.4
+5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2010,16,1,8,40,40,3.76,15.06,,
+5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2015,19,1,8,44,44,3.96,17.08,,
+5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2020,21,1,8,40,40,3.38,17.73,456,3.9
+5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2023,24,1,7,32,32,2.35,17.62,639,4.7
+5107875,Sapezal,resto_mt,Demais MT,FALSE,2010,22,1,4,52,43,2.38,12.16,,
+5107875,Sapezal,resto_mt,Demais MT,FALSE,2015,33,2,5,52,43,1.9,14.56,,
+5107875,Sapezal,resto_mt,Demais MT,FALSE,2020,49,2,7,54,35,1.31,18.36,7782,29.2
+5107875,Sapezal,resto_mt,Demais MT,FALSE,2023,65,2,6,53,34,1.17,22.46,9501,32.8
 5107883,Serra Nova Dourada,resto_mt,Demais MT,FALSE,2010,2,0,1,0,0,0,14.65,,
-5107883,Serra Nova Dourada,resto_mt,Demais MT,FALSE,2015,4,0,2,0,0,0,26.32,,
-5107883,Serra Nova Dourada,resto_mt,Demais MT,FALSE,2020,5,0,2,0,0,0,29.8,3,0.2
-5107883,Serra Nova Dourada,resto_mt,Demais MT,FALSE,2023,6,0,2,0,0,0,33.33,2,0.1
-5107909,Sinop,resto_mt,Demais MT,FALSE,2010,152,5,48,189,71,0.63,13.44,,
-5107909,Sinop,resto_mt,Demais MT,FALSE,2015,262,5,105,346,173,1.33,20.17,,
-5107909,Sinop,resto_mt,Demais MT,FALSE,2020,502,8,193,334,159,1.09,34.38,34884,23.9
-5107909,Sinop,resto_mt,Demais MT,FALSE,2023,635,8,294,462,264,1.34,32.35,45694,23.3
-5107925,Sorriso,resto_mt,Demais MT,FALSE,2010,76,3,31,150,128,1.92,11.42,,
-5107925,Sorriso,resto_mt,Demais MT,FALSE,2015,124,5,43,173,128,1.59,15.44,,
-5107925,Sorriso,resto_mt,Demais MT,FALSE,2020,170,6,33,248,147,1.58,18.33,17499,18.9
-5107925,Sorriso,resto_mt,Demais MT,FALSE,2023,259,6,46,335,229,2.07,23.41,23091,20.9
-5107941,Tabaporã,resto_mt,Demais MT,FALSE,2010,15,2,6,22,16,1.61,15.1,,
-5107941,Tabaporã,resto_mt,Demais MT,FALSE,2015,18,1,6,16,16,1.69,18.97,,
-5107941,Tabaporã,resto_mt,Demais MT,FALSE,2020,19,2,6,16,16,1.7,20.15,773,8.2
-5107941,Tabaporã,resto_mt,Demais MT,FALSE,2023,18,1,5,16,16,1.63,18.33,1265,12.9
-5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2010,106,6,40,205,124,1.49,12.71,,
-5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2015,169,8,71,215,89,0.94,17.92,,
-5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2020,278,10,109,274,139,1.31,26.3,19807,18.7
-5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2023,348,9,141,259,103,0.97,32.7,21524,20.2
-5108006,Tapurah,resto_mt,Demais MT,FALSE,2010,15,1,6,22,22,2.12,14.43,,
-5108006,Tapurah,resto_mt,Demais MT,FALSE,2015,23,1,9,22,22,1.79,18.69,,
-5108006,Tapurah,resto_mt,Demais MT,FALSE,2020,26,1,8,22,22,1.57,18.51,1367,9.7
-5108006,Tapurah,resto_mt,Demais MT,FALSE,2023,29,1,10,22,22,1.53,20.18,1914,13.3
+5107883,Serra Nova Dourada,resto_mt,Demais MT,FALSE,2015,4,0,1,0,0,0,26.32,,
+5107883,Serra Nova Dourada,resto_mt,Demais MT,FALSE,2020,5,0,1,0,0,0,29.8,3,0.2
+5107883,Serra Nova Dourada,resto_mt,Demais MT,FALSE,2023,6,0,1,0,0,0,33.33,2,0.1
+5107909,Sinop,resto_mt,Demais MT,FALSE,2010,152,5,20,189,71,0.63,13.44,,
+5107909,Sinop,resto_mt,Demais MT,FALSE,2015,262,5,25,346,173,1.33,20.17,,
+5107909,Sinop,resto_mt,Demais MT,FALSE,2020,502,8,31,334,159,1.09,34.38,34884,23.9
+5107909,Sinop,resto_mt,Demais MT,FALSE,2023,635,8,32,462,264,1.34,32.35,45694,23.3
+5107925,Sorriso,resto_mt,Demais MT,FALSE,2010,76,3,20,150,128,1.92,11.42,,
+5107925,Sorriso,resto_mt,Demais MT,FALSE,2015,124,5,25,173,128,1.59,15.44,,
+5107925,Sorriso,resto_mt,Demais MT,FALSE,2020,170,6,29,248,147,1.58,18.33,17499,18.9
+5107925,Sorriso,resto_mt,Demais MT,FALSE,2023,259,6,29,335,229,2.07,23.41,23091,20.9
+5107941,Tabaporã,resto_mt,Demais MT,FALSE,2010,15,2,5,22,16,1.61,15.1,,
+5107941,Tabaporã,resto_mt,Demais MT,FALSE,2015,18,1,5,16,16,1.69,18.97,,
+5107941,Tabaporã,resto_mt,Demais MT,FALSE,2020,19,2,5,16,16,1.7,20.15,773,8.2
+5107941,Tabaporã,resto_mt,Demais MT,FALSE,2023,18,1,3,16,16,1.63,18.33,1265,12.9
+5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2010,106,6,20,205,124,1.49,12.71,,
+5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2015,169,8,33,215,89,0.94,17.92,,
+5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2020,278,10,29,274,139,1.31,26.3,19807,18.7
+5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2023,348,9,29,259,103,0.97,32.7,21524,20.2
+5108006,Tapurah,resto_mt,Demais MT,FALSE,2010,15,1,4,22,22,2.12,14.43,,
+5108006,Tapurah,resto_mt,Demais MT,FALSE,2015,23,1,6,22,22,1.79,18.69,,
+5108006,Tapurah,resto_mt,Demais MT,FALSE,2020,26,1,6,22,22,1.57,18.51,1367,9.7
+5108006,Tapurah,resto_mt,Demais MT,FALSE,2023,29,1,7,22,22,1.53,20.18,1914,13.3
 5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2010,9,0,5,38,38,3.37,7.97,,
 5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2015,11,0,5,38,38,3.74,10.82,,
-5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2020,15,0,6,38,38,4.01,15.83,519,5.5
-5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2023,16,1,5,38,38,3.58,15.07,574,5.4
+5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2020,15,0,5,38,38,4.01,15.83,519,5.5
+5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2023,16,1,4,38,38,3.58,15.07,574,5.4
 5108105,Tesouro,resto_mt,Demais MT,FALSE,2010,4,1,2,16,16,4.68,11.7,,
 5108105,Tesouro,resto_mt,Demais MT,FALSE,2015,6,1,2,15,15,4.27,17.08,,
 5108105,Tesouro,resto_mt,Demais MT,FALSE,2020,6,1,2,15,15,3.92,15.69,97,2.5
 5108105,Tesouro,resto_mt,Demais MT,FALSE,2023,6,1,2,15,15,4.96,19.83,107,3.5
-5108204,Torixoréu,resto_mt,Demais MT,FALSE,2010,5,1,3,23,22,5.4,12.28,,
-5108204,Torixoréu,resto_mt,Demais MT,FALSE,2015,7,1,4,23,22,5.93,18.85,,
-5108204,Torixoréu,resto_mt,Demais MT,FALSE,2020,9,1,3,23,22,6.2,25.37,593,16.7
-5108204,Torixoréu,resto_mt,Demais MT,FALSE,2023,10,1,3,25,24,5.76,24.02,605,14.5
-5108303,União do Sul,resto_mt,Demais MT,FALSE,2010,5,0,3,0,0,0,13.3,,
-5108303,União do Sul,resto_mt,Demais MT,FALSE,2015,8,0,4,0,0,0,22.53,,
-5108303,União do Sul,resto_mt,Demais MT,FALSE,2020,11,1,4,0,0,0,31.52,128,3.7
-5108303,União do Sul,resto_mt,Demais MT,FALSE,2023,14,1,3,0,0,0,36.48,209,5.4
-5108352,Vale de São Domingos,resto_mt,Demais MT,FALSE,2010,4,0,3,0,0,0,13.11,,
-5108352,Vale de São Domingos,resto_mt,Demais MT,FALSE,2015,7,0,3,0,0,0,23.03,,
-5108352,Vale de São Domingos,resto_mt,Demais MT,FALSE,2020,12,1,4,5,5,1.6,38.39,33,1.1
-5108352,Vale de São Domingos,resto_mt,Demais MT,FALSE,2023,12,1,4,0,0,0,41.32,48,1.7
-5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2010,123,5,23,459,305,1.21,4.87,,
-5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2015,150,8,33,352,313,1.17,5.58,,
-5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2020,213,11,45,654,500,1.74,7.41,44489,15.5
-5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2023,269,11,52,539,444,1.48,8.96,53559,17.8
-5108501,Vera,resto_mt,Demais MT,FALSE,2010,15,2,5,30,0,0,14.66,,
-5108501,Vera,resto_mt,Demais MT,FALSE,2015,14,1,5,30,0,0,13.04,,
-5108501,Vera,resto_mt,Demais MT,FALSE,2020,17,1,4,0,0,0,14.91,812,7.1
-5108501,Vera,resto_mt,Demais MT,FALSE,2023,19,2,4,33,33,2.58,14.84,964,7.5
-5108600,Vila Rica,resto_mt,Demais MT,FALSE,2010,14,1,7,24,19,0.89,6.55,,
-5108600,Vila Rica,resto_mt,Demais MT,FALSE,2015,15,1,7,24,19,0.79,6.27,,
-5108600,Vila Rica,resto_mt,Demais MT,FALSE,2020,19,1,6,21,21,0.79,7.17,669,2.5
-5108600,Vila Rica,resto_mt,Demais MT,FALSE,2023,27,1,8,21,21,1.06,13.58,846,4.3
+5108204,Torixoréu,resto_mt,Demais MT,FALSE,2010,5,1,2,23,22,5.4,12.28,,
+5108204,Torixoréu,resto_mt,Demais MT,FALSE,2015,7,1,3,23,22,5.93,18.85,,
+5108204,Torixoréu,resto_mt,Demais MT,FALSE,2020,9,1,2,23,22,6.2,25.37,593,16.7
+5108204,Torixoréu,resto_mt,Demais MT,FALSE,2023,10,1,2,25,24,5.76,24.02,605,14.5
+5108303,União do Sul,resto_mt,Demais MT,FALSE,2010,5,0,2,0,0,0,13.3,,
+5108303,União do Sul,resto_mt,Demais MT,FALSE,2015,8,0,2,0,0,0,22.53,,
+5108303,União do Sul,resto_mt,Demais MT,FALSE,2020,11,1,2,0,0,0,31.52,128,3.7
+5108303,União do Sul,resto_mt,Demais MT,FALSE,2023,14,1,2,0,0,0,36.48,209,5.4
+5108352,Vale de São Domingos,resto_mt,Demais MT,FALSE,2010,4,0,2,0,0,0,13.11,,
+5108352,Vale de São Domingos,resto_mt,Demais MT,FALSE,2015,7,0,2,0,0,0,23.03,,
+5108352,Vale de São Domingos,resto_mt,Demais MT,FALSE,2020,12,1,3,5,5,1.6,38.39,33,1.1
+5108352,Vale de São Domingos,resto_mt,Demais MT,FALSE,2023,12,1,3,0,0,0,41.32,48,1.7
+5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2010,123,5,12,459,305,1.21,4.87,,
+5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2015,150,8,15,352,313,1.17,5.58,,
+5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2020,213,11,29,654,500,1.74,7.41,44489,15.5
+5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2023,269,11,30,539,444,1.48,8.96,53559,17.8
+5108501,Vera,resto_mt,Demais MT,FALSE,2010,15,2,3,30,0,0,14.66,,
+5108501,Vera,resto_mt,Demais MT,FALSE,2015,14,1,3,30,0,0,13.04,,
+5108501,Vera,resto_mt,Demais MT,FALSE,2020,17,1,3,0,0,0,14.91,812,7.1
+5108501,Vera,resto_mt,Demais MT,FALSE,2023,19,2,3,33,33,2.58,14.84,964,7.5
+5108600,Vila Rica,resto_mt,Demais MT,FALSE,2010,14,1,6,24,19,0.89,6.55,,
+5108600,Vila Rica,resto_mt,Demais MT,FALSE,2015,15,1,6,24,19,0.79,6.27,,
+5108600,Vila Rica,resto_mt,Demais MT,FALSE,2020,19,1,5,21,21,0.79,7.17,669,2.5
+5108600,Vila Rica,resto_mt,Demais MT,FALSE,2023,27,1,6,21,21,1.06,13.58,846,4.3
 5108808,Nova Guarita,resto_mt,Demais MT,FALSE,2010,7,0,5,0,0,0,14.19,,
 5108808,Nova Guarita,resto_mt,Demais MT,FALSE,2015,8,0,5,0,0,0,17.43,,
-5108808,Nova Guarita,resto_mt,Demais MT,FALSE,2020,5,0,2,0,0,0,11.2,100,2.2
-5108808,Nova Guarita,resto_mt,Demais MT,FALSE,2023,6,0,2,0,0,0,13.07,135,2.9
+5108808,Nova Guarita,resto_mt,Demais MT,FALSE,2020,5,0,1,0,0,0,11.2,100,2.2
+5108808,Nova Guarita,resto_mt,Demais MT,FALSE,2023,6,0,1,0,0,0,13.07,135,2.9
 5108857,Nova Marilândia,resto_mt,Demais MT,FALSE,2010,2,0,1,0,0,0,6.78,,
 5108857,Nova Marilândia,resto_mt,Demais MT,FALSE,2015,4,1,1,8,8,2.57,12.87,,
-5108857,Nova Marilândia,resto_mt,Demais MT,FALSE,2020,7,1,2,8,8,2.42,21.19,620,18.8
-5108857,Nova Marilândia,resto_mt,Demais MT,FALSE,2023,7,0,3,0,0,0,19.84,642,18.2
-5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2010,9,1,4,18,18,2.73,13.66,,
-5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2015,9,1,5,6,6,0.77,11.59,,
-5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2020,12,1,5,6,6,0.68,13.56,308,3.5
-5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2023,10,1,5,0,0,0,17.11,408,7
-5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2010,12,0,8,13,13,1.61,14.83,,
-5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2015,10,0,6,13,13,1.5,11.57,,
-5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2020,12,0,7,13,13,1.4,12.94,161,1.7
-5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2023,13,0,6,13,13,1.56,15.64,179,2.2
+5108857,Nova Marilândia,resto_mt,Demais MT,FALSE,2020,7,1,1,8,8,2.42,21.19,620,18.8
+5108857,Nova Marilândia,resto_mt,Demais MT,FALSE,2023,7,0,1,0,0,0,19.84,642,18.2
+5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2010,9,1,3,18,18,2.73,13.66,,
+5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2015,9,1,4,6,6,0.77,11.59,,
+5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2020,12,1,4,6,6,0.68,13.56,308,3.5
+5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2023,10,1,4,0,0,0,17.11,408,7
+5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2010,12,0,6,13,13,1.61,14.83,,
+5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2015,10,0,5,13,13,1.5,11.57,,
+5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2020,12,0,5,13,13,1.4,12.94,161,1.7
+5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2023,13,0,4,13,13,1.56,15.64,179,2.2

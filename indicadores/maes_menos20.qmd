@@ -1,0 +1,14 @@
+---
+title: "Nascidos de mães com menos de 20 anos"
+description: "D3 — % dos nascidos vivos. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "maes_menos20"
+```
+
+{{< include _indicador.qmd >}}
+

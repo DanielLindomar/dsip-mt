@@ -1,0 +1,142 @@
+id_municipio,municipio,ano,regic_nivel,regic_codigo,regic_arranjo,regic_centro_referencia,regic_vinculos_n
+5100102,Acorizal,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5100201,Água Boa,2018,Centro Sub-Regional B,3B,"",Arranjo Populacional de Cuiabá/MT; Arranjo Populacional de Goiânia/GO,2
+5100250,Alta Floresta,2018,Centro Sub-Regional B,3B,"",Arranjo Populacional de Cuiabá/MT,1
+5100300,Alto Araguaia,2018,Centro de Zona A,4A,Arranjo Populacional de Alto Araguaia/MT,Arranjo Populacional de Cuiabá/MT; Mineiros (GO),2
+5100359,Alto Boa Vista,2018,Centro Local,5,"",São Félix do Araguaia (MT),1
+5100409,Alto Garças,2018,Centro Local,5,"",Rondonópolis (MT),1
+5100508,Alto Paraguai,2018,Centro Local,5,"",Diamantino (MT),1
+5100607,Alto Taquari,2018,Centro Local,5,"",Mineiros (GO),1
+5100805,Apiacás,2018,Centro Local,5,"",Alta Floresta (MT),1
+5101001,Araguaiana,2018,Centro Local,5,"",Arranjo Populacional de Barra do Garças/MT,1
+5101209,Araguainha,2018,Centro Local,5,"",Arranjo Populacional de Alto Araguaia/MT,1
+5101258,Araputanga,2018,Centro de Zona B,4B,"",Arranjo Populacional de Cuiabá/MT,1
+5101308,Arenápolis,2018,Centro de Zona B,4B,Arranjo Populacional de Arenápolis - Nortelândia/MT,Arranjo Populacional de Cuiabá/MT,1
+5101407,Aripuanã,2018,Centro Local,5,"",Juína (MT),1
+5101605,Barão de Melgaço,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5101704,Barra do Bugres,2018,Centro de Zona A,4A,"",Tangará da Serra (MT),1
+5101803,Barra do Garças,2018,Centro Sub-Regional A,3A,Arranjo Populacional de Barra do Garças/MT,Arranjo Populacional de Cuiabá/MT; Arranjo Populacional de Goiânia/GO,2
+5101852,Bom Jesus do Araguaia,2018,Centro de Zona B,4B,"",Arranjo Populacional de Barra do Garças/MT,1
+5101902,Brasnorte,2018,Centro Local,5,"",Tangará da Serra (MT),1
+5102504,Cáceres,2018,Centro Sub-Regional B,3B,"",Arranjo Populacional de Cuiabá/MT,1
+5102603,Campinápolis,2018,Centro Local,5,"",Nova Xavantina (MT),1
+5102637,Campo Novo do Parecis,2018,Centro de Zona A,4A,"",Tangará da Serra (MT),1
+5102678,Campo Verde,2018,Centro de Zona A,4A,"",Arranjo Populacional de Cuiabá/MT,1
+5102686,Campos de Júlio,2018,Centro Local,5,"",Vilhena (RO); Arranjo Populacional de Cuiabá/MT,2
+5102694,Canabrava do Norte,2018,Centro Local,5,"",Confresa (MT),1
+5102702,Canarana,2018,Centro de Zona B,4B,"",Arranjo Populacional de Barra do Garças/MT,1
+5102793,Carlinda,2018,Centro Local,5,"",Alta Floresta (MT),1
+5102850,Castanheira,2018,Centro Local,5,"",Juína (MT),1
+5103007,Chapada dos Guimarães,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5103056,Cláudia,2018,Centro Local,5,"",Sinop (MT),1
+5103106,Cocalinho,2018,Centro Local,5,"",Arranjo Populacional de Goiânia/GO,1
+5103205,Colíder,2018,Centro de Zona A,4A,"",Sinop (MT),1
+5103254,Colniza,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5103304,Comodoro,2018,Centro Local,5,"",Vilhena (RO),1
+5103353,Confresa,2018,Centro de Zona A,4A,"",Palmas (TO); Arranjo Populacional de Barra do Garças/MT,2
+5103361,Conquista D'Oeste,2018,Centro Local,5,"",Pontes e Lacerda (MT),1
+5103379,Cotriguaçu,2018,Centro Local,5,"",Juína (MT),1
+5103403,Cuiabá,2018,Capital Regional A,2A,Arranjo Populacional de Cuiabá/MT,Arranjo Populacional de Brasília/DF,1
+5103437,Curvelândia,2018,Centro Local,5,"",Cáceres (MT),1
+5103452,Denise,2018,Centro Local,5,"",Tangará da Serra (MT),1
+5103502,Diamantino,2018,Centro Sub-Regional B,3B,"",Arranjo Populacional de Cuiabá/MT,1
+5103601,Dom Aquino,2018,Centro Local,5,"",Arranjo Populacional de Jaciara/MT,1
+5103700,Feliz Natal,2018,Centro Local,5,"",Sinop (MT),1
+5103809,Figueirópolis D'Oeste,2018,Centro Local,5,"",Araputanga (MT),1
+5103858,Gaúcha do Norte,2018,Centro Local,5,"",Canarana (MT),1
+5103908,General Carneiro,2018,Centro Local,5,"",Arranjo Populacional de Barra do Garças/MT,1
+5103957,Glória D'Oeste,2018,Centro Local,5,"",Cáceres (MT),1
+5104104,Guarantã do Norte,2018,Centro de Zona B,4B,"",Sinop (MT),1
+5104203,Guiratinga,2018,Centro Local,5,"",Rondonópolis (MT),1
+5104500,Indiavaí,2018,Centro Local,5,"",Araputanga (MT); Cáceres (MT),2
+5104526,Ipiranga do Norte,2018,Centro Local,5,"",Sorriso (MT),1
+5104542,Itanhangá,2018,Centro Local,5,"",Sorriso (MT),1
+5104559,Itaúba,2018,Centro Local,5,"",Sinop (MT),1
+5104609,Itiquira,2018,Centro Local,5,"",Rondonópolis (MT),1
+5104807,Jaciara,2018,Centro de Zona A,4A,Arranjo Populacional de Jaciara/MT,Arranjo Populacional de Cuiabá/MT,1
+5104906,Jangada,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5105002,Jauru,2018,Centro Local,5,"",Cáceres (MT),1
+5105101,Juara,2018,Centro de Zona A,4A,"",Sinop (MT),1
+5105150,Juína,2018,Centro Sub-Regional B,3B,"",Arranjo Populacional de Cuiabá/MT,1
+5105176,Juruena,2018,Centro Local,5,"",Juína (MT),1
+5105200,Juscimeira,2018,Centro Local,5,"",Arranjo Populacional de Jaciara/MT,1
+5105234,Lambari D'Oeste,2018,Centro Local,5,"",Cáceres (MT),1
+5105259,Lucas do Rio Verde,2018,Centro Sub-Regional B,3B,"",Arranjo Populacional de Cuiabá/MT,1
+5105309,Luciara,2018,Centro Local,5,"",São Félix do Araguaia (MT),1
+5105507,Vila Bela da Santíssima Trindade,2018,Centro Local,5,"",Pontes e Lacerda (MT),1
+5105580,Marcelândia,2018,Centro Local,5,"",Sinop (MT),1
+5105606,Matupá,2018,Centro Local,5,"",Sinop (MT),1
+5105622,Mirassol D'Oeste,2018,Centro de Zona A,4A,"",Arranjo Populacional de Cuiabá/MT,1
+5105903,Nobres,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5106000,Nortelândia,2018,Centro de Zona B,4B,Arranjo Populacional de Arenápolis - Nortelândia/MT,Arranjo Populacional de Cuiabá/MT,1
+5106109,Nossa Senhora do Livramento,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5106158,Nova Bandeirantes,2018,Centro Local,5,"",Alta Floresta (MT),1
+5106174,Nova Nazaré,2018,Centro Local,5,"",Água Boa (MT),1
+5106182,Nova Lacerda,2018,Centro Local,5,"",Pontes e Lacerda (MT),1
+5106190,Nova Santa Helena,2018,Centro Local,5,"",Colíder (MT),1
+5106208,Nova Brasilândia,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5106216,Nova Canaã do Norte,2018,Centro Local,5,"",Colíder (MT),1
+5106224,Nova Mutum,2018,Centro Sub-Regional B,3B,"",Arranjo Populacional de Cuiabá/MT,1
+5106232,Nova Olímpia,2018,Centro Local,5,"",Tangará da Serra (MT),1
+5106240,Nova Ubiratã,2018,Centro Local,5,"",Sorriso (MT),1
+5106257,Nova Xavantina,2018,Centro de Zona B,4B,"",Arranjo Populacional de Barra do Garças/MT,1
+5106265,Novo Mundo,2018,Centro Local,5,"",Guarantã do Norte (MT),1
+5106273,Novo Horizonte do Norte,2018,Centro Local,5,"",Juara (MT),1
+5106281,Novo São Joaquim,2018,Centro Local,5,"",Arranjo Populacional de Barra do Garças/MT,1
+5106299,Paranaíta,2018,Centro Local,5,"",Alta Floresta (MT),1
+5106307,Paranatinga,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5106315,Novo Santo Antônio,2018,Centro Local,5,"",Bom Jesus do Araguaia (MT); São Félix do Araguaia (MT),2
+5106372,Pedra Preta,2018,Centro Local,5,"",Rondonópolis (MT),1
+5106422,Peixoto de Azevedo,2018,Centro Local,5,"",Sinop (MT),1
+5106455,Planalto da Serra,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5106505,Poconé,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5106653,Pontal do Araguaia,2018,Centro Sub-Regional A,3A,Arranjo Populacional de Barra do Garças/MT,Arranjo Populacional de Cuiabá/MT; Arranjo Populacional de Goiânia/GO,2
+5106703,Ponte Branca,2018,Centro Local,5,"",Arranjo Populacional de Barra do Garças/MT,1
+5106752,Pontes e Lacerda,2018,Centro Sub-Regional B,3B,"",Arranjo Populacional de Cuiabá/MT,1
+5106778,Porto Alegre do Norte,2018,Centro Local,5,"",Confresa (MT),1
+5106802,Porto dos Gaúchos,2018,Centro Local,5,"",Juara (MT),1
+5106828,Porto Esperidião,2018,Centro Local,5,"",Cáceres (MT),1
+5106851,Porto Estrela,2018,Centro Local,5,"",Barra do Bugres (MT),1
+5107008,Poxoréu,2018,Centro Local,5,"",Rondonópolis (MT),1
+5107040,Primavera do Leste,2018,Centro Sub-Regional B,3B,"",Arranjo Populacional de Cuiabá/MT,1
+5107065,Querência,2018,Centro Local,5,"",Arranjo Populacional de Barra do Garças/MT,1
+5107107,São José dos Quatro Marcos,2018,Centro Local,5,"",Cáceres (MT),1
+5107156,Reserva do Cabaçal,2018,Centro Local,5,"",Araputanga (MT); Cáceres (MT),2
+5107180,Ribeirão Cascalheira,2018,Centro Local,5,"",Arranjo Populacional de Barra do Garças/MT,1
+5107198,Ribeirãozinho,2018,Centro Local,5,"",Arranjo Populacional de Barra do Garças/MT,1
+5107206,Rio Branco,2018,Centro Local,5,"",Cáceres (MT),1
+5107248,Santa Carmem,2018,Centro Local,5,"",Sinop (MT),1
+5107263,Santo Afonso,2018,Centro Local,5,"",Arranjo Populacional de Arenápolis - Nortelândia/MT,1
+5107297,São José do Povo,2018,Centro Local,5,"",Rondonópolis (MT),1
+5107305,São José do Rio Claro,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5107354,São José do Xingu,2018,Centro Local,5,"",Confresa (MT),1
+5107404,São Pedro da Cipa,2018,Centro de Zona A,4A,Arranjo Populacional de Jaciara/MT,Arranjo Populacional de Cuiabá/MT,1
+5107578,Rondolândia,2018,Centro Local,5,"",Cacoal (RO),1
+5107602,Rondonópolis,2018,Capital Regional C,2C,"",Arranjo Populacional de Cuiabá/MT,1
+5107701,Rosário Oeste,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5107743,Santa Cruz do Xingu,2018,Centro Local,5,"",Confresa (MT),1
+5107750,Salto do Céu,2018,Centro Local,5,"",Cáceres (MT),1
+5107768,Santa Rita do Trivelato,2018,Centro Local,5,"",Nova Mutum (MT),1
+5107776,Santa Terezinha,2018,Centro Local,5,"",Confresa (MT); Vila Rica (MT),2
+5107792,Santo Antônio do Leste,2018,Centro Local,5,"",Primavera do Leste (MT),1
+5107800,Santo Antônio do Leverger,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5107859,São Félix do Araguaia,2018,Centro de Zona B,4B,"",Arranjo Populacional de Barra do Garças/MT,1
+5107875,Sapezal,2018,Centro de Zona A,4A,"",Tangará da Serra (MT),1
+5107883,Serra Nova Dourada,2018,Centro Local,5,"",Arranjo Populacional de Barra do Garças/MT,1
+5107909,Sinop,2018,Capital Regional C,2C,"",Arranjo Populacional de Cuiabá/MT,1
+5107925,Sorriso,2018,Centro Sub-Regional B,3B,"",Sinop (MT),1
+5107941,Tabaporã,2018,Centro Local,5,"",Sinop (MT),1
+5107958,Tangará da Serra,2018,Centro Sub-Regional A,3A,"",Arranjo Populacional de Cuiabá/MT,1
+5108006,Tapurah,2018,Centro Local,5,"",Lucas do Rio Verde (MT),1
+5108055,Terra Nova do Norte,2018,Centro Local,5,"",Sinop (MT),1
+5108105,Tesouro,2018,Centro Local,5,"",Rondonópolis (MT),1
+5108204,Torixoréu,2018,Centro Local,5,Arranjo Populacional de Torixoréu/MT - Baliza/GO,Arranjo Populacional de Barra do Garças/MT,1
+5108303,União do Sul,2018,Centro Local,5,"",Sinop (MT),1
+5108352,Vale de São Domingos,2018,Centro Local,5,"",Pontes e Lacerda (MT),1
+5108402,Várzea Grande,2018,Capital Regional A,2A,Arranjo Populacional de Cuiabá/MT,Arranjo Populacional de Brasília/DF,1
+5108501,Vera,2018,Centro Local,5,"",Sinop (MT),1
+5108600,Vila Rica,2018,Centro de Zona B,4B,"",Palmas (TO),1
+5108808,Nova Guarita,2018,Centro Local,5,"",Sinop (MT),1
+5108857,Nova Marilândia,2018,Centro Local,5,"",Arranjo Populacional de Arenápolis - Nortelândia/MT,1
+5108907,Nova Maringá,2018,Centro Local,5,"",Arranjo Populacional de Cuiabá/MT,1
+5108956,Nova Monte Verde,2018,Centro Local,5,"",Alta Floresta (MT),1

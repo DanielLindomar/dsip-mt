@@ -1,0 +1,27 @@
+arquivo,variavel,indicador,ja_diz,substitui,nota
+d1_credito_rural.csv,ano,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"No crédito rural, 2025 cobre apenas janeiro a agosto."
+d1_credito_rural.csv,credito_rural_brl,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+d1_credito_rural.csv,n_operacoes,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+d1_credito_rural.csv,area_financiada_ha,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+d1_credito_rural.csv,ticket_medio,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+d1_credito_rural.csv,sh_custeio_pct,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+d1_credito_rural.csv,sh_investimento_pct,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+d1_credito_rural.csv,sh_comercializacao_pct,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+d1_credito_rural.csv,sh_outros_pct,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+d1_credito_rural.csv,sh_familiar_pct,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+d1_credito_rural.csv,n_operacoes_por_1000_hab,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+painel_municipios_mt.csv,credito_rural_brl,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+painel_municipios_mt.csv,n_operacoes_credito,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+painel_pantanal_norte.csv,credito_rural_brl,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+painel_pantanal_norte.csv,n_operacoes_credito,credito_real_brl,janeiro a agosto|jan[–-]ago,0,"Em 2025, cobre apenas janeiro a agosto e não se compara com os anos completos."
+d1_credito_rural.csv,credito_real_brl,credito_real_brl,2025|janeiro a agosto|jan[–-]ago,0,"Vazio em 2025, ano com registros de janeiro a agosto."
+d1_credito_rural.csv,ticket_medio_real,credito_real_brl,2025|janeiro a agosto|jan[–-]ago,0,"Vazio em 2025, ano com registros de janeiro a agosto."
+d1_credito_rural.csv,var_credito_pct,credito_real_brl,2025|janeiro a agosto|jan[–-]ago,0,"Vazio em 2025, ano com registros de janeiro a agosto."
+d3_idhm.csv,idhm,idhm,metodologia,0,As edições anteriores a {ano_min} seguem outra metodologia do índice e não se comparam com as seguintes.
+d3_idhm.csv,classifica_idhm,idhm,metodologia,0,As edições anteriores a {ano_min} seguem outra metodologia do índice e não se comparam com as seguintes.
+d3_idhm.csv,taxa_pobreza_pct,,[Vv]ulner|VULNER,1,"Proporção de vulneráveis à pobreza: percentual de pessoas com renda domiciliar per capita de até R$ 255 por mês, a preços de agosto de 2010 (meio salário mínimo). Inclui os pobres (até R$ 140) e não equivale à taxa de pobreza. Atlas do Desenvolvimento Humano, série ADH_PPOB do Ipeadata; disponível nos anos de Censo, até 2010."
+d3_painel_psdm.csv,taxa_pobreza_pct,,[Vv]ulner|VULNER,1,"Proporção de vulneráveis à pobreza: percentual de pessoas com renda domiciliar per capita de até R$ 255 por mês, a preços de agosto de 2010 (meio salário mínimo). Inclui os pobres (até R$ 140) e não equivale à taxa de pobreza. Atlas do Desenvolvimento Humano, série ADH_PPOB do Ipeadata; disponível nos anos de Censo, até 2010."
+painel_municipios_mt.csv,taxa_pobreza_pct,,[Vv]ulner|VULNER,1,"Proporção de vulneráveis à pobreza: percentual de pessoas com renda domiciliar per capita de até R$ 255 por mês, a preços de agosto de 2010 (meio salário mínimo). Inclui os pobres (até R$ 140) e não equivale à taxa de pobreza. Atlas do Desenvolvimento Humano, série ADH_PPOB do Ipeadata; disponível nos anos de Censo, até 2010."
+painel_pantanal_norte.csv,taxa_pobreza_pct,,[Vv]ulner|VULNER,1,"Proporção de vulneráveis à pobreza: percentual de pessoas com renda domiciliar per capita de até R$ 255 por mês, a preços de agosto de 2010 (meio salário mínimo). Inclui os pobres (até R$ 140) e não equivale à taxa de pobreza. Atlas do Desenvolvimento Humano, série ADH_PPOB do Ipeadata; disponível nos anos de Censo, até 2010."
+sebrae_turismo_cadastur.csv,empresas_cadastur,,trimestre,0,Cada prestador conta uma só vez no ano; o ano com mais trimestres informados na fonte pode reunir mais prestadores.
+d5_rodovias.csv,perc_pavimentado,,[Zz]ero|0 km|sem malha mapeada,0,"No município sem rodovia dessas classes no mapa (km_total igual a zero), o valor zero não é um percentual observado."

@@ -7,11 +7,7 @@ toc: false
 ```{r}
 #| include: false
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
-soma_pn <- function(id) {
-  a <- ULT$ano_ref$ano_ref[ULT$ano_ref$indicador == id]
-  s <- SER[SER$indicador == id & SER$ano == a & SER$id_municipio %in% PN, ]
-  list(v = sum(s$valor), ano = a)
-}
+soma_pn <- function(id) { s <- resumo_ind(id, PN[1]); stopifnot(s$n_pn == 13); list(v = s$soma_pn, ano = s$ano_ref) }
 k <- function(rotulo, valor, meta) div(class = "kpi", div(class = "kpi-rotulo", rotulo),
                                        div(class = "kpi-valor", valor), div(class = "kpi-meta", meta))
 pop <- soma_pn("populacao"); pib <- soma_pn("pib_real"); emp <- soma_pn("empregos_formais")
@@ -32,7 +28,7 @@ div(class = "atalhos",
                   lapply(seq_len(nrow(M13)), function(j) tags$option(value = paste0("municipios/", M13$slug[j], ".html"), M13$municipio[j])))),
   div(tags$label(`for` = "ir-ind", "Ir para um indicador"),
       tags$select(id = "ir-ind", class = "form-select", onchange = "if (this.value) window.location = this.value",
-                  tags$option(value = "", "Escolha um dos 89 indicadores…"),
+                  tags$option(value = "", sprintf("Escolha um dos %d indicadores…", nrow(IND))),
                   lapply(split(IND, IND$dim), function(g) tags$optgroup(label = paste(g$dim[1], "·", DIMS[[g$dim[1]]]),
                     lapply(seq_len(nrow(g)), function(j) tags$option(value = paste0("indicadores/", g$id[j], ".html"), g$rotulo[j])))))))
 ```
@@ -45,7 +41,7 @@ div(class = "kpi-grade",
   k("População", fmt_valor(pop$v, "int"), paste("habitantes ·", pop$ano)),
   k("PIB real", fmt_valor(pib$v, "brl_mil"), paste("reais de 2024 ·", pib$ano)),
   k("Empregos formais", fmt_valor(emp$v, "int"), paste("vínculos em 31/12 ·", emp$ano)),
-  k("Exportações", fmt_valor(exp$v, "usd"), paste("US$ correntes (FOB) ·", exp$ano)),
+  k("Exportações de empresas sediadas", fmt_valor(exp$v, "usd"), paste("US$ correntes (FOB) ·", exp$ano)),
   k("Rebanho bovino", fmt_valor(reb$v, "int"), paste("cabeças ·", reb$ano)))
 ```
 
@@ -60,7 +56,7 @@ mapa_municipio(NULL, altura = 400, prefixo = "municipios/")
 ```{=html}
 <div class="cartoes">
   <a class="cartao" href="municipios/index.html"><h4>Municípios</h4><p>Perfil de cada um dos 13 municípios: indicadores das seis dimensões, comparação com o Pantanal Norte e Mato Grosso, FOFA municipal e ficha em PDF.</p></a>
-  <a class="cartao" href="indicadores/index.html"><h4>Indicadores</h4><p>Os 89 indicadores com mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e evolução no tempo.</p></a>
+  <a class="cartao" href="indicadores/index.html"><h4>Indicadores</h4><p>Os indicadores com mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e evolução no tempo.</p></a>
   <a class="cartao" href="dimensoes/d1.html"><h4>Dimensões</h4><p>Principais resultados, figuras e ressalvas dos seis Relatórios Parciais I (D1 a D6).</p></a>
   <a class="cartao" href="revisao/index.html"><h4>Revisão de literatura</h4><p>Matrizes FOFA das cinco áreas-chave, FOFA municipal, matrizes complementares e estudos dos corpora.</p></a>
   <a class="cartao" href="dados/index.html"><h4>Dados</h4><p>Explorador de indicadores para os 141 municípios de MT e download das bases tratadas com dicionários.</p></a>
@@ -71,19 +67,19 @@ mapa_municipio(NULL, altura = 400, prefixo = "municipios/")
 
 ## Novidades
 
+- **29/12/2026** — Atualização das bases tratadas e das séries, que alcançam 2024, 2025 ou 2026, conforme a fonte, e inclusão de `r sum(IND$origem %in% "compl")` indicadores de fontes oficiais nas seis dimensões, identificados pelo selo COMPL e reunidos por tema com os demais. As medianas, os extremos e as posições passam a considerar apenas os municípios com dado no ano de referência, e o número de municípios acompanha cada mediana. As séries com ano parcial terminam no último ano completo, conforme a [tabela de anos por indicador](dados/index.qmd#anos-exibidos). As agências bancárias passam a ter por fonte a Estatística Bancária Mensal (ESTBAN) do Banco Central, na posição de dezembro, e inclui-se o indicador de imóveis do Cadastro Ambiental Rural com análise registrada. O acesso domiciliar à energia elétrica (Censo 2010) deixa de integrar o conjunto de indicadores, e os leitos de hospedagem do CadasTur passam a ser apresentados em uma única posição trimestral. As bases complementares, com dicionário, fonte e licença de cada variável, constam da página [Dados](dados/index.qmd).
+
 - **23/12/2026** — Inclusão de 17 indicadores calculados pela equipe do projeto no Google Earth Engine para os 141 municípios de Mato Grosso, identificados pelo selo GEE. Na [dimensão ambiental](dimensoes/d4.qmd#agua-fogo), acrescentam-se área queimada, recorrência do fogo, vegetação nativa queimada, superfície de água, corpos naturais e reservatórios, e chuva; na [econômica](dimensoes/d1.qmd#uso-terra), pastagem, lavoura, vigor da pastagem, mineração e luzes noturnas; e, na [sociodemográfica](dimensoes/d3.qmd#ar-acesso), material particulado fino e tempo de viagem até unidades de saúde. As séries, que em sua maioria se estendem de 1985 a 2025, são dados complementares e não alteram os Relatórios Parciais I; as bases, os *scripts* e o registro de proveniência constam da página [Dados](dados/index.qmd).
 
-- **01/12/2026** — Correção da descrição da triagem na seção de revisão de literatura: a triagem por título e por resumo foi assistida por inteligência artificial (dois julgadores independentes, implementados como execuções de um modelo de linguagem, com desempate), e a lista final de estudos foi validada pela coordenação. O texto anterior mencionava apenas "dois avaliadores independentes".
+- **01/12/2026** — Detalhamento da triagem na seção de revisão de literatura: a triagem por título e por resumo foi assistida por inteligência artificial (dois julgadores independentes, implementados como execuções de um modelo de linguagem, com desempate), e a lista final de estudos foi validada pela coordenação.
 
 - **01/12/2026** — Publicação da [análise bibliométrica do corpus bilíngue sobre o Pantanal](revisao/bibliometria.qmd), de autoria de Ernandes Sobreira Oliveira Junior: auditoria das expressões de busca do Protocolo 1, sobreposição entre as cinco áreas-chave e efeito do idioma de publicação sobre as citações, em 8.690 trabalhos recuperados no OpenAlex. O documento técnico e o método de extração constam da Biblioteca, e as bases do corpus encontram-se disponíveis para *download*.
 
-- **26/11/2026** — Correção de seis problemas das bases da Fase I, refletida nos relatórios, nas planilhas e neste *site*: a pesca do D1, que estava contada em dobro; a redação sobre a Indicação Geográfica "Pantanal" no D2; os leitos e a cobertura de saúde suplementar do D3; os focos de calor de 2023–2024 do D4, que passam a considerar apenas o satélite de referência do INPE; e o Fundo de Participação dos Municípios (FPM) do D6, sem a dupla contagem de 2022–2023. As séries de focos de calor (até 2024) e de dependência do FPM (até 2023) voltam a ser exibidas por inteiro. As tipologias municipais da revisão de literatura foram recalculadas com as bases corrigidas, sem mudança no status dos municípios; na área ambiental, Lambari D'Oeste e Rondonópolis passam ao grupo de conversão agropecuária consolidada.
+- **26/11/2026** — Atualização de bases da Fase I e dos relatórios correspondentes, referentes à pesca (D1), à Indicação Geográfica "Pantanal" (D2), aos leitos e à saúde suplementar (D3), aos focos de calor do satélite de referência do INPE (D4) e ao Fundo de Participação dos Municípios (D6). As tipologias municipais da revisão de literatura foram recalculadas com essas bases.
 
 - **23/10/2026** — Revisão dos textos do *site* segundo as convenções da escrita científica (registro impessoal, prosa contínua e indicação explícita de fontes e procedimentos).
 
-- **16/10/2026** — Correção das séries de densidade de focos de calor, que passam a terminar em 2022, e de dependência do Fundo de Participação dos Municípios (FPM), que passam a terminar em 2021. Nos anos posteriores, as bases da Fase I apresentam quebra de série — mudança de escala dos focos em 2023–2024 e de classificação do FPM em 2022 —, identificada no *site* elaborado por Cleiton Franco; tais anos serão reincorporados após a correção das bases.
-
-- **07/10/2026** — Versão 0.4: publicação da revisão de literatura das cinco áreas-chave (econômica, infraestrutura, setor público, sociodemográfica e ambiental), com a matriz FOFA, a matriz complementar e a FOFA municipal de cada área; inclusão da FOFA das cinco áreas nos perfis municipais; reunião dos estudos dos cinco *corpora* em uma única tabela, com filtro por área; disponibilização dos relatórios (RSE) das cinco áreas na Biblioteca; e correção do dicionário do D1 e da licença do MapBiomas, conforme a errata da Fase I de 01/10/2026.
+- **07/10/2026** — Versão 0.4: publicação da revisão de literatura das cinco áreas-chave (econômica, infraestrutura, setor público, sociodemográfica e ambiental), com a matriz FOFA, a matriz complementar e a FOFA municipal de cada área; inclusão da FOFA das cinco áreas nos perfis municipais; reunião dos estudos dos cinco *corpora* em uma única tabela, com filtro por área; e disponibilização dos relatórios (RSE) das cinco áreas na Biblioteca.
 
 - **30/09/2026** — Versão 0.3: inclusão de 17 indicadores complementares do Observatório Sebrae (turismo, conectividade, empresas ativas, agências bancárias, homicídios, ocupação no Censo 2022 e ISDEL), exibição dos valores dos gráficos mediante passagem do cursor ou toque e redução do volume dos mapas.
 

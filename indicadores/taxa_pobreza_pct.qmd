@@ -1,6 +1,6 @@
 ---
-title: "População em situação de pobreza"
-description: "D3 — %. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+title: "População vulnerável à pobreza"
+description: "D3 — %. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
 toc: false
 page-layout: full
 ---

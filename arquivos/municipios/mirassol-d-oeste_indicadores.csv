@@ -25,18 +25,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2023,15.53
 5105622,Mirassol D'Oeste,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2024,18.94
 5105622,Mirassol D'Oeste,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2025,16.64
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2013,14315924.31
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2014,26091070.79
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2015,19379668.86
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2016,17503695.94
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2017,24310289.5
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2018,34558569.95
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2019,17032524.26
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2020,24335633.92
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2021,33923531.95
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2022,16204581.71
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2023,27594839.52
-5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2024,23974796.45
+5105622,Mirassol D'Oeste,D1,agricultura_familiar,Estabelecimentos da agricultura familiar,% dos estabelecimentos,2017,79.28
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2002,41.58
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2003,61.74
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2004,181.3
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2005,99.55
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2006,45.37
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2007,211.3
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2008,139.57
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2009,250.85
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2010,154.65
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2011,527.48
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2012,703.62
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2013,1011.31
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2014,811.34
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2015,184.9
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2016,273.89
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2017,228.6
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2018,254.19
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2019,332.95
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2020,260.93
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2021,497.11
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2022,148.17
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2023,146.25
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2024,153.2
+5105622,Mirassol D'Oeste,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2025,497.13
+5105622,Mirassol D'Oeste,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2022,37174.39
+5105622,Mirassol D'Oeste,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2023,1688.46
+5105622,Mirassol D'Oeste,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2024,33861.12
+5105622,Mirassol D'Oeste,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2025,46788.81
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2013,14315924.31
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2014,26091070.79
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2015,19379668.86
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2016,17503695.94
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2017,24310289.5
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2018,34558569.95
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2019,17032524.26
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2020,24335633.92
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2021,33923531.95
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2022,16204581.71
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2023,27594839.52
+5105622,Mirassol D'Oeste,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2024,23974796.45
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2013,41100669.06
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2014,43009177.42
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2015,37674763.38
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2016,25884432.82
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2017,40694750.02
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2018,64576495.78
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2019,50337648.09
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2020,53051421.64
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2021,65368079.34
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2022,31733170.17
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2023,74937343.85
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2024,46803452.4
+5105622,Mirassol D'Oeste,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2025,72779769.62
 5105622,Mirassol D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2000,2281
 5105622,Mirassol D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2001,2484
 5105622,Mirassol D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2002,2832
@@ -62,24 +104,25 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2022,7897
 5105622,Mirassol D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2023,6070
 5105622,Mirassol D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2024,6235
+5105622,Mirassol D'Oeste,D1,empregos_formais,Empregos formais,vínculos em 31/12,2025,6467
 5105622,Mirassol D'Oeste,D1,empresas_ativas,Empresas ativas (CNPJ),estabelecimentos ativos,2026,3115
 5105622,Mirassol D'Oeste,D1,empresas_ativas_por_1000_hab,Empresas ativas por mil habitantes,por 1.000 hab.,2026,112.7
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2006,24.93
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2007,23.15
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2008,24.33
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2009,25.42
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2010,28.22
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2011,27.85
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2012,29.05
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2013,28.88
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2014,29.02
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2015,29.96
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2016,30.87
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2017,28.99
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2018,27.27
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,27.43
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,30.46
-5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,32.17
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2006,24.93
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2007,23.15
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2008,24.33
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2009,25.42
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2010,28.22
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2011,27.85
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2012,29.05
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2013,28.88
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2014,29.02
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2015,29.96
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2016,30.87
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2017,28.99
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2018,27.27
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2019,27.43
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2020,30.46
+5105622,Mirassol D'Oeste,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2021,32.17
 5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1985,0.096
 5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1986,0.1059
 5105622,Mirassol D'Oeste,D1,lavoura_pct,Lavoura (% do território),%,1987,0.4346
@@ -175,22 +218,23 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2023,0.0215
 5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2024,0.0215
 5105622,Mirassol D'Oeste,D1,mineracao_km2,Área de mineração,km²,2025,0.0215
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2006,564
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2007,568
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2008,617
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2009,651
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2010,714
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2011,710
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2012,746
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2013,751
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2014,760
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2015,790
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2016,821
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2017,776
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2018,751
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2019,761
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2020,851
-5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas formais,empresas,2021,905
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2006,564
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2007,568
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2008,617
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2009,651
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2010,714
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2011,710
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2012,746
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2013,751
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2014,760
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2015,790
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2016,821
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2017,776
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2018,751
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2019,761
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2020,851
+5105622,Mirassol D'Oeste,D1,numero_empresas,Empresas e outras organizações formais,organizações,2021,905
+5105622,Mirassol D'Oeste,D1,orientacao_tecnica,Estabelecimentos com orientação técnica,% dos estabelecimentos,2017,8.78
 5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,57.3989
 5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,57.8148
 5105622,Mirassol D'Oeste,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,53.5806
@@ -277,6 +321,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2022,10.1177662403444
 5105622,Mirassol D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2023,17.6771004942339
 5105622,Mirassol D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2024,18.2197273456295
+5105622,Mirassol D'Oeste,D1,perc_superior,Empregados formais com ensino superior,%,2025,17.9836090923
 5105622,Mirassol D'Oeste,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2002,53
 5105622,Mirassol D'Oeste,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2003,51.5
 5105622,Mirassol D'Oeste,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2004,60.4
@@ -343,6 +388,19 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2021,35290.6
 5105622,Mirassol D'Oeste,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2022,41916.64
 5105622,Mirassol D'Oeste,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2023,45205.94
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2013,9.17
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2014,13.82
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2015,17.89
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2016,23.88
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2017,20.83
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2018,16.7
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2019,14.94
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2020,20.81
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2021,16.18
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2022,40.02
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2023,17
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2024,24.57
+5105622,Mirassol D'Oeste,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2025,14.68
 5105622,Mirassol D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2000,99496
 5105622,Mirassol D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2001,111777
 5105622,Mirassol D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2002,131780
@@ -368,48 +426,53 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2022,186438
 5105622,Mirassol D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2023,188979
 5105622,Mirassol D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2024,180151
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2002,1502.25
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2003,1507.55
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2004,1593.46
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2005,1646.27
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2006,1840.48
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2007,1945.87
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2008,1973.98
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2009,2103.63
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2010,2223.58
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2011,2322.1
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2012,2453.28
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2013,2513.33
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2014,2644.55
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2015,2575.31
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2016,2692.41
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2017,2887.6
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2018,2860.8
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2019,2824.47
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2020,2714.48
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2021,2408.32
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2022,2525.24
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2023,2880.79
-5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2024,2941.97
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2007,413
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2008,506
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2009,312
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2010,123
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2011,289
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2012,314
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2013,259
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2014,-310
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2015,-1472
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2016,-200
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2017,741
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2018,228
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2019,315
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2020,106
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2021,306
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2022,1348
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2023,969
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2024,161
-5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2025,818
+5105622,Mirassol D'Oeste,D1,rebanho_bovino,Rebanho bovino,cabeças,2025,186496
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2000,1611.35
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2001,1614.89
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2002,1509.19
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2003,1508.11
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2004,1595.45
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2005,1654.84
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2006,1861.25
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2007,1975.99
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2008,1999.19
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2009,2129.63
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2010,2255.84
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2011,2348.75
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2012,2482.16
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2013,2557.19
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2014,2698.97
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2015,2658.03
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2016,2805.43
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2017,2975.62
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2018,2934.68
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2019,2914.33
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2020,2816.32
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2021,2522.92
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2022,2610.22
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2023,3020.1
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2024,3099.05
+5105622,Mirassol D'Oeste,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2025,3270.44
+5105622,Mirassol D'Oeste,D1,rend_trabalho,Rendimento médio do trabalho,R$ de dezembro de 2024 por mês,2022,2718.24
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2007,413
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2008,506
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2009,312
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2010,123
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2011,289
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2012,314
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2013,259
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2014,-310
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2015,-1472
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2016,-200
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2017,741
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2018,228
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2019,315
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2020,106
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2021,306
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2022,1348
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2023,969
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2024,161
+5105622,Mirassol D'Oeste,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2025,613
 5105622,Mirassol D'Oeste,D1,sh_adespss_va,Participação da administração pública no VAB,%,2002,32.96
 5105622,Mirassol D'Oeste,D1,sh_adespss_va,Participação da administração pública no VAB,%,2003,27.24
 5105622,Mirassol D'Oeste,D1,sh_adespss_va,Participação da administração pública no VAB,%,2004,22.1
@@ -491,32 +554,40 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D1,sh_serv_va,Participação dos serviços no VAB,%,2019,39.54
 5105622,Mirassol D'Oeste,D1,sh_serv_va,Participação dos serviços no VAB,%,2020,40.36
 5105622,Mirassol D'Oeste,D1,sh_serv_va,Participação dos serviços no VAB,%,2021,40.06
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,33377.85
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,70603.94
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,92576.78
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,85583.49
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,140756.73
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,105999.5
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,187281.41
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,158416.2
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,136769.24
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,151900.51
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,158213.97
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,170576.56
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,141554.46
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,164782.4
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,145915.66
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,117518.43
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,131581.54
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,223626.65
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,177369.02
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,190797.86
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,162556.85
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,201533.64
-5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,261894.01
-5105622,Mirassol D'Oeste,D2,area_protegida_total_ha,Área protegida (UC + TI),hectares,2019,0
+5105622,Mirassol D'Oeste,D1,trabalho_sem_registro,Trabalho sem registro,% dos ocupados,2022,33.97
+5105622,Mirassol D'Oeste,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2022,0.3246
+5105622,Mirassol D'Oeste,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2023,0.3383
+5105622,Mirassol D'Oeste,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2024,0.492
+5105622,Mirassol D'Oeste,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2025,0.3635
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2000,32059.96
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2001,29049.9
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,25620.97
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,46053.42
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,62023.38
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,59373.48
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,84131.67
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,67285.51
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,108943.16
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,97086.05
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,82993.74
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,100156.18
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,104196.54
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,104296.58
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,86231.75
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,97162.8
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,84971.71
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,70588.31
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,77804.36
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,123645.37
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,102060.13
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,109537.3
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,97123.45
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,102337.39
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,131659.01
+5105622,Mirassol D'Oeste,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2025,119997.23
+5105622,Mirassol D'Oeste,D2,area_protegida_total_ha,Área protegida (UC e TI),hectares,2026,0
+5105622,Mirassol D'Oeste,D2,assentamentos,Projetos de assentamento,projetos,2026,7
 5105622,Mirassol D'Oeste,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2017,33
-5105622,Mirassol D'Oeste,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2019,32
 5105622,Mirassol D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2017,5
 5105622,Mirassol D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2020,8
 5105622,Mirassol D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2021,10
@@ -524,122 +595,165 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2023,4
 5105622,Mirassol D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2024,9
 5105622,Mirassol D'Oeste,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2025,9
-5105622,Mirassol D'Oeste,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2017,512
-5105622,Mirassol D'Oeste,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2020,289
-5105622,Mirassol D'Oeste,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2021,315
-5105622,Mirassol D'Oeste,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2022,908
-5105622,Mirassol D'Oeste,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2023,187
-5105622,Mirassol D'Oeste,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2024,321
-5105622,Mirassol D'Oeste,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2025,210
-5105622,Mirassol D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2017,19.13
-5105622,Mirassol D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2020,10.34
-5105622,Mirassol D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2021,11.2
-5105622,Mirassol D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2022,33.9
-5105622,Mirassol D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2023,6.98
-5105622,Mirassol D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2024,11.67
-5105622,Mirassol D'Oeste,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2025,7.6
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2000,6
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2001,2
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2002,3
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2003,6
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2004,15
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2005,20
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2006,19
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2007,15
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2008,2
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2009,1
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2010,0
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2011,2
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2012,2
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2013,1
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2014,10
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2015,27
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2016,0
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2017,20
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2018,25
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2019,42
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2020,32
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2021,25
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2022,35
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2023,39
-5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações,países,2024,41
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2002,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2003,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2004,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2005,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2006,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2007,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2008,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2009,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2010,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2011,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2012,0
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2013,5192939
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2014,2035845
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2015,595702
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2016,2151641
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2017,307757
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2018,1044882
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2019,1000065
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2020,1065050
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2021,1415699
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2022,1154968
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2023,226299
-5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2024,888000
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2002,482294
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2003,496648
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2004,636766
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2005,890935
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2006,691052
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2007,902309
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2008,1111893
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2009,2397027
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2010,2021679
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2011,2599389
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2012,2433969
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2013,7760610
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2014,3300377
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2015,1667652
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2016,4863682
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2017,2840609
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2018,2054842
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2019,2187308
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2020,4910643
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2021,4892794
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2022,4356935
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2023,3161903
-5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2024,1424000
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2000,992907
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2001,469541
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2002,1013462
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2003,1464244
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2004,8365249
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2005,6116726
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2006,13475697
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2007,10323187
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2008,587573
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2009,2961
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2010,0
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2011,204281
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2012,159439
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2013,904503
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2014,6475720
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2015,52572573
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2016,0
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2017,45826634
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2018,90184785
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2019,93013397
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2020,84025520
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2021,24856388
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2022,107977034
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2023,111653862
-5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2024,184175231
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2013,11633
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2014,12143
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2015,12743
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2016,9015
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2017,10207
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2018,9169
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2019,8044
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2020,6701
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2021,6149
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2022,6209
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2023,7397
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2024,6234
+5105622,Mirassol D'Oeste,D2,leite_mil_l,Produção de leite,mil litros,2025,4930
+5105622,Mirassol D'Oeste,D2,leitos_hospedagem,Leitos em meios de hospedagem,leitos,2026,135
+5105622,Mirassol D'Oeste,D2,leitos_hospedagem_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2026,4.86
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2013,500
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2014,1000
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2015,0
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2016,0
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2017,0
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2018,0
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2019,0
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2020,84
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2021,77
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2022,675
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2023,2475
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2024,2325
+5105622,Mirassol D'Oeste,D2,mel_kg,Produção de mel de abelha,kg,2025,1775
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2000,6
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2001,2
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2002,3
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2003,6
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2004,15
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2005,20
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2006,19
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2007,15
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2008,2
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2009,1
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2010,0
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2011,2
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2012,2
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2013,1
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2014,10
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2015,27
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2016,0
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2017,20
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2018,25
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2019,42
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2020,32
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2021,25
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2022,35
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2023,39
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2024,41
+5105622,Mirassol D'Oeste,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2025,46
+5105622,Mirassol D'Oeste,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2022,5.71
+5105622,Mirassol D'Oeste,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2023,6.5
+5105622,Mirassol D'Oeste,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2024,6.87
+5105622,Mirassol D'Oeste,D2,organicos,Produtores orgânicos cadastrados,produtores,2026,26
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2013,250077
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2014,145440
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2015,35480
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2016,112500
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2017,16593
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2018,70000
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2019,70000
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2020,1e+05
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2021,1e+05
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2022,93000
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2023,17100
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2024,70081
+5105622,Mirassol D'Oeste,D2,peixes_kg,Produção de peixes de cultivo,kg,2025,237413
+5105622,Mirassol D'Oeste,D2,pescadores_1000,Pescadores com registro,por 1.000 hab.,2025,7.635
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2013,5192939
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2014,2035845
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2015,595702
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2016,2151641
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2017,307757
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2018,1044882
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2019,1000065
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2020,1065050
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2021,1415699
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2022,1154968
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2023,226299
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2024,888000
+5105622,Mirassol D'Oeste,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2025,3091499
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2013,7760610
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2014,3300377
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2015,1667652
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2016,4863682
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2017,2840609
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2018,2054842
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2019,2187308
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2020,4910643
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2021,4892794
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2022,4356935
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2023,3161903
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2024,1424000
+5105622,Mirassol D'Oeste,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2025,3584291
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2000,992907
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2001,469541
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2002,1013462
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2003,1464244
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2004,8365249
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2005,6116726
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2006,13475697
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2007,10323187
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2008,587573
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2009,2961
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2010,0
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2011,204281
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2012,159439
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2013,904503
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2014,6475720
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2015,52572573
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2016,0
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2017,45826634
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2018,90184785
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2019,93013397
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2020,84025520
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2021,24856388
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2022,107977034
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2023,111653862
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2024,184072287
+5105622,Mirassol D'Oeste,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2025,228622860
 5105622,Mirassol D'Oeste,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2017,8406
-5105622,Mirassol D'Oeste,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2019,8406
+5105622,Mirassol D'Oeste,D3,analfabetismo,Analfabetismo,% das pessoas de 15 anos ou mais,2022,8.08
+5105622,Mirassol D'Oeste,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2023,28.47
+5105622,Mirassol D'Oeste,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2024,23.95
+5105622,Mirassol D'Oeste,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2025,22.06
 5105622,Mirassol D'Oeste,D3,cagr_pop_2010_2025,Crescimento populacional 2010–2025,% ao ano,2025,0.59
+5105622,Mirassol D'Oeste,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2022,87.08
+5105622,Mirassol D'Oeste,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2023,91.47
+5105622,Mirassol D'Oeste,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2024,91.47
+5105622,Mirassol D'Oeste,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2025,89.06
+5105622,Mirassol D'Oeste,D3,creche_0a3,Crianças de 0 a 3 anos na escola ou creche,%,2022,41.76
+5105622,Mirassol D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2018,193.32
+5105622,Mirassol D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2019,210.36
+5105622,Mirassol D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2020,235.03
+5105622,Mirassol D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2021,460.47
+5105622,Mirassol D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2022,526.29
+5105622,Mirassol D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2023,574.3
+5105622,Mirassol D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2024,820.96
+5105622,Mirassol D'Oeste,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2025,893.66
+5105622,Mirassol D'Oeste,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2010,37.72
+5105622,Mirassol D'Oeste,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2022,66.79
+5105622,Mirassol D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2019,58.82
+5105622,Mirassol D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2020,70.59
+5105622,Mirassol D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2021,70.59
+5105622,Mirassol D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2022,68.75
+5105622,Mirassol D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2023,73.33
+5105622,Mirassol D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2024,73.33
+5105622,Mirassol D'Oeste,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2025,80
 5105622,Mirassol D'Oeste,D3,gini,Índice de Gini,índice 0–1,1991,0.57
 5105622,Mirassol D'Oeste,D3,gini,Índice de Gini,índice 0–1,2000,0.59
 5105622,Mirassol D'Oeste,D3,gini,Índice de Gini,índice 0–1,2010,0.55
+5105622,Mirassol D'Oeste,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2019,207.21
+5105622,Mirassol D'Oeste,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2022,54.31
+5105622,Mirassol D'Oeste,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2025,111.07
+5105622,Mirassol D'Oeste,D3,icsap,Internações por condições sensíveis à atenção primária,% das internações,2025,16.77
 5105622,Mirassol D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2005,3.2
 5105622,Mirassol D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2007,3.7
 5105622,Mirassol D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2009,4.3
@@ -650,6 +764,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2019,4.6
 5105622,Mirassol D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2021,4.9
 5105622,Mirassol D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2023,5
+5105622,Mirassol D'Oeste,D3,ideb_finais,IDEB — anos finais,índice 0–10,2025,5.2
 5105622,Mirassol D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2005,3.5
 5105622,Mirassol D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2007,4.4
 5105622,Mirassol D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2009,5.4
@@ -660,14 +775,58 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2019,5.7
 5105622,Mirassol D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2021,5.4
 5105622,Mirassol D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2023,6
-5105622,Mirassol D'Oeste,D3,idhm,IDHM,índice 0–1,1980,0.508
-5105622,Mirassol D'Oeste,D3,idhm,IDHM,índice 0–1,1991,0.69
+5105622,Mirassol D'Oeste,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2025,6
+5105622,Mirassol D'Oeste,D3,idhm,IDHM,índice 0–1,1991,0.442
 5105622,Mirassol D'Oeste,D3,idhm,IDHM,índice 0–1,2000,0.582
 5105622,Mirassol D'Oeste,D3,idhm,IDHM,índice 0–1,2010,0.704
 5105622,Mirassol D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2010,2.02
 5105622,Mirassol D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2015,1.48
 5105622,Mirassol D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2020,2.43
 5105622,Mirassol D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2023,2.65
+5105622,Mirassol D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2024,2.58
+5105622,Mirassol D'Oeste,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2025,2.57
+5105622,Mirassol D'Oeste,D3,leitos_uti,Leitos de UTI,leitos,2015,0
+5105622,Mirassol D'Oeste,D3,leitos_uti,Leitos de UTI,leitos,2020,0
+5105622,Mirassol D'Oeste,D3,leitos_uti,Leitos de UTI,leitos,2023,0
+5105622,Mirassol D'Oeste,D3,leitos_uti,Leitos de UTI,leitos,2024,0
+5105622,Mirassol D'Oeste,D3,leitos_uti,Leitos de UTI,leitos,2025,0
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2000,31.94
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2001,34.22
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2002,28.18
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2003,28.37
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2004,28.61
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2005,25.42
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2006,29.67
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2007,25.67
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2008,25.12
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2009,20.16
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2010,23.5
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2011,20.6
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2012,21.6
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2013,19.95
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2014,19.44
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2015,19.25
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2016,18.73
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2017,17.16
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2018,17.04
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2019,14.54
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2020,16.5
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2021,19.55
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2022,15.26
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2023,15.42
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2024,12
+5105622,Mirassol D'Oeste,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2025,10.64
+5105622,Mirassol D'Oeste,D3,medicos_mil,Médicos,por 1.000 hab.,2015,0.72
+5105622,Mirassol D'Oeste,D3,medicos_mil,Médicos,por 1.000 hab.,2020,1.04
+5105622,Mirassol D'Oeste,D3,medicos_mil,Médicos,por 1.000 hab.,2023,1.34
+5105622,Mirassol D'Oeste,D3,medicos_mil,Médicos,por 1.000 hab.,2024,1.38
+5105622,Mirassol D'Oeste,D3,medicos_mil,Médicos,por 1.000 hab.,2025,1.3
+5105622,Mirassol D'Oeste,D3,moradias_mcmv,"Moradias subsidiadas do Minha Casa, Minha Vida",por 1.000 domicílios,2026,11.25
+5105622,Mirassol D'Oeste,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2019,273.2
+5105622,Mirassol D'Oeste,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2022,266.8
+5105622,Mirassol D'Oeste,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2025,246.7
+5105622,Mirassol D'Oeste,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2022,29
+5105622,Mirassol D'Oeste,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2025,64.7
 5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2013,7.66
 5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2014,7.39
 5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2015,6.83
@@ -676,35 +835,38 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2018,6.85
 5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2019,6.46
 5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2020,6.55
-5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,6.45
-5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,9.86
-5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,11.07
-5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,10.23
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,15.0451
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,18.2487
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,13.9493
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,18.0624
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,22.593
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,18.3104
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,24.4719
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,24.0337
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,17.9934
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,26.5756
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,15.0463
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,15.2694
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,22.0711
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,13.5365
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,15.9435
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.4302
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,14.8689
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,14.4011
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,12.8994
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,15.8765
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,12.6088
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,15.8738
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,24.8562
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,14.7156
-5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,16.9809
+5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,6.46
+5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,10.14
+5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,11.46
+5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,10.6
+5105622,Mirassol D'Oeste,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2025,8.83
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,16.952
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,17.0451
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,17.0663
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,18.2821
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,20.7546
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,19.3796
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,27.9341
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,24.1239
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,19.3968
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,26.0839
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,14.4651
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,13.9317
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,20.5814
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,13.6433
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,15.9415
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,13.3425
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,16.9416
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,16.6547
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,16.6191
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,16.2422
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,15.1891
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,17.8611
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,23.6968
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,16.5014
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,19.5945
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2023,19.9762
+5105622,Mirassol D'Oeste,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2024,31.1923
 5105622,Mirassol D'Oeste,D3,populacao,População,habitantes,2000,22997
 5105622,Mirassol D'Oeste,D3,populacao,População,habitantes,2001,22606
 5105622,Mirassol D'Oeste,D3,populacao,População,habitantes,2002,22716
@@ -731,6 +893,9 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D3,populacao,População,habitantes,2023,26785
 5105622,Mirassol D'Oeste,D3,populacao,População,habitantes,2024,27511
 5105622,Mirassol D'Oeste,D3,populacao,População,habitantes,2025,27637
+5105622,Mirassol D'Oeste,D3,renda_ate_meio_sm,População com renda de até meio salário mínimo por pessoa,% dos moradores,2022,24.88
+5105622,Mirassol D'Oeste,D3,renda_dpc,Rendimento domiciliar por pessoa,R$ de dezembro de 2024 por mês,2022,1608.37
+5105622,Mirassol D'Oeste,D3,superior_completo,Ensino superior completo,% das pessoas de 25 anos ou mais,2022,15.42
 5105622,Mirassol D'Oeste,D3,taxa_desocupacao_pct,Taxa de desocupação (Censo 2022),% da força de trabalho,2022,2.3
 5105622,Mirassol D'Oeste,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2018,14.5
 5105622,Mirassol D'Oeste,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2019,36.1
@@ -759,46 +924,64 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2019,111.8
 5105622,Mirassol D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2020,89.5
 5105622,Mirassol D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2021,85.3
-5105622,Mirassol D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,97.1
+5105622,Mirassol D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,123.2
+5105622,Mirassol D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2023,175.5
+5105622,Mirassol D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2024,127.2
+5105622,Mirassol D'Oeste,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2025,97.7
 5105622,Mirassol D'Oeste,D3,taxa_participacao_pct,Taxa de participação na força de trabalho (Censo 2022),%,2022,58.4
-5105622,Mirassol D'Oeste,D3,taxa_pobreza_pct,População em situação de pobreza,%,1991,58.9
-5105622,Mirassol D'Oeste,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,56.56
-5105622,Mirassol D'Oeste,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,29.33
+5105622,Mirassol D'Oeste,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,1991,58.9
+5105622,Mirassol D'Oeste,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2000,56.56
+5105622,Mirassol D'Oeste,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2010,29.33
 5105622,Mirassol D'Oeste,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,84.64
+5105622,Mirassol D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2019,17.19
+5105622,Mirassol D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2020,2.6
+5105622,Mirassol D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2021,4.98
+5105622,Mirassol D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2022,8.7
+5105622,Mirassol D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2023,21.79
+5105622,Mirassol D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2024,14.92
+5105622,Mirassol D'Oeste,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2025,13.72
 5105622,Mirassol D'Oeste,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,4.4455
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,23.1
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,25.4
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,24.4
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2005,22.5
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2006,21.2
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2007,16
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2008,12.4
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2009,13.5
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2010,15.3
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2011,13.8
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2012,8.4
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2013,6.6
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2014,8
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2015,7.9
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2016,12.6
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2017,12
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2018,14.1
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2019,10.3
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2020,10.2
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2021,9.5
-5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2022,9.7
-5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,213.42
-5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,209.89
-5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,181.44
-5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,166.95
-5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,156.88
-5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,168.13
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2002,24.8
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2003,28
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2004,26.2
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2005,23.3
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2006,22.1
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2007,16.9
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2008,13.2
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2009,13.5
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2010,15.3
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2011,13.8
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2012,9.2
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2013,8.2
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2014,9.6
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2015,10.2
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2016,15.7
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2017,15.1
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2018,15.7
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2019,10.3
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2020,10.2
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2021,10.2
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2022,10.5
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2023,11.2
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2024,12.3
+5105622,Mirassol D'Oeste,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2025,15.7
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,584.58
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,582.33
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,541.05
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,538.12
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,544.36
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,538.71
 5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2019,532.91
 5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2020,520.37
-5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,496.19
-5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,769.86
-5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1292.12
-5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1316.04
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,497.32
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,1046.78
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1393.41
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1356.93
+5105622,Mirassol D'Oeste,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2025,1266.14
+5105622,Mirassol D'Oeste,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2019,20.72
+5105622,Mirassol D'Oeste,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2022,19.31
+5105622,Mirassol D'Oeste,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2025,28.07
+5105622,Mirassol D'Oeste,D4,agrotoxicos,Estabelecimentos que usaram agrotóxico,% dos estabelecimentos,2017,33.29
 5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.5279
 5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,0.6762
 5105622,Mirassol D'Oeste,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,0.6839
@@ -963,6 +1146,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,0.0852
 5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,0.8842
 5105622,Mirassol D'Oeste,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.5711
+5105622,Mirassol D'Oeste,D4,barragens,Barragens cadastradas,barragens,2026,5
 5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1981,1546.1748
 5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1982,1787.1517
 5105622,Mirassol D'Oeste,D4,chuva_anual_mm,Chuva no ano,mm,1983,1334.8366
@@ -1053,6 +1237,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-34.9735
 5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-18.4037
 5105622,Mirassol D'Oeste,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-7.8561
+5105622,Mirassol D'Oeste,D4,demanda_agua,Demanda de água,m³/s,2020,0.395852
 5105622,Mirassol D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,103.12
 5105622,Mirassol D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,130.06
 5105622,Mirassol D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,64.1
@@ -1075,29 +1260,85 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2022,10.22
 5105622,Mirassol D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2023,2.79
 5105622,Mirassol D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2024,13.01
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2001,16.8000000000001
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2002,13.4
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2003,21.1
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2004,9.39999999999998
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2005,9.39999999999998
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2006,5.5
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2007,0.5
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2008,6.29999999999996
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2009,1.80000000000007
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2010,1.69999999999993
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2011,0.800000000000068
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2012,1
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2013,1
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2014,0.100000000000023
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2015,0.5
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2016,1.09999999999991
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2017,1.10000000000002
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2018,0.5
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2019,1.60000000000002
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2020,2.20000000000005
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2021,0.699999999999932
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2022,0.5
-5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano,km²,2023,0.800000000000068
+5105622,Mirassol D'Oeste,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2025,1.86
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2000,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2001,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2002,1
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2003,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2004,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2005,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2006,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2007,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2008,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2009,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2010,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2011,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2012,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2013,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2014,1
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2015,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2016,2
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2017,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2018,1
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2019,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2020,2
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2021,0
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2022,1
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2023,2
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2024,1
+5105622,Mirassol D'Oeste,D4,desastres,Registros de desastre,registros,2025,0
+5105622,Mirassol D'Oeste,D4,embargos_ibama,Área embargada pelo Ibama,ha,2026,104.08
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2000,967045.8
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2001,1094165
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2002,987420.5
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2003,1553748.2
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2004,1404927.7
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2005,1108147
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2006,781918.3
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2007,576816.2
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2008,781104.8
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2009,717994.6
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2010,569962.7
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2011,558891
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2012,515274.1
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2013,565719.7
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2014,616895.6
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2015,656009.4
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2016,747791.4
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2017,609855.9
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2018,598962.6
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2019,649677.2
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2020,762226
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2021,705814
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2022,969466
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2023,665603.4
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2024,643689.1
+5105622,Mirassol D'Oeste,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2025,594489
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2001,16.8000000000001
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2002,13.4
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2003,21.1
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2004,9.39999999999998
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2005,9.39999999999998
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2006,5.5
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2007,0.5
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2008,6.29999999999996
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2009,1.80000000000007
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2010,1.69999999999993
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2011,0.800000000000068
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2012,1
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2013,1
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2014,0.100000000000023
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2015,0.5
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2016,1.09999999999991
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2017,1.10000000000002
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2018,0.5
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2019,1.60000000000002
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2020,2.20000000000005
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2021,0.699999999999932
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2022,0.5
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2023,0.800000000000068
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2024,1.23
+5105622,Mirassol D'Oeste,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2025,0
 5105622,Mirassol D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2000,78.92
 5105622,Mirassol D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2001,80.48
 5105622,Mirassol D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2002,81.72
@@ -1122,32 +1363,63 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2021,87.88
 5105622,Mirassol D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2022,87.93
 5105622,Mirassol D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2023,88.01
-5105622,Mirassol D'Oeste,D4,perc_imoveis_conformes,Imóveis do CAR declarados conformes,%,2024,1.8
-5105622,Mirassol D'Oeste,D4,perc_territorio_protegido,Território em UC ou TI,%,2019,0
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2000,17.61
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2001,16.05
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2002,14.81
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2003,12.85
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2004,11.97
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2005,11.1
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2006,10.59
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2007,10.54
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2008,9.96
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2009,9.79
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2010,9.63
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2011,9.56
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2012,9.47
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2013,9.37
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2014,9.36
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2015,9.32
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2016,9.22
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2017,9.11
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2018,9.07
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2019,8.92
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2020,8.71
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,8.65
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,8.6
-5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,8.53
+5105622,Mirassol D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2024,88.12
+5105622,Mirassol D'Oeste,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2025,88.12
+5105622,Mirassol D'Oeste,D4,perc_imoveis_analisados,Imóveis do CAR com análise registrada,%,2026,26.7
+5105622,Mirassol D'Oeste,D4,perc_imoveis_conformes,Imóveis do CAR analisados e em conformidade,%,2026,2.6
+5105622,Mirassol D'Oeste,D4,perc_territorio_protegido,Território em UC ou TI,%,2026,0
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2000,17.61
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2001,16.05
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2002,14.81
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2003,12.85
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2004,11.97
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2005,11.1
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2006,10.59
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2007,10.54
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2008,9.96
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2009,9.79
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2010,9.63
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2011,9.56
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2012,9.47
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2013,9.37
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2014,9.36
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2015,9.32
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2016,9.22
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2017,9.11
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2018,9.07
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2019,8.92
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2020,8.71
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2021,8.65
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2022,8.6
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2023,8.53
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2024,8.41
+5105622,Mirassol D'Oeste,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2025,8.41
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2000,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2001,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2002,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2003,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2004,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2005,114.66
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2006,118.54
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2007,119.84
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2008,120.35
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2009,121.3
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2010,120.61
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2011,121.05
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2012,120.79
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2013,120.7
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2014,118.11
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2015,113.8
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2016,97.49
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2017,97.49
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2018,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2019,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2020,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2021,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2022,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2023,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2024,0
+5105622,Mirassol D'Oeste,D4,pivo_ha,Área irrigada por pivô central,ha,2025,0
 5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,8.3103
 5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,6.4113
 5105622,Mirassol D'Oeste,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,28.8555
@@ -1272,44 +1544,89 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.1377
 5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.109
 5105622,Mirassol D'Oeste,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.1334
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2000,71.12
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2001,72.73
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2002,73.3
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2003,76.1
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2004,77.42
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2005,78.52
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2006,78.38
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2007,78.79
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2008,79.35
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2009,80.45
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2010,81.01
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2011,80.09
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2012,79.5
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2013,80.73
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2014,81.79
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2015,80.87
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2016,80.29
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2017,79.95
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2018,80.81
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2019,81.02
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2020,81.16
-5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2021,84.59
-5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2021,6
-5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2022,6
-5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2023,6
-5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2024,6
-5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2025,6
-5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2026,3
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2000,61.22
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2001,62.53
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2002,63.63
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2003,65.79
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2004,67.51
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2005,68.68
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2006,69.08
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2007,69.2
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2008,69.67
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2009,70.18
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2010,70.44
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2011,70.46
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2012,70.41
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2013,70.38
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2014,70.41
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2015,70.7
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2016,71.2
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2017,71.4
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2018,71.64
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2019,71.87
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2020,72.37
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2021,72.79
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2022,73.51
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2023,73.69
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2024,73.35
+5105622,Mirassol D'Oeste,D4,taxa_antropizacao,Taxa de antropização,%,2025,73.44
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2000,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2001,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2002,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2003,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2004,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2005,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2006,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2007,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2008,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2009,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2010,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2011,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2012,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2013,4
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2014,4
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2015,4
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2016,4
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2017,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2018,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2019,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2020,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2021,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2022,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2023,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2024,3
+5105622,Mirassol D'Oeste,D5,agencias_bancarias,Agências bancárias,agências,2025,3
+5105622,Mirassol D'Oeste,D5,agua_rede_censo,Domicílios abastecidos pela rede geral de água,% dos domicílios,2022,66.24
+5105622,Mirassol D'Oeste,D5,banda_larga,Banda larga fixa,acessos por 100 hab.,2025,13.3371928936
 5105622,Mirassol D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2021,85.77
-5105622,Mirassol D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,85.86
-5105622,Mirassol D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,85.79
+5105622,Mirassol D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,86.22
+5105622,Mirassol D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,86.23
 5105622,Mirassol D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2024,86.44
+5105622,Mirassol D'Oeste,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2025,88.55
+5105622,Mirassol D'Oeste,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2024,0
+5105622,Mirassol D'Oeste,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2025,48.1335322009
 5105622,Mirassol D'Oeste,D5,cobertura_area_agricultavel,Área agricultável coberta por sinal móvel,%,2024,39.16
 5105622,Mirassol D'Oeste,D5,consumo_per_capita_kwh,Consumo de energia por habitante,kWh por hab./ano,2023,2878.7
+5105622,Mirassol D'Oeste,D5,esgoto_rede_censo,Domicílios ligados à rede de esgoto,% dos domicílios,2022,22.3
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2013,56.6417967849
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2014,60.6117305636
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2015,64.3634570898
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2016,67.0100767033
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2017,69.4224447101
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2018,70.3842242882
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2019,72.5729117849
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2020,73.6909917326
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2021,76.0298560512
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2022,82.7142057122
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2023,85.0140003733
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2024,85.3876631166
+5105622,Mirassol D'Oeste,D5,frota_100hab,Frota de veículos,por 100 hab.,2025,88.2874407497
+5105622,Mirassol D'Oeste,D5,geracao_distribuida,Geração distribuída de energia,W por hab.,2026,885.0617728632
 5105622,Mirassol D'Oeste,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2021,55.12
 5105622,Mirassol D'Oeste,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2022,59.23
 5105622,Mirassol D'Oeste,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2023,58.1
 5105622,Mirassol D'Oeste,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2024,51.17
+5105622,Mirassol D'Oeste,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2025,55.31
 5105622,Mirassol D'Oeste,D5,idx_atend_agua_total,População atendida com água,%,2006,96.5
 5105622,Mirassol D'Oeste,D5,idx_atend_agua_total,População atendida com água,%,2007,66.7
 5105622,Mirassol D'Oeste,D5,idx_atend_agua_total,População atendida com água,%,2008,51.5
@@ -1327,21 +1644,21 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D5,idx_atend_agua_total,População atendida com água,%,2020,100
 5105622,Mirassol D'Oeste,D5,idx_atend_agua_total,População atendida com água,%,2021,100
 5105622,Mirassol D'Oeste,D5,idx_atend_agua_total,População atendida com água,%,2022,88
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2006,25.8
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2008,37
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2009,23.3
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2011,32.3
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2012,28.2
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2013,27.6
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2014,27.1
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2015,25.6
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2016,26.2
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2017,25.6
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2018,25.9
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2019,31.4
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2020,33
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2021,80
-5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Esgoto coletado,%,2022,100
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2006,25.8
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2008,37
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2009,23.3
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2011,32.3
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2012,28.2
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2013,27.6
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2014,27.1
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2015,25.6
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2016,26.2
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2017,25.6
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2018,25.9
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2019,31.4
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2020,33
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2021,80
+5105622,Mirassol D'Oeste,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2022,100
 5105622,Mirassol D'Oeste,D5,idx_perda_distrib,Perdas na distribuição de água,%,2006,16.5
 5105622,Mirassol D'Oeste,D5,idx_perda_distrib,Perdas na distribuição de água,%,2008,58.7
 5105622,Mirassol D'Oeste,D5,idx_perda_distrib,Perdas na distribuição de água,%,2009,56
@@ -1358,8 +1675,15 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D5,idx_perda_distrib,Perdas na distribuição de água,%,2020,52.3
 5105622,Mirassol D'Oeste,D5,idx_perda_distrib,Perdas na distribuição de água,%,2021,51
 5105622,Mirassol D'Oeste,D5,idx_perda_distrib,Perdas na distribuição de água,%,2022,29
-5105622,Mirassol D'Oeste,D5,perc_domic_com_energia,Domicílios com energia elétrica,%,2026,99.77
-5105622,Mirassol D'Oeste,D5,perc_pavimentado,Malha viária pavimentada,%,,98.5
+5105622,Mirassol D'Oeste,D5,internet_domicilio,Domicílios com internet,% dos domicílios,2022,86.58
+5105622,Mirassol D'Oeste,D5,internet_rural,Estabelecimentos agropecuários com internet,% dos estabelecimentos,2017,32.0224719101
+5105622,Mirassol D'Oeste,D5,lixo_coletado_censo,Domicílios com coleta de lixo,% dos domicílios,2022,86.69
+5105622,Mirassol D'Oeste,D5,perc_pavimentado,Malha principal mapeada: trecho pavimentado,%,,98
+5105622,Mirassol D'Oeste,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2024,0
+5105622,Mirassol D'Oeste,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2025,0
+5105622,Mirassol D'Oeste,D5,rodovias_km_sinfra,Extensão das rodovias estaduais e federais,km,2026,104
+5105622,Mirassol D'Oeste,D5,rodovias_pav_sinfra,Rodovias estaduais e federais pavimentadas,% da extensão,2026,61.67
+5105622,Mirassol D'Oeste,D5,via_pavimentada,Domicílios em via pavimentada,% dos domicílios em setores urbanos,2022,62.17
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1989,2.37
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1990,7.36
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1991,6.34
@@ -1369,11 +1693,11 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1995,8.63
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1996,6.03
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1997,7.82
-5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,5.54
-5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,5.56
-5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,6.92
-5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,7.35
-5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,6.29
+5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,6.61
+5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,6.5
+5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,8.03
+5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,8.38
+5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,7.26
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2003,7.7
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2004,9.89
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2005,8.03
@@ -1386,15 +1710,16 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2012,8.93
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2013,9.66
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2014,11.04
-5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,11.43
-5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2016,6.36
-5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,11.72
+5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,10.04
+5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,10.73
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2018,13.42
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2019,13
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2020,12.93
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2021,14.2
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2022,14.35
 5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2023,16.53
+5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2024,14.69
+5105622,Mirassol D'Oeste,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2025,16.53
 5105622,Mirassol D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1989,37.4
 5105622,Mirassol D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1990,55.79
 5105622,Mirassol D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1991,40.85
@@ -1430,19 +1755,34 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2021,20.84
 5105622,Mirassol D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2022,22.38
 5105622,Mirassol D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2023,22.12
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,145.02
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,88.99
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,57.02
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,103.14
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,99.72
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,160.88
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,183.79
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,162.03
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,100.42
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,90.19
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,92.06
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,89.85
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,86.78
+5105622,Mirassol D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2024,20.3
+5105622,Mirassol D'Oeste,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2025,20.59
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2013,17.87
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2014,16.93
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2015,17.11
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2016,21.55
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2017,19.1
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2018,15.13
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2019,15.74
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2020,15.5
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2021,20.22
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2022,17.25
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2023,15.07
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2024,12.86
+5105622,Mirassol D'Oeste,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2025,15.99
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,91.21
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,87.02
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,48.93
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,93.3
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,81.89
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,73.86
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,83.85
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,74.05
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,83.73
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,89.12
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,91.12
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,88.74
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,85.48
 5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2002,84.93
 5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2003,83.85
 5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2004,81.34
@@ -1464,59 +1804,139 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2020,70.84
 5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2021,72.11
 5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2022,70.29
-5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2023,69.77
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2013,2496.56
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2014,2657.11
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2015,2588.04
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2016,2747.09
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2017,2806.33
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2018,2991.77
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2019,3010.92
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2020,3136.9
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2021,3506.23
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2022,4852.64
-5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2023,4515.19
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,34.67
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,35.22
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,35.77
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,39.56
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,36.8
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,40.67
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,40.22
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,32.44
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,33.62
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,28.94
-5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,33.07
-5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,36.5
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2023,68.53
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2024,67.21
+5105622,Mirassol D'Oeste,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2025,70.73
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,2496.56
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,2657.11
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,2588.04
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,2747.09
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,2806.33
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,2991.77
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,3010.92
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,3136.9
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,3506.23
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,4852.64
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,4515.19
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,5015.59
+5105622,Mirassol D'Oeste,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,5534.94
+5105622,Mirassol D'Oeste,D6,divida_rcl,Dívida consolidada líquida,% da receita corrente líquida,2025,-13.2
+5105622,Mirassol D'Oeste,D6,emendas_especiais_pc,Emendas em transferências especiais por habitante,R$ de dezembro de 2024 por hab.,2025,49.41
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2013,64.64
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2014,87.62
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2015,90.43
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2017,113.35
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2018,195.12
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2019,193.2
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2020,184.68
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2021,216.91
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2022,240.62
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2023,278.5
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2024,282.39
+5105622,Mirassol D'Oeste,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2025,300.6
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2013,133.28
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2014,138.19
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2015,136.33
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2017,134.68
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2018,142.36
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2019,153.74
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2020,196.01
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2021,190.54
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2022,237.38
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2023,245.1
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2024,316.79
+5105622,Mirassol D'Oeste,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2025,356.04
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2013,25.68
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2014,27.05
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2015,26.49
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2016,29.91
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2017,27.54
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2018,28.48
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2019,26.3
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2020,25.89
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2021,21.68
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2022,33.13
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2023,26.13
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2024,25.99
+5105622,Mirassol D'Oeste,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2025,26.75
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2013,21.08
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2014,24.16
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2015,31.85
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2016,30.94
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2017,30.9
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2018,28.78
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2019,29.33
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2020,34.29
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2021,25.36
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2022,22.26
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2023,32.19
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2024,28.86
+5105622,Mirassol D'Oeste,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2025,30.88
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,25.89
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,26.35
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,26.72
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,28.57
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,26.98
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,28.1
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,27.85
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,22.04
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,22.62
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,21.89
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,23.63
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2024,25.58
+5105622,Mirassol D'Oeste,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2025,26.89
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,26.22
 5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,28.96
-5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,36.99
-5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,31.61
-5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,38.51
-5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,37.46
-5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,36.25
-5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,44
-5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,46.43
-5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,36.23
-5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,36.53
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2002,1369.02
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2003,1520.59
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2004,1519.36
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2005,1630.38
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2006,1951.35
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2007,2228.62
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2008,2407.98
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2009,2416.66
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2010,2475.82
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2011,2696.93
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2012,2783.64
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2013,2813.09
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2014,3006.3
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2015,3105.19
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2016,2960.01
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2017,3253.01
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2018,3452.06
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2019,3606.61
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2020,4247.91
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2021,4406.14
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2022,5119.01
-5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2023,5101.07
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,28.32
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,30.3
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,30.27
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,29.33
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,27.88
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,31.47
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,37.1
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,28.59
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,28.52
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2024,25.55
+5105622,Mirassol D'Oeste,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2025,25.83
+5105622,Mirassol D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2019,22.24
+5105622,Mirassol D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2020,21.9
+5105622,Mirassol D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2021,24.24
+5105622,Mirassol D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2023,23.78
+5105622,Mirassol D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2024,25.41
+5105622,Mirassol D'Oeste,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2025,27.1
+5105622,Mirassol D'Oeste,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2021,45.34
+5105622,Mirassol D'Oeste,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2022,44.85
+5105622,Mirassol D'Oeste,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2023,51.89
+5105622,Mirassol D'Oeste,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2024,44.08
+5105622,Mirassol D'Oeste,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2025,46.54
+5105622,Mirassol D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2019,8.59
+5105622,Mirassol D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2020,28.43
+5105622,Mirassol D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2021,10.56
+5105622,Mirassol D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2023,9.73
+5105622,Mirassol D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2024,22.03
+5105622,Mirassol D'Oeste,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2025,28.17
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2002,1369.02
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2003,1520.59
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2004,1519.36
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2005,1630.38
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2006,1951.35
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2007,2228.62
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2008,2407.98
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2009,2416.66
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2010,2475.82
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2011,2696.93
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2012,2783.64
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,2813.09
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,3006.3
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,3105.19
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,2960.01
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,3253.01
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,3452.06
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,3606.61
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,4247.91
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,4406.14
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,5119.01
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,5101.07
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,5936.86
+5105622,Mirassol D'Oeste,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,6147.86
+5105622,Mirassol D'Oeste,D6,servicos_online,Serviços oferecidos na página da prefeitura,"serviços, de 13",2024,4

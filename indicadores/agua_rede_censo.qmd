@@ -1,0 +1,14 @@
+---
+title: "Domicílios abastecidos pela rede geral de água"
+description: "D5 — % dos domicílios. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "agua_rede_censo"
+```
+
+{{< include _indicador.qmd >}}
+

@@ -1,0 +1,19 @@
+id,ano_min,ano_max,ano_unico,zero,motivo,passo
+saldo_anual,,2025,,FALSE,Os registros de 2026 são parciais.,
+valor_exp_fob_usd,,2025,,TRUE,Os registros de 2026 são parciais.,
+n_destinos_exp,,2025,,TRUE,Os registros de 2026 são parciais.,
+credito_real_brl,,2024,,FALSE,Os registros de 2025 abrangem apenas os meses de janeiro a agosto.,
+valor_bioeconomia_brl2024,2013,,,FALSE,A aquicultura passa a ser pesquisada pelo IBGE em 2013; a soma dos três componentes só é comparável a partir desse ano.,
+valor_aquicultura_brl2024,2013,,,FALSE,A aquicultura passa a ser pesquisada pelo IBGE em 2013.,
+aberturas_por_1000_hab,,2025,,FALSE,Os registros de 2026 são parciais.,
+empresas_cadastur,,2025,,FALSE,Os registros de 2026 são parciais.,
+empregos_turismo,,2017,,FALSE,A edição de 2019 não traz valores para Rondonópolis.,
+visitas_nacionais_est,,2017,,FALSE,A edição de 2019 não traz valores para Rondonópolis.,
+idhm,1991,,,FALSE,As edições anteriores seguem outra metodologia do índice e não são comparáveis.,
+taxa_urbanizacao,,,2022,FALSE,Valor do Censo 2022.,
+cagr_pop_2010_2025,,,2025,FALSE,"Taxa única, relativa ao período de 2010 a 2025.",
+cobertura_aps,2022,,,FALSE,"Até 2021, a capacidade informada não corresponde às equipes contadas em 17 municípios do estado.",
+hanseniase_media3,,,,FALSE,Médias de três anos exibidas sem sobreposição. O município em que a média permite deduzir contagem de um a quatro casos fica sem valor.,3
+tuberculose_media3,,,,FALSE,Médias de três anos exibidas sem sobreposição. O município em que a média permite deduzir contagem de um a quatro casos fica sem valor.,3
+mort_cronicas,,,,FALSE,Médias de três anos exibidas sem sobreposição. O município em que a média permite deduzir contagem de um a quatro casos fica sem valor.,3
+obitos_agressao_media3,,,,FALSE,Médias de três anos exibidas sem sobreposição. O município em que a média permite deduzir contagem de um a quatro casos fica sem valor.,3

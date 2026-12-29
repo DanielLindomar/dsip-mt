@@ -1,0 +1,70 @@
+codigo_base,arquivo_base,fonte_publica,licenca_publica,redistribuicao_publica,observacao_publica
+C01,C01_pib_municipal.csv,,Domínio público (Portal Brasileiro de Dados Abertos),,O valor adicionado por setor é divulgado até 2021.
+C02,C02_rais_emprego.csv,,"Dado público (microdados de divulgação pública, não identificados)",,"Vínculos formais em 31 de dezembro, obtidos por meio da Base dos Dados."
+C03,C03_caged_antigo.csv,,,,Série até 2019. O Novo CAGED adota outra metodologia a partir de 2020.
+C03,C03_caged_novo.csv,,,,"Série a partir de 2020, com base no eSocial. Os registros de 2025 abrangem janeiro a julho."
+C04,C04_comex_exportacoes.csv,,"Licença aberta, sem denominação específica (Portal Brasileiro de Dados Abertos)",,Valores FOB em dólares correntes. O município é o do domicílio fiscal da empresa exportadora.
+C04,C04_comex_importacoes.csv,,"Licença aberta, sem denominação específica (Portal Brasileiro de Dados Abertos)",,Valores FOB em dólares correntes.
+C04,C04_comex_exportacoes_2023_2025.csv,,"Licença aberta, sem denominação específica (Portal Brasileiro de Dados Abertos)",,"Exportações de 2023 a 2025, obtidas diretamente no Comex Stat. Valores FOB em dólares correntes; o município é o do domicílio fiscal da empresa exportadora."
+C05,C05_sicor_credito_rural.csv,,ODbL (atribuição e compartilhamento pela mesma licença nas bases derivadas),"Permitida, com condições","Abrange apenas o crédito com recursos públicos ou equalizáveis. Em Mato Grosso, esse crédito corresponde a 56,5% do valor total contratado em 2013 e a 23,4% em 2024. Os registros de 2025 abrangem janeiro a agosto."
+C06,C06_estban_sistema_bancario.csv,,Reprodução permitida com citação da fonte e preservação da integridade das informações,,Saldos contábeis mensais. Os valores anuais correspondem à posição de dezembro.
+C07,C07_pam_permanentes.csv,,,,Valor da produção em mil reais correntes.
+C07,C07_pam_temporarias.csv,,,,Valor da produção em mil reais correntes.
+C08,C08_ppm_producao.csv,,,,"Leite, ovos, mel, lã e casulos do bicho-da-seda."
+C08,C08_ppm_rebanhos_corrigido.csv,,,,Efetivo dos rebanhos em 31 de dezembro.
+C08b,C08b_ppm_rebanhos_ovino_galinaceos.csv,,,,Rebanho ovino e total de galináceos.
+C09,C09_pevs_extrativismo.csv,,,,Valor da produção da extração vegetal.
+C09,C09_pevs_silvicultura.csv,,,,Valor da produção da silvicultura.
+C09,C09_pevs_silvicultura_corrigido.csv,,,,Valor da produção da silvicultura por município; a abertura por produto existe a partir de 2013.
+C09,C09_pevs_indisponivel.csv,,,,Municípios e anos em que o IBGE não informa o valor da produção.
+C10,C10_pesca_aquicultura.csv,,,,Pesquisa iniciada em 2013.
+C11,C11_cempre_municipal.csv,,,,Empresas e pessoal ocupado por seção da CNAE.
+C12,C12_populacao_ibge.csv,,,,Os indicadores por habitante usam a população do mesmo ano.
+C13,C13_censo_2000.csv,,"Dado público (microdados de divulgação pública, não identificados)",,"Amostra do censo, com peso amostral."
+C13,C13_censo_2010.csv,,,,Resultados do universo.
+C13,C13_censo_2022.csv,,,,Agregados municipais.
+C13b,C13b_urbanizacao_censo2022.csv,,,,População por situação do domicílio.
+C14,C14_bolsa_familia.csv,,Dado público (Portal da Transparência); o microdado identifica o favorecido,Somente agregados municipais,O site apresenta apenas totais e médias por município.
+C14,C14_bpc.csv,,Dado público (Portal da Transparência); o microdado identifica o favorecido,Somente agregados municipais,Divulgação por município a partir de 2019. O site apresenta apenas totais e médias por município.
+C15,C15_idhm_corrigido.csv,,"Reprodução permitida com citação de PNUD, IPEA e FJP, vedado o uso comercial","Permitida, com condições","Anos dos censos demográficos, até 2010."
+C16,C16_finbra_financas.csv,,ODbL (atribuição e compartilhamento pela mesma licença nas bases derivadas),"Permitida, com condições","Relatório Resumido da Execução Orçamentária: receitas e despesas por função, de 2015 a 2024."
+C16b,C16b_receitas_orcamentarias.csv,,ODbL (atribuição e compartilhamento pela mesma licença nas bases derivadas),"Permitida, com condições",Receitas orçamentárias por conta.
+C16b,C16b_despesas_funcao.csv,,ODbL (atribuição e compartilhamento pela mesma licença nas bases derivadas),"Permitida, com condições",Despesas por função de governo.
+C16b,C16b_painel_pgpm.csv,"STN — FINBRA/SICONFI, com cálculos do projeto",ODbL (atribuição e compartilhamento pela mesma licença nas bases derivadas),"Permitida, com condições","Painel por município e ano, calculado a partir das receitas e das despesas declaradas."
+C16b,C16b_recoleta_siconfi.csv,,ODbL (atribuição e compartilhamento pela mesma licença nas bases derivadas),"Permitida, com condições",Declarações de contas anuais de 2022 e 2023 obtidas diretamente no Siconfi.
+C16b,C16b_tratamento_declaracoes.csv,"STN — SICONFI, com critérios do projeto",ODbL (atribuição e compartilhamento pela mesma licença nas bases derivadas),"Permitida, com condições",Municípios e anos com declaração incompleta ou inconsistente e o tratamento adotado em cada um.
+C16c,C16c_ifdm_firjan.csv,,"© FIRJAN; consulta pública gratuita, sem licença aberta",Depende de autorização,"Índice de 2013 a 2023, edição de 2025. O site exibe o último valor com citação da fonte e não distribui a base."
+C17,C17_ideb_corrigido.csv,,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,"Divulgação bienal, rede pública."
+C18,C18_censo_escolar_escolas.csv,,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,Um registro por escola e ano.
+C18,C18_censo_escolar_matriculas.csv,,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,Cobertura de 2007 a 2020.
+C18,C18_censo_escolar_docentes.csv,,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,Cobertura até 2020.
+C19,C19_indicadores_educacionais.csv,,,,
+C20,C20_saeb_avaliacao.csv,,Dado público (resultados agregados; uso livre com citação da fonte),,Médias de proficiência.
+C21,C21_sim_mortalidade_corrigido.csv,,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,Óbitos por município de residência.
+C21b,C21b_sim_tabnet_mun_ano.csv,,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,"Óbitos, óbitos por causas externas e óbitos infantis por município de residência, 2000 a 2022."
+C22,C22_sinasc_nascimentos_corrigido.csv,,"Dado público (microdados de divulgação pública, não identificados)",,Nascidos vivos por município de residência da mãe.
+C22b,C22b_sinasc_tabnet_mun_ano.csv,,,,"Nascidos vivos, baixo peso ao nascer, cesáreas e consultas de pré-natal por município de residência da mãe, 2022."
+C23,C23_ans_saude_suplementar_corrigido.csv,,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,Beneficiários de planos de saúde por município.
+C24,C24_cnes_estabelecimentos_corrigido.csv,,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,Estabelecimentos e leitos.
+C25,C25_prodes_desmatamento.csv,,CC BY-SA 4.0 (atribuição e compartilhamento pela mesma licença),"Permitida, com condições","Desmatamento por município, ano e bioma."
+C26,C26_queimadas_inpe.csv,,CC BY-SA 4.0 (atribuição e compartilhamento pela mesma licença),"Permitida, com condições","Os indicadores usam os focos do satélite de referência (AQUA, sensor MODIS)."
+C27,C27_mapbiomas_uso_terra.csv,,CC BY 4.0,,"A citação da fonte é obrigatória, na forma indicada pelo MapBiomas."
+C28,C28_car_sicar.csv,,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,Cadastro declaratório; retrato de março de 2026.
+C29,C29_snis_agua_esgoto_corrigido.csv,,"CC BY, sem versão indicada (dados abertos do Ministério das Cidades)",,Adesão voluntária dos prestadores; a ausência de dado indica falta de informação.
+C30,C30_energia_eletrica.csv,IBGE — Censo Demográfico 2010 (acesso domiciliar à energia elétrica),,,Retrato de 2010.
+C30b,C30b_consumo_energia_municipio_2023.csv,,Publicação estatística oficial (uso livre com citação da fonte),,Tabelas 12.1 e 12.2; ano-base 2023.
+C30b,C30b_consumo_energia_uf_mt.csv,,,,"Consumo estadual por classe, de 2004 a 2021."
+C31,C31_rodovias_segmentos.csv,© OpenStreetMap contributors,ODbL 1.0 (atribuição e compartilhamento pela mesma licença nas bases derivadas),"Permitida, com condições","Rodovias principais, extração de março de 2026."
+C31,C31_rodovias_municipio_tipo.csv,© OpenStreetMap contributors,ODbL 1.0 (atribuição e compartilhamento pela mesma licença nas bases derivadas),"Permitida, com condições","Extensão das rodovias principais por município e tipo de via, extração de março de 2026; não inclui estradas vicinais."
+C32,C32_ucs_intersecoes.csv,,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,Interseção das unidades de conservação com a malha municipal; retrato de 2019.
+C33,C33_tis_intersecoes.csv,,"Reprodução permitida com citação da fonte, conforme termo da FUNAI",,Interseção das terras indígenas com a malha municipal; retrato de 2019.
+C34,C34_ipeadata_indicadores_sociais_corrigido.csv,,"Uso público com citação da fonte, conforme termo do IPEADATA",,"Índice de Gini, vulneráveis à pobreza, extrema pobreza e população dos anos censitários."
+C35,C35_deflator_implicito_scn.csv,,"Uso público com citação da fonte, conforme termo do IPEADATA",,Série nacional anual.
+C35,C35_deflator_pib.csv,"IBGE — Sistema de Contas Nacionais e INPC, via IPEADATA",,,Séries nacionais. Os valores reais estão expressos em reais de 2024.
+C37,C37_indicacoes_geograficas.csv,,,,"Indicações geográficas concedidas no Brasil, posição de junho de 2026."
+C37,C37_igs_andamento_mt.csv,,,,"Pedidos de Mato Grosso em andamento, posição de junho de 2026."
+APOIO,br_mun_shp/BR_Municipios_2022.* e shapefiles/municipios_mt.gpkg,,,,Malha usada nos cruzamentos espaciais e nos mapas.
+APOIO,shapefiles/MT_Municipios_2022.*,,,,"Malha municipal de 2022, usada nos recortes territoriais."
+C14b,C14b_mds_assistencia_mt.csv,Ministério do Desenvolvimento e Assistência Social — SAGI,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,"Bolsa Família e Benefício de Prestação Continuada, agregados por município e mês."
+C32b,C32b_ucs_acrescimo_sobreposicao.csv,MMA — Cadastro Nacional de Unidades de Conservação (CNUC),"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,Unidades de conservação existentes em 2019 e sobreposição entre áreas protegidas.
+CNES-LT,"LTMT1012.dbc, LTMT1512.dbc, LTMT2012.dbc e LTMT2312.dbc",,"CC BY, sem versão indicada (Portal Brasileiro de Dados Abertos)",,"Leitos existentes e leitos do SUS por estabelecimento, competências de dezembro de 2010, 2015, 2020 e 2023."

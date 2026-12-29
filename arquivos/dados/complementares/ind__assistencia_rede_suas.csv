@@ -1,0 +1,142 @@
+id_municipio,municipio,ano,n_cras,n_creas,n_centro_pop,cras_10k_familias_cad,situacao
+5100102,Acorizal,2025,1,0,0,5.26,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5100201,Água Boa,2025,1,1,0,2.07,zero inferido (campo ausente): n_centro_pop
+5100250,Alta Floresta,2025,2,1,0,1.86,zero inferido (campo ausente): n_centro_pop
+5100300,Alto Araguaia,2025,1,1,0,2.75,zero inferido (campo ausente): n_centro_pop
+5100359,Alto Boa Vista,2025,1,1,0,7.87,zero inferido (campo ausente): n_centro_pop
+5100409,Alto Garças,2025,1,0,0,3.43,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5100508,Alto Paraguai,2025,1,0,0,3.81,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5100607,Alto Taquari,2025,1,0,0,5.6,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5100805,Apiacás,2025,1,1,0,5.27,zero inferido (campo ausente): n_centro_pop
+5101001,Araguaiana,2025,1,0,0,11.38,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5101209,Araguainha,2025,1,0,0,27.1,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5101258,Araputanga,2025,1,0,0,4.08,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5101308,Arenápolis,2025,1,0,0,4.47,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5101407,Aripuanã,2025,1,1,0,2.73,zero inferido (campo ausente): n_centro_pop
+5101605,Barão de Melgaço,2025,1,0,0,3.86,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5101704,Barra do Bugres,2025,2,1,0,3.13,zero inferido (campo ausente): n_centro_pop
+5101803,Barra do Garças,2025,2,1,0,1.14,zero inferido (campo ausente): n_centro_pop
+5101852,Bom Jesus do Araguaia,2025,1,0,0,5.59,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5101902,Brasnorte,2025,1,0,0,3.24,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5102504,Cáceres,2025,2,1,0,0.99,zero inferido (campo ausente): n_centro_pop
+5102603,Campinápolis,2025,1,0,0,3.49,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5102637,Campo Novo do Parecis,2025,1,1,0,1.86,zero inferido (campo ausente): n_centro_pop
+5102678,Campo Verde,2025,1,1,0,1.38,zero inferido (campo ausente): n_centro_pop
+5102686,Campos de Júlio,2025,1,0,0,6.08,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5102694,Canabrava do Norte,2025,1,0,0,9.12,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5102702,Canarana,2025,1,0,0,2.79,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5102793,Carlinda,2025,1,0,0,4.52,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5102850,Castanheira,2025,1,0,0,6.85,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103007,Chapada dos Guimarães,2025,1,0,0,1.96,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103056,Cláudia,2025,1,1,0,4.68,zero inferido (campo ausente): n_centro_pop
+5103106,Cocalinho,2025,1,0,0,6.99,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103205,Colíder,2025,1,1,0,1.96,zero inferido (campo ausente): n_centro_pop
+5103254,Colniza,2025,1,0,0,1.72,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103304,Comodoro,2025,1,1,0,2.44,zero inferido (campo ausente): n_centro_pop
+5103353,Confresa,2025,1,1,0,1.57,zero inferido (campo ausente): n_centro_pop
+5103361,Conquista D'Oeste,2025,1,0,0,12.3,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103379,Cotriguaçu,2025,1,0,0,5.4,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103403,Cuiabá,2025,14,2,1,1.19,ok
+5103437,Curvelândia,2025,1,0,0,7.13,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103452,Denise,2025,1,0,0,5.87,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103502,Diamantino,2025,1,1,0,2.39,zero inferido (campo ausente): n_centro_pop
+5103601,Dom Aquino,2025,1,0,0,5.44,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103700,Feliz Natal,2025,1,0,0,4.27,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103809,Figueirópolis D'Oeste,2025,1,0,0,13.81,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103858,Gaúcha do Norte,2025,1,0,0,4.92,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103908,General Carneiro,2025,1,0,0,5.29,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5103957,Glória D'Oeste,2025,1,0,0,12.64,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5104104,Guarantã do Norte,2025,1,1,0,1.48,zero inferido (campo ausente): n_centro_pop
+5104203,Guiratinga,2025,1,0,0,3.16,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5104500,Indiavaí,2025,1,0,0,18.38,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5104526,Ipiranga do Norte,2025,1,0,0,6.3,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5104542,Itanhangá,2025,1,0,0,6.58,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5104559,Itaúba,2025,1,0,0,8.63,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5104609,Itiquira,2025,1,1,0,4.52,zero inferido (campo ausente): n_centro_pop
+5104807,Jaciara,2025,2,1,0,3.34,zero inferido (campo ausente): n_centro_pop
+5104906,Jangada,2025,1,1,0,4.7,zero inferido (campo ausente): n_centro_pop
+5105002,Jauru,2025,1,0,0,5.92,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5105101,Juara,2025,1,1,0,1.93,zero inferido (campo ausente): n_centro_pop
+5105150,Juína,2025,1,1,0,1.65,zero inferido (campo ausente): n_centro_pop
+5105176,Juruena,2025,1,0,0,4.42,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5105200,Juscimeira,2025,1,1,0,3.46,zero inferido (campo ausente): n_centro_pop
+5105234,Lambari D'Oeste,2025,1,0,0,8.17,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5105259,Lucas do Rio Verde,2025,3,1,0,2.51,zero inferido (campo ausente): n_centro_pop
+5105309,Luciara,2025,1,0,0,11.7,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5105507,Vila Bela da Santíssima Trindade,2025,1,0,0,2.83,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5105580,Marcelândia,2025,1,0,0,3.94,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5105606,Matupá,2025,1,1,0,3.52,zero inferido (campo ausente): n_centro_pop
+5105622,Mirassol D'Oeste,2025,1,1,0,1.37,zero inferido (campo ausente): n_centro_pop
+5105903,Nobres,2025,1,1,0,2.3,zero inferido (campo ausente): n_centro_pop
+5106000,Nortelândia,2025,1,0,0,6.62,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106109,Nossa Senhora do Livramento,2025,1,0,0,2.72,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106158,Nova Bandeirantes,2025,1,0,0,3.3,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106174,Nova Nazaré,2025,1,0,0,6.93,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106182,Nova Lacerda,2025,1,0,0,5.68,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106190,Nova Santa Helena,2025,1,0,0,14.1,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106208,Nova Brasilândia,2025,1,0,0,6.13,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106216,Nova Canaã do Norte,2025,1,0,0,5.18,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106224,Nova Mutum,2025,1,1,0,1.41,zero inferido (campo ausente): n_centro_pop
+5106232,Nova Olímpia,2025,1,1,0,2.78,zero inferido (campo ausente): n_centro_pop
+5106240,Nova Ubiratã,2025,2,0,0,12.56,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106257,Nova Xavantina,2025,1,1,0,1.94,zero inferido (campo ausente): n_centro_pop
+5106265,Novo Mundo,2025,1,0,0,5.84,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106273,Novo Horizonte do Norte,2025,1,0,0,12.06,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106281,Novo São Joaquim,2025,1,0,0,6.59,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106299,Paranaíta,2025,1,0,0,4.56,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106307,Paranatinga,2025,1,1,0,2.25,zero inferido (campo ausente): n_centro_pop
+5106315,Novo Santo Antônio,2025,1,0,0,14.37,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106372,Pedra Preta,2025,1,0,0,2.24,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106422,Peixoto de Azevedo,2025,1,1,0,1.31,zero inferido (campo ausente): n_centro_pop
+5106455,Planalto da Serra,2025,1,0,0,8.96,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106505,Poconé,2025,1,1,0,1.05,zero inferido (campo ausente): n_centro_pop
+5106653,Pontal do Araguaia,2025,1,0,0,5.58,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106703,Ponte Branca,2025,1,0,0,17.86,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106752,Pontes e Lacerda,2025,1,1,0,1.21,zero inferido (campo ausente): n_centro_pop
+5106778,Porto Alegre do Norte,2025,1,0,0,3.62,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106802,Porto dos Gaúchos,2025,1,0,0,10.92,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106828,Porto Esperidião,2025,1,0,0,3.95,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5106851,Porto Estrela,2025,1,0,0,12.9,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107008,Poxoréu,2025,1,1,0,2.19,zero inferido (campo ausente): n_centro_pop
+5107040,Primavera do Leste,2025,3,1,0,2.21,zero inferido (campo ausente): n_centro_pop
+5107065,Querência,2025,1,1,0,2.21,zero inferido (campo ausente): n_centro_pop
+5107107,São José dos Quatro Marcos,2025,1,0,0,2.75,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107156,Reserva do Cabaçal,2025,1,0,0,13.93,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107180,Ribeirão Cascalheira,2025,1,0,0,3.72,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107198,Ribeirãozinho,2025,1,0,0,15.29,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107206,Rio Branco,2025,1,1,0,9.78,zero inferido (campo ausente): n_centro_pop
+5107248,Santa Carmem,2025,1,0,0,8.83,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107263,Santo Afonso,2025,1,0,0,12.27,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107297,São José do Povo,2025,1,0,0,11.9,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107305,São José do Rio Claro,2025,1,0,0,3.12,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107354,São José do Xingu,2025,1,0,0,6.09,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107404,São Pedro da Cipa,2025,1,0,0,8.64,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107578,Rondolândia,2025,1,0,0,12.97,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107602,Rondonópolis,2025,9,1,1,1.82,ok
+5107701,Rosário Oeste,2025,1,0,0,1.95,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107743,Santa Cruz do Xingu,2025,1,0,0,16.58,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107750,Salto do Céu,2025,1,1,0,10.89,zero inferido (campo ausente): n_centro_pop
+5107768,Santa Rita do Trivelato,2025,1,0,0,10.59,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107776,Santa Terezinha,2025,1,0,0,5.99,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107792,Santo Antônio do Leste,2025,1,0,0,10.48,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107800,Santo Antônio do Leverger,2025,1,1,0,1.98,zero inferido (campo ausente): n_centro_pop
+5107859,São Félix do Araguaia,2025,1,1,0,3.76,zero inferido (campo ausente): n_centro_pop
+5107875,Sapezal,2025,1,1,0,2.19,zero inferido (campo ausente): n_centro_pop
+5107883,Serra Nova Dourada,2025,1,0,0,16.13,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107909,Sinop,2025,4,1,0,1.48,zero inferido (campo ausente): n_centro_pop
+5107925,Sorriso,2025,4,1,0,2.45,zero inferido (campo ausente): n_centro_pop
+5107941,Tabaporã,2025,1,0,0,6.83,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5107958,Tangará da Serra,2025,3,1,0,1.82,zero inferido (campo ausente): n_centro_pop
+5108006,Tapurah,2025,1,1,0,5.41,zero inferido (campo ausente): n_centro_pop
+5108055,Terra Nova do Norte,2025,1,0,0,4.96,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5108105,Tesouro,2025,1,0,0,11.21,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5108204,Torixoréu,2025,1,0,0,10.55,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5108303,União do Sul,2025,1,0,0,9.17,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5108352,Vale de São Domingos,2025,1,0,0,12.25,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5108402,Várzea Grande,2025,4,1,1,0.52,ok
+5108501,Vera,2025,1,0,0,4.03,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5108600,Vila Rica,2025,1,0,0,2.86,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5108808,Nova Guarita,2025,1,0,0,12.69,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5108857,Nova Marilândia,2025,1,0,0,13.64,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5108907,Nova Maringá,2025,1,0,0,9.39,"zero inferido (campo ausente): n_creas, n_centro_pop"
+5108956,Nova Monte Verde,2025,1,0,0,5.31,"zero inferido (campo ausente): n_creas, n_centro_pop"

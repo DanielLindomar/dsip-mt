@@ -23,14 +23,8 @@ nb    <- num_br
 
 ```{r}
 #| results: asis
-if (ECON) {
-  cat(sprintf('::: {.faixa-versao}\nO pacote da área econômica foi regerado em %s, conforme deliberação da coordenação de %s, e reverificado em %s (%s arquivos). A matriz FOFA foi validada pela coordenação em **%s**. Relatório: [RSE da área econômica, v1 (PDF)](../arquivos/relatorios/%s).\n:::\n',
-              M[["data_regeracao"]], M[["data_deliberacao"]], M[["data_reverificacao"]], M[["arquivos_pacote"]],
-              M[["data_validacao_matriz"]], M[["rse_pdf"]]))
-} else {
-  cat(sprintf('::: {.faixa-versao}\nO pacote da área %s foi publicado no repositório do projeto em %s (%s arquivos, conferidos por SHA-256 no destino). A matriz FOFA foi validada pela coordenação em **%s**. Relatório: [RSE da área %s, v1 (PDF)](../arquivos/relatorios/%s).\n:::\n',
-              DE, M[["data_publicacao_drive"]], nb(as.integer(M[["arquivos_pacote"]])), M[["data_validacao_matriz"]], DE, M[["rse_pdf"]]))
-}
+cat(sprintf('::: {.faixa-versao}\nA versão vigente do pacote da área %s foi publicada no repositório do projeto em %s (%s arquivos, conferidos por SHA-256 no destino). A matriz FOFA foi validada pela coordenação em **%s**. Relatório: [RSE da área %s, v1 (PDF)](../arquivos/relatorios/%s).\n:::\n',
+            DE, M[["data_publicacao_drive"]], nb(as.integer(M[["arquivos_pacote"]])), M[["data_validacao_matriz"]], DE, M[["rse_pdf"]]))
 ```
 
 Esta página apresenta a matriz FOFA (forças, oportunidades, fraquezas e ameaças) da área-chave `r DE` para os 13 municípios do Pantanal Norte. A matriz resulta da revisão sistemática da literatura, ao passo que a revisão documental complementar e a FOFA municipal são apresentadas nas seções finais, separadamente da matriz validada. Os estudos que compõem o *corpus* encontram-se relacionados em [Estudos do corpus](estudos.qmd#area=`r AREA`).
@@ -329,7 +323,7 @@ reactable(res |> select(municipio, slug, grupo, posicao_bioma, all_of(ORDEM_STAT
 ```{r}
 #| results: asis
 tot <- table(factor(fm$status, ORDEM_STATUS))
-cat(sprintf("Dos %s pares município × item, %d são documentados, %d regionais, %d inferidos, %d contraindicados e %d não avaliados. A base factual corresponde à soma dos pares documentados, regionais e contraindicados, isto é, daqueles apoiados em fonte ou em dado, e não em similaridade estrutural. O detalhamento item a item encontra-se na página de cada município, acessível pela tabela.\n\n",
+cat(sprintf("Os %s pares município × item distribuem-se em documentados (%d), regionais (%d), inferidos (%d), contraindicados (%d) e não avaliados (%d). A base factual corresponde à soma dos pares documentados, regionais e contraindicados, isto é, daqueles apoiados em fonte ou em dado, e não em similaridade estrutural. O detalhamento item a item encontra-se na página de cada município, acessível pela tabela.\n\n",
             nb(nrow(fm)), tot[["DOCUMENTADO"]], tot[["REGIONAL"]], tot[["INFERIDO"]], tot[["CONTRAINDICADO"]], tot[["NÃO AVALIADO"]]))
 cat(sprintf("::: {.nota-fonte}\nFonte: elaboração própria com base na matriz cruzada municipal (Anexo B da revisão complementar) e na tipologia municipal do pacote da área %s. Dados em CSV: [FOFA municipal](../arquivos/revisao/%s/fofa_municipal.csv).\n:::\n", DE, AREA))
 ```

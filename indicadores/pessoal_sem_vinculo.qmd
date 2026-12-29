@@ -1,0 +1,14 @@
+---
+title: "Pessoal sem vínculo permanente"
+description: "D6 — % do pessoal da administração direta. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "pessoal_sem_vinculo"
+```
+
+{{< include _indicador.qmd >}}
+

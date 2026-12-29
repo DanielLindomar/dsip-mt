@@ -1,0 +1,14 @@
+---
+title: "Despesa com pessoal"
+description: "D6 — % da receita corrente líquida. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "pessoal_rcl"
+```
+
+{{< include _indicador.qmd >}}
+

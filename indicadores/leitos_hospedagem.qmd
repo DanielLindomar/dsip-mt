@@ -1,6 +1,6 @@
 ---
-title: "Leitos em meios de hospedagem (CadasTur)"
-description: "D2 — leitos. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+title: "Leitos em meios de hospedagem"
+description: "D2 — leitos. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
 toc: false
 page-layout: full
 ---

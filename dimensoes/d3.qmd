@@ -4,23 +4,47 @@ lightbox: true
 ---
 
 ::: {.faixa-versao}
-Relatório Parcial I — versão congelada de 08/07/2026. Os números provêm das bases tratadas da Fase I.
+Versão preliminar, destinada à equipe do projeto. Os números do texto e da tabela são calculados a partir das bases tratadas da Fase I, disponíveis no final da página. O relatório e as figuras correspondem ao documento em PDF indicado na seção Documentos.
 :::
 
 ## Principais resultados
 
-Em 2025, o recorte somava 496.756 habitantes (12,8% da população estadual), com crescimento de 1,0% ao ano entre 2010 e 2025, abaixo da média estadual (1,7% ao ano) e com 6 dos 13 municípios em declínio populacional. O Pantanal Norte é a região de maior dependência relativa de transferências de renda do estado: em 2024, a taxa do Programa Bolsa Família era, em média, de 11,27 famílias por 100 habitantes, ante 8,22 em Mato Grosso, e a transferência *per capita* média (R\$ 1.361) situou-se 24% acima da estadual. Na educação, o IDEB de 2023 (5,38 nos anos iniciais e 4,45 nos anos finais) é inferior à média estadual (5,69 e 4,74). Em saúde, a mortalidade por causas externas atingiu, em média, 104 óbitos por 100 mil habitantes em 2022, ante 84 no estado, e o pré-natal adequado alcançou apenas 66% das gestantes, déficit de 9 pontos percentuais frente ao estado. Segundo o Censo 2010, referência mais recente disponível, a taxa de pobreza do recorte (39%) superava a estadual (35%).
-
-Fonte do texto: Síntese Executiva dos Relatórios Parciais I, Projeto DSIP-MT (julho de 2026).
-
-## Indicadores da dimensão no Pantanal Norte
-
 ```{r}
 #| include: false
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
+# números do texto, calculados das bases publicadas (arquivos/dados)
+a_pop <- ano_ref("populacao"); a_bf <- ano_ref("perc_pop_bf"); a_ide <- ano_ref("ideb_iniciais"); a_ext <- ano_ref("taxa_mort_ext_100k"); a_pob <- ano_ref("taxa_pobreza_pct")
+dem <- base_site("d3_demografico.csv"); po <- do_ano(dem, a_pop); p10 <- do_ano(dem, 2010)
+cresc <- function(g) 100 * ((soma(po, "populacao", g) / soma(p10, "populacao", g))^(1 / (a_pop - 2010)) - 1)
+m13 <- inner_join(do_grupo(po)[, c("id_municipio", "populacao")], do_grupo(p10)[, c("id_municipio", "populacao")], by = "id_municipio", suffix = c("", "_10"))
+n_dec <- sum(m13$populacao < m13$populacao_10)
+ass <- do_ano(base_site("d3_assistencia_social.csv"), a_bf); ide <- do_ano(base_site("d3_educacao_qualidade.csv"), a_ide)
+mor <- do_ano(base_site("d3_saude_mortalidade.csv"), a_ext); pob <- do_ano(base_site("d3_idhm.csv"), a_pob)
+cen <- base_site("complementares/ind__censo2022_social.csv")
+p_roo <- 100 * po$populacao[po$id_municipio == 5107602] / soma(po, "populacao")
+exigir("população dos 13 municípios em dois anos" = nrow(m13) == 13, "crescimento abaixo do estadual" = cresc("pn") < cresc("mt"),
+       "maior taxa média do Bolsa Família entre os grupos" = media(ass, "perc_pop_bf") > max(media(ass, "perc_pop_bf", "polo"), media(ass, "perc_pop_bf", "resto")),
+       "transferência média acima da estadual" = media(ass, "transf_pc_real") > media(ass, "transf_pc_real", "mt"), "IDEB dos anos iniciais e finais no mesmo ano" = a_ide == ano_ref("ideb_finais"),
+       "IDEB abaixo do estadual" = media(ide, "ideb_iniciais") < media(ide, "ideb_iniciais", "mt") && media(ide, "ideb_finais") < media(ide, "ideb_finais", "mt"),
+       "mortalidade externa acima da estadual" = media(mor, "taxa_mort_ext_100k") > media(mor, "taxa_mort_ext_100k", "mt"),
+       "pré-natal abaixo do estadual" = media(mor, "perc_prenatal_adequado") < media(mor, "perc_prenatal_adequado", "mt"), "vulnerabilidade à pobreza acima da estadual" = media(pob, "taxa_pobreza_pct") > media(pob, "taxa_pobreza_pct", "mt"),
+       "renda baixa no Censo 2022 acima da estadual" = sum(!is.na(do_grupo(cen)$ate_1_2_sm_total_pct)) == 13 && media(cen, "ate_1_2_sm_total_pct") > media(cen, "ate_1_2_sm_total_pct", "mt"))
+# anos com dado na base, citados nas ressalvas
+edu <- base_site("d3_educacao_qualidade.csv"); anos_de <- function(x, v) range(x$ano[!is.na(x[[v]])])
+an_ideb <- anos_de(edu, "ideb_iniciais"); an_not <- anos_de(edu, "nota_saeb_matematica_iniciais"); an_med <- anos_de(edu, "media_mt_5ano")
+an_doc <- anos_de(base_site("d3_educacao_infraestrutura.csv"), "perc_docentes_superior")[2]; an_idhm <- min(SER$ano[SER$indicador == "idhm"])
+sau <- base_site("d3_saude_infraestrutura.csv"); an_cnes <- sort(unique(sau$ano[!is.na(sau$leitos_sus_per_1000)])); an_ans <- sort(unique(sau$ano[!is.na(sau$perc_cobertura_ans)]))
+lista_e <- function(x) paste(paste(head(x, -1), collapse = ", "), "e", tail(x, 1))
+exigir("IDEB só em anos ímpares" = all(edu$ano[!is.na(edu$ideb_iniciais)] %% 2 == 1))
 ```
 
-A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae, e os identificados pelo selo [GEE]{.selo-gee}, dados complementares calculados pela equipe do projeto no Google Earth Engine; nem uns nem outros integram os Relatórios Parciais I. O método e as ressalvas dos segundos encontram-se na seção [Qualidade do ar e acesso à saúde](#ar-acesso).
+Em `r a_pop`, o recorte somava `r num(soma(po, "populacao"))` habitantes (`r pct(100 * soma(po, "populacao") / soma(po, "populacao", "mt"))` da população estadual), com crescimento de `r pct(cresc("pn"))` ao ano entre 2010 e `r a_pop`, abaixo da média estadual (`r pct(cresc("mt"))` ao ano) e com `r n_dec` dos 13 municípios em declínio populacional. O Pantanal Norte apresenta a maior dependência relativa de transferências de renda entre os grupos de comparação do estado: em `r a_bf`, a taxa do Programa Bolsa Família era, em média, de `r num(media(ass, "perc_pop_bf"), 1)` famílias por 100 habitantes, ante `r num(media(ass, "perc_pop_bf", "mt"), 1)` em Mato Grosso, e a transferência *per capita* média (R\$ `r num(media(ass, "transf_pc_real"))`) situou-se `r pct(100 * (media(ass, "transf_pc_real") / media(ass, "transf_pc_real", "mt") - 1), 0)` acima da estadual. Na educação, o IDEB de `r a_ide` (`r num(media(ide, "ideb_iniciais"), 2)` nos anos iniciais e `r num(media(ide, "ideb_finais"), 2)` nos anos finais) é inferior à média estadual (`r num(media(ide, "ideb_iniciais", "mt"), 2)` e `r num(media(ide, "ideb_finais", "mt"), 2)`). Em saúde, a mortalidade por causas externas atingiu, em média, `r num(media(mor, "taxa_mort_ext_100k"))` óbitos por 100 mil habitantes em `r a_ext`, ante `r num(media(mor, "taxa_mort_ext_100k", "mt"))` no estado, e `r pct(media(mor, "perc_prenatal_adequado"), 0)` dos nascidos vivos tiveram mãe com sete ou mais consultas de pré-natal, déficit de `r num(media(mor, "perc_prenatal_adequado", "mt") - media(mor, "perc_prenatal_adequado"))` pontos percentuais frente ao estado. Segundo o Censo `r a_pob`, última edição do Atlas do Desenvolvimento Humano, a proporção de pessoas vulneráveis à pobreza, com renda domiciliar *per capita* de até R\$ 255 mensais a preços de agosto de 2010, era maior no recorte (`r pct(media(pob, "taxa_pobreza_pct"), 0)`) que no estado (`r pct(media(pob, "taxa_pobreza_pct", "mt"), 0)`). O Censo 2022, com outra linha de corte, indica a mesma posição relativa: a parcela dos moradores com renda domiciliar *per capita* de até meio salário mínimo era de `r pct(media(cen, "ate_1_2_sm_total_pct"), 0)` no recorte e de `r pct(media(cen, "ate_1_2_sm_total_pct", "mt"), 0)` no estado. As médias são simples, por município.
+
+Texto elaborado com base na Síntese Executiva dos Relatórios Parciais I do Projeto DSIP-MT, com os números calculados a partir das bases tratadas da Fase I e, quando há ano posterior, das [séries atualizadas](../dados/index.qmd#series-atualizadas). Os relatórios mantêm o ano de referência original, e por isso alguns valores desta página podem diferir dos seus.
+
+## Indicadores da dimensão no Pantanal Norte
+
+A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [OST]{.selo-ost} constituem dados complementares obtidos no Observatório Setorial Territorial do Sebrae, os identificados pelo selo [GEE]{.selo-gee}, dados complementares calculados pela equipe do projeto no Google Earth Engine, e os identificados pelo selo [COMPL]{.selo-compl}, dados coletados em dezembro de 2026 nas fontes oficiais indicadas na nota de cada um; nenhum deles integra os Relatórios Parciais I. O método e as ressalvas dos dados do Earth Engine encontram-se na seção [Qualidade do ar e acesso à saúde](#ar-acesso).
 
 ```{r}
 resumo_dimensao("D3")
@@ -29,8 +53,8 @@ resumo_dimensao("D3")
 ## Qualidade do ar e acesso à saúde {#ar-acesso}
 
 ::: {.callout-note}
-## Dados complementares calculados no Google Earth Engine
-Os resultados desta seção não integram o Relatório Parcial I. Foram calculados pela equipe do projeto em dezembro de 2026, no Google Earth Engine, a partir da estimativa de PM2,5 por satélite da Universidade de Washington em St. Louis (SatPM2.5 V6.GL.02, cerca de 1 km, 1998 a 2022) e do mapa de tempo de viagem até unidades de saúde do Malaria Atlas Project (2019, cerca de 1 km). Os indicadores correspondentes figuram na tabela anterior com o selo [GEE]{.selo-gee}; as bases, os scripts e o registro de proveniência encontram-se na página [Dados](../dados/index.qmd).
+## Dados complementares
+Os resultados desta seção não integram o Relatório Parcial I. Foram calculados pela equipe do projeto em dezembro de 2026, a partir da estimativa de PM2,5 por satélite da Universidade de Washington em St. Louis (SatPM2.5 V6.GL.03, grade de cerca de 11 km, 1998 a 2024) e do mapa de tempo de viagem até unidades de saúde do Malaria Atlas Project (2019, cerca de 1 km), este processado no Google Earth Engine. Os indicadores correspondentes figuram na tabela anterior com os selos [COMPL]{.selo-compl} e [GEE]{.selo-gee}, respectivamente; as bases, os scripts e o registro de proveniência encontram-se na página [Dados](../dados/index.qmd).
 :::
 
 ### Material particulado fino
@@ -39,37 +63,43 @@ Os resultados desta seção não integram o Relatório Parcial I. Foram calculad
 #| include: false
 geedir <- function(f) file.path(RAIZ, "arquivos/dados/gee", f)
 pv <- function(x, d = 0) paste0(num(x, d), "%")
-PM <- ler(geedir("gee_pm25_anual.csv")); PF <- ler(geedir("gee_pm25_conferencia_pn13.csv"))
-area_g <- ler(geedir("gee_fogo_agua_anual.csv")) |> filter(ano == 2025) |> select(id_municipio, area_municipio_km2)
-pm_mt <- PM |> filter(pn13 == 0) |> left_join(area_g, by = "id_municipio") |> group_by(ano) |>
-  summarise(mt = weighted.mean(pm25_media, area_municipio_km2), .groups = "drop")
-pm <- PF |> filter(!is.na(satelite_1km)) |> transmute(ano, pn = satelite_1km) |> left_join(pm_mt, by = "ano")
+PM <- ler(file.path(RAIZ, "arquivos/dados/complementares/serie__gee_pm25_anual.csv"))   # V6.GL.03, grade de 0,1 grau
+P1 <- ler(geedir("gee_pm25_anual.csv")); PF <- ler(geedir("gee_pm25_conferencia_pn13.csv"))   # V6.GL.02 (1 km, até 2022) e reanálises, para verificação
+FQ <- ler(geedir("gee_fogo_agua_anual.csv"))
+area_g <- FQ |> filter(ano == 2025) |> select(id_municipio, area_municipio_km2)
+med_pm <- function(d, g) d |> filter(pn13 == g) |> left_join(area_g, by = "id_municipio") |> group_by(ano) |>
+  summarise(v = weighted.mean(pm25_media, area_municipio_km2), .groups = "drop")
+pm <- inner_join(rename(med_pm(PM, 1), pn = v), rename(med_pm(PM, 0), mt = v), by = "ano")
+pm_1km <- med_pm(P1, 1); pm_com <- pm[pm$ano %in% pm_1km$ano, ]; ult_pm <- max(pm$ano)
 pm_top <- pm |> arrange(desc(pn)) |> slice(1:2)
 acima_mt <- pm$ano[pm$pn > pm$mt]
-r_merra <- cor(PF$satelite_1km, PF$merra2, use = "complete.obs"); r_cams <- cor(PF$satelite_1km, PF$cams, use = "complete.obs")
+cf <- inner_join(pm, PF, by = "ano"); r_merra <- cor(cf$pn, cf$merra2)
 # concentração da fumaça: média de julho a outubro e dos demais meses, na reanálise
 seca <- mean(PF$merra2_jul_out); demais <- mean((12 * PF$merra2 - 4 * PF$merra2_jul_out) / 8)
-pm_mun <- PM |> filter(pn13 == 1) |> group_by(municipio) |> summarise(media = mean(pm25_media), a2020 = pm25_media[ano == 2020], .groups = "drop") |> arrange(desc(media))
-stopifnot(setequal(pm_top$ano, c(2007, 2020)), identical(as.integer(acima_mt), 2020L), min(PM$pm25_media) > 5,
-          PF$ano[which.min(PF$merra2)] == 2025, setequal(tail(pm_mun$municipio, 3), c("Juscimeira", "Itiquira", "Rondonópolis")),
-          pm_mun$municipio[1] == "Porto Esperidião", pm_mun$municipio[which.max(pm_mun$a2020)] == "Cáceres")
+pm_mun <- PM |> filter(pn13 == 1) |> group_by(municipio) |> summarise(media = mean(pm25_media), a2020 = pm25_media[ano == 2020], a2024 = pm25_media[ano == 2024], .groups = "drop") |> arrange(desc(media))
+fq_pn <- FQ |> filter(pn13 == 1) |> group_by(ano) |> summarise(q = sum(area_queimada_km2), .groups = "drop") |> arrange(desc(q))
+stopifnot(identical(as.integer(pm_top$ano), c(2024L, 2020L)), setequal(acima_mt, c(2020, 2024)), min(PM$pm25_media) > 5, min(pm$pn) > 10,
+          fq_pn$ano[1] == 2020, fq_pn$ano[fq_pn$ano > 2020][1] == 2024, PF$ano[which.min(PF$merra2)] == 2025,
+          setequal(PF$ano[order(-PF$cams)][1:2], c(2020, 2024)), setequal(tail(pm_mun$municipio, 3), c("Juscimeira", "Itiquira", "Rondonópolis")),
+          pm_mun$municipio[1] == "Porto Esperidião", pm_mun$municipio[which.max(pm_mun$a2024)] == "Porto Esperidião", pm_mun$municipio[which.max(pm_mun$a2020)] == "Poconé",
+          abs(mean(pm_com$pn) - mean(pm_1km$v)) < 1)
 ```
 
 ```{r}
 #| results: asis
 g1 <- svg_linhas(list(
-  list(nome = "Pantanal Norte (satélite, 1 km)", cor = "#b45309", larg = 2.8, dash = "", x = pm$ano, y = pm$pn),
-  list(nome = "Demais municípios de MT (satélite, 1 km)", cor = "#1d4e89", larg = 1.8, dash = "2,3", x = pm$ano, y = pm$mt),
+  list(nome = "Pantanal Norte (satélite)", cor = "#b45309", larg = 2.8, dash = "", x = pm$ano, y = pm$pn),
+  list(nome = "Demais municípios de MT (satélite)", cor = "#1d4e89", larg = 1.8, dash = "2,3", x = pm$ano, y = pm$mt),
   list(nome = "Pantanal Norte (MERRA-2), verificação", cor = "#6b7280", larg = 1.8, dash = "5,4", x = PF$ano, y = PF$merra2)),
   fmt = "dec1", titulo = "PM2,5 junto ao solo, média do ano, 1998–2025 (µg/m³)", y0 = TRUE)
 cat("```{=html}\n", g1, "\n```\n", sep = "")
 ```
 
-O material particulado fino (PM2,5) reúne partículas com diâmetro de até 2,5 micrômetros, capazes de alcançar os alvéolos pulmonares, e tem na fumaça das queimadas uma de suas principais fontes na região. Entre 1998 e 2022, a concentração média anual estimada no Pantanal Norte foi de `r num(mean(pm$pn), 1)` µg/m³, e em nenhum ano ficou abaixo de `r num(min(pm$pn), 1)` µg/m³, mais que o dobro do valor de 5 µg/m³ recomendado pela Organização Mundial da Saúde (2021) para a média anual. Esse valor é também ultrapassado em todos os municípios de Mato Grosso, em todos os anos da série. Os maiores valores do recorte registraram-se em `r pm_top$ano[1]` e `r pm_top$ano[2]`, com `r num(pm_top$pn[1], 1)` e `r num(pm_top$pn[2], 1)` µg/m³. O segundo episódio distingue-se do primeiro porque, em 2020, ano da maior área queimada da série, a concentração no Pantanal Norte superou a do conjunto dos demais municípios do estado, o que não ocorreu em nenhum outro dos `r nrow(pm)` anos.
+O material particulado fino (PM2,5) reúne partículas com diâmetro de até 2,5 micrômetros, capazes de alcançar os alvéolos pulmonares, e tem na fumaça das queimadas uma de suas principais fontes na região. Entre 1998 e `r ult_pm`, a concentração média anual estimada no Pantanal Norte foi de `r num(mean(pm$pn), 1)` µg/m³, e em nenhum ano ficou abaixo de `r num(min(pm$pn), 1)` µg/m³, mais que o dobro do valor de 5 µg/m³ recomendado pela Organização Mundial da Saúde (2021) para a média anual. Esse valor é também ultrapassado em todos os municípios de Mato Grosso, em todos os anos da série. Os maiores valores do recorte registraram-se em `r pm_top$ano[1]` e `r pm_top$ano[2]`, com `r num(pm_top$pn[1], 1)` e `r num(pm_top$pn[2], 1)` µg/m³. O ano de 2020 teve a maior área queimada da série iniciada em 1985, e o de 2024, a maior desde então. Foram também os únicos, entre os `r nrow(pm)` anos, em que a concentração no Pantanal Norte superou a do conjunto dos demais municípios do estado.
 
-A poluição concentra-se na estação seca. Na reanálise MERRA-2, da NASA, a média de julho a outubro foi de `r num(seca, 1)` µg/m³ entre 1998 e 2025, ante `r num(demais, 1)` µg/m³ nos demais meses, e em 2020 alcançou `r num(PF$merra2_jul_out[PF$ano == 2020], 1)` µg/m³. A mesma fonte permite acompanhar os anos ainda não cobertos pela estimativa por satélite, e indica novo pico em 2024, com média anual de `r num(PF$merra2[PF$ano == 2024], 1)` µg/m³, seguido, em 2025, do menor valor da série, de `r num(min(PF$merra2), 1)` µg/m³. No interior do recorte, as médias do período são mais elevadas a oeste, com `r num(pm_mun$media[1], 1)` µg/m³ em Porto Esperidião, e mais baixas no sudeste, em Juscimeira, Itiquira e Rondonópolis, com cerca de `r num(mean(tail(pm_mun$media, 3)))` µg/m³. Em 2020, o maior valor coube a Cáceres, com `r num(max(pm_mun$a2020), 1)` µg/m³.
+A poluição concentra-se na estação seca. Na reanálise MERRA-2, da NASA, a média de julho a outubro foi de `r num(seca, 1)` µg/m³ entre 1998 e 2025, ante `r num(demais, 1)` µg/m³ nos demais meses, e alcançou `r num(PF$merra2_jul_out[PF$ano == 2020], 1)` µg/m³ em 2020 e `r num(PF$merra2_jul_out[PF$ano == 2024], 1)` µg/m³ em 2024. A mesma fonte, que já cobre 2025, indica nesse ano a menor média anual da série, de `r num(min(PF$merra2), 1)` µg/m³. No interior do recorte, as médias do período são mais elevadas a oeste, com `r num(pm_mun$media[1], 1)` µg/m³ em Porto Esperidião, e mais baixas no sudeste, em Juscimeira, Itiquira e Rondonópolis, com cerca de `r num(mean(tail(pm_mun$media, 3)))` µg/m³. Em 2024, o maior valor coube a Porto Esperidião, com `r num(max(pm_mun$a2024), 1)` µg/m³, e, em 2020, a Poconé, com `r num(max(pm_mun$a2020), 1)` µg/m³.
 
-Cumpre observar que se trata de estimativas, e não de medições em estação. A série por satélite foi confrontada com a MERRA-2, produzida por método distinto, ainda que também assimile observações de satélite, e as duas concordam tanto no nível quanto nos anos críticos, com correlação anual de r = `r num(r_merra, 2)` entre 1998 e 2022. O modelo de previsão CAMS, do serviço europeu Copernicus, também foi examinado; embora reproduza os anos críticos (r = `r num(r_cams, 2)`), indica desde 2021 valores inferiores aos das outras duas fontes, razão pela qual foi mantido apenas como verificação. Diferenças pequenas entre municípios vizinhos não devem ser interpretadas, visto que parte das informações que compõem a estimativa é mais grosseira que a grade de 1 km.
+Cumpre observar que se trata de estimativas, e não de medições em estação. A série por satélite foi confrontada com a MERRA-2, produzida por método distinto, ainda que também assimile observações de satélite, e as duas concordam nos anos críticos, com correlação anual de r = `r num(r_merra, 2)` entre 1998 e `r ult_pm`, embora a primeira indique concentração mais alta em 2024 (`r num(cf$pn[cf$ano == 2024], 1)`, ante `r num(cf$merra2[cf$ano == 2024], 1)` µg/m³). A edição da mesma estimativa em grade de 1 km, disponível até 2022, apresenta média semelhante no período comum (`r num(mean(pm_1km$v), 1)`, ante `r num(mean(pm_com$pn), 1)` µg/m³). O modelo de previsão CAMS, do serviço europeu Copernicus, também foi examinado; ainda que atribua a 2020 e a 2024 os dois maiores valores de sua série, iniciada em 2017, indica desde 2021 concentrações inferiores às das outras duas fontes, razão pela qual foi mantido apenas como verificação. Diferenças pequenas entre municípios vizinhos não devem ser interpretadas, visto que a grade da estimativa tem cerca de 11 km de lado e os municípios menores abrangem poucas células.
 
 ### Tempo de viagem até unidades de saúde
 
@@ -101,8 +131,8 @@ Os valores resultam de um modelo que estima o tempo de deslocamento a partir de 
 
 ## Documentos
 
-- [Relatório Parcial I — Perfil sociodemográfico (PSDM) (PDF, 30 páginas)](../arquivos/relatorios/D3_PSDM_Parcial_I_v2_20260614.pdf)
-- [Notas metodológicas — PSDM (PDF, 17 páginas)](../arquivos/relatorios/NOTAS_D3_PSDM.pdf)
+- `r link_pdf("D3_PSDM_Parcial_I_v2_20260614.pdf", "Relatório Parcial I — Perfil sociodemográfico (PSDM)")`
+- `r link_pdf("NOTAS_D3_PSDM.pdf", "Notas metodológicas — PSDM")`
 
 ## Figuras do relatório
 
@@ -142,11 +172,11 @@ cat("```{=html}\n<div class=\"galeria\">\n", paste(itens, collapse = "\n"),
 
 Esta seção sintetiza as limitações registradas nas notas metodológicas da dimensão, cujo texto integral se encontra no documento em PDF correspondente.
 
-O Índice de Desenvolvimento Humano Municipal (IDHM), o índice de Gini e a taxa de pobreza têm o Censo 2010 como último ano disponível, o que implica defasagem de 15 anos; servem, portanto, como retrato, e não como série anual. Além disso, a versão congelada do IDHM não contém os subíndices de educação, longevidade e renda. Os programas Bolsa Família e Benefício de Prestação Continuada (BPC) são mensurados em famílias ou benefícios, e não em pessoas, de modo que os valores por 100 habitantes podem superar 100; observa-se, ainda, que o Bolsa Família de 2012 é truncado, o de 2025 é parcial e o BPC somente consta da fonte a partir de 2019.
+O Índice de Desenvolvimento Humano Municipal (IDHM), o índice de Gini e a proporção de vulneráveis à pobreza têm o Censo 2010 como último ano disponível, o que implica defasagem superior a 15 anos; servem, portanto, como retrato, e não como série anual. Os indicadores de renda do Censo 2022, ainda preliminares, adotam outra linha de corte e outro método de apuração do rendimento, razão pela qual não dão continuidade aos de 2010. As edições do IDHM anteriores a `r an_idhm` seguem outra metodologia e não são apresentadas. A proporção de vulneráveis inclui os pobres (renda de até R\$ 140) e não equivale à taxa de pobreza. Os subíndices de educação, longevidade e renda do IDHM estão no painel geral dos municípios, e não na base da dimensão. Os programas Bolsa Família e Benefício de Prestação Continuada (BPC) são mensurados em famílias ou benefícios, e não em pessoas, de modo que os valores por 100 habitantes não correspondem ao percentual de pessoas atendidas. As duas séries têm início em 2013 e combinam o Portal da Transparência com os dados do Ministério do Desenvolvimento e Assistência Social (MDS), fonte única do BPC em 2025. De abril a dezembro de 2020 e de abril a outubro de 2021, o Bolsa Família corresponde ao valor registrado na folha, que supera o repasse publicado pelo MDS, sem o Auxílio Emergencial.
 
-O indicador de pré-natal adequado considera apenas as gestantes com sete ou mais consultas, critério estrito do Ministério da Saúde, o que tende a ampliar o déficit em relação a definições menos restritivas. A taxa de mortalidade infantil bruta é instável em municípios pequenos e fica sem valor quando há menos de 30 nascidos vivos; para a análise de tendência, utiliza-se a versão suavizada. Ademais, os registros de mortalidade e de nascimentos (SIM e SINASC) adotam o município de residência, o que os diferencia das estatísticas por local de ocorrência, como as de hospitais situados em municípios-polo.
+O indicador de pré-natal adequado considera apenas os nascidos vivos cujas mães fizeram sete ou mais consultas, critério estrito do Ministério da Saúde, o que tende a ampliar o déficit em relação a definições menos restritivas. A taxa de mortalidade infantil bruta é instável em municípios pequenos e fica sem valor quando há menos de 30 nascidos vivos; para a análise de tendência, utiliza-se a versão suavizada. Ademais, os registros de mortalidade e de nascimentos (SIM e SINASC) adotam o município de residência, o que os diferencia das estatísticas por local de ocorrência, como as de hospitais situados em municípios-polo.
 
-A composição por cor/raça e a taxa de urbanização constituem retrato do Censo 2022, replicado nos anos do painel, e não indicam evolução. O Índice de Desenvolvimento da Educação Básica (IDEB) é bienal, sem edição em 2025, e o SAEB dispõe de dados efetivos apenas entre 2011 e 2021; a proporção de docentes com ensino superior existe somente até 2020, e os registros de saúde (CNES e ANS) abrangem quatro anos de referência. Por fim, uma vez que Rondonópolis responde por cerca de 53% da população do recorte, as médias são reportadas de forma simples e ponderada, acompanhadas dos extremos municipais.
+A composição por cor/raça e a taxa de urbanização constituem retrato do Censo 2022, replicado nos anos do painel, e não indicam evolução. O Índice de Desenvolvimento da Educação Básica (IDEB) é bienal, divulgado em anos ímpares, e a base reúne as edições de `r an_ideb[1]` a `r an_ideb[2]`. As notas do SAEB que compõem o IDEB vão de `r an_not[1]` a `r an_not[2]`, e as proficiências médias por série escolar, de `r an_med[1]` a `r an_med[2]`. A proporção de docentes com ensino superior existe somente até `r an_doc`, e os registros de saúde não são anuais em toda a série: os do CNES referem-se a `r lista_e(an_cnes)`, e os da ANS, a `r lista_e(an_ans)`. Por fim, uma vez que Rondonópolis responde por `r pct(p_roo, 0)` da população do recorte, as médias são reportadas de forma simples e ponderada, acompanhadas dos extremos municipais.
 
 ## Dados desta dimensão
 
@@ -154,35 +184,7 @@ As bases tratadas da Fase I são disponibilizadas em formato CSV (UTF-8), e as r
 
 ```{r}
 #| results: asis
-dim_pref <- "d3_"
-dir_dados <- "../arquivos/dados"
-arqs <- sort(list.files(dir_dados, pattern = paste0("^", dim_pref, ".*\\.csv$")))
-
-cat_path <- file.path(dir_dados, "CATALOGO_BASES_TRATADAS.csv")
-cat_df <- if (file.exists(cat_path)) {
-  utils::read.csv(cat_path, fileEncoding = "UTF-8", stringsAsFactors = FALSE)
-} else NULL
-
-fmt_int <- function(x) format(x, big.mark = ".", decimal.mark = ",", scientific = FALSE, trim = TRUE)
-linhas <- vapply(arqs, function(a) {
-  info <- if (!is.null(cat_df)) cat_df[cat_df$arquivo == a, , drop = FALSE] else NULL
-  tam <- file.size(file.path(dir_dados, a)) / 1024^2
-  partes <- character(0)
-  if (!is.null(info) && nrow(info) == 1) {
-    partes <- c(partes, paste0(fmt_int(info$n_linhas), " linhas"))
-    if (nzchar(info$anos_min_max)) partes <- c(partes, info$anos_min_max)
-  }
-  partes <- c(partes, if (tam < 1) paste0(round(tam * 1024), " KB") else
-    paste0(format(round(tam, 1), nsmall = 1, decimal.mark = ","), " MB"))
-  paste0("- [", a, "](", dir_dados, "/", a, ") — ", paste(partes, collapse = "; "))
-}, character(1))
-
-dic <- paste0("dicionarios/dicionario_D3.csv")
-if (file.exists(file.path(dir_dados, dic))) {
-  linhas <- c(linhas, paste0("- [dicionario_D3.csv](", dir_dados, "/", dic,
-                             ") — dicionário de variáveis da dimensão"))
-}
-cat(paste(linhas, collapse = "\n"), "\n", sep = "")
+lista_bases("D3")
 ```
 
 Os indicadores de cada município encontram-se em [Municípios](../municipios/index.qmd).

@@ -1,0 +1,14 @@
+---
+title: "Serviços oferecidos na página da prefeitura"
+description: "D6 — serviços, de 13. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "servicos_online"
+```
+
+{{< include _indicador.qmd >}}
+

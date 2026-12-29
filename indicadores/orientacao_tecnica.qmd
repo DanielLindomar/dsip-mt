@@ -1,0 +1,14 @@
+---
+title: "Estabelecimentos com orientação técnica"
+description: "D1 — % dos estabelecimentos. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "orientacao_tecnica"
+```
+
+{{< include _indicador.qmd >}}
+

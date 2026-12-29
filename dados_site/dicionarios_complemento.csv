@@ -1,0 +1,57 @@
+conjunto,arquivo,variavel,descricao,unidade,fonte_original
+dicionario_D1,agencias_bancarias_estban.csv,id_municipio,Código de identificação do município no padrão do IBGE (7 dígitos).,código IBGE (7 dígitos),IBGE
+dicionario_D1,agencias_bancarias_estban.csv,municipio,Nome do município de Mato Grosso.,texto,IBGE
+dicionario_D1,agencias_bancarias_estban.csv,grupo,"Grupo de comparação usado no estudo: 'pantanal_norte', 'polo_metropolitano' ou 'resto_mt'.",texto (3 categorias),DSIP-MT — definição institucional do convênio SUDECO
+dicionario_D1,agencias_bancarias_estban.csv,pantanal_norte,Indicador de que o município integra o recorte do Pantanal Norte.,booleano (True/False),DSIP-MT — definição institucional do convênio SUDECO
+dicionario_D1,agencias_bancarias_estban.csv,ano,Ano a que se refere o valor.,ano,Banco Central do Brasil — ESTBAN
+dicionario_D1,agencias_bancarias_estban.csv,mes_referencia,"Ano e mês da posição informada, sempre dezembro (200012 = dezembro de 2000).",ano e mês (AAAAMM),Banco Central do Brasil — ESTBAN
+dicionario_D1,agencias_bancarias_estban.csv,agencias_bancarias,"Agências bancárias processadas na ESTBAN em dezembro, soma das instituições no município; zero indica município sem agência.",agências,"Banco Central do Brasil — ESTBAN, via Base dos Dados"
+dicionario_D1,agencias_bancarias_estban.csv,instituicoes_com_agencia,Número de instituições financeiras com agência no município em dezembro.,instituições,"Banco Central do Brasil — ESTBAN, via Base dos Dados"
+dicionario_D1,agencias_bancarias_estban.csv,agencias_por_10mil_hab,Agências bancárias por 10 mil habitantes.,agências por 10.000 hab.,Banco Central do Brasil — ESTBAN; população do IBGE
+sebrae,sebrae_censo_ocupacao.csv,ocupados,Pessoas ocupadas (Censo 2022),pessoas,IBGE via OST
+sebrae,sebrae_censo_ocupacao.csv,desocupados,Pessoas desocupadas (Censo 2022),pessoas,IBGE via OST
+sebrae,sebrae_censo_ocupacao.csv,fora_forca_trabalho,Pessoas em idade de trabalhar fora da força de trabalho (Censo 2022),pessoas,IBGE via OST
+sebrae,sebrae_compras_publicas.csv,compras_homologadas,Valor homologado das compras públicas dos órgãos compradores situados no município,R$ correntes,PNCP via OST
+sebrae,sebrae_compras_publicas.csv,compras_mpe,"Valor homologado das compras de fornecedores MEI, ME e EPP",R$ correntes,PNCP via OST
+sebrae,sebrae_compras_publicas.csv,sh_compras_mpe_pct,"Participação de MEI, ME e EPP no valor homologado",%,PNCP via OST
+sebrae,sebrae_compras_publicas.csv,sh_fornecedor_mt_pct,Participação dos fornecedores de Mato Grosso no valor homologado,%,PNCP via OST
+sebrae,sebrae_empresas_ativas.csv,data_referencia,Data do retrato do cadastro,data (AAAA-MM-DD),Receita Federal via OST
+sebrae,sebrae_empresas_ativas.csv,demais_portes,"Estabelecimentos ativos dos demais portes (total menos MEI, ME e EPP)",estabelecimentos,Receita Federal via OST
+sebrae,sebrae_empresas_ativas.csv,ativas_agricultura,Estabelecimentos ativos do grande setor Agricultura,estabelecimentos,Receita Federal via OST
+sebrae,sebrae_empresas_ativas.csv,ativas_industria,Estabelecimentos ativos do grande setor Indústria,estabelecimentos,Receita Federal via OST
+sebrae,sebrae_empresas_ativas.csv,ativas_comercio,Estabelecimentos ativos do grande setor Comércio,estabelecimentos,Receita Federal via OST
+sebrae,sebrae_empresas_ativas.csv,ativas_servicos,Estabelecimentos ativos do grande setor Serviços; a soma dos quatro setores é menor que o total,estabelecimentos,Receita Federal via OST
+sebrae,sebrae_turismo_categorizacao.csv,idx_conectividade_internet,Índice de conectividade e internet da categorização dos municípios turísticos,índice,MTur via OST
+sebrae,sebrae_turismo_categorizacao.csv,idx_demanda_turistica,Índice de demanda turística da categorização dos municípios turísticos,índice,MTur via OST
+sebrae,sebrae_turismo_categorizacao.csv,idx_especializacao_turistica,Índice de especialização turística da categorização dos municípios turísticos,índice,MTur via OST
+sebrae,sebrae_turismo_categorizacao.csv,idx_estrutura_economica,Índice de estrutura econômica da categorização dos municípios turísticos,índice,MTur via OST
+sebrae,sebrae_turismo_categorizacao.csv,idx_governanca,Índice de governança da categorização dos municípios turísticos,índice,MTur via OST
+sebrae,sebrae_turismo_categorizacao.csv,idx_infraestrutura_de_transporte,Índice de infraestrutura de transporte da categorização dos municípios turísticos,índice,MTur via OST
+sebrae,sebrae_turismo_categorizacao.csv,idx_recursos_culturais_e_naturais,Índice de recursos culturais e naturais da categorização dos municípios turísticos,índice,MTur via OST
+sebrae,sebrae_turismo_categorizacao.csv,idx_saude,Índice de saúde da categorização dos municípios turísticos,índice,MTur via OST
+sebrae,sebrae_turismo_categorizacao.csv,idx_seguranca,Índice de segurança da categorização dos municípios turísticos,índice,MTur via OST
+sebrae,sebrae_turismo_categorizacao.csv,idx_servicos_turisticos,Índice de serviços turísticos da categorização dos municípios turísticos,índice,MTur via OST
+gee,gee_agua_mensal_pn13.csv,mes,Mês,mês (1–12),Cálculo próprio (Earth Engine)
+gee,gee_chuva_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_chuva_mensal.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_chuva_mensal.csv,mes,Mês,mês (1–12),Cálculo próprio (Earth Engine)
+gee,gee_corpos_agua_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_corpos_agua_anual.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
+gee,gee_fogo_agua_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_fogo_cobertura_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_fogo_cobertura_anual.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
+gee,gee_fogo_recorrencia.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_fogo_recorrencia.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
+gee,gee_fogo_recorrencia.csv,queimado_1x_km2,Território queimado em um ou mais anos entre 1985 e 2025,km²,"MapBiomas Fogo, Coleção 5.1"
+gee,gee_fogo_recorrencia.csv,queimado_3x_km2,Território queimado em três ou mais anos entre 1985 e 2025,km²,"MapBiomas Fogo, Coleção 5.1"
+gee,gee_fogo_recorrencia.csv,queimado_10x_km2,Território queimado em dez ou mais anos entre 1985 e 2025,km²,"MapBiomas Fogo, Coleção 5.1"
+gee,gee_luzes_conferencia.csv,pn13,Municípios do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_luzes_noturnas.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_mineracao_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_mineracao_anual.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
+gee,gee_pm25_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_tempo_saude.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_uso_terra_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_uso_terra_anual.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
+gee,gee_vigor_pastagem.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee,gee_vigor_pastagem.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)

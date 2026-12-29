@@ -1,0 +1,14 @@
+---
+title: "Dependência do ICMS"
+description: "D6 — % da receita corrente. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "dep_icms_pct"
+```
+
+{{< include _indicador.qmd >}}
+

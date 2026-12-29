@@ -1,6 +1,6 @@
 ---
-title: "Mortalidade infantil (média de 3 anos)"
-description: "D3 — por 1.000 nascidos vivos. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+title: "Mortalidade infantil (3 anos somados)"
+description: "D3 — por 1.000 nascidos vivos. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
 toc: false
 page-layout: full
 ---

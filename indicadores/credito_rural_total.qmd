@@ -1,0 +1,14 @@
+---
+title: "Crédito rural contratado, todas as fontes"
+description: "D1 — R$ de dezembro de 2024. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "credito_rural_total"
+```
+
+{{< include _indicador.qmd >}}
+

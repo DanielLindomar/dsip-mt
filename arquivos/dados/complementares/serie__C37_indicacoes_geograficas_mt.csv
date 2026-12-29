@@ -1,0 +1,5 @@
+numero,nome_geografico,especie,produto,uf,data_deposito,situacao,codigo_despacho,rpi,data_situacao,posicao_em,observacao
+BR402013000004-0,Pantanal,Indicação de Procedência,Mel,BR/MS,2013-08-22,Registro concedido,395,2305,2015-03-10,2026-12-22,A lista de pedidos cita só BR/MS; a delimitação registrada (bioma Pantanal) inclui Mato Grosso.
+BR402017000005-9,Mato Grosso,Indicação de Procedência,Algodão beneficiado,BR/MT,2017-08-29,Arquivado,325,2519,2019-04-16,2026-12-22,""
+BR402019000004-6,Mato Grosso,Indicação de Procedência,Algodão,BR/MT,2019-02-26,Arquivado,325,2582,2020-06-30,2026-12-22,""
+BR402024000023-0,Região do Araguaia,Indicação de Procedência,Queijo cabacinha,BR/MT,2024-11-07,Indeferido,375,2910,2026-10-13,2026-12-22,""

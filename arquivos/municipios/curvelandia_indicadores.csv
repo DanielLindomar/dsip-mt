@@ -25,18 +25,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2023,13.67
 5103437,Curvelândia,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2024,24.56
 5103437,Curvelândia,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2025,17.1
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2013,12955078.66
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2014,10330243.29
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2015,7781144.5
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2016,6536739.5
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2017,9834592.64
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2018,7676529.31
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2019,3339003.89
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2020,9283991.21
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2021,12197086.31
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2022,8573114.66
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2023,8870427.25
-5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2024,10694742.96
+5103437,Curvelândia,D1,agricultura_familiar,Estabelecimentos da agricultura familiar,% dos estabelecimentos,2017,84.33
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2002,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2003,16.01
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2004,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2005,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2006,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2007,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2008,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2009,85.31
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2010,170.37
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2011,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2012,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2013,224.65
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2014,745.91
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2015,29.95
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2016,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2017,212.39
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2018,83.84
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2019,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2020,284.24
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2021,262.41
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2022,0
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2023,466.89
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2024,168.11
+5103437,Curvelândia,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2025,0
+5103437,Curvelândia,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2022,1738.43
+5103437,Curvelândia,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2023,407.16
+5103437,Curvelândia,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2024,6406.4
+5103437,Curvelândia,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2025,19186.78
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2013,12955078.66
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2014,10330243.29
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2015,7781144.5
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2016,6536739.5
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2017,9834592.64
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2018,7676529.31
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2019,3339003.89
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2020,9283991.21
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2021,12197086.31
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2022,8573114.66
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2023,8870427.25
+5103437,Curvelândia,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2024,10694742.96
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2013,14462368.67
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2014,12487257.14
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2015,8034396.86
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2016,7850098.44
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2017,10516898.26
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2018,18378982.33
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2019,5649288.36
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2020,22731813.46
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2021,22858887.73
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2022,34227438.67
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2023,21399495.92
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2024,20743353.91
+5103437,Curvelândia,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2025,19147647.89
 5103437,Curvelândia,D1,empregos_formais,Empregos formais,vínculos em 31/12,2001,6
 5103437,Curvelândia,D1,empregos_formais,Empregos formais,vínculos em 31/12,2002,162
 5103437,Curvelândia,D1,empregos_formais,Empregos formais,vínculos em 31/12,2003,203
@@ -61,24 +103,25 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D1,empregos_formais,Empregos formais,vínculos em 31/12,2022,535
 5103437,Curvelândia,D1,empregos_formais,Empregos formais,vínculos em 31/12,2023,598
 5103437,Curvelândia,D1,empregos_formais,Empregos formais,vínculos em 31/12,2024,590
+5103437,Curvelândia,D1,empregos_formais,Empregos formais,vínculos em 31/12,2025,672
 5103437,Curvelândia,D1,empresas_ativas,Empresas ativas (CNPJ),estabelecimentos ativos,2026,508
 5103437,Curvelândia,D1,empresas_ativas_por_1000_hab,Empresas ativas por mil habitantes,por 1.000 hab.,2026,102.2
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2006,12.68
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2007,14.48
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2008,14.42
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2009,16.07
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2010,17.26
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2011,15.94
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2012,17.89
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2013,17.34
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2014,18.46
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2015,20.97
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2016,18.5
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2017,14.06
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2018,14.06
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,15.52
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,16.03
-5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,15.95
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2006,12.68
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2007,14.48
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2008,14.42
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2009,16.07
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2010,17.26
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2011,15.94
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2012,17.89
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2013,17.34
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2014,18.46
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2015,20.97
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2016,18.5
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2017,14.06
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2018,14.06
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2019,15.52
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2020,16.03
+5103437,Curvelândia,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2021,15.95
 5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1985,0.0362
 5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1986,0.0039
 5103437,Curvelândia,D1,lavoura_pct,Lavoura (% do território),%,1987,0.0679
@@ -174,22 +217,23 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2023,0
 5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2024,0
 5103437,Curvelândia,D1,mineracao_km2,Área de mineração,km²,2025,0
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2006,63
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2007,70
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2008,72
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2009,81
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2010,84
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2011,78
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2012,88
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2013,86
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2014,92
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2015,105
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2016,93
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2017,71
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2018,73
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2019,81
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2020,84
-5103437,Curvelândia,D1,numero_empresas,Empresas formais,empresas,2021,84
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2006,63
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2007,70
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2008,72
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2009,81
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2010,84
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2011,78
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2012,88
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2013,86
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2014,92
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2015,105
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2016,93
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2017,71
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2018,73
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2019,81
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2020,84
+5103437,Curvelândia,D1,numero_empresas,Empresas e outras organizações formais,organizações,2021,84
+5103437,Curvelândia,D1,orientacao_tecnica,Estabelecimentos com orientação técnica,% dos estabelecimentos,2017,3.65
 5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,63.3088
 5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,63.9062
 5103437,Curvelândia,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,60.8417
@@ -276,6 +320,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D1,perc_superior,Empregados formais com ensino superior,%,2022,20.7476635514019
 5103437,Curvelândia,D1,perc_superior,Empregados formais com ensino superior,%,2023,28.7625418060201
 5103437,Curvelândia,D1,perc_superior,Empregados formais com ensino superior,%,2024,21.3559322033898
+5103437,Curvelândia,D1,perc_superior,Empregados formais com ensino superior,%,2025,27.9761904762
 5103437,Curvelândia,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2002,35.3
 5103437,Curvelândia,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2003,31.8
 5103437,Curvelândia,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2004,30.8
@@ -342,6 +387,19 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2021,27936.18
 5103437,Curvelândia,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2022,30465.55
 5103437,Curvelândia,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2023,28822.83
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2013,11.66
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2014,55.75
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2015,37.57
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2016,33.3
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2017,26.58
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2018,16.11
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2019,30.24
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2020,17.57
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2021,20.87
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2022,15.34
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2023,23.9
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2024,28.56
+5103437,Curvelândia,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2025,15.79
 5103437,Curvelândia,D1,rebanho_bovino,Rebanho bovino,cabeças,2001,33904
 5103437,Curvelândia,D1,rebanho_bovino,Rebanho bovino,cabeças,2002,37650
 5103437,Curvelândia,D1,rebanho_bovino,Rebanho bovino,cabeças,2003,51321
@@ -366,48 +424,52 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D1,rebanho_bovino,Rebanho bovino,cabeças,2022,70091
 5103437,Curvelândia,D1,rebanho_bovino,Rebanho bovino,cabeças,2023,65354
 5103437,Curvelândia,D1,rebanho_bovino,Rebanho bovino,cabeças,2024,63435
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2002,1288.06
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2003,1518.51
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2004,1686.28
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2005,1710.36
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2006,1849.8
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2007,1754
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2008,1678.63
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2009,1780.45
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2010,1852.7
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2011,2117.61
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2012,2457.88
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2013,2458.71
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2014,2522.59
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2015,2540.51
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2016,2721.33
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2017,2801.38
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2018,2908.94
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2019,2834.55
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2020,2897.56
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2021,2623.03
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2022,2922
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2023,3072.77
-5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2024,3107.09
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2007,-4
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2008,24
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2009,36
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2010,-2
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2011,23
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2012,-1
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2013,60
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2014,-19
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2015,13
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2016,-18
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2017,18
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2018,6
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2019,17
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2020,5
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2021,10
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2022,6
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2023,41
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2024,35
-5103437,Curvelândia,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2025,47
+5103437,Curvelândia,D1,rebanho_bovino,Rebanho bovino,cabeças,2025,62034
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2001,1249.26
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2002,1288.06
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2003,1518.51
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2004,1686.28
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2005,1710.36
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2006,1849.8
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2007,1754
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2008,1678.63
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2009,1780.45
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2010,1865.38
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2011,2133.83
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2012,2473.96
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2013,2471.2
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2014,2541.37
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2015,2557.96
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2016,2735.3
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2017,2814.38
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2018,2953.99
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2019,2869.04
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2020,2980.35
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2021,2668.35
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2022,3106.01
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2023,3310.85
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2024,3394.79
+5103437,Curvelândia,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2025,3466.13
+5103437,Curvelândia,D1,rend_trabalho,Rendimento médio do trabalho,R$ de dezembro de 2024 por mês,2022,2490.02
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2007,-4
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2008,24
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2009,36
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2010,-2
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2011,23
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2012,-1
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2013,60
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2014,-19
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2015,13
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2016,-18
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2017,18
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2018,6
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2019,17
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2020,5
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2021,10
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2022,6
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2023,41
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2024,35
+5103437,Curvelândia,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2025,28
 5103437,Curvelândia,D1,sh_adespss_va,Participação da administração pública no VAB,%,2002,52.43
 5103437,Curvelândia,D1,sh_adespss_va,Participação da administração pública no VAB,%,2003,47.97
 5103437,Curvelândia,D1,sh_adespss_va,Participação da administração pública no VAB,%,2004,44.4
@@ -489,30 +551,38 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D1,sh_serv_va,Participação dos serviços no VAB,%,2019,16.88
 5103437,Curvelândia,D1,sh_serv_va,Participação dos serviços no VAB,%,2020,18.8
 5103437,Curvelândia,D1,sh_serv_va,Participação dos serviços no VAB,%,2021,17.52
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,10445.68
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,16068.88
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,16997.72
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,21307.09
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,26337.24
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,16415.41
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,30400.53
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,32071.3
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,29994.64
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,32217.39
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,56196.76
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,77531.85
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,67560.51
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,120693.67
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,109424.23
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,94059.61
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,86699.4
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,100674.97
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,83915.68
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,80522.64
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,87270.78
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,52369.78
-5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,62411.99
-5103437,Curvelândia,D2,area_protegida_total_ha,Área protegida (UC + TI),hectares,2019,0
+5103437,Curvelândia,D1,trabalho_sem_registro,Trabalho sem registro,% dos ocupados,2022,45.46
+5103437,Curvelândia,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2022,0.0353
+5103437,Curvelândia,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2023,0.0349
+5103437,Curvelândia,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2024,0.0498
+5103437,Curvelândia,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2025,0.0541
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2001,4911.56
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,6025.61
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,8943.64
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,10550.31
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,13233.15
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,15380.53
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,10764.26
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,17845.22
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,19350.42
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,17910.74
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,19073.34
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,30650
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,49807.19
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,37639.19
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,65208.72
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,57878.89
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,51143.65
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,45807.87
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,52857.64
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,44715.71
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,43571.32
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,46812.72
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,26446.65
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,31405.99
+5103437,Curvelândia,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2025,37956.09
+5103437,Curvelândia,D2,area_protegida_total_ha,Área protegida (UC e TI),hectares,2026,0
+5103437,Curvelândia,D2,assentamentos,Projetos de assentamento,projetos,2026,2
 5103437,Curvelândia,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2017,0
 5103437,Curvelândia,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2020,1
 5103437,Curvelândia,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2021,2
@@ -520,72 +590,164 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2023,5
 5103437,Curvelândia,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2024,4
 5103437,Curvelândia,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2025,5
-5103437,Curvelândia,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2021,30
-5103437,Curvelândia,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2022,90
-5103437,Curvelândia,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2023,30
-5103437,Curvelândia,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2020,0
-5103437,Curvelândia,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2021,5.7
-5103437,Curvelândia,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2022,18.36
-5103437,Curvelândia,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2023,6.12
-5103437,Curvelândia,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2024,0
-5103437,Curvelândia,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2025,0
-5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações,países,2022,0
-5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações,países,2023,0
-5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações,países,2024,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2002,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2003,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2004,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2005,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2006,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2007,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2008,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2009,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2010,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2011,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2012,0
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2013,14278260
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2014,1145600
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2015,1117531
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2016,665106
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2017,1719392
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2018,391132
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2019,374356
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2020,280210
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2021,247460
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2022,260764
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2023,216870
-5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2024,116000
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2002,218594
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2003,207460
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2004,272476
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2005,434190
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2006,351011
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2007,646741
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2008,710240
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2009,1571358
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2010,1237312
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2011,1322606
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2012,1317991
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2013,15064168
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2014,2095311
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2015,3459474
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2016,1417222
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2017,2407149
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2018,1148253
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2019,775451
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2020,697355
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2021,627282
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2022,591065
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2023,526984
-5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2024,4e+05
-5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2022,0
-5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2023,0
-5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2024,0
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2013,3279
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2014,3386
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2015,3617
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2016,3075
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2017,3432
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2018,2727
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2019,2787
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2020,2433
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2021,2383
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2022,2456
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2023,2300
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2024,2088
+5103437,Curvelândia,D2,leite_mil_l,Produção de leite,mil litros,2025,1411
+5103437,Curvelândia,D2,leitos_hospedagem,Leitos em meios de hospedagem,leitos,2026,0
+5103437,Curvelândia,D2,leitos_hospedagem_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2026,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2013,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2014,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2015,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2016,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2017,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2018,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2019,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2020,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2021,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2022,0
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2023,75
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2024,1275
+5103437,Curvelândia,D2,mel_kg,Produção de mel de abelha,kg,2025,1800
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2000,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2001,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2002,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2003,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2004,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2005,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2006,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2007,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2008,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2009,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2010,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2011,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2012,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2013,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2014,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2015,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2016,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2017,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2018,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2019,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2020,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2021,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2022,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2023,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2024,0
+5103437,Curvelândia,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2025,0
+5103437,Curvelândia,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2022,1.02
+5103437,Curvelândia,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2023,0.82
+5103437,Curvelândia,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2024,1.21
+5103437,Curvelândia,D2,organicos,Produtores orgânicos cadastrados,produtores,2026,1
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2013,797237
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2014,89891
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2015,68460
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2016,35009
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2017,115000
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2018,28000
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2019,28000
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2020,20100
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2021,15200
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2022,16300
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2023,12930
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2024,6839
+5103437,Curvelândia,D2,peixes_kg,Produção de peixes de cultivo,kg,2025,14122
+5103437,Curvelândia,D2,pescadores_1000,Pescadores com registro,por 1.000 hab.,2025,5.634
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2013,14278260
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2014,1145600
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2015,1117531
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2016,665106
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2017,1719392
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2018,391132
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2019,374356
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2020,280210
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2021,247460
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2022,260764
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2023,216870
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2024,116000
+5103437,Curvelândia,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2025,234846
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2013,15064168
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2014,2095311
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2015,3459474
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2016,1417222
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2017,2407149
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2018,1148253
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2019,775451
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2020,697355
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2021,627282
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2022,591065
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2023,526984
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2024,4e+05
+5103437,Curvelândia,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2025,493754
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2000,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2001,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2002,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2003,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2004,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2005,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2006,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2007,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2008,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2009,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2010,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2011,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2012,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2013,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2014,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2015,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2016,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2017,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2018,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2019,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2020,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2021,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2022,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2023,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2024,0
+5103437,Curvelândia,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2025,0
 5103437,Curvelândia,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2017,0
+5103437,Curvelândia,D3,analfabetismo,Analfabetismo,% das pessoas de 15 anos ou mais,2022,10.78
+5103437,Curvelândia,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2023,27.55
+5103437,Curvelândia,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2024,28.47
+5103437,Curvelândia,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2025,27.97
 5103437,Curvelândia,D3,cagr_pop_2010_2025,Crescimento populacional 2010–2025,% ao ano,2025,0.14
+5103437,Curvelândia,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2022,100
+5103437,Curvelândia,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2023,100
+5103437,Curvelândia,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2024,100
+5103437,Curvelândia,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2025,100
+5103437,Curvelândia,D3,creche_0a3,Crianças de 0 a 3 anos na escola ou creche,%,2022,17.46
+5103437,Curvelândia,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2018,23.75
+5103437,Curvelândia,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2019,23.53
+5103437,Curvelândia,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2020,151.58
+5103437,Curvelândia,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2021,169.44
+5103437,Curvelândia,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2022,201.38
+5103437,Curvelândia,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2023,211.49
+5103437,Curvelândia,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2024,510.26
+5103437,Curvelândia,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2025,503.8
+5103437,Curvelândia,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2010,45.95
+5103437,Curvelândia,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2022,88.06
+5103437,Curvelândia,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2019,66.67
+5103437,Curvelândia,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2020,66.67
+5103437,Curvelândia,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2021,66.67
+5103437,Curvelândia,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2022,66.67
+5103437,Curvelândia,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2023,66.67
+5103437,Curvelândia,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2024,66.67
+5103437,Curvelândia,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2025,66.67
 5103437,Curvelândia,D3,gini,Índice de Gini,índice 0–1,1991,0.48
 5103437,Curvelândia,D3,gini,Índice de Gini,índice 0–1,2000,0.53
 5103437,Curvelândia,D3,gini,Índice de Gini,índice 0–1,2010,0.47
+5103437,Curvelândia,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2022,38.93
+5103437,Curvelândia,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2025,40.43
+5103437,Curvelândia,D3,icsap,Internações por condições sensíveis à atenção primária,% das internações,2025,7.48
 5103437,Curvelândia,D3,ideb_finais,IDEB — anos finais,índice 0–10,2005,2.9
 5103437,Curvelândia,D3,ideb_finais,IDEB — anos finais,índice 0–10,2007,2.9
 5103437,Curvelândia,D3,ideb_finais,IDEB — anos finais,índice 0–10,2009,4.4
@@ -596,6 +758,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D3,ideb_finais,IDEB — anos finais,índice 0–10,2019,4.1
 5103437,Curvelândia,D3,ideb_finais,IDEB — anos finais,índice 0–10,2021,5
 5103437,Curvelândia,D3,ideb_finais,IDEB — anos finais,índice 0–10,2023,3.6
+5103437,Curvelândia,D3,ideb_finais,IDEB — anos finais,índice 0–10,2025,4.9
 5103437,Curvelândia,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2005,4.4
 5103437,Curvelândia,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2007,4.6
 5103437,Curvelândia,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2009,4.7
@@ -606,12 +769,56 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2019,5.4
 5103437,Curvelândia,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2021,5.3
 5103437,Curvelândia,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2023,5.1
+5103437,Curvelândia,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2025,5
+5103437,Curvelândia,D3,idhm,IDHM,índice 0–1,1991,0.329
 5103437,Curvelândia,D3,idhm,IDHM,índice 0–1,2000,0.53
 5103437,Curvelândia,D3,idhm,IDHM,índice 0–1,2010,0.69
 5103437,Curvelândia,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2010,0
 5103437,Curvelândia,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2015,0
 5103437,Curvelândia,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2020,0
 5103437,Curvelândia,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2023,0
+5103437,Curvelândia,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2024,0
+5103437,Curvelândia,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2025,0
+5103437,Curvelândia,D3,leitos_uti,Leitos de UTI,leitos,2015,0
+5103437,Curvelândia,D3,leitos_uti,Leitos de UTI,leitos,2020,0
+5103437,Curvelândia,D3,leitos_uti,Leitos de UTI,leitos,2023,0
+5103437,Curvelândia,D3,leitos_uti,Leitos de UTI,leitos,2024,0
+5103437,Curvelândia,D3,leitos_uti,Leitos de UTI,leitos,2025,0
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2002,0
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2003,22.22
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2004,30.14
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2005,36.92
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2006,30
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2007,20.55
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2008,21.79
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2009,25.37
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2010,21.82
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2011,31.67
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2012,27.27
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2013,17.46
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2014,19.67
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2015,23.53
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2016,22.22
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2017,13.85
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2018,21.88
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2019,20.29
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2020,35.82
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2021,17.54
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2022,15.79
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2023,16.95
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2024,9.68
+5103437,Curvelândia,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2025,14.06
+5103437,Curvelândia,D3,medicos_mil,Médicos,por 1.000 hab.,2015,0.2
+5103437,Curvelândia,D3,medicos_mil,Médicos,por 1.000 hab.,2020,0.76
+5103437,Curvelândia,D3,medicos_mil,Médicos,por 1.000 hab.,2023,0
+5103437,Curvelândia,D3,medicos_mil,Médicos,por 1.000 hab.,2024,0.6
+5103437,Curvelândia,D3,medicos_mil,Médicos,por 1.000 hab.,2025,1.01
+5103437,Curvelândia,D3,moradias_mcmv,"Moradias subsidiadas do Minha Casa, Minha Vida",por 1.000 domicílios,2026,0
+5103437,Curvelândia,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2019,307.8
+5103437,Curvelândia,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2022,248.4
+5103437,Curvelândia,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2025,251.9
+5103437,Curvelândia,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2022,38.9
+5103437,Curvelândia,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2025,33.7
 5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2013,10.3
 5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2014,10.05
 5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2015,9.39
@@ -621,34 +828,37 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2019,6.23
 5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2020,6.43
 5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,7.18
-5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,10.63
-5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,11.46
-5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,10.99
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,15.1884
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,18.4077
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,14.5278
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,18.3901
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,23.3561
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,18.8476
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,24.4794
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,24.6361
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,18.6052
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,27.0411
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,15.3825
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,15.2433
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,21.917
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,13.8416
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,15.9911
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.5582
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,14.8539
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,14.4501
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,13.1913
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,16.0417
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,12.8637
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,16.1121
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,24.8462
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,14.9612
-5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,17.2485
+5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,11.12
+5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,12.05
+5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,11.4
+5103437,Curvelândia,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2025,10.16
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,17.1064
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,17.4552
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,17.1694
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,18.7437
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,21.3404
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,19.7679
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,27.9842
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,24.7005
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,19.6172
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,26.3834
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,14.8339
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,14.2624
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,20.5764
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,13.8217
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,16.1706
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,13.275
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,16.9195
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,16.5882
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,16.8582
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,16.1137
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,15.1626
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,17.6759
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,23.7942
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,16.3975
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,19.4789
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2023,19.5474
+5103437,Curvelândia,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2024,30.5259
 5103437,Curvelândia,D3,populacao,População,habitantes,2001,4591
 5103437,Curvelândia,D3,populacao,População,habitantes,2002,4650
 5103437,Curvelândia,D3,populacao,População,habitantes,2003,4709
@@ -674,6 +884,9 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D3,populacao,População,habitantes,2023,4903
 5103437,Curvelândia,D3,populacao,População,habitantes,2024,4967
 5103437,Curvelândia,D3,populacao,População,habitantes,2025,4970
+5103437,Curvelândia,D3,renda_ate_meio_sm,População com renda de até meio salário mínimo por pessoa,% dos moradores,2022,27.76
+5103437,Curvelândia,D3,renda_dpc,Rendimento domiciliar por pessoa,R$ de dezembro de 2024 por mês,2022,1413.21
+5103437,Curvelândia,D3,superior_completo,Ensino superior completo,% das pessoas de 25 anos ou mais,2022,14
 5103437,Curvelândia,D3,taxa_desocupacao_pct,Taxa de desocupação (Censo 2022),% da força de trabalho,2022,0.2
 5103437,Curvelândia,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2018,0
 5103437,Curvelândia,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2019,0
@@ -701,45 +914,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2019,115
 5103437,Curvelândia,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2020,76.3
 5103437,Curvelândia,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2021,75.9
-5103437,Curvelândia,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,204
+5103437,Curvelândia,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,244.7
+5103437,Curvelândia,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2023,142.8
+5103437,Curvelândia,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2024,201.3
+5103437,Curvelândia,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2025,100.6
 5103437,Curvelândia,D3,taxa_participacao_pct,Taxa de participação na força de trabalho (Censo 2022),%,2022,49
-5103437,Curvelândia,D3,taxa_pobreza_pct,População em situação de pobreza,%,1991,83.54
-5103437,Curvelândia,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,63.76
-5103437,Curvelândia,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,40.5
+5103437,Curvelândia,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,1991,83.54
+5103437,Curvelândia,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2000,63.76
+5103437,Curvelândia,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2010,40.5
 5103437,Curvelândia,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,62.88
+5103437,Curvelândia,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2019,0
+5103437,Curvelândia,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2020,0
+5103437,Curvelândia,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2021,0
+5103437,Curvelândia,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2022,2.25
+5103437,Curvelândia,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2023,8.44
+5103437,Curvelândia,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2024,2.58
+5103437,Curvelândia,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2025,3.53
 5103437,Curvelândia,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,6.0266
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,0
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,7.4
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2005,10.2
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2006,14.1
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2007,14
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2008,8.7
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2009,13.8
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2010,10
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2011,11
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2012,0
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2013,0
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2014,5.6
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2015,5.2
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2016,10.4
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2017,5.1
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2018,10.4
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2019,5.1
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2020,5
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2021,10.4
-5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2022,16.6
-5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,390.44
-5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,420.99
-5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,366.34
-5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,335.82
-5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,218.14
-5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,188
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2003,0
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2004,7.2
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2005,10
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2006,13.8
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2007,13.8
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2008,13
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2009,18.3
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2010,15
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2011,11
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2012,0
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2013,0
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2014,5.6
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2015,5.2
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2016,10.4
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2017,5.1
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2018,10.4
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2019,5.1
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2020,5
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2021,10.4
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2022,16.6
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2023,23.1
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2024,11.2
+5103437,Curvelândia,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2025,5.4
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,611.57
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,633.62
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,567.96
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,548.72
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,445.23
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,405.37
 5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2019,377.76
 5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2020,374.65
-5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,379.91
-5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,626.78
-5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1100.89
-5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1158.97
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,377.6
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,917.27
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1216.85
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1200.29
+5103437,Curvelândia,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2025,1132.25
+5103437,Curvelândia,D4,agrotoxicos,Estabelecimentos que usaram agrotóxico,% dos estabelecimentos,2017,46.57
 5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.4226
 5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,0.4493
 5103437,Curvelândia,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,0.4355
@@ -904,6 +1132,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,0
 5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,1.0182
 5103437,Curvelândia,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.034
+5103437,Curvelândia,D4,barragens,Barragens cadastradas,barragens,2026,0
 5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1981,1475.1051
 5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1982,1684.5716
 5103437,Curvelândia,D4,chuva_anual_mm,Chuva no ano,mm,1983,1359.4235
@@ -994,6 +1223,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-34.6387
 5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-15.278
 5103437,Curvelândia,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-6.3967
+5103437,Curvelândia,D4,demanda_agua,Demanda de água,m³/s,2020,0.079712
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,50.17
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,55.74
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,33.45
@@ -1002,40 +1232,99 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2008,13.94
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2009,2.79
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2010,8.36
+5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2011,0
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2012,2.79
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2013,13.94
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2014,5.57
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2015,2.79
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2016,11.15
+5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2017,0
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2018,2.79
+5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2019,0
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2020,44.59
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2021,2.79
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2022,2.79
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2023,2.79
 5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2024,13.94
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2001,2.79999999999999
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2002,1.19999999999997
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2003,0.599999999999998
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2004,0.600000000000001
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2005,2.20000000000005
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2006,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2007,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2008,0.599999999999966
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2009,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2010,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2011,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2012,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2013,0.100000000000023
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2014,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2015,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2016,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2017,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2018,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2019,0.0999999999999659
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2020,0.300000000000011
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2021,0.100000000000023
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2022,0
-5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano,km²,2023,0
+5103437,Curvelândia,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2025,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2000,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2001,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2002,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2003,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2004,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2005,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2006,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2007,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2008,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2009,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2010,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2011,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2012,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2013,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2014,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2015,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2016,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2017,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2018,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2019,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2020,1
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2021,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2022,0
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2023,2
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2024,1
+5103437,Curvelândia,D4,desastres,Registros de desastre,registros,2025,0
+5103437,Curvelândia,D4,embargos_ibama,Área embargada pelo Ibama,ha,2026,0
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2000,204156.2
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2001,233181.1
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2002,356440.3
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2003,366823.5
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2004,206667.2
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2005,224277.1
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2006,144942.2
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2007,143008.6
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2008,171677.5
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2009,148524.8
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2010,163265.8
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2011,139322.3
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2012,135986.9
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2013,147168.7
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2014,147680.9
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2015,180126.4
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2016,213246.1
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2017,182902.7
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2018,179802.7
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2019,198105.3
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2020,210969.1
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2021,222869.8
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2022,341541.7
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2023,165532.8
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2024,168746.8
+5103437,Curvelândia,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2025,164252.3
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2001,2.79999999999999
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2002,1.19999999999997
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2003,0.599999999999998
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2004,0.600000000000001
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2005,2.20000000000005
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2006,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2007,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2008,0.599999999999966
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2009,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2010,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2011,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2012,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2013,0.100000000000023
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2014,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2015,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2016,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2017,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2018,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2019,0.0999999999999659
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2020,0.300000000000011
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2021,0.100000000000023
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2022,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2023,0
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2024,0.07
+5103437,Curvelândia,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2025,0
 5103437,Curvelândia,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2000,80.88
 5103437,Curvelândia,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2001,81.66
 5103437,Curvelândia,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2002,82
@@ -1060,32 +1349,63 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2021,83.28
 5103437,Curvelândia,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2022,83.28
 5103437,Curvelândia,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2023,83.28
-5103437,Curvelândia,D4,perc_imoveis_conformes,Imóveis do CAR declarados conformes,%,2024,1.9
-5103437,Curvelândia,D4,perc_territorio_protegido,Território em UC ou TI,%,2019,0
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2000,11.54
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2001,10.76
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2002,10.42
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2003,10.26
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2004,10.09
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2005,9.48
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2006,9.48
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2007,9.48
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2008,9.31
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2009,9.31
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2010,9.31
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2011,9.31
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2012,9.31
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2013,9.28
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2014,9.28
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2015,9.28
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2016,9.28
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2017,9.28
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2018,9.28
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2019,9.25
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2020,9.17
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,9.14
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,9.14
-5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,9.14
+5103437,Curvelândia,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2024,83.3
+5103437,Curvelândia,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2025,83.3
+5103437,Curvelândia,D4,perc_imoveis_analisados,Imóveis do CAR com análise registrada,%,2026,42.3
+5103437,Curvelândia,D4,perc_imoveis_conformes,Imóveis do CAR analisados e em conformidade,%,2026,3.2
+5103437,Curvelândia,D4,perc_territorio_protegido,Território em UC ou TI,%,2026,0
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2000,11.54
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2001,10.76
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2002,10.42
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2003,10.26
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2004,10.09
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2005,9.48
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2006,9.48
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2007,9.48
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2008,9.31
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2009,9.31
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2010,9.31
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2011,9.31
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2012,9.31
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2013,9.28
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2014,9.28
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2015,9.28
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2016,9.28
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2017,9.28
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2018,9.28
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2019,9.25
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2020,9.17
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2021,9.14
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2022,9.14
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2023,9.14
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2024,9.12
+5103437,Curvelândia,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2025,9.12
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2000,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2001,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2002,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2003,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2004,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2005,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2006,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2007,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2008,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2009,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2010,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2011,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2012,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2013,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2014,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2015,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2016,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2017,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2018,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2019,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2020,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2021,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2022,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2023,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2024,0
+5103437,Curvelândia,D4,pivo_ha,Área irrigada por pivô central,ha,2025,0
 5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,7.1232
 5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,4.1146
 5103437,Curvelândia,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,25.8482
@@ -1210,44 +1530,89 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.7503
 5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.658
 5103437,Curvelândia,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.7619
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2000,72.66
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2001,74.01
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2002,76.91
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2003,77.61
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2004,76.66
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2005,74.96
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2006,75.03
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2007,76.89
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2008,77.85
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2009,78.12
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2010,78.19
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2011,78.52
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2012,77.93
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2013,77.56
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2014,76.66
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2015,75.51
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2016,74.66
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2017,74.57
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2018,74.94
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2019,74.82
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2020,74.86
-5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2021,79.87
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2000,64.93
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2001,65.8
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2002,67.25
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2003,68.49
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2004,68.89
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2005,69.35
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2006,69.56
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2007,69.76
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2008,69.99
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2009,70.05
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2010,70.16
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2011,70.02
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2012,69.76
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2013,69.84
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2014,69.7
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2015,69.62
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2016,69.53
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2017,69.58
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2018,69.57
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2019,69.71
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2020,69.92
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2021,70.22
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2022,72.31
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2023,72.4
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2024,72.51
+5103437,Curvelândia,D4,taxa_antropizacao,Taxa de antropização,%,2025,72.58
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2000,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2001,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2002,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2003,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2004,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2005,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2006,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2007,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2008,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2009,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2010,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2011,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2012,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2013,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2014,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2015,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2016,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2017,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2018,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2019,0
+5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2020,0
 5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2021,0
 5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2022,0
 5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2023,0
 5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2024,0
 5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2025,0
-5103437,Curvelândia,D5,agencias_bancarias,Agências bancárias,agências,2026,0
+5103437,Curvelândia,D5,agua_rede_censo,Domicílios abastecidos pela rede geral de água,% dos domicílios,2022,27.3
+5103437,Curvelândia,D5,banda_larga,Banda larga fixa,acessos por 100 hab.,2025,3.6016096579
 5103437,Curvelândia,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2021,72.52
-5103437,Curvelândia,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,73.65
-5103437,Curvelândia,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,73.49
+5103437,Curvelândia,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,74.32
+5103437,Curvelândia,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,74.31
 5103437,Curvelândia,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2024,78.35
+5103437,Curvelândia,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2025,91.07
+5103437,Curvelândia,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2024,0
+5103437,Curvelândia,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2025,0
 5103437,Curvelândia,D5,cobertura_area_agricultavel,Área agricultável coberta por sinal móvel,%,2024,48.72
 5103437,Curvelândia,D5,consumo_per_capita_kwh,Consumo de energia por habitante,kWh por hab./ano,2023,2193.1
+5103437,Curvelândia,D5,esgoto_rede_censo,Domicílios ligados à rede de esgoto,% dos domicílios,2022,0.72
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2013,34.0858697843
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2014,37.3996789727
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2015,39.7123451858
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2016,42.3428798727
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2017,44.6821152704
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2018,47.842835131
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2019,50.7376892125
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2020,54.8177828659
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2021,58.9899373457
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2022,66.5510911687
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2023,70.6506220681
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2024,72.820616066
+5103437,Curvelândia,D5,frota_100hab,Frota de veículos,por 100 hab.,2025,76.9416498994
+5103437,Curvelândia,D5,geracao_distribuida,Geração distribuída de energia,W por hab.,2026,860.7864038616
 5103437,Curvelândia,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2021,50.98
 5103437,Curvelândia,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2022,55.11
 5103437,Curvelândia,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2023,56.93
 5103437,Curvelândia,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2024,55.46
+5103437,Curvelândia,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2025,58.44
 5103437,Curvelândia,D5,idx_atend_agua_total,População atendida com água,%,2006,72.5
 5103437,Curvelândia,D5,idx_atend_agua_total,População atendida com água,%,2007,93.1
 5103437,Curvelândia,D5,idx_atend_agua_total,População atendida com água,%,2009,56.2
@@ -1263,10 +1628,17 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D5,idx_perda_distrib,Perdas na distribuição de água,%,2020,20
 5103437,Curvelândia,D5,idx_perda_distrib,Perdas na distribuição de água,%,2021,16.7
 5103437,Curvelândia,D5,idx_perda_distrib,Perdas na distribuição de água,%,2022,16.7
-5103437,Curvelândia,D5,perc_domic_com_energia,Domicílios com energia elétrica,%,2026,100
-5103437,Curvelândia,D5,perc_pavimentado,Malha viária pavimentada,%,,100
-5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,0.76
-5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,2.36
+5103437,Curvelândia,D5,internet_domicilio,Domicílios com internet,% dos domicílios,2022,80.26
+5103437,Curvelândia,D5,internet_rural,Estabelecimentos agropecuários com internet,% dos estabelecimentos,2017,20.3862660944
+5103437,Curvelândia,D5,lixo_coletado_censo,Domicílios com coleta de lixo,% dos domicílios,2022,74.21
+5103437,Curvelândia,D5,perc_pavimentado,Malha principal mapeada: trecho pavimentado,%,,100
+5103437,Curvelândia,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2024,0
+5103437,Curvelândia,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2025,0
+5103437,Curvelândia,D5,rodovias_km_sinfra,Extensão das rodovias estaduais e federais,km,2026,39.9
+5103437,Curvelândia,D5,rodovias_pav_sinfra,Rodovias estaduais e federais pavimentadas,% da extensão,2026,98.35
+5103437,Curvelândia,D5,via_pavimentada,Domicílios em via pavimentada,% dos domicílios em setores urbanos,2022,62.17
+5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,2.3
+5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,3.26
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2003,4.09
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2004,2.88
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2005,2.02
@@ -1279,15 +1651,16 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2012,2.48
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2013,3
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2014,2.66
-5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,2.75
-5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2016,0.33
-5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,3.22
+5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,2.4
+5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,2.92
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2018,3.48
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2019,3.09
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2020,3.52
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2021,3.6
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2022,5.5
 5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2023,5.29
+5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2024,5.38
+5103437,Curvelândia,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2025,5.15
 5103437,Curvelândia,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2001,53.59
 5103437,Curvelândia,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2002,47.41
 5103437,Curvelândia,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2003,41.34
@@ -1311,7 +1684,22 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2021,38.1
 5103437,Curvelândia,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2022,38.3
 5103437,Curvelândia,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2023,35.54
-5103437,Curvelândia,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,98.31
+5103437,Curvelândia,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2024,32.33
+5103437,Curvelândia,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2025,30.42
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2013,17.85
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2014,18.08
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2015,17.76
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2016,23.33
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2017,22.48
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2018,18.67
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2019,18.77
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2020,18.23
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2021,21.72
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2022,17.65
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2023,17.29
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2024,21.28
+5103437,Curvelândia,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2025,27.34
+5103437,Curvelândia,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,96.78
 5103437,Curvelândia,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2002,95.79
 5103437,Curvelândia,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2003,94.15
 5103437,Curvelândia,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2004,95.74
@@ -1334,58 +1722,137 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5103437,Curvelândia,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2021,91.86
 5103437,Curvelândia,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2022,87.65
 5103437,Curvelândia,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2023,87.31
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2013,3722.41
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2014,3955.74
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2015,3874.87
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2016,3943.84
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2017,3629.62
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2018,3958.09
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2019,3958.36
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2020,4209.62
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2021,3823.49
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2022,7128.45
-5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2023,6333.09
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,31.01
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,30.6
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,32.47
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,31.5
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,29.79
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,30.24
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,32.57
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,27.8
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,28.94
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,26.02
-5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,28.41
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,28.3
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,27.06
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,26.76
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,31.12
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,26.1
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,24.9
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,27.36
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,29
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,32.67
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,23.9
-5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,25.3
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2002,2595.01
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2003,2794.51
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2004,2914.17
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2005,2797.1
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2006,3048.14
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2007,3753.14
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2008,3904.23
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2009,3576.35
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2010,3814.49
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2011,4234.13
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2012,4315.91
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2013,4343.13
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2014,4603.66
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2015,4427.64
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2016,3706.52
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2017,4654.65
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2018,4708.88
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2019,4719.07
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2020,5076.67
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2021,5518.63
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2022,7104.14
-5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2023,7431.5
+5103437,Curvelândia,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2024,87.8
+5103437,Curvelândia,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2025,87.07
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,3722.41
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,3955.74
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,3874.87
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,3943.84
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,3629.62
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,3958.09
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,3958.36
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,4209.62
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,3823.49
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,7128.45
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,6333.09
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,7306.47
+5103437,Curvelândia,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,8245.52
+5103437,Curvelândia,D6,divida_rcl,Dívida consolidada líquida,% da receita corrente líquida,2025,-39.11
+5103437,Curvelândia,D6,emendas_especiais_pc,Emendas em transferências especiais por habitante,R$ de dezembro de 2024 por hab.,2025,427.32
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2013,8.68
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2014,8.83
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2017,39.06
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2018,35.85
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2019,31.3
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2020,34.47
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2021,35.3
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2022,50.89
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2023,58.98
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2024,49.75
+5103437,Curvelândia,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2025,57.77
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2013,40.34
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2014,37.6
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2015,33.15
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2017,23.23
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2018,31.44
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2019,42.59
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2020,43.16
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2021,60.93
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2022,127.33
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2023,123.68
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2024,129.93
+5103437,Curvelândia,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2025,163.54
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2013,30.13
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2014,30.7
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2015,25.42
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2016,27.17
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2017,26.13
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2018,27.62
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2019,25.05
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2020,26.57
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2021,20.42
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2022,25.68
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2023,33.77
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2024,26.41
+5103437,Curvelândia,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2025,26.53
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2013,19.38
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2014,22.09
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2015,28.79
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2016,26.6
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2017,23.48
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2018,20.49
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2019,18.51
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2020,15.83
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2021,17.85
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2022,21.63
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2023,18.6
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2024,15.28
+5103437,Curvelândia,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2025,18.47
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,29.21
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,29.21
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,30.62
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,30.11
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,28.26
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,28.62
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,26.87
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,22.23
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,21.08
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,20.57
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,22.69
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2024,22.6
+5103437,Curvelândia,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2025,20.38
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,22.08
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,24.91
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,24.2
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,25.21
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,23.69
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,21.55
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,24.09
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,25.58
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,29.59
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,20.99
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,22.97
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2024,22.86
+5103437,Curvelândia,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2025,19.85
+5103437,Curvelândia,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2019,35.06
+5103437,Curvelândia,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2020,32.63
+5103437,Curvelândia,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2021,32.09
+5103437,Curvelândia,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2023,43.24
+5103437,Curvelândia,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2024,42.48
+5103437,Curvelândia,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2025,40.04
+5103437,Curvelândia,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2021,35.23
+5103437,Curvelândia,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2022,42.31
+5103437,Curvelândia,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2023,50.39
+5103437,Curvelândia,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2024,42.08
+5103437,Curvelândia,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2025,34.91
+5103437,Curvelândia,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2019,3.28
+5103437,Curvelândia,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2020,0
+5103437,Curvelândia,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2021,0
+5103437,Curvelândia,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2023,11.79
+5103437,Curvelândia,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2024,10.9
+5103437,Curvelândia,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2025,11.56
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2002,2595.01
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2003,2794.51
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2004,2914.17
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2005,2797.1
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2006,3048.14
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2007,3753.14
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2008,3904.23
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2009,3576.35
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2010,3814.49
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2011,4234.13
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2012,4315.91
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,4343.13
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,4603.66
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,4427.64
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,3706.52
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,4654.65
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,4708.88
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,4719.07
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,5076.67
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,5518.63
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,7104.14
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,7431.5
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,8847.38
+5103437,Curvelândia,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,9917.77
+5103437,Curvelândia,D6,servicos_online,Serviços oferecidos na página da prefeitura,"serviços, de 13",2024,8

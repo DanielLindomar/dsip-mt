@@ -34,10 +34,10 @@ NS = {
 W = "{%s}" % NS["w"]
 R_EMBED = "{%s}embed" % NS["r"]
 
-PASTA_DOCX_PADRAO = Path(
-    r"C:\Users\lindo\Meu Drive (lindomar.pegorini@unemat.br)\_RESEARCH"
-    r"\(26-27) PROJETO SUDECO\07_Entrega_Fase_I\03_Relatorios\DOCX"
-)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pasta_projeto import pasta_projeto  # noqa: E402
+
+PASTA_DOCX_PADRAO = Path(pasta_projeto()) / "07_Entrega_Fase_I" / "03_Relatorios" / "DOCX"
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "dimensoes" / "figuras"
 

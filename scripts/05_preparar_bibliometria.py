@@ -29,7 +29,10 @@ import sys
 import zipfile
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DRIVE = "C:/Users/lindo/Meu Drive (lindomar.pegorini@unemat.br)/_RESEARCH/(26-27) PROJETO SUDECO"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pasta_projeto import pasta_projeto  # noqa: E402
+
+DRIVE = pasta_projeto()
 SRC = os.path.join(DRIVE, "06_Pesquisa", "05_Site_Observatorio", "_insumos_bibliometria_ernandes")
 FIG = os.path.join(RAIZ, "revisao", "bibliometria_figuras")
 ARQ = os.path.join(RAIZ, "arquivos", "revisao", "bibliometria")

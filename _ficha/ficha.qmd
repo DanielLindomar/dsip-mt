@@ -25,17 +25,23 @@ MUN_ID <- as.integer(params$id)
 M <- MUN[MUN$id_municipio == MUN_ID, ]; NOME <- M$municipio
 pop <- resumo_ind("populacao", MUN_ID); pib <- resumo_ind("pib_real", MUN_ID); emp <- resumo_ind("empregos_formais", MUN_ID)
 nb <- function(x) gsub(" ", " ", x, fixed = TRUE)
-sit_txt <- function(v, m, s) { x <- situacao(v, m, s)
+sit_txt <- function(v, m, s, comparavel, ano_ref) { if (!comparavel) return(if (is.na(ano_ref)) "sem dado" else paste("sem dado em", ano_ref))
+  x <- situacao(v, m, s)
   base <- if (grepl("mediana", x$txt)) "igual à mediana" else sub("▲ |▼ ", "", x$txt)
   if (x$cls == "sit-boa") paste(base, "(favorável)") else if (x$cls == "sit-ruim") paste(base, "(desfavorável)") else base }
+# unidade sem parênteses dentro dos parênteses do rótulo
+un_ficha <- function(r) { u <- gsub(" (INPC)", "", unidade_pag(r), fixed = TRUE); u <- gsub(" (FOB)", " FOB", u, fixed = TRUE); gsub(" \\(([^)]*)\\)", ", \\1", u) }
+LARG <- c(73, 23, 11, 16, 23, 23, 31)   # largura relativa das colunas, para os valores em reais não invadirem a vizinha
 tab <- function(ids) {
   d <- do.call(rbind, lapply(ids, function(id) { r <- info_ind(id); s <- resumo_ind(id, MUN_ID)
-    data.frame(Indicador = paste0(r$rotulo, " (", r$unidade, ")"), Valor = nb(fmt_valor(s$valor, r$fmt)),
+    data.frame(Indicador = paste0(r$rotulo, " (", un_ficha(r), ")"), Valor = nb(fmt_valor(s$valor, r$fmt)),
                Ano = ifelse(is.na(s$ano), "—", s$ano),
                `Posição` = ifelse(is.na(s$pos), "—", sprintf("%dº/%d", s$pos, s$n_pn)),
                `Mediana PN-13` = nb(fmt_valor(s$med_pn, r$fmt)), `Mediana MT` = nb(fmt_valor(s$med_mt, r$fmt)),
-               `Frente ao PN-13` = sit_txt(s$valor, s$med_pn, r$sentido), check.names = FALSE) }))
-  knitr::kable(d, format = "pipe", align = c("l", "r", "c", "c", "r", "r", "l"))
+               `Frente ao PN-13` = sit_txt(s$valor, s$med_pn, r$sentido, s$comparavel, s$ano_ref), check.names = FALSE) }))
+  k <- knitr::kable(d, format = "pipe", align = c("l", "r", "c", "c", "r", "r", "l"))
+  tr <- strrep("-", LARG); tr <- ifelse(c(1, 0, 0, 0, 0, 0, 1) == 1, paste0(":", tr), ifelse(c(0, 0, 1, 1, 0, 0, 0) == 1, paste0(":", tr, ":"), paste0(tr, ":")))
+  k[2] <- paste0("|", paste(tr, collapse = "|"), "|"); k
 }
 ```
 
@@ -52,13 +58,13 @@ tab <- function(ids) {
 
 # `r NOME` (MT)
 
-Código IBGE `r MUN_ID` · Ficha gerada em `r format(Sys.Date(), "%d/%m/%Y")` a partir das bases tratadas da Fase I (congeladas em 08/07/2026) · Versão preliminar para a equipe do projeto.
+Código IBGE `r MUN_ID` · Ficha gerada em `r format(Sys.Date(), "%d/%m/%Y")` a partir das bases tratadas da Fase I e de dados complementares · Versão preliminar para a equipe do projeto.
 
 :::: {layout="[60,40]"}
 ::: {}
 A população estimada em `r pop$ano` é de **`r fmt_valor(pop$valor, "int")` habitantes**, o que corresponde a `r num(100 * pop$valor / pop$soma_pn, 1)`% da população do Pantanal Norte. O Produto Interno Bruto (PIB) real de `r pib$ano` alcançou **`r fmt_valor(pib$valor, "brl_mil")`**, a preços de 2024, equivalente a `r num(100 * pib$valor / pib$soma_pn, 1)`% do PIB do recorte. Em `r emp$ano`, registravam-se `r fmt_valor(emp$valor, "int")` vínculos formais de emprego no município.
 
-As comparações tomam como referência a mediana dos 13 municípios do Pantanal Norte (PN-13) e a mediana dos 141 municípios de Mato Grosso, no ano de referência de cada indicador. A coluna "Posição" ordena os municípios do maior para o menor valor, e a coluna "Frente ao PN-13" indica se o valor se situa acima ou abaixo da mediana do recorte e, quando o indicador tem sentido definido, se essa posição é favorável ou desfavorável.
+As comparações tomam como referência a mediana dos 13 municípios do Pantanal Norte (PN-13) e a mediana dos municípios de Mato Grosso, calculadas apenas com os municípios que têm dado no ano de referência de cada indicador. O município sem dado nesse ano apresenta o próprio último valor, com o ano a que se refere, sem posição nem comparação, e a última coluna informa o ano das medianas. A coluna "Posição" ordena os municípios do maior para o menor valor, e a coluna "Frente ao PN-13" indica se o valor se situa acima ou abaixo da mediana do recorte e, quando o indicador tem sentido definido, se essa posição é favorável ou desfavorável.
 :::
 ::: {}
 ```{r}
@@ -85,8 +91,11 @@ tab(IND$id[IND$kpi == 1])
 #| results: asis
 for (d in names(DIMS)) {
   cat(sprintf("\n\n## %s · %s\n\n", d, DIMS[[d]]))
-  print(tab(IND$id[IND$dim == d]))
-  cat("\n")
+  for (t in unique(TEMAS$tema[TEMAS$dim == d])) {
+    cat(sprintf("\n\n```{=typst}\n#block(sticky: true, above: 1.1em, below: 0.7em)[*%s*]\n```\n\n", t))   # o título do tema não fica só no fim da página
+    print(tab(intersect(TEMAS$id[TEMAS$dim == d & TEMAS$tema == t], IND$id)))
+    cat("\n")
+  }
 }
 ```
 
@@ -120,4 +129,4 @@ cat("O quadro apresenta a situação dos itens da matriz FOFA de cada área para
 
 ---
 
-Fonte: elaboração própria com base nas bases tratadas da Fase I do Projeto DSIP-MT (IBGE, RAIS/MTE, CAGED, BCB/SICOR, PPM/PAM, ComexStat, INEP, DATASUS, PRODES/INPE, MapBiomas, SNIS, ANEEL, Siconfi/STN, FIRJAN — IFDM © FIRJAN — e outras). Os indicadores de turismo, conectividade, empresas ativas, agências bancárias, homicídios, ocupação (Censo 2022) e ISDEL (© Sebrae) foram obtidos por meio do Observatório Setorial Territorial do Sebrae em 30/09/2026. As notas metodológicas e as bases completas encontram-se em https://daniellindomar.github.io/dsip-mt/
+Fonte: elaboração própria com base nas bases tratadas da Fase I do Projeto DSIP-MT (IBGE, RAIS/MTE, CAGED, BCB/SICOR, PPM/PAM, ComexStat, INEP, DATASUS, PRODES/INPE, MapBiomas, SNIS, SEPLAG-MT/Energisa, Siconfi/STN, FIRJAN — IFDM © FIRJAN — e outras). Os indicadores de turismo, conectividade, empresas ativas, homicídios, ocupação (Censo 2022) e ISDEL (© Sebrae) foram obtidos por meio do Observatório Setorial Territorial do Sebrae em 30/09/2026. As notas metodológicas e as bases completas encontram-se em https://daniellindomar.github.io/dsip-mt/

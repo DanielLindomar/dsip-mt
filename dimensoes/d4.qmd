@@ -4,23 +4,41 @@ lightbox: true
 ---
 
 ::: {.faixa-versao}
-Relatório Parcial I — versão congelada de 08/07/2026. Os números provêm das bases tratadas da Fase I.
+Versão preliminar, destinada à equipe do projeto. Os números do texto e da tabela são calculados a partir das bases tratadas da Fase I, disponíveis no final da página. O relatório e as figuras correspondem ao documento em PDF indicado na seção Documentos.
 :::
 
 ## Principais resultados
 
-Em termos médios, o Pantanal Norte encontra-se mais preservado que o estado: o desmatamento acumulado até 2023, ponderado pela área (PRODES), era de 33,6% do território, ante 40,9% em Mato Grosso, com 55,5% de vegetação natural remanescente. A média, contudo, oculta um gradiente interno extremo, que vai de Barão de Melgaço (12,1% desmatado, planície pantaneira) a Mirassol D'Oeste (88,0% desmatado, Cerrado). A marca mais distintiva é o déficit de proteção: apenas 5,3% do território estava sob Unidade de Conservação ou Terra Indígena em 2019, ante 20,7% no estado, e 7 dos 13 municípios não possuem nenhuma Unidade de Conservação. A pressão de fogo é elevada, com densidade de 83 focos de calor por mil quilômetros quadrados em 2024, cerca de 1,6 vez a do Resto de Mato Grosso (52), concentrada em Barão de Melgaço e Cáceres. A vegetação natural recuou 3,4 pontos percentuais entre 2000 e 2021 (MapBiomas), perda menor que a estadual (9,4 pontos).
-
-Fonte do texto: Síntese Executiva dos Relatórios Parciais I, Projeto DSIP-MT (julho de 2026).
-
-## Indicadores da dimensão no Pantanal Norte
-
 ```{r}
 #| include: false
 source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "funcoes.R"))
+# números do texto, calculados das bases publicadas (arquivos/dados)
+a_des <- ano_ref("perc_desmatado_acum"); a_foc <- ano_ref("densidade_focos_por_1000km2")
+des <- do_ano(base_site("d4_desmatamento.csv"), a_des); des <- des[!is.na(des$area_desmatada_acum_km2), ]   # só os municípios com série comparável no ano
+pro <- base_site("d4_areas_protegidas.csv"); foc_s <- base_site("d4_queimadas.csv"); foc <- do_ano(foc_s, a_foc)
+uso <- base_site("d4_uso_terra.csv"); car <- base_site("d4_car.csv"); a_uso <- max(uso$ano[!is.na(uso$perc_natural)])
+p_des <- function(g) 100 * soma(des, "area_desmatada_acum_km2", g) / soma(des, "area_municipio_km2", g)
+p_pro <- function(g) pond(pro, "perc_territorio_protegido", "area_municipio_km2", g)
+d_foc <- function(g, a = a_foc) { f <- do_ano(foc_s, a); 1000 * soma(f, "n_focos", g) / soma(f, "area_municipio_km2", g) }
+a_pro <- ano_ref("perc_territorio_protegido"); acima <- sum(sapply((a_foc - 6):a_foc, function(a) d_foc("pn", a) > d_foc("resto", a)))
+nat <- function(g, a) { d <- do_ano(uso, a); 100 * soma(d, "area_natural_km2", g) / soma(d, "area_total_mapbiomas_km2", g) }
+perda <- function(g) nat(g, 2000) - nat(g, a_uso)
+menor <- extremo_pn(des, "perc_desmatado_acum", which.min); maior <- extremo_pn(des, "perc_desmatado_acum")
+fogo2 <- do_grupo(foc); fogo2 <- fogo2$municipio[order(-fogo2$densidade_focos_por_1000km2)][1:2]
+exigir("desmatamento abaixo do estadual" = p_des("pn") < p_des("mt"), "extremos em Barão de Melgaço e Mirassol D'Oeste" = menor$municipio == "Barão de Melgaço" && maior$municipio == "Mirassol D'Oeste",
+       "13 municípios do recorte com desmatamento no ano" = nrow(do_grupo(des)) == 13, "proteção abaixo da estadual" = p_pro("pn") < p_pro("mt"),
+       "focos: acima do Resto de MT no ano anterior e abaixo no último" = d_foc("pn", a_foc - 1) > d_foc("resto", a_foc - 1) && d_foc("pn") < d_foc("resto"), "perda de vegetação menor que a estadual" = perda("pn") > 0 && perda("pn") < perda("mt"),
+       "média simples da vegetação nativa e da cobertura natural abaixo da estadual" = media(des, "perc_veg_natural_remanescente") < media(des, "perc_veg_natural_remanescente", "mt") &&
+         media(do_ano(uso, a_uso), "perc_natural") < media(do_ano(uso, a_uso), "perc_natural", "mt"))
 ```
 
-A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [GEE]{.selo-gee} constituem dados complementares calculados pela equipe do projeto no Google Earth Engine e não integram os Relatórios Parciais I; o método e as ressalvas encontram-se na seção [Água, fogo e chuva no Pantanal Norte](#agua-fogo).
+Em média ponderada pela área, o Pantanal Norte encontra-se mais preservado que o estado: o desmatamento acumulado até `r a_des` (PRODES) era de `r pct(p_des("pn"))` do território, ante `r pct(p_des("mt"))` nos `r nrow(des)` municípios de Mato Grosso com série comparável até esse ano, com `r pct(pond(des, "perc_veg_natural_remanescente", "area_municipio_km2"))` de vegetação nativa remanescente monitorada pelo PRODES, que na Amazônia conta só a floresta (em média simples dos municípios, a vegetação nativa e a cobertura natural ficam abaixo das estaduais, porque os municípios menores são, em geral, os mais convertidos). A média, contudo, oculta diferenças internas extremas, que vão de Barão de Melgaço (`r pct(menor$perc_desmatado_acum)` desmatado), na planície pantaneira, a Mirassol D'Oeste (`r pct(maior$perc_desmatado_acum)` desmatado), no sudoeste do estado, em área de bioma Amazônia. A marca mais distintiva é o déficit de proteção: apenas `r pct(p_pro("pn"))` do território estava sob Unidade de Conservação ou Terra Indígena em `r a_pro`, ante `r pct(p_pro("mt"))` no estado, e `r sum(do_grupo(pro)$n_ucs == 0)` dos 13 municípios não possuem nenhuma Unidade de Conservação. A pressão de fogo é irregular: em `r a_foc - 1`, a densidade foi de `r num(d_foc("pn", a_foc - 1), 1)` focos de calor por mil quilômetros quadrados, ante `r num(d_foc("resto", a_foc - 1), 1)` no Resto de Mato Grosso, e em `r a_foc` recuou para `r num(d_foc("pn"), 1)`, abaixo dos `r num(d_foc("resto"), 1)` do Resto do estado, com as maiores densidades em `r fogo2[1]` e `r fogo2[2]`; entre `r a_foc - 6` e `r a_foc`, o recorte superou o Resto do estado em `r POR_EXTENSO[acima]` dos sete anos. A vegetação natural recuou `r num(perda("pn"), 1)` pontos percentuais entre 2000 e `r a_uso` (MapBiomas, Coleção 11), perda menor que a estadual (`r num(perda("mt"), 1)` pontos).
+
+Texto elaborado com base na Síntese Executiva dos Relatórios Parciais I do Projeto DSIP-MT, com os números calculados a partir das bases tratadas da Fase I e, quando há ano posterior, das [séries atualizadas](../dados/index.qmd#series-atualizadas). Os relatórios mantêm o ano de referência original, e por isso alguns valores desta página podem diferir dos seus.
+
+## Indicadores da dimensão no Pantanal Norte
+
+A tabela apresenta, para cada indicador da dimensão, a mediana dos 13 municípios do recorte, a mediana de Mato Grosso e os municípios com o maior e o menor valor no ano de referência. O nome de cada indicador remete à página com o mapa e o *ranking* correspondentes. Os indicadores identificados pelo selo [COMPL]{.selo-compl} constituem dados complementares coletados em dezembro de 2026 nas fontes oficiais indicadas na nota de cada um, e os identificados pelo selo [GEE]{.selo-gee}, dados calculados pela equipe do projeto no Google Earth Engine; nem uns nem outros integram os Relatórios Parciais I. O método e as ressalvas dos dados do Earth Engine encontram-se na seção [Água, fogo e chuva no Pantanal Norte](#agua-fogo).
 
 ```{r}
 resumo_dimensao("D4")
@@ -197,15 +215,15 @@ reactable(transmute(tab_g, Município = municipio,
 
 ### Verificação e ressalvas
 
-As séries foram submetidas a quatro verificações. A área de cada município obtida pela soma dos pixels difere em no máximo 0,05% da área geodésica do polígono do IBGE, o que confirma o tratamento correto das bordas e da projeção. A área queimada do MapBiomas acompanha a do produto MODIS MCD64A1, de 500 m, com correlação anual de r = `r num(r_modis, 2)` no recorte entre 2001 e 2025, embora o MODIS registre área cerca de `r num(razao_modis, 1)` vez maior; a diferença de nível atribui-se em boa parte à resolução, pois cada pixel do MODIS, de aproximadamente 21 ha, entra inteiro na soma quando nele se detecta queima. A mesma série correlaciona-se, ainda, com o número de focos de calor do satélite de referência do INPE empregado na Fase I, com r = `r num(r_focos, 2)` entre 2003 e 2024, de modo que as duas medidas concordam quanto aos anos críticos, ainda que apenas a área queimada permita comparação de nível ao longo de toda a série. Por fim, as camadas derivadas mostraram-se coerentes com as anuais: a soma da área queimada por classe de uso e a soma das repetições reproduzem o total queimado em todos os municípios, e a soma dos corpos naturais e antrópicos difere em menos de 0,3% da superfície de água do recorte em cada ano.
+As séries foram submetidas a quatro verificações. A área de cada município obtida pela soma dos pixels difere em no máximo 0,05% da área geodésica do polígono do IBGE, o que confirma o tratamento correto das bordas e da projeção. A área queimada do MapBiomas acompanha a do produto MODIS MCD64A1, de 500 m, com correlação anual de r = `r num(r_modis, 2)` no recorte entre 2001 e 2025, embora o MODIS registre área cerca de `r num(razao_modis, 1)` vez maior; a diferença de nível atribui-se em boa parte à resolução, pois cada pixel do MODIS, de aproximadamente 21 ha, entra inteiro na soma quando nele se detecta queima. A mesma série correlaciona-se, ainda, com o número de focos de calor do satélite de referência do INPE empregado na Fase I, com r = `r num(r_focos, 2)` entre `r min(v_focos$ano)` e `r max(v_focos$ano)`, de modo que as duas medidas concordam quanto aos anos críticos, ainda que apenas a área queimada permita comparação de nível ao longo de toda a série. Por fim, as camadas derivadas mostraram-se coerentes com as anuais: a soma da área queimada por classe de uso e a soma das repetições reproduzem o total queimado em todos os municípios, e a soma dos corpos naturais e antrópicos difere em menos de 0,3% da superfície de água do recorte em cada ano.
 
 A leitura dos resultados requer, contudo, cinco ressalvas. Em primeiro lugar, o MapBiomas Água classifica como água, no bioma Pantanal, o pixel coberto em ao menos um mês do ano, ao passo que no Cerrado e na Amazônia exige seis meses; a superfície anual corresponde, na planície, à extensão máxima alcançada pela cheia, e os municípios que se estendem por mais de um bioma combinam critérios distintos. Em segundo lugar, as lacunas causadas por nuvens na série mensal são preenchidas pelo próprio MapBiomas com base em meses vizinhos, o que suaviza a variação de um mês para o outro. Em terceiro lugar, as séries provêm de uma única coleção de cada mapa e deverão ser recalculadas a cada nova coleção, que pode revisar valores passados. Em quarto lugar, a área queimada mede a extensão atingida pelo fogo em cada ano, e não o número de ocorrências, razão pela qual a soma de vários anos não equivale à área atingida ao menos uma vez, já que um mesmo local pode queimar em anos sucessivos. Por fim, a identificação da vegetação queimada e a separação entre corpos naturais e reservatórios dependem da classificação do próprio MapBiomas e herdam as suas incertezas.
 
 
 ## Documentos
 
-- [Relatório Parcial I — Perfil ambiental (PAM) (PDF, 28 páginas)](../arquivos/relatorios/D4_PAM_Parcial_I_v1_20260614.pdf)
-- [Notas metodológicas — PAM (PDF, 13 páginas)](../arquivos/relatorios/NOTAS_D4_PAM.pdf)
+- `r link_pdf("D4_PAM_Parcial_I_v1_20260614.pdf", "Relatório Parcial I — Perfil ambiental (PAM)")`
+- `r link_pdf("NOTAS_D4_PAM.pdf", "Notas metodológicas — PAM")`
 
 ## Figuras do relatório
 
@@ -245,11 +263,11 @@ cat("```{=html}\n<div class=\"galeria\">\n", paste(itens, collapse = "\n"),
 
 Esta seção sintetiza as limitações registradas nas notas metodológicas da dimensão, cujo texto integral se encontra no documento em PDF correspondente.
 
-Os focos de calor referem-se ao satélite de referência do INPE (AQUA, sensor MODIS), o mesmo em toda a série, o que permite comparar totais e densidades ao longo do tempo; desde 2022, contudo, a órbita do AQUA desloca-se para passagens mais tardias, o que pode afetar ligeiramente as detecções de 2023 e 2024. O ano de 2025, parcial, foi excluído. As fontes possuem, ademais, cortes temporais distintos — PRODES até 2023 e MapBiomas até 2021 —, de forma que, no painel, o uso da terra fica sem valor em 2022 e 2023, e o ano de cada indicador deve ser sempre citado.
+Os focos de calor referem-se ao satélite de referência do INPE (AQUA, sensor MODIS), o mesmo em toda a série, o que permite comparar totais e densidades ao longo do tempo; desde 2022, contudo, a órbita do AQUA desloca-se para passagens mais tardias, o que pode afetar ligeiramente as detecções dos anos seguintes. As fontes possuem, ademais, períodos distintos, razão pela qual o ano de cada indicador deve ser sempre citado. No desmatamento de 2024 e `r a_des`, `r 141 - nrow(des)` municípios de Mato Grosso, todos fora do Pantanal Norte, ficam sem valor, uma vez que a área de referência deles não é comparável à dos anos anteriores. O uso da terra provém da Coleção 11 do MapBiomas em toda a série, e os seus valores não devem ser combinados com os de coleções anteriores, como a empregada no Relatório Parcial I, que se encerra em 2021.
 
-O recorte abrange mais de um bioma (Cerrado, Pantanal e Amazônia), e tratá-lo como bloco ecológico único distorceria a leitura; por isso, o desmatamento e o uso da terra são analisados por bioma e segundo o gradiente oeste-leste. Uma vez que a média simples é influenciada pelos municípios de menor extensão, reportam-se tanto a média simples quanto a média ponderada pela área.
+O recorte abrange mais de um bioma (Cerrado, Pantanal e Amazônia), e tratá-lo como bloco ecológico único distorceria a leitura; por isso, o desmatamento e o uso da terra são analisados por bioma. Distinguem-se três situações: os municípios da planície pantaneira, os do sudoeste, em sua maior parte no bioma Amazônia, e os de predomínio do Cerrado. Nos municípios com muita área fora da floresta monitorada pelo PRODES, como Porto Esperidião e Glória D'Oeste, o percentual desmatado sobre o território fica abaixo da conversão efetiva, e a vegetação nativa remanescente do PRODES, abaixo da cobertura natural. O desmatamento do ano refere-se ao período de agosto a julho e, no Cerrado até 2012 e no Pantanal até 2016, parte dos anos é a divisão por igual de um mapeamento plurianual. Uma vez que a média simples é influenciada pelos municípios de menor extensão, reportam-se tanto a média simples quanto a média ponderada pela área.
 
-As unidades de conservação, as terras indígenas e o Cadastro Ambiental Rural (CAR) constituem retratos estáticos (2019 e 2024) e não captam mudanças recentes de proteção ou de cadastro. A conformidade do CAR é autodeclarada e não foi verificada em campo; ademais, na ausência da área de reserva legal exigida na base, não é possível calcular o déficit de Reserva Legal. Ressalta-se que a ausência de unidade de conservação, terra indígena ou CAR está codificada como zero, valor que representa ausência efetiva, e não dado faltante. Por fim, a média do risco de fogo inclui o valor sentinela −999 do INPE (sem dado), de modo que apenas os valores não negativos, na escala de 0 a 1, admitem interpretação.
+As unidades de conservação (julho de 2026), as terras indígenas (agosto de 2026) e o Cadastro Ambiental Rural (CAR, dezembro de 2026) constituem retratos de uma data e não permitem, por si, medir mudança em relação aos valores do Relatório Parcial I, que se referem a 2019 e a março de 2026. As terras indígenas entram em qualquer fase do processo na FUNAI, e o CAR inclui cadastros pendentes e suspensos. A situação de cada imóvel no CAR é a atribuída na análise do cadastro, sem verificação em campo: em média por município, `r pct(media(car, "perc_imoveis_analisados"))` dos imóveis do recorte tinham análise registrada, e `r pct(media(car, "perc_imoveis_conformes"))` estavam analisados e em conformidade. Ademais, na ausência da área de reserva legal exigida na base, não é possível calcular o déficit de Reserva Legal. Ressalta-se que a ausência de unidade de conservação, terra indígena ou CAR está codificada como zero, valor que representa ausência efetiva, e não dado faltante. Por fim, o risco de fogo do INPE varia de 0 a 1, e sua média considera apenas os registros com valor informado.
 
 ## Dados desta dimensão
 
@@ -257,35 +275,7 @@ As bases tratadas da Fase I são disponibilizadas em formato CSV (UTF-8), e as r
 
 ```{r}
 #| results: asis
-dim_pref <- "d4_"
-dir_dados <- "../arquivos/dados"
-arqs <- sort(list.files(dir_dados, pattern = paste0("^", dim_pref, ".*\\.csv$")))
-
-cat_path <- file.path(dir_dados, "CATALOGO_BASES_TRATADAS.csv")
-cat_df <- if (file.exists(cat_path)) {
-  utils::read.csv(cat_path, fileEncoding = "UTF-8", stringsAsFactors = FALSE)
-} else NULL
-
-fmt_int <- function(x) format(x, big.mark = ".", decimal.mark = ",", scientific = FALSE, trim = TRUE)
-linhas <- vapply(arqs, function(a) {
-  info <- if (!is.null(cat_df)) cat_df[cat_df$arquivo == a, , drop = FALSE] else NULL
-  tam <- file.size(file.path(dir_dados, a)) / 1024^2
-  partes <- character(0)
-  if (!is.null(info) && nrow(info) == 1) {
-    partes <- c(partes, paste0(fmt_int(info$n_linhas), " linhas"))
-    if (nzchar(info$anos_min_max)) partes <- c(partes, info$anos_min_max)
-  }
-  partes <- c(partes, if (tam < 1) paste0(round(tam * 1024), " KB") else
-    paste0(format(round(tam, 1), nsmall = 1, decimal.mark = ","), " MB"))
-  paste0("- [", a, "](", dir_dados, "/", a, ") — ", paste(partes, collapse = "; "))
-}, character(1))
-
-dic <- paste0("dicionarios/dicionario_D4.csv")
-if (file.exists(file.path(dir_dados, dic))) {
-  linhas <- c(linhas, paste0("- [dicionario_D4.csv](", dir_dados, "/", dic,
-                             ") — dicionário de variáveis da dimensão"))
-}
-cat(paste(linhas, collapse = "\n"), "\n", sep = "")
+lista_bases("D4")
 ```
 
 Os indicadores de cada município encontram-se em [Municípios](../municipios/index.qmd).

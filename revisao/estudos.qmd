@@ -13,7 +13,7 @@ reg <- vapply(names(AREAS_REV), function(a) { p <- ler_rev("prisma.csv", a); p$v
 ```
 
 ::: {.faixa-versao}
-Os *corpora* foram validados pela coordenação em 24/08/2026, na área econômica (cujo arquivo BibTeX foi regerado em 23/09/2026, com uma entrada por estudo distinto); em 30/09/2026, na área de infraestrutura; e em 04/10/2026, nas áreas de setor público, sociodemográfica e ambiental.
+Os *corpora* foram validados pela coordenação em 24/08/2026, na área econômica (cujo arquivo BibTeX contém uma entrada por estudo distinto); em 30/09/2026, na área de infraestrutura; e em 04/10/2026, nas áreas de setor público, sociodemográfica e ambiental.
 :::
 
 Cada área-chave dispõe de *corpus* próprio, selecionado no Portal de Periódicos da CAPES, na SciELO e na Scopus, no período de 2011 a 2026, com o léxico específico da área. A tabela apresenta um estudo por linha e por área, de modo que um estudo incluído em duas áreas aparece duas vezes, uma em cada. Na área econômica, quando o mesmo estudo ingressou no *corpus* por dois registros — versão em outra língua ou em outra base —, a linha corresponde ao registro principal.

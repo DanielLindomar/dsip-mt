@@ -1,6 +1,6 @@
 ---
 title: "Famílias no Bolsa Família por 100 habitantes"
-description: "D3 — famílias por 100 hab.. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+description: "D3 — famílias por 100 hab. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
 toc: false
 page-layout: full
 ---

@@ -9,3 +9,6 @@ __pycache__/
 
 /.quarto/
 **/*.quarto_ipynb
+
+# caminho da pasta do projeto neste computador
+/_local/

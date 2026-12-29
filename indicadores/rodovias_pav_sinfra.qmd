@@ -1,0 +1,14 @@
+---
+title: "Rodovias estaduais e federais pavimentadas"
+description: "D5 — % da extensão. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "rodovias_pav_sinfra"
+```
+
+{{< include _indicador.qmd >}}
+

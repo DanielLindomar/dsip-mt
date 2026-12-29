@@ -1,0 +1,14 @@
+---
+title: "Hanseníase, média de três anos"
+description: "D3 — casos novos por 100 mil hab. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "hanseniase_media3"
+```
+
+{{< include _indicador.qmd >}}
+

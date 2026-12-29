@@ -1,0 +1,14 @@
+---
+title: "População com renda de até meio salário mínimo por pessoa"
+description: "D3 — % dos moradores. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "renda_ate_meio_sm"
+```
+
+{{< include _indicador.qmd >}}
+

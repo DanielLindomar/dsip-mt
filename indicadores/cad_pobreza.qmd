@@ -1,0 +1,14 @@
+---
+title: "População inscrita em situação de pobreza"
+description: "D3 — % da população. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "cad_pobreza"
+```
+
+{{< include _indicador.qmd >}}
+

@@ -1,0 +1,14 @@
+---
+title: "Mortalidade por doenças crônicas de 30 a 69 anos"
+description: "D3 — por 100 mil hab. da faixa. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "mort_cronicas"
+```
+
+{{< include _indicador.qmd >}}
+

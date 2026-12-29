@@ -144,6 +144,13 @@ g.serie:hover circle.pt { fill: #1E2761; }
 .selo-gee { display: inline-block; font-size: .64rem; font-weight: 700; letter-spacing: .03em; color: #0b5d4b; background: #dcf3ec;
   border: 1px solid #94d3c1; border-radius: 6px; padding: 0 4px; margin-left: .3rem; vertical-align: 1px; cursor: help; }
 
+.selo-compl { display: inline-block; font-size: .64rem; font-weight: 700; letter-spacing: .03em; color: #4a3b7c; background: #ece7fa;
+  border: 1px solid #bfb2e6; border-radius: 6px; padding: 0 4px; margin-left: .3rem; vertical-align: 1px; cursor: help; }
+
+/* Tema dos indicadores, acima do primeiro de cada grupo nas tabelas e na lista */
+.tema-linha { font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #1E2761; margin: .35rem 0 .3rem; }
+.tabela-dim .tema-linha, .rt-td .tema-linha { border-bottom: 1px solid #c9d2e3; padding-bottom: .1rem; }
+
 /* Logomarcas (v0.3.1) */
 .navbar-brand .navbar-logo { max-height: 30px; width: auto; }
 .nav-footer-right img { margin-left: .6rem; vertical-align: middle; }

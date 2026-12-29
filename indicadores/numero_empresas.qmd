@@ -1,6 +1,6 @@
 ---
-title: "Empresas formais"
-description: "D1 — empresas. Mapa dos 141 municípios de Mato Grosso, ranking do Pantanal Norte e série histórica."
+title: "Empresas e outras organizações formais"
+description: "D1 — organizações. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
 toc: false
 page-layout: full
 ---
