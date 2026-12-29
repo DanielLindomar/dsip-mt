@@ -1,0 +1,1552 @@
+id_municipio,municipio,ano,dcnt_obitos_30_69,pop_30_69,dcnt_100k,dcnt_100k_media3,dcnt_100k_media3_padronizada,omitidos_sigilo
+5100102,Acorizal,2015,7,2525,277.23,"","",""
+5100102,Acorizal,2016,8,2547,314.1,"","",""
+5100102,Acorizal,2017,14,2574,543.9,379.28,324.7,""
+5100102,Acorizal,2018,7,2593,269.96,375.94,323.1,""
+5100102,Acorizal,2019,8,2619,305.46,372.46,303.5,""
+5100102,Acorizal,2020,8,2630,304.18,293.29,244.1,""
+5100102,Acorizal,2021,6,2629,228.22,279.26,223.4,""
+5100102,Acorizal,2022,12,2628,456.62,329.66,284.3,""
+5100102,Acorizal,2023,6,2631,228.05,304.26,243.5,""
+5100102,Acorizal,2024,9,2629,342.34,342.29,274.6,""
+5100102,Acorizal,2025,7,2615,267.69,279.37,199.5,""
+5100201,Água Boa,2015,24,11119,215.85,"","",""
+5100201,Água Boa,2016,18,11566,155.63,"","",""
+5100201,Água Boa,2017,24,12022,199.63,190.16,218.8,""
+5100201,Água Boa,2018,16,12485,128.15,160.79,185.1,""
+5100201,Água Boa,2019,26,12963,200.57,176.14,200.9,""
+5100201,Água Boa,2020,29,13434,215.87,182.6,206.5,""
+5100201,Água Boa,2021,34,13900,244.6,220.86,246.9,""
+5100201,Água Boa,2022,35,14374,243.5,234.97,258.5,""
+5100201,Água Boa,2023,38,14886,255.27,247.91,269.4,""
+5100201,Água Boa,2024,26,15412,168.7,221.62,238.2,""
+5100201,Água Boa,2025,32,15910,201.13,207.76,220.6,""
+5100250,Alta Floresta,2015,73,25168,290.05,"","",""
+5100250,Alta Floresta,2016,56,25822,216.87,"","",""
+5100250,Alta Floresta,2017,67,26476,253.06,253.01,263.7,""
+5100250,Alta Floresta,2018,73,27128,269.09,246.77,252.6,""
+5100250,Alta Floresta,2019,76,27795,273.43,265.36,268.2,""
+5100250,Alta Floresta,2020,64,28421,225.19,255.57,254.7,""
+5100250,Alta Floresta,2021,78,28978,269.17,255.89,250.7,""
+5100250,Alta Floresta,2022,79,29552,267.33,254.17,246.4,""
+5100250,Alta Floresta,2023,65,30169,215.45,250.28,240.2,""
+5100250,Alta Floresta,2024,74,30784,240.38,240.87,228.6,""
+5100250,Alta Floresta,2025,75,31474,238.29,231.53,216.8,""
+5100300,Alto Araguaia,2015,24,7883,304.45,"","",""
+5100300,Alto Araguaia,2016,24,8046,298.28,"","",""
+5100300,Alto Araguaia,2017,17,8204,207.22,269.34,267.6,""
+5100300,Alto Araguaia,2018,17,8347,203.67,235.8,231,""
+5100300,Alto Araguaia,2019,20,8486,235.68,215.68,206.9,""
+5100300,Alto Araguaia,2020,19,8604,220.83,220.15,208.9,""
+5100300,Alto Araguaia,2021,20,8710,229.62,228.68,213.8,""
+5100300,Alto Araguaia,2022,19,8801,215.88,222.09,205.7,""
+5100300,Alto Araguaia,2023,20,8920,224.22,223.22,201.8,""
+5100300,Alto Araguaia,2024,25,9014,277.35,239.39,215.3,""
+5100300,Alto Araguaia,2025,19,9109,208.58,236.66,208.6,""
+5100359,Alto Boa Vista,2015,"",2224,"","","",dcnt_obitos_30_69; dcnt_100k
+5100359,Alto Boa Vista,2016,"",2261,"","","",dcnt_obitos_30_69; dcnt_100k
+5100359,Alto Boa Vista,2017,"",2296,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5100359,Alto Boa Vista,2018,"",2331,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5100359,Alto Boa Vista,2019,"",2356,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5100359,Alto Boa Vista,2020,"",2383,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5100359,Alto Boa Vista,2021,"",2405,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5100359,Alto Boa Vista,2022,"",2434,"",207.7,211.4,dcnt_obitos_30_69; dcnt_100k
+5100359,Alto Boa Vista,2023,"",2469,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5100359,Alto Boa Vista,2024,"",2510,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5100359,Alto Boa Vista,2025,"",2555,"",265.46,274,dcnt_obitos_30_69; dcnt_100k
+5100409,Alto Garças,2015,13,5399,240.79,"","",""
+5100409,Alto Garças,2016,12,5543,216.49,"","",""
+5100409,Alto Garças,2017,16,5686,281.39,246.57,258,""
+5100409,Alto Garças,2018,10,5837,171.32,222.66,231.5,""
+5100409,Alto Garças,2019,8,5993,133.49,194.11,201.9,""
+5100409,Alto Garças,2020,13,6144,211.59,172.47,177.6,""
+5100409,Alto Garças,2021,16,6281,254.74,200.89,206,""
+5100409,Alto Garças,2022,18,6412,280.72,249.51,253.1,""
+5100409,Alto Garças,2023,20,6568,304.51,280.36,282.9,""
+5100409,Alto Garças,2024,11,6717,163.76,248.77,249.9,""
+5100409,Alto Garças,2025,20,6855,291.76,253.23,253.2,""
+5100508,Alto Paraguai,2015,6,4358,137.68,"","",""
+5100508,Alto Paraguai,2016,15,4349,344.91,"","",""
+5100508,Alto Paraguai,2017,15,4329,346.5,276.16,252.9,""
+5100508,Alto Paraguai,2018,12,4313,278.23,323.3,293.1,""
+5100508,Alto Paraguai,2019,23,4282,537.13,386.88,336.3,""
+5100508,Alto Paraguai,2020,10,4266,234.41,349.9,295.9,""
+5100508,Alto Paraguai,2021,15,4220,355.45,375.94,317.3,""
+5100508,Alto Paraguai,2022,13,4182,310.86,299.97,258.4,""
+5100508,Alto Paraguai,2023,18,4155,433.21,366.33,305.9,""
+5100508,Alto Paraguai,2024,13,4116,315.84,353.33,283.2,""
+5100508,Alto Paraguai,2025,15,4050,370.37,373.35,286.5,""
+5100607,Alto Taquari,2015,9,4026,223.55,"","",""
+5100607,Alto Taquari,2016,8,4197,190.61,"","",""
+5100607,Alto Taquari,2017,7,4360,160.55,190.73,230.9,""
+5100607,Alto Taquari,2018,7,4527,154.63,168.14,196.7,""
+5100607,Alto Taquari,2019,13,4690,277.19,198.87,240.2,""
+5100607,Alto Taquari,2020,16,4855,329.56,255.83,306.7,""
+5100607,Alto Taquari,2021,8,5006,159.81,254.28,301.2,""
+5100607,Alto Taquari,2022,14,5156,271.53,253.05,296.9,""
+5100607,Alto Taquari,2023,12,5313,225.86,219.71,256.4,""
+5100607,Alto Taquari,2024,8,5471,146.23,213.3,246.2,""
+5100607,Alto Taquari,2025,7,5632,124.29,164.47,186.5,""
+5100805,Apiacás,2015,9,3903,230.59,"","",""
+5100805,Apiacás,2016,6,3936,152.44,"","",""
+5100805,Apiacás,2017,12,3967,302.5,228.7,230.8,""
+5100805,Apiacás,2018,13,3990,325.81,260.66,255.6,""
+5100805,Apiacás,2019,14,4019,348.35,325.65,319.2,""
+5100805,Apiacás,2020,8,4036,198.22,290.58,284.2,""
+5100805,Apiacás,2021,7,4046,173.01,239.65,236,""
+5100805,Apiacás,2022,12,4052,296.15,222.52,214.4,""
+5100805,Apiacás,2023,11,4078,269.74,246.39,228.1,""
+5100805,Apiacás,2024,11,4098,268.42,278.05,251.3,""
+5100805,Apiacás,2025,13,4138,314.16,284.23,248,""
+5101001,Araguaiana,2015,"",1728,"","","",dcnt_obitos_30_69; dcnt_100k
+5101001,Araguaiana,2016,"",1771,"","","",dcnt_obitos_30_69; dcnt_100k
+5101001,Araguaiana,2017,"",1814,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101001,Araguaiana,2018,"",1857,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101001,Araguaiana,2019,"",1901,"",251.26,234.7,dcnt_obitos_30_69; dcnt_100k
+5101001,Araguaiana,2020,"",1951,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101001,Araguaiana,2021,"",1985,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101001,Araguaiana,2022,"",2024,"",167.79,150.2,dcnt_obitos_30_69; dcnt_100k
+5101001,Araguaiana,2023,"",2056,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101001,Araguaiana,2024,"",2101,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101001,Araguaiana,2025,"",2150,"",285.4,234.3,dcnt_obitos_30_69; dcnt_100k
+5101209,Araguainha,2015,"",540,"","","",dcnt_obitos_30_69; dcnt_100k
+5101209,Araguainha,2016,"",544,"","","",dcnt_obitos_30_69; dcnt_100k
+5101209,Araguainha,2017,"",547,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101209,Araguainha,2018,"",549,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101209,Araguainha,2019,"",549,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101209,Araguainha,2020,"",547,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101209,Araguainha,2021,"",546,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101209,Araguainha,2022,"",547,"",426.83,305.4,dcnt_obitos_30_69; dcnt_100k
+5101209,Araguainha,2023,"",535,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101209,Araguainha,2024,"",543,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101209,Araguainha,2025,"",533,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101258,Araputanga,2015,21,7090,296.19,"","",""
+5101258,Araputanga,2016,26,7181,362.07,"","",""
+5101258,Araputanga,2017,21,7269,288.9,315.69,325.8,""
+5101258,Araputanga,2018,19,7339,258.89,302.91,308,""
+5101258,Araputanga,2019,19,7407,256.51,268,268.1,""
+5101258,Araputanga,2020,22,7452,295.22,270.29,265.8,""
+5101258,Araputanga,2021,13,7486,173.66,241.66,233.2,""
+5101258,Araputanga,2022,27,7517,359.19,276.11,259.6,""
+5101258,Araputanga,2023,21,7569,277.45,270.25,246.9,""
+5101258,Araputanga,2024,23,7594,302.87,313.05,279.4,""
+5101258,Araputanga,2025,20,7628,262.19,280.81,242.9,""
+5101308,Arenápolis,2015,13,4871,266.89,"","",""
+5101308,Arenápolis,2016,18,4934,364.82,"","",""
+5101308,Arenápolis,2017,10,4999,200.04,276.95,271.5,""
+5101308,Arenápolis,2018,11,5057,217.52,260.17,246.6,""
+5101308,Arenápolis,2019,22,5117,429.94,283.4,267.4,""
+5101308,Arenápolis,2020,19,5169,367.58,338.92,311.6,""
+5101308,Arenápolis,2021,13,5201,249.95,348.68,319.8,""
+5101308,Arenápolis,2022,24,5231,458.8,358.95,322.4,""
+5101308,Arenápolis,2023,13,5278,246.31,318.27,282.3,""
+5101308,Arenápolis,2024,20,5308,376.79,360.37,318,""
+5101308,Arenápolis,2025,19,5354,354.87,326.22,293.2,""
+5101407,Aripuanã,2015,22,8943,246,"","",""
+5101407,Aripuanã,2016,21,9274,226.44,"","",""
+5101407,Aripuanã,2017,10,9599,104.18,190.54,246.2,""
+5101407,Aripuanã,2018,25,9929,251.79,194.43,251,""
+5101407,Aripuanã,2019,23,10258,224.22,194.72,243.7,""
+5101407,Aripuanã,2020,22,10585,207.84,227.48,278.1,""
+5101407,Aripuanã,2021,20,10899,183.5,204.78,241,""
+5101407,Aripuanã,2022,24,11211,214.08,201.87,232.1,""
+5101407,Aripuanã,2023,32,11568,276.63,225.67,259.5,""
+5101407,Aripuanã,2024,23,11919,192.97,227.68,262.2,""
+5101407,Aripuanã,2025,36,12281,293.14,254.42,290.7,""
+5101605,Barão de Melgaço,2015,"",3697,"","","",dcnt_obitos_30_69; dcnt_100k
+5101605,Barão de Melgaço,2016,"",3715,"","","",dcnt_obitos_30_69; dcnt_100k
+5101605,Barão de Melgaço,2017,"",3733,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101605,Barão de Melgaço,2018,"",3743,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101605,Barão de Melgaço,2019,"",3751,"",195.96,164,dcnt_obitos_30_69; dcnt_100k
+5101605,Barão de Melgaço,2020,"",3755,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101605,Barão de Melgaço,2021,"",3746,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101605,Barão de Melgaço,2022,"",3731,"",284.9,235.2,dcnt_obitos_30_69; dcnt_100k
+5101605,Barão de Melgaço,2023,"",3731,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101605,Barão de Melgaço,2024,"",3713,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101605,Barão de Melgaço,2025,"",3691,"",269.42,215,dcnt_obitos_30_69; dcnt_100k
+5101704,Barra do Bugres,2015,38,13644,278.51,"","",""
+5101704,Barra do Bugres,2016,39,13819,282.22,"","",""
+5101704,Barra do Bugres,2017,48,13985,343.22,301.58,325.8,""
+5101704,Barra do Bugres,2018,38,14125,269.03,298.12,317.7,""
+5101704,Barra do Bugres,2019,54,14263,378.6,330.4,345.2,""
+5101704,Barra do Bugres,2020,40,14366,278.44,308.74,315.6,""
+5101704,Barra do Bugres,2021,46,14440,318.56,325.06,325.3,""
+5101704,Barra do Bugres,2022,30,14510,206.75,267.8,263.7,""
+5101704,Barra do Bugres,2023,58,14598,397.31,307.71,297.7,""
+5101704,Barra do Bugres,2024,49,14662,334.2,313,297.9,""
+5101704,Barra do Bugres,2025,53,14739,359.59,363.64,341.5,""
+5101803,Barra do Garças,2015,73,29266,249.44,"","",""
+5101803,Barra do Garças,2016,73,30067,242.79,"","",""
+5101803,Barra do Garças,2017,91,30855,294.93,262.78,261.9,""
+5101803,Barra do Garças,2018,83,31644,262.29,266.84,262.6,""
+5101803,Barra do Garças,2019,96,32422,296.1,284.45,276.4,""
+5101803,Barra do Garças,2020,105,33164,316.61,292.09,280.8,""
+5101803,Barra do Garças,2021,89,33836,263.03,291.69,277,""
+5101803,Barra do Garças,2022,80,34510,231.82,269.92,253.3,""
+5101803,Barra do Garças,2023,91,35266,258.04,250.94,232.8,""
+5101803,Barra do Garças,2024,121,36012,336,276.02,254.1,""
+5101803,Barra do Garças,2025,122,36811,331.42,309,281.8,""
+5101852,Bom Jesus do Araguaia,2015,"",2748,"","","",dcnt_obitos_30_69; dcnt_100k
+5101852,Bom Jesus do Araguaia,2016,"",2864,"","","",dcnt_obitos_30_69; dcnt_100k
+5101852,Bom Jesus do Araguaia,2017,"",2972,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101852,Bom Jesus do Araguaia,2018,"",3084,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101852,Bom Jesus do Araguaia,2019,"",3199,"",97.24,110.7,dcnt_obitos_30_69; dcnt_100k
+5101852,Bom Jesus do Araguaia,2020,"",3309,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101852,Bom Jesus do Araguaia,2021,"",3415,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101852,Bom Jesus do Araguaia,2022,"",3520,"",165.95,171.8,dcnt_obitos_30_69; dcnt_100k
+5101852,Bom Jesus do Araguaia,2023,"",3634,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101852,Bom Jesus do Araguaia,2024,"",3735,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5101852,Bom Jesus do Araguaia,2025,"",3836,"",89.25,88.9,dcnt_obitos_30_69; dcnt_100k
+5101902,Brasnorte,2015,23,6944,331.22,"","",""
+5101902,Brasnorte,2016,14,7092,197.41,"","",""
+5101902,Brasnorte,2017,15,7224,207.64,244.59,270.1,""
+5101902,Brasnorte,2018,18,7356,244.7,216.87,239.6,""
+5101902,Brasnorte,2019,14,7479,187.19,213.06,233.8,""
+5101902,Brasnorte,2020,16,7592,210.75,214.03,229.8,""
+5101902,Brasnorte,2021,17,7688,221.12,206.51,216.1,""
+5101902,Brasnorte,2022,10,7801,128.19,186.3,191.5,""
+5101902,Brasnorte,2023,18,7942,226.64,192.05,194.7,""
+5101902,Brasnorte,2024,18,8066,223.16,193.2,193.5,""
+5101902,Brasnorte,2025,35,8195,427.09,293.35,290.5,""
+5102504,Cáceres,2015,156,40497,385.21,"","",""
+5102504,Cáceres,2016,133,41156,323.16,"","",""
+5102504,Cáceres,2017,133,41783,318.31,341.88,340.2,""
+5102504,Cáceres,2018,149,42357,351.77,331.22,324.9,""
+5102504,Cáceres,2019,132,42912,307.61,325.85,314.3,""
+5102504,Cáceres,2020,151,43384,348.05,335.79,318.4,""
+5102504,Cáceres,2021,139,43744,317.76,324.52,303.3,""
+5102504,Cáceres,2022,149,44085,337.98,334.57,309.4,""
+5102504,Cáceres,2023,138,44474,310.29,321.99,294.6,""
+5102504,Cáceres,2024,149,44829,332.37,326.87,294.8,""
+5102504,Cáceres,2025,137,45238,302.84,315.15,280.6,""
+5102603,Campinápolis,2015,10,4928,202.92,"","",""
+5102603,Campinápolis,2016,8,5000,160,"","",""
+5102603,Campinápolis,2017,14,5071,276.08,213.35,248.1,""
+5102603,Campinápolis,2018,21,5129,409.44,282.89,327.7,""
+5102603,Campinápolis,2019,16,5187,308.46,331.45,372.7,""
+5102603,Campinápolis,2020,9,5236,171.89,295.78,328.7,""
+5102603,Campinápolis,2021,14,5275,265.4,248.44,274.9,""
+5102603,Campinápolis,2022,24,5327,450.54,296.75,336.8,""
+5102603,Campinápolis,2023,19,5404,351.59,356.12,392.4,""
+5102603,Campinápolis,2024,15,5485,273.47,357.67,390.4,""
+5102603,Campinápolis,2025,16,5575,287,303.69,322.8,""
+5102637,Campo Novo do Parecis,2015,24,14463,165.94,"","",""
+5102637,Campo Novo do Parecis,2016,39,15240,255.91,"","",""
+5102637,Campo Novo do Parecis,2017,31,16054,193.1,205.43,290.7,""
+5102637,Campo Novo do Parecis,2018,31,16899,183.44,209.57,303.6,""
+5102637,Campo Novo do Parecis,2019,33,17773,185.67,187.28,262.5,""
+5102637,Campo Novo do Parecis,2020,31,18677,165.98,178.07,252.1,""
+5102637,Campo Novo do Parecis,2021,39,19570,199.28,183.86,257.7,""
+5102637,Campo Novo do Parecis,2022,37,20490,180.58,182.17,258.9,""
+5102637,Campo Novo do Parecis,2023,42,21450,195.8,191.84,261.2,""
+5102637,Campo Novo do Parecis,2024,50,22442,222.8,200.37,267.8,""
+5102637,Campo Novo do Parecis,2025,57,23307,244.56,221.73,288,""
+5102678,Campo Verde,2015,41,16268,252.03,"","",""
+5102678,Campo Verde,2016,34,16963,200.44,"","",""
+5102678,Campo Verde,2017,46,17669,260.34,237.72,288.6,""
+5102678,Campo Verde,2018,37,18364,201.48,220.77,258.4,""
+5102678,Campo Verde,2019,44,19073,230.69,230.46,264.7,""
+5102678,Campo Verde,2020,50,19777,252.82,228.96,256.9,""
+5102678,Campo Verde,2021,47,20450,229.83,237.77,264.8,""
+5102678,Campo Verde,2022,49,21135,231.84,237.93,263.4,""
+5102678,Campo Verde,2023,51,21845,233.46,231.75,253.6,""
+5102678,Campo Verde,2024,54,22564,239.32,234.96,255.2,""
+5102678,Campo Verde,2025,60,23258,257.98,243.84,261.4,""
+5102686,Campos de Júlio,2015,"",2707,"","","",dcnt_obitos_30_69; dcnt_100k
+5102686,Campos de Júlio,2016,"",2865,"","","",dcnt_obitos_30_69; dcnt_100k
+5102686,Campos de Júlio,2017,"",3033,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102686,Campos de Júlio,2018,"",3207,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102686,Campos de Júlio,2019,"",3401,"",155.59,223.2,dcnt_obitos_30_69; dcnt_100k
+5102686,Campos de Júlio,2020,"",3587,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102686,Campos de Júlio,2021,"",3779,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102686,Campos de Júlio,2022,"",3963,"",176.54,244.7,dcnt_obitos_30_69; dcnt_100k
+5102686,Campos de Júlio,2023,"",4148,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102686,Campos de Júlio,2024,"",4325,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102686,Campos de Júlio,2025,"",4496,"",146.5,182.1,dcnt_obitos_30_69; dcnt_100k
+5102694,Canabrava do Norte,2015,"",2057,"","","",dcnt_obitos_30_69; dcnt_100k
+5102694,Canabrava do Norte,2016,"",2078,"","","",dcnt_obitos_30_69; dcnt_100k
+5102694,Canabrava do Norte,2017,"",2103,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102694,Canabrava do Norte,2018,"",2117,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102694,Canabrava do Norte,2019,"",2137,"",110.11,108.8,dcnt_obitos_30_69; dcnt_100k
+5102694,Canabrava do Norte,2020,"",2150,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102694,Canabrava do Norte,2021,"",2142,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102694,Canabrava do Norte,2022,"",2157,"",217.09,202.2,dcnt_obitos_30_69; dcnt_100k
+5102694,Canabrava do Norte,2023,"",2168,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102694,Canabrava do Norte,2024,"",2188,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102694,Canabrava do Norte,2025,"",2190,"",229.15,206.5,dcnt_obitos_30_69; dcnt_100k
+5102702,Canarana,2015,22,9536,230.7,"","",""
+5102702,Canarana,2016,20,9895,202.12,"","",""
+5102702,Canarana,2017,21,10250,204.88,212.26,233.7,""
+5102702,Canarana,2018,18,10611,169.64,191.83,212,""
+5102702,Canarana,2019,35,10974,318.94,232.45,252.9,""
+5102702,Canarana,2020,24,11332,211.79,233.92,253.9,""
+5102702,Canarana,2021,29,11688,248.12,258.87,277.2,""
+5102702,Canarana,2022,31,12045,257.37,239.56,255.1,""
+5102702,Canarana,2023,27,12443,216.99,240.49,253.4,""
+5102702,Canarana,2024,25,12849,194.57,222.3,233.9,""
+5102702,Canarana,2025,25,13213,189.21,199.97,209.6,""
+5102793,Carlinda,2015,"",5180,"","","",dcnt_obitos_30_69; dcnt_100k
+5102793,Carlinda,2016,"",5215,"","","",dcnt_obitos_30_69; dcnt_100k
+5102793,Carlinda,2017,"",5245,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102793,Carlinda,2018,"",5272,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102793,Carlinda,2019,"",5300,"",271.86,236.7,dcnt_obitos_30_69; dcnt_100k
+5102793,Carlinda,2020,"",5312,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102793,Carlinda,2021,"",5315,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102793,Carlinda,2022,"",5314,"",269.74,222.9,dcnt_obitos_30_69; dcnt_100k
+5102793,Carlinda,2023,"",5339,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102793,Carlinda,2024,"",5338,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5102793,Carlinda,2025,"",5364,"",274.3,214.5,dcnt_obitos_30_69; dcnt_100k
+5102850,Castanheira,2015,5,3832,130.48,"","",""
+5102850,Castanheira,2016,17,3869,439.39,"","",""
+5102850,Castanheira,2017,11,3899,282.12,284.48,274.6,""
+5102850,Castanheira,2018,10,3916,255.36,325.23,307,""
+5102850,Castanheira,2019,12,3948,303.95,280.54,259.2,""
+5102850,Castanheira,2020,12,3962,302.88,287.5,264.8,""
+5102850,Castanheira,2021,12,3967,302.5,303.11,277.7,""
+5102850,Castanheira,2022,15,3967,378.12,327.84,295.6,""
+5102850,Castanheira,2023,12,3974,301.96,327.51,291.9,""
+5102850,Castanheira,2024,9,3963,227.1,302.42,258.9,""
+5102850,Castanheira,2025,8,3966,201.71,243.64,199.1,""
+5103007,Chapada dos Guimarães,2015,20,8820,226.76,"","",""
+5103007,Chapada dos Guimarães,2016,18,8996,200.09,"","",""
+5103007,Chapada dos Guimarães,2017,19,9160,207.42,211.3,196.1,""
+5103007,Chapada dos Guimarães,2018,33,9309,354.5,254.87,231.4,""
+5103007,Chapada dos Guimarães,2019,19,9455,200.95,254.26,222.4,""
+5103007,Chapada dos Guimarães,2020,26,9593,271.03,275.06,234.9,""
+5103007,Chapada dos Guimarães,2021,25,9698,257.79,243.51,206.5,""
+5103007,Chapada dos Guimarães,2022,31,9785,316.81,282.02,241,""
+5103007,Chapada dos Guimarães,2023,40,9886,404.61,326.88,276.8,""
+5103007,Chapada dos Guimarães,2024,34,9953,341.61,354.44,296.1,""
+5103007,Chapada dos Guimarães,2025,35,10054,348.12,364.63,297.8,""
+5103056,Cláudia,2015,8,4877,164.04,"","",""
+5103056,Cláudia,2016,11,4893,224.81,"","",""
+5103056,Cláudia,2017,11,4909,224.08,204.37,211.4,""
+5103056,Cláudia,2018,17,4913,346.02,265.04,260.1,""
+5103056,Cláudia,2019,12,4907,244.55,271.57,257.5,""
+5103056,Cláudia,2020,12,4895,245.15,278.63,258.1,""
+5103056,Cláudia,2021,17,4875,348.72,279.35,251.9,""
+5103056,Cláudia,2022,17,4854,350.23,314.55,277.7,""
+5103056,Cláudia,2023,8,4834,165.49,288.4,247,""
+5103056,Cláudia,2024,18,4816,373.75,296.47,248.1,""
+5103056,Cláudia,2025,16,4805,332.99,290.56,244.1,""
+5103106,Cocalinho,2015,"",2859,"","","",dcnt_obitos_30_69; dcnt_100k
+5103106,Cocalinho,2016,"",2930,"","","",dcnt_obitos_30_69; dcnt_100k
+5103106,Cocalinho,2017,"",3003,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103106,Cocalinho,2018,"",3073,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103106,Cocalinho,2019,"",3141,"",271.24,266.6,dcnt_obitos_30_69; dcnt_100k
+5103106,Cocalinho,2020,"",3210,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103106,Cocalinho,2021,"",3272,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103106,Cocalinho,2022,"",3328,"",265.04,247.1,dcnt_obitos_30_69; dcnt_100k
+5103106,Cocalinho,2023,"",3394,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103106,Cocalinho,2024,"",3441,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103106,Cocalinho,2025,"",3501,"",48.37,42.5,dcnt_obitos_30_69; dcnt_100k
+5103205,Colíder,2015,33,15140,217.97,"","",""
+5103205,Colíder,2016,26,15335,169.55,"","",""
+5103205,Colíder,2017,32,15529,206.07,197.81,198.3,""
+5103205,Colíder,2018,37,15704,235.61,204,200.9,""
+5103205,Colíder,2019,40,15891,251.71,231.3,223.6,""
+5103205,Colíder,2020,46,16039,286.8,258.22,246.3,""
+5103205,Colíder,2021,46,16145,284.92,274.57,258.6,""
+5103205,Colíder,2022,37,16258,227.58,266.3,248.6,""
+5103205,Colíder,2023,40,16401,243.89,252.03,232,""
+5103205,Colíder,2024,39,16523,236.03,235.86,214.2,""
+5103205,Colíder,2025,52,16715,311.1,263.91,236.4,""
+5103254,Colniza,2015,16,11499,139.14,"","",""
+5103254,Colniza,2016,23,11688,196.78,"","",""
+5103254,Colniza,2017,20,11869,168.51,168.3,197.6,""
+5103254,Colniza,2018,24,12029,199.52,188.28,217.1,""
+5103254,Colniza,2019,25,12179,205.27,191.26,213.3,""
+5103254,Colniza,2020,31,12299,252.05,219.14,242.2,""
+5103254,Colniza,2021,20,12395,161.36,206.11,224.7,""
+5103254,Colniza,2022,18,12473,144.31,185.65,199.5,""
+5103254,Colniza,2023,18,12559,143.32,149.62,158.4,""
+5103254,Colniza,2024,34,12629,269.22,185.87,194.2,""
+5103254,Colniza,2025,39,12731,306.34,239.99,247,""
+5103304,Comodoro,2015,30,7916,378.98,"","",""
+5103304,Comodoro,2016,21,8040,261.19,"","",""
+5103304,Comodoro,2017,32,8161,392.11,344.16,372.1,""
+5103304,Comodoro,2018,22,8266,266.15,306.54,325.7,""
+5103304,Comodoro,2019,20,8371,238.92,298.41,311,""
+5103304,Comodoro,2020,14,8450,165.68,223.22,229.3,""
+5103304,Comodoro,2021,25,8528,293.15,232.75,235.2,""
+5103304,Comodoro,2022,22,8597,255.9,238.51,238,""
+5103304,Comodoro,2023,19,8694,218.54,255.63,252.2,""
+5103304,Comodoro,2024,28,8767,319.38,264.79,257.2,""
+5103304,Comodoro,2025,30,8845,339.17,292.71,280.5,""
+5103353,Confresa,2015,12,12380,96.93,"","",""
+5103353,Confresa,2016,18,12863,139.94,"","",""
+5103353,Confresa,2017,16,13369,119.68,119.13,135.2,""
+5103353,Confresa,2018,23,13895,165.53,142.05,161.6,""
+5103353,Confresa,2019,25,14449,173.02,153.43,174.8,""
+5103353,Confresa,2020,17,15008,113.27,149.94,169.2,""
+5103353,Confresa,2021,28,15546,180.11,155.55,173.7,""
+5103353,Confresa,2022,28,16116,173.74,156.42,174.9,""
+5103353,Confresa,2023,26,16749,155.23,169.38,188.8,""
+5103353,Confresa,2024,46,17400,264.37,198.95,221.7,""
+5103353,Confresa,2025,26,18009,144.37,187.89,207.5,""
+5103361,Conquista D'Oeste,2015,"",1531,"","","",dcnt_obitos_30_69; dcnt_100k
+5103361,Conquista D'Oeste,2016,"",1571,"","","",dcnt_obitos_30_69; dcnt_100k
+5103361,Conquista D'Oeste,2017,"",1613,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103361,Conquista D'Oeste,2018,"",1642,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103361,Conquista D'Oeste,2019,"",1673,"",162.34,167.1,dcnt_obitos_30_69; dcnt_100k
+5103361,Conquista D'Oeste,2020,"",1703,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103361,Conquista D'Oeste,2021,"",1728,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103361,Conquista D'Oeste,2022,"",1754,"",115.72,114.8,dcnt_obitos_30_69; dcnt_100k
+5103361,Conquista D'Oeste,2023,"",1774,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103361,Conquista D'Oeste,2024,"",1805,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103361,Conquista D'Oeste,2025,"",1831,"",240.3,224.6,dcnt_obitos_30_69; dcnt_100k
+5103379,Cotriguaçu,2015,15,5804,258.44,"","",""
+5103379,Cotriguaçu,2016,13,5774,225.15,"","",""
+5103379,Cotriguaçu,2017,7,5722,122.33,202.31,229.9,""
+5103379,Cotriguaçu,2018,10,5667,176.46,174.79,197.2,""
+5103379,Cotriguaçu,2019,18,5604,321.2,205.97,228.1,""
+5103379,Cotriguaçu,2020,12,5531,216.96,238.07,258.5,""
+5103379,Cotriguaçu,2021,7,5449,128.46,223.11,236.2,""
+5103379,Cotriguaçu,2022,13,5372,242,195.69,204.7,""
+5103379,Cotriguaçu,2023,5,5310,94.16,154.98,160.4,""
+5103379,Cotriguaçu,2024,9,5258,171.17,169.39,172.8,""
+5103379,Cotriguaçu,2025,14,5152,271.74,178.12,173,""
+5103403,Cuiabá,2015,880,290140,303.3,"","",""
+5103403,Cuiabá,2016,990,298130,332.07,"","",""
+5103403,Cuiabá,2017,981,305978,320.61,318.82,336,""
+5103403,Cuiabá,2018,989,313548,315.42,322.56,335.6,""
+5103403,Cuiabá,2019,980,320735,305.55,313.74,322,""
+5103403,Cuiabá,2020,994,327574,303.44,308.05,311.7,""
+5103403,Cuiabá,2021,901,333803,269.92,292.74,292.4,""
+5103403,Cuiabá,2022,1013,339782,298.13,290.46,286.6,""
+5103403,Cuiabá,2023,1075,345574,311.08,293.28,286.1,""
+5103403,Cuiabá,2024,1136,351229,323.44,311.02,299.9,""
+5103403,Cuiabá,2025,1096,357760,306.35,313.59,298.9,""
+5103437,Curvelândia,2015,"",2338,"","","",dcnt_obitos_30_69; dcnt_100k
+5103437,Curvelândia,2016,"",2384,"","","",dcnt_obitos_30_69; dcnt_100k
+5103437,Curvelândia,2017,"",2413,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103437,Curvelândia,2018,"",2451,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103437,Curvelândia,2019,"",2481,"",340.37,307.8,dcnt_obitos_30_69; dcnt_100k
+5103437,Curvelândia,2020,"",2514,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103437,Curvelândia,2021,"",2532,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103437,Curvelândia,2022,"",2541,"",289.97,248.4,dcnt_obitos_30_69; dcnt_100k
+5103437,Curvelândia,2023,"",2551,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103437,Curvelândia,2024,"",2560,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103437,Curvelândia,2025,"",2567,"",299.56,251.9,dcnt_obitos_30_69; dcnt_100k
+5103452,Denise,2015,7,3512,199.32,"","",""
+5103452,Denise,2016,10,3522,283.93,"","",""
+5103452,Denise,2017,10,3519,284.17,255.85,286.5,""
+5103452,Denise,2018,13,3508,370.58,312.83,342.5,""
+5103452,Denise,2019,9,3496,257.44,304.1,319.9,""
+5103452,Denise,2020,12,3478,345.03,324.37,330.5,""
+5103452,Denise,2021,8,3461,231.15,277.91,273,""
+5103452,Denise,2022,10,3436,291.04,289.16,282.3,""
+5103452,Denise,2023,6,3438,174.52,232.22,224.4,""
+5103452,Denise,2024,7,3429,204.14,223.24,211,""
+5103452,Denise,2025,18,3391,530.82,302.2,284.4,""
+5103502,Diamantino,2015,31,9499,326.35,"","",""
+5103502,Diamantino,2016,26,9687,268.4,"","",""
+5103502,Diamantino,2017,30,9856,304.38,299.57,315.5,""
+5103502,Diamantino,2018,29,10033,289.05,287.4,297,""
+5103502,Diamantino,2019,28,10204,274.4,289.1,294.6,""
+5103502,Diamantino,2020,36,10369,347.19,303.86,306.7,""
+5103502,Diamantino,2021,36,10503,342.76,321.79,321.7,""
+5103502,Diamantino,2022,29,10635,272.68,320.56,317.6,""
+5103502,Diamantino,2023,26,10795,240.85,284.97,279.5,""
+5103502,Diamantino,2024,28,10933,256.11,256.47,249.1,""
+5103502,Diamantino,2025,38,11085,342.81,280.38,269.3,""
+5103601,Dom Aquino,2015,11,4022,273.5,"","",""
+5103601,Dom Aquino,2016,14,4068,344.15,"","",""
+5103601,Dom Aquino,2017,12,4099,292.75,303.55,267.1,""
+5103601,Dom Aquino,2018,21,4130,508.47,382.21,340.8,""
+5103601,Dom Aquino,2019,12,4162,288.32,363.17,322.3,""
+5103601,Dom Aquino,2020,10,4181,239.18,344.74,298.7,""
+5103601,Dom Aquino,2021,10,4181,239.18,255.51,215.4,""
+5103601,Dom Aquino,2022,20,4177,478.81,319,255.7,""
+5103601,Dom Aquino,2023,17,4185,406.21,374.71,299.6,""
+5103601,Dom Aquino,2024,11,4180,263.16,382.71,297,""
+5103601,Dom Aquino,2025,21,4180,502.39,390.59,313.1,""
+5103700,Feliz Natal,2015,5,4398,113.69,"","",""
+5103700,Feliz Natal,2016,15,4445,337.46,"","",""
+5103700,Feliz Natal,2017,10,4475,223.46,225.26,272,""
+5103700,Feliz Natal,2018,8,4509,177.42,245.74,283.8,""
+5103700,Feliz Natal,2019,8,4531,176.56,192.38,212.6,""
+5103700,Feliz Natal,2020,14,4557,307.22,220.64,239.6,""
+5103700,Feliz Natal,2021,12,4561,263.1,249.1,263.6,""
+5103700,Feliz Natal,2022,10,4568,218.91,263.04,275.6,""
+5103700,Feliz Natal,2023,12,4585,261.72,247.92,255.5,""
+5103700,Feliz Natal,2024,13,4611,281.93,254.29,258.1,""
+5103700,Feliz Natal,2025,13,4641,280.11,274.63,273.4,""
+5103809,Figueirópolis D'Oeste,2015,"",1721,"","","",dcnt_obitos_30_69; dcnt_100k
+5103809,Figueirópolis D'Oeste,2016,"",1722,"","","",dcnt_obitos_30_69; dcnt_100k
+5103809,Figueirópolis D'Oeste,2017,"",1722,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103809,Figueirópolis D'Oeste,2018,"",1723,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103809,Figueirópolis D'Oeste,2019,"",1716,"",251.89,232.3,dcnt_obitos_30_69; dcnt_100k
+5103809,Figueirópolis D'Oeste,2020,"",1719,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103809,Figueirópolis D'Oeste,2021,"",1713,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103809,Figueirópolis D'Oeste,2022,"",1699,"",214.38,182.4,dcnt_obitos_30_69; dcnt_100k
+5103809,Figueirópolis D'Oeste,2023,"",1690,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103809,Figueirópolis D'Oeste,2024,"",1693,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103809,Figueirópolis D'Oeste,2025,"",1669,"",376.09,281.1,dcnt_obitos_30_69; dcnt_100k
+5103858,Gaúcha do Norte,2015,"",2900,"","","",dcnt_obitos_30_69; dcnt_100k
+5103858,Gaúcha do Norte,2016,"",3011,"","","",dcnt_obitos_30_69; dcnt_100k
+5103858,Gaúcha do Norte,2017,"",3126,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103858,Gaúcha do Norte,2018,"",3247,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103858,Gaúcha do Norte,2019,"",3380,"",143.55,160,dcnt_obitos_30_69; dcnt_100k
+5103858,Gaúcha do Norte,2020,"",3498,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103858,Gaúcha do Norte,2021,"",3622,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103858,Gaúcha do Norte,2022,"",3738,"",156.57,175.9,dcnt_obitos_30_69; dcnt_100k
+5103858,Gaúcha do Norte,2023,"",3872,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103858,Gaúcha do Norte,2024,"",3994,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103858,Gaúcha do Norte,2025,"",4112,"",141.93,154.5,dcnt_obitos_30_69; dcnt_100k
+5103908,General Carneiro,2015,"",2319,"","","",dcnt_obitos_30_69; dcnt_100k
+5103908,General Carneiro,2016,"",2371,"","","",dcnt_obitos_30_69; dcnt_100k
+5103908,General Carneiro,2017,"",2412,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103908,General Carneiro,2018,"",2458,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103908,General Carneiro,2019,"",2497,"",298.63,284.4,dcnt_obitos_30_69; dcnt_100k
+5103908,General Carneiro,2020,"",2540,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103908,General Carneiro,2021,"",2569,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103908,General Carneiro,2022,"",2596,"",350.42,325.4,dcnt_obitos_30_69; dcnt_100k
+5103908,General Carneiro,2023,"",2640,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103908,General Carneiro,2024,"",2677,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103908,General Carneiro,2025,"",2725,"",360.61,314.4,dcnt_obitos_30_69; dcnt_100k
+5103957,Glória D'Oeste,2015,"",1560,"","","",dcnt_obitos_30_69; dcnt_100k
+5103957,Glória D'Oeste,2016,"",1569,"","","",dcnt_obitos_30_69; dcnt_100k
+5103957,Glória D'Oeste,2017,"",1574,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103957,Glória D'Oeste,2018,"",1568,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103957,Glória D'Oeste,2019,"",1576,"",296.74,244.6,dcnt_obitos_30_69; dcnt_100k
+5103957,Glória D'Oeste,2020,"",1572,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103957,Glória D'Oeste,2021,"",1560,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103957,Glória D'Oeste,2022,"",1557,"",405.2,352,dcnt_obitos_30_69; dcnt_100k
+5103957,Glória D'Oeste,2023,"",1538,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103957,Glória D'Oeste,2024,"",1548,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5103957,Glória D'Oeste,2025,"",1548,"",366.85,280.1,dcnt_obitos_30_69; dcnt_100k
+5104104,Guarantã do Norte,2015,31,14551,213.04,"","",""
+5104104,Guarantã do Norte,2016,42,14670,286.3,"","",""
+5104104,Guarantã do Norte,2017,31,14776,209.8,236.38,246.4,""
+5104104,Guarantã do Norte,2018,35,14887,235.1,243.61,248.5,""
+5104104,Guarantã do Norte,2019,36,14984,240.26,228.46,228.2,""
+5104104,Guarantã do Norte,2020,26,15050,172.76,215.93,212.5,""
+5104104,Guarantã do Norte,2021,44,15075,291.87,234.99,227.4,""
+5104104,Guarantã do Norte,2022,31,15079,205.58,223.43,212.9,""
+5104104,Guarantã do Norte,2023,43,15094,284.88,260.79,246,""
+5104104,Guarantã do Norte,2024,51,15091,337.95,276.16,255.7,""
+5104104,Guarantã do Norte,2025,39,15137,257.65,293.46,267.3,""
+5104203,Guiratinga,2015,19,6347,299.35,"","",""
+5104203,Guiratinga,2016,23,6284,366.01,"","",""
+5104203,Guiratinga,2017,23,6219,369.83,344.83,280.2,""
+5104203,Guiratinga,2018,29,6138,472.47,402.34,323.8,""
+5104203,Guiratinga,2019,16,6072,263.5,368.98,288.2,""
+5104203,Guiratinga,2020,20,5983,334.28,357.28,274.1,""
+5104203,Guiratinga,2021,21,5884,356.9,317.74,245.1,""
+5104203,Guiratinga,2022,28,5801,482.68,390.54,299.1,""
+5104203,Guiratinga,2023,25,5734,436,424.82,319.3,""
+5104203,Guiratinga,2024,18,5660,318.02,412.91,299.8,""
+5104203,Guiratinga,2025,10,5541,180.47,312.96,221.2,""
+5104500,Indiavaí,2015,"",1126,"","","",dcnt_obitos_30_69; dcnt_100k
+5104500,Indiavaí,2016,"",1138,"","","",dcnt_obitos_30_69; dcnt_100k
+5104500,Indiavaí,2017,"",1148,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104500,Indiavaí,2018,"",1152,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104500,Indiavaí,2019,"",1157,"",433.9,388.6,dcnt_obitos_30_69; dcnt_100k
+5104500,Indiavaí,2020,"",1164,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104500,Indiavaí,2021,"",1161,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104500,Indiavaí,2022,"",1165,"",229.23,190.9,dcnt_obitos_30_69; dcnt_100k
+5104500,Indiavaí,2023,"",1142,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104500,Indiavaí,2024,"",1149,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104500,Indiavaí,2025,"",1142,"",495.19,462.9,dcnt_obitos_30_69; dcnt_100k
+5104526,Ipiranga do Norte,2015,"",2698,"","","",dcnt_obitos_30_69; dcnt_100k
+5104526,Ipiranga do Norte,2016,"",2825,"","","",dcnt_obitos_30_69; dcnt_100k
+5104526,Ipiranga do Norte,2017,"",2948,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104526,Ipiranga do Norte,2018,"",3075,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104526,Ipiranga do Norte,2019,"",3213,"",151.58,194.9,dcnt_obitos_30_69; dcnt_100k
+5104526,Ipiranga do Norte,2020,"",3336,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104526,Ipiranga do Norte,2021,"",3460,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104526,Ipiranga do Norte,2022,"",3584,"",154.14,197.5,dcnt_obitos_30_69; dcnt_100k
+5104526,Ipiranga do Norte,2023,"",3723,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104526,Ipiranga do Norte,2024,"",3865,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104526,Ipiranga do Norte,2025,"",3990,"",172.74,200,dcnt_obitos_30_69; dcnt_100k
+5104542,Itanhangá,2015,"",2807,"","","",dcnt_obitos_30_69; dcnt_100k
+5104542,Itanhangá,2016,"",2918,"","","",dcnt_obitos_30_69; dcnt_100k
+5104542,Itanhangá,2017,"",3040,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104542,Itanhangá,2018,"",3167,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104542,Itanhangá,2019,"",3297,"",178.87,182.2,dcnt_obitos_30_69; dcnt_100k
+5104542,Itanhangá,2020,"",3420,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104542,Itanhangá,2021,"",3539,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104542,Itanhangá,2022,"",3657,"",207.23,207.1,dcnt_obitos_30_69; dcnt_100k
+5104542,Itanhangá,2023,"",3770,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104542,Itanhangá,2024,"",3886,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104542,Itanhangá,2025,"",3986,"",223.33,215.6,dcnt_obitos_30_69; dcnt_100k
+5104559,Itaúba,2015,"",2175,"","","",dcnt_obitos_30_69; dcnt_100k
+5104559,Itaúba,2016,"",2214,"","","",dcnt_obitos_30_69; dcnt_100k
+5104559,Itaúba,2017,"",2260,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104559,Itaúba,2018,"",2295,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104559,Itaúba,2019,"",2337,"",261.17,264.2,dcnt_obitos_30_69; dcnt_100k
+5104559,Itaúba,2020,"",2379,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104559,Itaúba,2021,"",2404,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104559,Itaúba,2022,"",2440,"",373.81,367.5,dcnt_obitos_30_69; dcnt_100k
+5104559,Itaúba,2023,"",2482,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104559,Itaúba,2024,"",2522,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5104559,Itaúba,2025,"",2565,"",449.2,423.6,dcnt_obitos_30_69; dcnt_100k
+5104609,Itiquira,2015,14,5632,248.58,"","",""
+5104609,Itiquira,2016,14,5718,244.84,"","",""
+5104609,Itiquira,2017,9,5792,155.39,215.84,237.4,""
+5104609,Itiquira,2018,13,5857,221.96,207.29,220.5,""
+5104609,Itiquira,2019,10,5925,168.78,182.09,190.8,""
+5104609,Itiquira,2020,15,5974,251.09,214.01,221.8,""
+5104609,Itiquira,2021,16,6010,266.22,228.94,233.2,""
+5104609,Itiquira,2022,14,6049,231.44,249.54,250.1,""
+5104609,Itiquira,2023,18,6103,294.94,264.29,258.5,""
+5104609,Itiquira,2024,8,6147,130.14,218.59,209.7,""
+5104609,Itiquira,2025,14,6207,225.55,216.72,201.1,""
+5104807,Jaciara,2015,29,12963,223.71,"","",""
+5104807,Jaciara,2016,39,13215,295.12,"","",""
+5104807,Jaciara,2017,37,13467,274.75,264.85,269.4,""
+5104807,Jaciara,2018,35,13706,255.36,274.83,276,""
+5104807,Jaciara,2019,41,13930,294.33,274.92,270.8,""
+5104807,Jaciara,2020,28,14137,198.06,248.96,241.1,""
+5104807,Jaciara,2021,39,14311,272.52,254.85,241.7,""
+5104807,Jaciara,2022,36,14476,248.69,239.96,226.4,""
+5104807,Jaciara,2023,40,14664,272.78,264.67,246.7,""
+5104807,Jaciara,2024,39,14829,263,261.55,238.5,""
+5104807,Jaciara,2025,49,15023,326.17,287.54,256.7,""
+5104906,Jangada,2015,13,3352,387.83,"","",""
+5104906,Jangada,2016,9,3401,264.63,"","",""
+5104906,Jangada,2017,6,3436,174.62,274.81,264.9,""
+5104906,Jangada,2018,10,3477,287.6,242.39,230.6,""
+5104906,Jangada,2019,15,3522,425.89,297.08,280.2,""
+5104906,Jangada,2020,7,3560,196.63,303.06,280.7,""
+5104906,Jangada,2021,11,3581,307.18,309.48,275.2,""
+5104906,Jangada,2022,7,3601,194.39,232.73,200.7,""
+5104906,Jangada,2023,13,3633,357.83,286.64,253.1,""
+5104906,Jangada,2024,13,3648,356.36,303.25,265.8,""
+5104906,Jangada,2025,13,3659,355.29,356.49,316.8,""
+5105002,Jauru,2015,8,4358,183.57,"","",""
+5105002,Jauru,2016,12,4349,275.93,"","",""
+5105002,Jauru,2017,10,4337,230.57,229.99,215,""
+5105002,Jauru,2018,16,4317,370.63,292.24,269.7,""
+5105002,Jauru,2019,11,4292,256.29,285.8,254.8,""
+5105002,Jauru,2020,16,4263,375.32,334.06,294.9,""
+5105002,Jauru,2021,16,4211,379.96,336.83,295.5,""
+5105002,Jauru,2022,15,4167,359.97,371.81,323.3,""
+5105002,Jauru,2023,16,4145,386.01,375.31,322.2,""
+5105002,Jauru,2024,8,4116,194.36,313.81,263.6,""
+5105002,Jauru,2025,9,4051,222.17,268.03,225.3,""
+5105101,Juara,2015,36,15676,229.65,"","",""
+5105101,Juara,2016,39,15989,243.92,"","",""
+5105101,Juara,2017,44,16298,269.97,248.11,269.2,""
+5105101,Juara,2018,48,16595,289.24,267.99,286.9,""
+5105101,Juara,2019,60,16885,355.34,305.36,319.6,""
+5105101,Juara,2020,45,17152,262.36,302.18,309.3,""
+5105101,Juara,2021,49,17363,282.21,299.61,301.1,""
+5105101,Juara,2022,56,17567,318.78,288.01,284.3,""
+5105101,Juara,2023,55,17797,309.04,303.45,294.9,""
+5105101,Juara,2024,55,17983,305.84,311.17,298.2,""
+5105101,Juara,2025,51,18241,279.59,298.03,281.1,""
+5105150,Juína,2015,49,19646,249.41,"","",""
+5105150,Juína,2016,48,20112,238.66,"","",""
+5105150,Juína,2017,52,20575,252.73,246.96,257.9,""
+5105150,Juína,2018,52,21045,247.09,246.23,252.9,""
+5105150,Juína,2019,59,21514,274.24,258.18,261.3,""
+5105150,Juína,2020,49,21969,223.04,247.95,248.5,""
+5105150,Juína,2021,66,22362,295.14,264.26,261.5,""
+5105150,Juína,2022,61,22767,267.93,262.3,256.1,""
+5105150,Juína,2023,72,23215,310.14,291.17,280.8,""
+5105150,Juína,2024,61,23642,258.02,278.64,265,""
+5105150,Juína,2025,72,24150,298.14,288.7,272,""
+5105176,Juruena,2015,12,4806,249.69,"","",""
+5105176,Juruena,2016,12,4842,247.83,"","",""
+5105176,Juruena,2017,6,4881,122.93,206.48,234.5,""
+5105176,Juruena,2018,12,4912,244.3,204.99,225.3,""
+5105176,Juruena,2019,11,4938,222.76,196.86,211.9,""
+5105176,Juruena,2020,10,4956,201.78,222.88,233.5,""
+5105176,Juruena,2021,12,4957,242.08,222.21,230.4,""
+5105176,Juruena,2022,11,4956,221.95,221.94,224.9,""
+5105176,Juruena,2023,14,4960,282.26,248.77,247.2,""
+5105176,Juruena,2024,16,4961,322.52,275.59,269.1,""
+5105176,Juruena,2025,21,4966,422.88,342.58,328.3,""
+5105200,Juscimeira,2015,11,5800,189.66,"","",""
+5105200,Juscimeira,2016,9,5891,152.78,"","",""
+5105200,Juscimeira,2017,16,5965,268.23,203.9,182.8,""
+5105200,Juscimeira,2018,16,6041,264.86,229.09,204.5,""
+5105200,Juscimeira,2019,22,6117,359.65,297.96,263.1,""
+5105200,Juscimeira,2020,19,6171,307.89,310.98,271,""
+5105200,Juscimeira,2021,13,6217,209.1,291.81,255.2,""
+5105200,Juscimeira,2022,13,6242,208.27,241.55,210,""
+5105200,Juscimeira,2023,19,6286,302.26,240.06,206.7,""
+5105200,Juscimeira,2024,25,6299,396.89,302.76,244.1,""
+5105200,Juscimeira,2025,18,6324,284.63,327.89,266.4,""
+5105234,Lambari D'Oeste,2015,"",2329,"","","",dcnt_obitos_30_69; dcnt_100k
+5105234,Lambari D'Oeste,2016,"",2339,"","","",dcnt_obitos_30_69; dcnt_100k
+5105234,Lambari D'Oeste,2017,"",2349,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105234,Lambari D'Oeste,2018,"",2361,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105234,Lambari D'Oeste,2019,"",2360,"",240.45,238.1,dcnt_obitos_30_69; dcnt_100k
+5105234,Lambari D'Oeste,2020,"",2364,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105234,Lambari D'Oeste,2021,"",2352,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105234,Lambari D'Oeste,2022,"",2349,"",297.24,277.7,dcnt_obitos_30_69; dcnt_100k
+5105234,Lambari D'Oeste,2023,"",2347,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105234,Lambari D'Oeste,2024,"",2357,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105234,Lambari D'Oeste,2025,"",2343,"",383.14,338.9,dcnt_obitos_30_69; dcnt_100k
+5105259,Lucas do Rio Verde,2015,32,24817,128.94,"","",""
+5105259,Lucas do Rio Verde,2016,42,26521,158.37,"","",""
+5105259,Lucas do Rio Verde,2017,46,28289,162.61,150.7,220.7,""
+5105259,Lucas do Rio Verde,2018,57,30122,189.23,170.72,247.2,""
+5105259,Lucas do Rio Verde,2019,46,32019,143.66,164.77,238.1,""
+5105259,Lucas do Rio Verde,2020,50,33963,147.22,159.2,221.5,""
+5105259,Lucas do Rio Verde,2021,64,35925,178.15,157.01,213.8,""
+5105259,Lucas do Rio Verde,2022,76,37954,200.24,176.18,239.3,""
+5105259,Lucas do Rio Verde,2023,68,40060,169.75,182.55,250.7,""
+5105259,Lucas do Rio Verde,2024,71,42228,168.13,178.81,243.1,""
+5105259,Lucas do Rio Verde,2025,78,44016,177.21,171.81,228.3,""
+5105309,Luciara,2015,"",1018,"","","",dcnt_obitos_30_69; dcnt_100k
+5105309,Luciara,2016,"",1047,"","","",dcnt_obitos_30_69; dcnt_100k
+5105309,Luciara,2017,"",1076,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105309,Luciara,2018,"",1105,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105309,Luciara,2019,"",1131,"",181.16,167.8,dcnt_obitos_30_69; dcnt_100k
+5105309,Luciara,2020,"",1158,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105309,Luciara,2021,"",1181,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105309,Luciara,2022,"",1204,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105309,Luciara,2023,"",1210,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105309,Luciara,2024,"",1242,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105309,Luciara,2025,"",1256,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5105507,Vila Bela da Santíssima Trindade,2015,6,6520,92.02,"","",""
+5105507,Vila Bela da Santíssima Trindade,2016,18,6727,267.58,"","",""
+5105507,Vila Bela da Santíssima Trindade,2017,11,6941,158.48,173.37,190.2,""
+5105507,Vila Bela da Santíssima Trindade,2018,15,7140,210.08,211.46,231.2,""
+5105507,Vila Bela da Santíssima Trindade,2019,14,7340,190.74,186.73,202.5,""
+5105507,Vila Bela da Santíssima Trindade,2020,8,7533,106.2,168.08,179.4,""
+5105507,Vila Bela da Santíssima Trindade,2021,18,7707,233.55,177.15,185,""
+5105507,Vila Bela da Santíssima Trindade,2022,13,7869,165.21,168.77,172.2,""
+5105507,Vila Bela da Santíssima Trindade,2023,14,8052,173.87,190.45,192.1,""
+5105507,Vila Bela da Santíssima Trindade,2024,17,8203,207.24,182.39,181.2,""
+5105507,Vila Bela da Santíssima Trindade,2025,19,8378,226.78,202.98,199.5,""
+5105580,Marcelândia,2015,9,5331,168.82,"","",""
+5105580,Marcelândia,2016,19,5356,354.74,"","",""
+5105580,Marcelândia,2017,14,5374,260.51,261.5,269.5,""
+5105580,Marcelândia,2018,14,5394,259.55,291.49,291.6,""
+5105580,Marcelândia,2019,13,5414,240.12,253.37,251.4,""
+5105580,Marcelândia,2020,13,5428,239.5,246.37,243.7,""
+5105580,Marcelândia,2021,22,5420,405.9,295.17,287.6,""
+5105580,Marcelândia,2022,20,5420,369,338.09,324.4,""
+5105580,Marcelândia,2023,16,5434,294.44,356.4,337.9,""
+5105580,Marcelândia,2024,18,5444,330.64,331.33,305.3,""
+5105580,Marcelândia,2025,27,5470,493.6,373.13,341.3,""
+5105606,Matupá,2015,14,7348,190.53,"","",""
+5105606,Matupá,2016,22,7630,288.34,"","",""
+5105606,Matupá,2017,14,7923,176.7,218.33,233.7,""
+5105606,Matupá,2018,17,8230,206.56,222.85,237.7,""
+5105606,Matupá,2019,16,8545,187.24,190.3,197.1,""
+5105606,Matupá,2020,16,8874,180.3,191.04,198.2,""
+5105606,Matupá,2021,26,9184,283.1,218.02,223.5,""
+5105606,Matupá,2022,27,9499,284.24,250.39,256.3,""
+5105606,Matupá,2023,18,9850,182.74,248.83,252.9,""
+5105606,Matupá,2024,16,10199,156.88,206.44,208.1,""
+5105606,Matupá,2025,26,10542,246.63,196.14,196.7,""
+5105622,Mirassol D'Oeste,2015,28,12477,224.41,"","",""
+5105622,Mirassol D'Oeste,2016,40,12729,314.24,"","",""
+5105622,Mirassol D'Oeste,2017,40,12966,308.5,282.93,287.5,""
+5105622,Mirassol D'Oeste,2018,30,13184,227.55,282.93,282.7,""
+5105622,Mirassol D'Oeste,2019,40,13389,298.75,278.21,273.2,""
+5105622,Mirassol D'Oeste,2020,41,13578,301.96,276.46,267.6,""
+5105622,Mirassol D'Oeste,2021,40,13725,291.44,297.36,285.2,""
+5105622,Mirassol D'Oeste,2022,35,13870,252.34,281.74,266.8,""
+5105622,Mirassol D'Oeste,2023,42,14036,299.23,281.04,262.3,""
+5105622,Mirassol D'Oeste,2024,37,14171,261.1,270.93,247.5,""
+5105622,Mirassol D'Oeste,2025,38,14334,265.1,275.03,246.7,""
+5105903,Nobres,2015,21,6882,305.14,"","",""
+5105903,Nobres,2016,27,6991,386.21,"","",""
+5105903,Nobres,2017,25,7101,352.06,348.05,341.5,""
+5105903,Nobres,2018,21,7213,291.14,342.64,332.6,""
+5105903,Nobres,2019,33,7310,451.44,365.33,355.6,""
+5105903,Nobres,2020,21,7401,283.75,342.09,331.7,""
+5105903,Nobres,2021,29,7474,388.01,374.13,359.3,""
+5105903,Nobres,2022,30,7544,397.67,356.84,339.6,""
+5105903,Nobres,2023,28,7633,366.83,384.09,361.8,""
+5105903,Nobres,2024,30,7706,389.31,384.56,358.1,""
+5105903,Nobres,2025,31,7783,398.3,384.91,355.1,""
+5106000,Nortelândia,2015,11,2922,376.45,"","",""
+5106000,Nortelândia,2016,11,2944,373.64,"","",""
+5106000,Nortelândia,2017,11,2967,370.74,373.6,346.7,""
+5106000,Nortelândia,2018,15,2994,501,415.5,375.9,""
+5106000,Nortelândia,2019,9,3019,298.11,389.76,353.9,""
+5106000,Nortelândia,2020,9,3043,295.76,364.4,320.8,""
+5106000,Nortelândia,2021,5,3049,163.99,252.44,219.6,""
+5106000,Nortelândia,2022,10,3057,327.12,262.32,215.3,""
+5106000,Nortelândia,2023,12,3081,389.48,293.89,242.7,""
+5106000,Nortelândia,2024,12,3098,387.35,368.12,307.9,""
+5106000,Nortelândia,2025,13,3103,418.95,398.62,335,""
+5106109,Nossa Senhora do Livramento,2015,12,5608,213.98,"","",""
+5106109,Nossa Senhora do Livramento,2016,25,5700,438.6,"","",""
+5106109,Nossa Senhora do Livramento,2017,13,5794,224.37,292.36,243.9,""
+5106109,Nossa Senhora do Livramento,2018,15,5877,255.23,305.11,245.1,""
+5106109,Nossa Senhora do Livramento,2019,20,5966,335.23,272.16,214.2,""
+5106109,Nossa Senhora do Livramento,2020,19,6044,314.36,301.9,235.3,""
+5106109,Nossa Senhora do Livramento,2021,22,6095,360.95,336.92,268.4,""
+5106109,Nossa Senhora do Livramento,2022,14,6130,228.38,301.06,246.9,""
+5106109,Nossa Senhora do Livramento,2023,13,6172,210.63,266.35,223.9,""
+5106109,Nossa Senhora do Livramento,2024,19,6182,307.34,248.86,199.2,""
+5106109,Nossa Senhora do Livramento,2025,16,6215,257.44,258.5,199.6,""
+5106158,Nova Bandeirantes,2015,14,6064,230.87,"","",""
+5106158,Nova Bandeirantes,2016,13,6226,208.8,"","",""
+5106158,Nova Bandeirantes,2017,11,6394,172.04,203.38,217.6,""
+5106158,Nova Bandeirantes,2018,14,6554,213.61,198.19,209.6,""
+5106158,Nova Bandeirantes,2019,12,6723,178.49,188.09,194.5,""
+5106158,Nova Bandeirantes,2020,17,6879,247.13,213.34,215.3,""
+5106158,Nova Bandeirantes,2021,15,7025,213.52,213.31,212.5,""
+5106158,Nova Bandeirantes,2022,12,7170,167.36,208.79,205.4,""
+5106158,Nova Bandeirantes,2023,21,7327,286.61,223.03,218.3,""
+5106158,Nova Bandeirantes,2024,15,7471,200.78,218.5,209.7,""
+5106158,Nova Bandeirantes,2025,14,7651,182.98,222.73,208.2,""
+5106174,Nova Nazaré,2015,"",1218,"","","",dcnt_obitos_30_69; dcnt_100k
+5106174,Nova Nazaré,2016,"",1271,"","","",dcnt_obitos_30_69; dcnt_100k
+5106174,Nova Nazaré,2017,"",1334,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106174,Nova Nazaré,2018,"",1391,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106174,Nova Nazaré,2019,"",1454,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106174,Nova Nazaré,2020,"",1514,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106174,Nova Nazaré,2021,"",1570,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106174,Nova Nazaré,2022,"",1629,"",169.74,174.3,dcnt_obitos_30_69; dcnt_100k
+5106174,Nova Nazaré,2023,"",1668,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106174,Nova Nazaré,2024,"",1735,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106174,Nova Nazaré,2025,"",1785,"",96.38,100.8,dcnt_obitos_30_69; dcnt_100k
+5106182,Nova Lacerda,2015,"",2723,"","","",dcnt_obitos_30_69; dcnt_100k
+5106182,Nova Lacerda,2016,"",2825,"","","",dcnt_obitos_30_69; dcnt_100k
+5106182,Nova Lacerda,2017,"",2921,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106182,Nova Lacerda,2018,"",3006,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106182,Nova Lacerda,2019,"",3093,"",99.78,106.2,dcnt_obitos_30_69; dcnt_100k
+5106182,Nova Lacerda,2020,"",3172,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106182,Nova Lacerda,2021,"",3242,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106182,Nova Lacerda,2022,"",3317,"",174.7,171.3,dcnt_obitos_30_69; dcnt_100k
+5106182,Nova Lacerda,2023,"",3378,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106182,Nova Lacerda,2024,"",3435,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106182,Nova Lacerda,2025,"",3512,"",203.39,192.1,dcnt_obitos_30_69; dcnt_100k
+5106190,Nova Santa Helena,2015,"",1741,"","","",dcnt_obitos_30_69; dcnt_100k
+5106190,Nova Santa Helena,2016,"",1787,"","","",dcnt_obitos_30_69; dcnt_100k
+5106190,Nova Santa Helena,2017,"",1828,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106190,Nova Santa Helena,2018,"",1874,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106190,Nova Santa Helena,2019,"",1916,"",267,253.8,dcnt_obitos_30_69; dcnt_100k
+5106190,Nova Santa Helena,2020,"",1963,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106190,Nova Santa Helena,2021,"",1997,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106190,Nova Santa Helena,2022,"",2030,"",283.81,277.3,dcnt_obitos_30_69; dcnt_100k
+5106190,Nova Santa Helena,2023,"",2079,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106190,Nova Santa Helena,2024,"",2135,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106190,Nova Santa Helena,2025,"",2188,"",406.12,368.9,dcnt_obitos_30_69; dcnt_100k
+5106208,Nova Brasilândia,2015,"",2155,"","","",dcnt_obitos_30_69; dcnt_100k
+5106208,Nova Brasilândia,2016,"",2173,"","","",dcnt_obitos_30_69; dcnt_100k
+5106208,Nova Brasilândia,2017,"",2179,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106208,Nova Brasilândia,2018,"",2181,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106208,Nova Brasilândia,2019,"",2187,"",244.39,218.1,dcnt_obitos_30_69; dcnt_100k
+5106208,Nova Brasilândia,2020,"",2187,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106208,Nova Brasilândia,2021,"",2179,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106208,Nova Brasilândia,2022,"",2173,"",336.44,262.7,dcnt_obitos_30_69; dcnt_100k
+5106208,Nova Brasilândia,2023,"",2160,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106208,Nova Brasilândia,2024,"",2149,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106208,Nova Brasilândia,2025,"",2136,"",325.83,244.8,dcnt_obitos_30_69; dcnt_100k
+5106216,Nova Canaã do Norte,2015,11,5758,191.04,"","",""
+5106216,Nova Canaã do Norte,2016,12,5815,206.36,"","",""
+5106216,Nova Canaã do Norte,2017,17,5856,290.3,229.5,225.6,""
+5106216,Nova Canaã do Norte,2018,11,5903,186.35,227.61,220.8,""
+5106216,Nova Canaã do Norte,2019,10,5935,168.49,214.76,204.9,""
+5106216,Nova Canaã do Norte,2020,14,5965,234.7,196.6,185.6,""
+5106216,Nova Canaã do Norte,2021,11,5977,184.04,195.78,183.2,""
+5106216,Nova Canaã do Norte,2022,10,5988,167,195.2,177.3,""
+5106216,Nova Canaã do Norte,2023,18,6021,298.95,216.84,194.1,""
+5106216,Nova Canaã do Norte,2024,19,6040,314.57,260.4,229.1,""
+5106216,Nova Canaã do Norte,2025,22,6078,361.96,325.27,290.1,""
+5106224,Nova Mutum,2015,37,16746,220.95,"","",""
+5106224,Nova Mutum,2016,22,17842,123.3,"","",""
+5106224,Nova Mutum,2017,34,18967,179.26,173.65,260.4,""
+5106224,Nova Mutum,2018,38,20104,189.02,165.16,244.9,""
+5106224,Nova Mutum,2019,40,21282,187.95,185.57,265.3,""
+5106224,Nova Mutum,2020,41,22485,182.34,186.31,260.9,""
+5106224,Nova Mutum,2021,39,23680,164.7,177.92,239.4,""
+5106224,Nova Mutum,2022,34,24911,136.49,160.39,211.9,""
+5106224,Nova Mutum,2023,44,26199,167.95,156.44,201.9,""
+5106224,Nova Mutum,2024,46,27520,167.15,157.7,206.6,""
+5106224,Nova Mutum,2025,43,28623,150.23,161.52,206.4,""
+5106232,Nova Olímpia,2015,12,7476,160.51,"","",""
+5106232,Nova Olímpia,2016,13,7571,171.71,"","",""
+5106232,Nova Olímpia,2017,22,7649,287.62,207.08,234.1,""
+5106232,Nova Olímpia,2018,24,7735,310.28,257.02,284.9,""
+5106232,Nova Olímpia,2019,25,7809,320.14,306.13,329.4,""
+5106232,Nova Olímpia,2020,24,7872,304.88,311.75,326.6,""
+5106232,Nova Olímpia,2021,27,7909,341.38,322.17,327.6,""
+5106232,Nova Olímpia,2022,19,7950,238.99,294.97,291.1,""
+5106232,Nova Olímpia,2023,19,7997,237.59,272.47,261.1,""
+5106232,Nova Olímpia,2024,36,8037,447.93,308.54,287.3,""
+5106232,Nova Olímpia,2025,20,8069,247.86,311.16,286.7,""
+5106240,Nova Ubiratã,2015,"",4400,"","","",dcnt_obitos_30_69; dcnt_100k
+5106240,Nova Ubiratã,2016,"",4517,"","","",dcnt_obitos_30_69; dcnt_100k
+5106240,Nova Ubiratã,2017,"",4637,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106240,Nova Ubiratã,2018,"",4758,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106240,Nova Ubiratã,2019,"",4889,"",154.02,187.3,dcnt_obitos_30_69; dcnt_100k
+5106240,Nova Ubiratã,2020,"",5014,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106240,Nova Ubiratã,2021,"",5117,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106240,Nova Ubiratã,2022,"",5234,"",214.77,238.6,dcnt_obitos_30_69; dcnt_100k
+5106240,Nova Ubiratã,2023,"",5349,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106240,Nova Ubiratã,2024,"",5476,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106240,Nova Ubiratã,2025,"",4441,"",281.67,297.4,dcnt_obitos_30_69; dcnt_100k
+5106257,Nova Xavantina,2015,32,10497,304.85,"","",""
+5106257,Nova Xavantina,2016,21,10821,194.07,"","",""
+5106257,Nova Xavantina,2017,25,11154,224.13,240.21,240.1,""
+5106257,Nova Xavantina,2018,36,11495,313.18,245,243,""
+5106257,Nova Xavantina,2019,32,11837,270.34,269.67,265.3,""
+5106257,Nova Xavantina,2020,17,12156,139.85,239.52,233.5,""
+5106257,Nova Xavantina,2021,25,12462,200.61,202.99,196,""
+5106257,Nova Xavantina,2022,19,12759,148.91,163.2,155.6,""
+5106257,Nova Xavantina,2023,31,13084,236.93,195.8,185.4,""
+5106257,Nova Xavantina,2024,38,13400,283.58,224.24,210.6,""
+5106257,Nova Xavantina,2025,28,13742,203.75,241.14,224.9,""
+5106265,Novo Mundo,2015,"",3225,"","","",dcnt_obitos_30_69; dcnt_100k
+5106265,Novo Mundo,2016,"",3229,"","","",dcnt_obitos_30_69; dcnt_100k
+5106265,Novo Mundo,2017,"",3226,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106265,Novo Mundo,2018,"",3222,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106265,Novo Mundo,2019,"",3232,"",196.28,180.7,dcnt_obitos_30_69; dcnt_100k
+5106265,Novo Mundo,2020,"",3233,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106265,Novo Mundo,2021,"",3215,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106265,Novo Mundo,2022,"",3204,"",310.82,280.3,dcnt_obitos_30_69; dcnt_100k
+5106265,Novo Mundo,2023,"",3199,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106265,Novo Mundo,2024,"",3191,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106265,Novo Mundo,2025,"",3181,"",219.41,190.1,dcnt_obitos_30_69; dcnt_100k
+5106273,Novo Horizonte do Norte,2015,"",1833,"","","",dcnt_obitos_30_69; dcnt_100k
+5106273,Novo Horizonte do Norte,2016,"",1844,"","","",dcnt_obitos_30_69; dcnt_100k
+5106273,Novo Horizonte do Norte,2017,"",1849,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106273,Novo Horizonte do Norte,2018,"",1857,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106273,Novo Horizonte do Norte,2019,"",1866,"",197.42,154,dcnt_obitos_30_69; dcnt_100k
+5106273,Novo Horizonte do Norte,2020,"",1870,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106273,Novo Horizonte do Norte,2021,"",1864,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106273,Novo Horizonte do Norte,2022,"",1863,"",339.47,271.1,dcnt_obitos_30_69; dcnt_100k
+5106273,Novo Horizonte do Norte,2023,"",1857,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106273,Novo Horizonte do Norte,2024,"",1865,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106273,Novo Horizonte do Norte,2025,"",1856,"",179.28,159.4,dcnt_obitos_30_69; dcnt_100k
+5106281,Novo São Joaquim,2015,8,3192,250.63,"","",""
+5106281,Novo São Joaquim,2016,14,3260,429.45,"","",""
+5106281,Novo São Joaquim,2017,10,3331,300.21,327.1,327.4,""
+5106281,Novo São Joaquim,2018,9,3389,265.57,330.66,329.6,""
+5106281,Novo São Joaquim,2019,9,3460,260.12,275.05,272.4,""
+5106281,Novo São Joaquim,2020,8,3517,227.47,250.82,240.2,""
+5106281,Novo São Joaquim,2021,6,3568,168.16,218.11,204.6,""
+5106281,Novo São Joaquim,2022,11,3613,304.46,233.69,217.9,""
+5106281,Novo São Joaquim,2023,11,3680,298.91,257.8,240.4,""
+5106281,Novo São Joaquim,2024,14,3736,374.73,326.41,300.1,""
+5106281,Novo São Joaquim,2025,14,3795,368.91,347.87,311.5,""
+5106299,Paranaíta,2015,12,5511,217.75,"","",""
+5106299,Paranaíta,2016,9,5606,160.54,"","",""
+5106299,Paranaíta,2017,12,5698,210.6,196.25,180.8,""
+5106299,Paranaíta,2018,11,5791,189.95,187.19,171.2,""
+5106299,Paranaíta,2019,12,5879,204.12,201.52,183.6,""
+5106299,Paranaíta,2020,14,5959,234.94,209.88,190.3,""
+5106299,Paranaíta,2021,11,6022,182.66,207.17,183.9,""
+5106299,Paranaíta,2022,15,6076,246.87,221.52,194.8,""
+5106299,Paranaíta,2023,17,6154,276.24,235.59,202.2,""
+5106299,Paranaíta,2024,16,6207,257.77,260.35,229.3,""
+5106299,Paranaíta,2025,20,6293,317.81,284.12,252.4,""
+5106307,Paranatinga,2015,27,9850,274.11,"","",""
+5106307,Paranatinga,2016,19,10245,185.46,"","",""
+5106307,Paranatinga,2017,29,10644,272.45,243.99,274.3,""
+5106307,Paranatinga,2018,26,11048,235.34,231.71,257.6,""
+5106307,Paranatinga,2019,25,11465,218.05,241.28,266.1,""
+5106307,Paranatinga,2020,28,11880,235.69,229.7,251.2,""
+5106307,Paranatinga,2021,27,12266,220.12,224.65,242.2,""
+5106307,Paranatinga,2022,25,12668,197.35,217.31,234.5,""
+5106307,Paranatinga,2023,23,13093,175.67,197.23,208.2,""
+5106307,Paranatinga,2024,24,13509,177.66,183.35,191.4,""
+5106307,Paranatinga,2025,29,13903,208.59,187.63,191.8,""
+5106315,Novo Santo Antônio,2015,"",921,"","","",dcnt_obitos_30_69; dcnt_100k
+5106315,Novo Santo Antônio,2016,"",945,"","","",dcnt_obitos_30_69; dcnt_100k
+5106315,Novo Santo Antônio,2017,"",957,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106315,Novo Santo Antônio,2018,"",968,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106315,Novo Santo Antônio,2019,"",991,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106315,Novo Santo Antônio,2020,"",1006,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106315,Novo Santo Antônio,2021,"",1011,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106315,Novo Santo Antônio,2022,"",1021,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106315,Novo Santo Antônio,2023,"",1021,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106315,Novo Santo Antônio,2024,"",1049,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106315,Novo Santo Antônio,2025,"",1060,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106372,Pedra Preta,2015,13,8049,161.51,"","",""
+5106372,Pedra Preta,2016,35,8227,425.43,"","",""
+5106372,Pedra Preta,2017,24,8398,285.78,291.81,290.4,""
+5106372,Pedra Preta,2018,29,8567,338.51,349.32,343.1,""
+5106372,Pedra Preta,2019,24,8745,274.44,299.49,289.6,""
+5106372,Pedra Preta,2020,21,8902,235.9,282.29,269,""
+5106372,Pedra Preta,2021,24,9037,265.57,258.58,244.3,""
+5106372,Pedra Preta,2022,20,9173,218.03,239.75,224.4,""
+5106372,Pedra Preta,2023,24,9335,257.1,246.87,230.7,""
+5106372,Pedra Preta,2024,28,9472,295.61,257.33,237.5,""
+5106372,Pedra Preta,2025,19,9631,197.28,249.67,225.9,""
+5106422,Peixoto de Azevedo,2015,44,14048,313.21,"","",""
+5106422,Peixoto de Azevedo,2016,54,14299,377.65,"","",""
+5106422,Peixoto de Azevedo,2017,46,14554,316.06,335.66,336.7,""
+5106422,Peixoto de Azevedo,2018,50,14827,337.22,343.41,344,""
+5106422,Peixoto de Azevedo,2019,38,15094,251.76,301.29,300.7,""
+5106422,Peixoto de Azevedo,2020,46,15350,299.67,296,290.7,""
+5106422,Peixoto de Azevedo,2021,54,15566,346.91,299.93,290.1,""
+5106422,Peixoto de Azevedo,2022,52,15770,329.74,325.58,312.7,""
+5106422,Peixoto de Azevedo,2023,62,15979,388.01,355.07,340.2,""
+5106422,Peixoto de Azevedo,2024,55,16181,339.9,352.6,335.7,""
+5106422,Peixoto de Azevedo,2025,54,16428,328.71,351.94,333.6,""
+5106455,Planalto da Serra,2015,"",1349,"","","",dcnt_obitos_30_69; dcnt_100k
+5106455,Planalto da Serra,2016,"",1379,"","","",dcnt_obitos_30_69; dcnt_100k
+5106455,Planalto da Serra,2017,"",1414,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106455,Planalto da Serra,2018,"",1447,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106455,Planalto da Serra,2019,"",1477,"",368.83,332.9,dcnt_obitos_30_69; dcnt_100k
+5106455,Planalto da Serra,2020,"",1503,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106455,Planalto da Serra,2021,"",1525,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106455,Planalto da Serra,2022,"",1548,"",458.92,426.9,dcnt_obitos_30_69; dcnt_100k
+5106455,Planalto da Serra,2023,"",1548,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106455,Planalto da Serra,2024,"",1584,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106455,Planalto da Serra,2025,"",1608,"",295.36,255.9,dcnt_obitos_30_69; dcnt_100k
+5106505,Poconé,2015,47,14254,329.73,"","",""
+5106505,Poconé,2016,51,14493,351.89,"","",""
+5106505,Poconé,2017,59,14732,400.49,361.09,346.1,""
+5106505,Poconé,2018,53,14966,354.14,368.85,350.9,""
+5106505,Poconé,2019,57,15191,375.22,376.48,357.3,""
+5106505,Poconé,2020,44,15395,285.81,338.08,319.2,""
+5106505,Poconé,2021,59,15551,379.4,346.79,324.6,""
+5106505,Poconé,2022,52,15691,331.4,332.35,307.8,""
+5106505,Poconé,2023,67,15830,423.25,378.14,345,""
+5106505,Poconé,2024,55,15931,345.24,366.69,329.2,""
+5106505,Poconé,2025,55,16045,342.79,370.25,328.5,""
+5106653,Pontal do Araguaia,2015,"",2946,"","","",dcnt_obitos_30_69; dcnt_100k
+5106653,Pontal do Araguaia,2016,"",3046,"","","",dcnt_obitos_30_69; dcnt_100k
+5106653,Pontal do Araguaia,2017,"",3144,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106653,Pontal do Araguaia,2018,"",3247,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106653,Pontal do Araguaia,2019,"",3344,"",246.53,241.1,dcnt_obitos_30_69; dcnt_100k
+5106653,Pontal do Araguaia,2020,"",3432,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106653,Pontal do Araguaia,2021,"",3520,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106653,Pontal do Araguaia,2022,"",3599,"",236.94,223.6,dcnt_obitos_30_69; dcnt_100k
+5106653,Pontal do Araguaia,2023,"",3689,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106653,Pontal do Araguaia,2024,"",3773,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106653,Pontal do Araguaia,2025,"",3862,"",273.75,242.4,dcnt_obitos_30_69; dcnt_100k
+5106703,Ponte Branca,2015,"",948,"","","",dcnt_obitos_30_69; dcnt_100k
+5106703,Ponte Branca,2016,"",971,"","","",dcnt_obitos_30_69; dcnt_100k
+5106703,Ponte Branca,2017,"",996,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106703,Ponte Branca,2018,"",1015,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106703,Ponte Branca,2019,"",1035,"",196.98,162.4,dcnt_obitos_30_69; dcnt_100k
+5106703,Ponte Branca,2020,"",1061,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106703,Ponte Branca,2021,"",1073,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106703,Ponte Branca,2022,"",1092,"",247.99,202.2,dcnt_obitos_30_69; dcnt_100k
+5106703,Ponte Branca,2023,"",1095,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106703,Ponte Branca,2024,"",1125,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106703,Ponte Branca,2025,"",1135,"",417.29,327.6,dcnt_obitos_30_69; dcnt_100k
+5106752,Pontes e Lacerda,2015,38,20632,184.18,"","",""
+5106752,Pontes e Lacerda,2016,52,21323,243.87,"","",""
+5106752,Pontes e Lacerda,2017,70,22013,317.99,250.13,280.7,""
+5106752,Pontes e Lacerda,2018,62,22714,272.96,278.58,311.6,""
+5106752,Pontes e Lacerda,2019,40,23414,170.84,252.42,278.4,""
+5106752,Pontes e Lacerda,2020,57,24109,236.43,226.38,245.9,""
+5106752,Pontes e Lacerda,2021,57,24755,230.26,213.07,229.6,""
+5106752,Pontes e Lacerda,2022,85,25406,334.57,267.94,285.3,""
+5106752,Pontes e Lacerda,2023,59,26104,226.02,263.55,276.5,""
+5106752,Pontes e Lacerda,2024,76,26786,283.73,280.98,290.6,""
+5106752,Pontes e Lacerda,2025,80,27465,291.28,267.56,273.4,""
+5106778,Porto Alegre do Norte,2015,7,4956,141.24,"","",""
+5106778,Porto Alegre do Norte,2016,16,5089,314.4,"","",""
+5106778,Porto Alegre do Norte,2017,14,5212,268.61,242.51,250.5,""
+5106778,Porto Alegre do Norte,2018,13,5332,243.81,275.06,281.3,""
+5106778,Porto Alegre do Norte,2019,7,5450,128.44,212.58,215.9,""
+5106778,Porto Alegre do Norte,2020,6,5560,107.91,159.1,159.4,""
+5106778,Porto Alegre do Norte,2021,7,5658,123.72,119.99,119.4,""
+5106778,Porto Alegre do Norte,2022,12,5750,208.7,147.34,144.9,""
+5106778,Porto Alegre do Norte,2023,6,5856,102.46,144.81,140.9,""
+5106778,Porto Alegre do Norte,2024,19,5949,319.38,210.77,203.8,""
+5106778,Porto Alegre do Norte,2025,18,6050,297.52,240.83,230.2,""
+5106802,Porto dos Gaúchos,2015,"",2618,"","","",dcnt_obitos_30_69; dcnt_100k
+5106802,Porto dos Gaúchos,2016,"",2662,"","","",dcnt_obitos_30_69; dcnt_100k
+5106802,Porto dos Gaúchos,2017,"",2706,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106802,Porto dos Gaúchos,2018,"",2749,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106802,Porto dos Gaúchos,2019,"",2785,"",279.13,269.6,dcnt_obitos_30_69; dcnt_100k
+5106802,Porto dos Gaúchos,2020,"",2826,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106802,Porto dos Gaúchos,2021,"",2852,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106802,Porto dos Gaúchos,2022,"",2884,"",291.99,272.3,dcnt_obitos_30_69; dcnt_100k
+5106802,Porto dos Gaúchos,2023,"",2907,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106802,Porto dos Gaúchos,2024,"",2931,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106802,Porto dos Gaúchos,2025,"",2963,"",238.61,207.2,dcnt_obitos_30_69; dcnt_100k
+5106828,Porto Esperidião,2015,11,4836,227.46,"","",""
+5106828,Porto Esperidião,2016,10,4876,205.09,"","",""
+5106828,Porto Esperidião,2017,7,4900,142.86,191.62,194,""
+5106828,Porto Esperidião,2018,18,4929,365.19,238.01,235.9,""
+5106828,Porto Esperidião,2019,12,4952,242.33,250.32,242.6,""
+5106828,Porto Esperidião,2020,7,4968,140.9,249.18,237.1,""
+5106828,Porto Esperidião,2021,12,4971,241.4,208.18,196.3,""
+5106828,Porto Esperidião,2022,12,4972,241.35,207.9,194.8,""
+5106828,Porto Esperidião,2023,16,4990,320.64,267.86,245.7,""
+5106828,Porto Esperidião,2024,13,5001,259.95,274.01,246,""
+5106828,Porto Esperidião,2025,8,5007,159.78,246.7,218.9,""
+5106851,Porto Estrela,2015,"",1625,"","","",dcnt_obitos_30_69; dcnt_100k
+5106851,Porto Estrela,2016,"",1640,"","","",dcnt_obitos_30_69; dcnt_100k
+5106851,Porto Estrela,2017,"",1652,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106851,Porto Estrela,2018,"",1659,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106851,Porto Estrela,2019,"",1670,"",281.07,249.3,dcnt_obitos_30_69; dcnt_100k
+5106851,Porto Estrela,2020,"",1678,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106851,Porto Estrela,2021,"",1675,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106851,Porto Estrela,2022,"",1679,"",278.22,235.5,dcnt_obitos_30_69; dcnt_100k
+5106851,Porto Estrela,2023,"",1667,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106851,Porto Estrela,2024,"",1674,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5106851,Porto Estrela,2025,"",1659,"",460,356.9,dcnt_obitos_30_69; dcnt_100k
+5107008,Poxoréu,2015,28,9555,293.04,"","",""
+5107008,Poxoréu,2016,25,9875,253.16,"","",""
+5107008,Poxoréu,2017,39,10200,382.35,310.5,263.8,""
+5107008,Poxoréu,2018,27,10536,256.26,297.28,253.2,""
+5107008,Poxoréu,2019,24,10875,220.69,284.71,236.8,""
+5107008,Poxoréu,2020,30,11209,267.64,248.31,207.1,""
+5107008,Poxoréu,2021,33,11498,287.01,259.07,215.3,""
+5107008,Poxoréu,2022,31,11774,263.29,272.61,224.3,""
+5107008,Poxoréu,2023,30,12035,249.27,266.24,217.1,""
+5107008,Poxoréu,2024,37,12290,301.06,271.48,222.3,""
+5107008,Poxoréu,2025,32,12565,254.68,268.37,223.8,""
+5107040,Primavera do Leste,2015,61,28453,214.39,"","",""
+5107040,Primavera do Leste,2016,63,29950,210.35,"","",""
+5107040,Primavera do Leste,2017,72,31496,228.6,218.02,279.7,""
+5107040,Primavera do Leste,2018,72,33105,217.49,218.93,280.7,""
+5107040,Primavera do Leste,2019,74,34773,212.81,219.37,273.6,""
+5107040,Primavera do Leste,2020,78,36468,213.89,214.67,266.9,""
+5107040,Primavera do Leste,2021,70,38157,183.45,202.93,246.9,""
+5107040,Primavera do Leste,2022,74,39912,185.41,193.82,234.1,""
+5107040,Primavera do Leste,2023,104,41770,248.98,206.94,245.3,""
+5107040,Primavera do Leste,2024,108,43693,247.18,228.12,267.7,""
+5107040,Primavera do Leste,2025,108,45361,238.09,244.6,286.5,""
+5107065,Querência,2015,8,7134,112.14,"","",""
+5107065,Querência,2016,16,7635,209.56,"","",""
+5107065,Querência,2017,16,8161,196.05,174.44,224.1,""
+5107065,Querência,2018,17,8750,194.29,199.63,256.3,""
+5107065,Querência,2019,11,9382,117.25,167.34,218.5,""
+5107065,Querência,2020,20,10041,199.18,170.38,231.7,""
+5107065,Querência,2021,10,10721,93.27,136.01,184.4,""
+5107065,Querência,2022,19,11421,166.36,152.25,210.2,""
+5107065,Querência,2023,14,12159,115.14,125.36,166,""
+5107065,Querência,2024,18,12908,139.45,139.77,182.7,""
+5107065,Querência,2025,23,13520,170.12,142.54,180.4,""
+5107107,São José dos Quatro Marcos,2015,24,9284,258.51,"","",""
+5107107,São José dos Quatro Marcos,2016,30,9376,319.97,"","",""
+5107107,São José dos Quatro Marcos,2017,29,9452,306.81,295.25,272.2,""
+5107107,São José dos Quatro Marcos,2018,29,9528,304.37,310.34,278.3,""
+5107107,São José dos Quatro Marcos,2019,31,9585,323.42,311.57,276.2,""
+5107107,São José dos Quatro Marcos,2020,26,9622,270.21,299.29,259.3,""
+5107107,São José dos Quatro Marcos,2021,30,9643,311.11,301.56,260.8,""
+5107107,São José dos Quatro Marcos,2022,30,9640,311.2,297.53,249.1,""
+5107107,São José dos Quatro Marcos,2023,23,9655,238.22,286.82,240.2,""
+5107107,São José dos Quatro Marcos,2024,25,9638,259.39,269.59,223.5,""
+5107107,São José dos Quatro Marcos,2025,35,9631,363.41,286.96,237,""
+5107156,Reserva do Cabaçal,2015,"",1089,"","","",dcnt_obitos_30_69; dcnt_100k
+5107156,Reserva do Cabaçal,2016,"",1089,"","","",dcnt_obitos_30_69; dcnt_100k
+5107156,Reserva do Cabaçal,2017,"",1087,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107156,Reserva do Cabaçal,2018,"",1084,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107156,Reserva do Cabaçal,2019,"",1083,"",338.05,331.6,dcnt_obitos_30_69; dcnt_100k
+5107156,Reserva do Cabaçal,2020,"",1079,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107156,Reserva do Cabaçal,2021,"",1074,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107156,Reserva do Cabaçal,2022,"",1075,"",340.77,333.4,dcnt_obitos_30_69; dcnt_100k
+5107156,Reserva do Cabaçal,2023,"",1053,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107156,Reserva do Cabaçal,2024,"",1068,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107156,Reserva do Cabaçal,2025,"",1057,"",157.33,138.4,dcnt_obitos_30_69; dcnt_100k
+5107180,Ribeirão Cascalheira,2015,"",4258,"","","",dcnt_obitos_30_69; dcnt_100k
+5107180,Ribeirão Cascalheira,2016,"",4364,"","","",dcnt_obitos_30_69; dcnt_100k
+5107180,Ribeirão Cascalheira,2017,"",4463,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107180,Ribeirão Cascalheira,2018,"",4560,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107180,Ribeirão Cascalheira,2019,"",4659,"",175.41,179.1,dcnt_obitos_30_69; dcnt_100k
+5107180,Ribeirão Cascalheira,2020,"",4754,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107180,Ribeirão Cascalheira,2021,"",4829,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107180,Ribeirão Cascalheira,2022,"",4911,"",186.28,181.8,dcnt_obitos_30_69; dcnt_100k
+5107180,Ribeirão Cascalheira,2023,"",5006,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107180,Ribeirão Cascalheira,2024,"",5079,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107180,Ribeirão Cascalheira,2025,"",5163,"",150.84,142.4,dcnt_obitos_30_69; dcnt_100k
+5107198,Ribeirãozinho,2015,"",1154,"","","",dcnt_obitos_30_69; dcnt_100k
+5107198,Ribeirãozinho,2016,"",1195,"","","",dcnt_obitos_30_69; dcnt_100k
+5107198,Ribeirãozinho,2017,"",1223,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107198,Ribeirãozinho,2018,"",1247,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107198,Ribeirãozinho,2019,"",1277,"",320.26,290,dcnt_obitos_30_69; dcnt_100k
+5107198,Ribeirãozinho,2020,"",1303,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107198,Ribeirãozinho,2021,"",1323,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107198,Ribeirãozinho,2022,"",1352,"",351.94,315.2,dcnt_obitos_30_69; dcnt_100k
+5107198,Ribeirãozinho,2023,"",1358,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107198,Ribeirãozinho,2024,"",1391,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107198,Ribeirãozinho,2025,"",1419,"",263.92,241.7,dcnt_obitos_30_69; dcnt_100k
+5107206,Rio Branco,2015,5,2315,215.98,"","",""
+5107206,Rio Branco,2016,5,2334,214.22,"","",""
+5107206,Rio Branco,2017,12,2339,513.04,314.83,303,""
+5107206,Rio Branco,2018,9,2352,382.65,370.11,356.5,""
+5107206,Rio Branco,2019,12,2368,506.76,467.49,445.9,""
+5107206,Rio Branco,2020,13,2375,547.37,479.21,448.6,""
+5107206,Rio Branco,2021,6,2368,253.38,435.94,395.7,""
+5107206,Rio Branco,2022,8,2363,338.55,379.96,335.2,""
+5107206,Rio Branco,2023,6,2357,254.56,282.17,240.3,""
+5107206,Rio Branco,2024,12,2351,510.42,367.7,316.9,""
+5107206,Rio Branco,2025,8,2331,343.2,369.37,307.6,""
+5107248,Santa Carmem,2015,"",2007,"","","",dcnt_obitos_30_69; dcnt_100k
+5107248,Santa Carmem,2016,"",2081,"","","",dcnt_obitos_30_69; dcnt_100k
+5107248,Santa Carmem,2017,"",2148,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107248,Santa Carmem,2018,"",2220,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107248,Santa Carmem,2019,"",2285,"",240.49,255.4,dcnt_obitos_30_69; dcnt_100k
+5107248,Santa Carmem,2020,"",2355,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107248,Santa Carmem,2021,"",2416,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107248,Santa Carmem,2022,"",2481,"",358.52,361.2,dcnt_obitos_30_69; dcnt_100k
+5107248,Santa Carmem,2023,"",2554,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107248,Santa Carmem,2024,"",2627,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107248,Santa Carmem,2025,"",2695,"",190.45,183.7,dcnt_obitos_30_69; dcnt_100k
+5107263,Santo Afonso,2015,"",1329,"","","",dcnt_obitos_30_69; dcnt_100k
+5107263,Santo Afonso,2016,"",1317,"","","",dcnt_obitos_30_69; dcnt_100k
+5107263,Santo Afonso,2017,"",1312,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107263,Santo Afonso,2018,"",1301,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107263,Santo Afonso,2019,"",1300,"",153.34,135.5,dcnt_obitos_30_69; dcnt_100k
+5107263,Santo Afonso,2020,"",1290,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107263,Santo Afonso,2021,"",1279,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107263,Santo Afonso,2022,"",1274,"",286.23,264.7,dcnt_obitos_30_69; dcnt_100k
+5107263,Santo Afonso,2023,"",1258,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107263,Santo Afonso,2024,"",1277,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107263,Santo Afonso,2025,"",1265,"",263.16,215.7,dcnt_obitos_30_69; dcnt_100k
+5107297,São José do Povo,2015,"",1723,"","","",dcnt_obitos_30_69; dcnt_100k
+5107297,São José do Povo,2016,"",1712,"","","",dcnt_obitos_30_69; dcnt_100k
+5107297,São José do Povo,2017,"",1699,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107297,São José do Povo,2018,"",1682,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107297,São José do Povo,2019,"",1665,"",336.9,247.7,dcnt_obitos_30_69; dcnt_100k
+5107297,São José do Povo,2020,"",1645,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107297,São José do Povo,2021,"",1621,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107297,São José do Povo,2022,"",1597,"",205.63,155.6,dcnt_obitos_30_69; dcnt_100k
+5107297,São José do Povo,2023,"",1576,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107297,São José do Povo,2024,"",1566,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107297,São José do Povo,2025,"",1533,"",385.03,271.9,dcnt_obitos_30_69; dcnt_100k
+5107305,São José do Rio Claro,2015,30,7434,403.55,"","",""
+5107305,São José do Rio Claro,2016,25,7453,335.44,"","",""
+5107305,São José do Rio Claro,2017,14,7462,187.62,308.74,330.9,""
+5107305,São José do Rio Claro,2018,15,7449,201.37,241.46,253.9,""
+5107305,São José do Rio Claro,2019,20,7439,268.85,219.24,225.2,""
+5107305,São José do Rio Claro,2020,14,7412,188.88,219.73,222.8,""
+5107305,São José do Rio Claro,2021,10,7385,135.41,197.88,196.5,""
+5107305,São José do Rio Claro,2022,15,7350,204.08,176.1,171.9,""
+5107305,São José do Rio Claro,2023,22,7359,298.95,212.73,202.9,""
+5107305,São José do Rio Claro,2024,14,7353,190.4,231.17,215.3,""
+5107305,São José do Rio Claro,2025,31,7324,423.27,304.05,276.7,""
+5107354,São José do Xingu,2015,"",2280,"","","",dcnt_obitos_30_69; dcnt_100k
+5107354,São José do Xingu,2016,"",2332,"","","",dcnt_obitos_30_69; dcnt_100k
+5107354,São José do Xingu,2017,"",2380,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107354,São José do Xingu,2018,"",2425,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107354,São José do Xingu,2019,"",2475,"",123.63,150.3,dcnt_obitos_30_69; dcnt_100k
+5107354,São José do Xingu,2020,"",2521,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107354,São José do Xingu,2021,"",2558,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107354,São José do Xingu,2022,"",2605,"",273.3,346.2,dcnt_obitos_30_69; dcnt_100k
+5107354,São José do Xingu,2023,"",2664,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107354,São José do Xingu,2024,"",2718,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107354,São José do Xingu,2025,"",2771,"",245.31,276.8,dcnt_obitos_30_69; dcnt_100k
+5107404,São Pedro da Cipa,2015,"",1961,"","","",dcnt_obitos_30_69; dcnt_100k
+5107404,São Pedro da Cipa,2016,"",1991,"","","",dcnt_obitos_30_69; dcnt_100k
+5107404,São Pedro da Cipa,2017,"",2011,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107404,São Pedro da Cipa,2018,"",2027,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107404,São Pedro da Cipa,2019,"",2040,"",263.24,258.3,dcnt_obitos_30_69; dcnt_100k
+5107404,São Pedro da Cipa,2020,"",2052,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107404,São Pedro da Cipa,2021,"",2058,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107404,São Pedro da Cipa,2022,"",2068,"",113.31,104.3,dcnt_obitos_30_69; dcnt_100k
+5107404,São Pedro da Cipa,2023,"",2080,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107404,São Pedro da Cipa,2024,"",2096,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107404,São Pedro da Cipa,2025,"",2115,"",286.12,248.9,dcnt_obitos_30_69; dcnt_100k
+5107578,Rondolândia,2015,"",1380,"","","",dcnt_obitos_30_69; dcnt_100k
+5107578,Rondolândia,2016,"",1396,"","","",dcnt_obitos_30_69; dcnt_100k
+5107578,Rondolândia,2017,"",1415,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107578,Rondolândia,2018,"",1432,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107578,Rondolândia,2019,"",1439,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107578,Rondolândia,2020,"",1457,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107578,Rondolândia,2021,"",1465,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107578,Rondolândia,2022,"",1473,"",159.27,169.2,dcnt_obitos_30_69; dcnt_100k
+5107578,Rondolândia,2023,"",1473,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107578,Rondolândia,2024,"",1505,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107578,Rondolândia,2025,"",1523,"",222.17,228.6,dcnt_obitos_30_69; dcnt_100k
+5107602,Rondonópolis,2015,312,102364,304.79,"","",""
+5107602,Rondonópolis,2016,304,105420,288.37,"","",""
+5107602,Rondonópolis,2017,307,108443,283.1,291.88,318.2,""
+5107602,Rondonópolis,2018,266,111464,238.64,269.57,290.6,""
+5107602,Rondonópolis,2019,308,114480,269.04,263.47,280.1,""
+5107602,Rondonópolis,2020,321,117387,273.45,260.68,273.5,""
+5107602,Rondonópolis,2021,336,120051,279.88,274.21,283.7,""
+5107602,Rondonópolis,2022,378,122719,308.02,287.37,294,""
+5107602,Rondonópolis,2023,363,125571,289.08,292.39,295.5,""
+5107602,Rondonópolis,2024,366,128413,285.02,293.87,293.4,""
+5107602,Rondonópolis,2025,409,131363,311.35,295.32,291.1,""
+5107701,Rosário Oeste,2015,26,7920,328.28,"","",""
+5107701,Rosário Oeste,2016,27,7952,339.54,"","",""
+5107701,Rosário Oeste,2017,22,7971,276,314.56,275.8,""
+5107701,Rosário Oeste,2018,30,7981,375.89,330.49,283.7,""
+5107701,Rosário Oeste,2019,18,7987,225.37,292.41,247.6,""
+5107701,Rosário Oeste,2020,10,7989,125.17,242.1,203.1,""
+5107701,Rosário Oeste,2021,28,7955,351.98,234.01,190.9,""
+5107701,Rosário Oeste,2022,21,7926,264.95,247.17,195.6,""
+5107701,Rosário Oeste,2023,27,7925,340.69,319.25,254.3,""
+5107701,Rosário Oeste,2024,18,7902,227.79,277.86,218.2,""
+5107701,Rosário Oeste,2025,23,7874,292.1,286.91,219.6,""
+5107743,Santa Cruz do Xingu,2015,"",978,"","","",dcnt_obitos_30_69; dcnt_100k
+5107743,Santa Cruz do Xingu,2016,"",1017,"","","",dcnt_obitos_30_69; dcnt_100k
+5107743,Santa Cruz do Xingu,2017,"",1055,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107743,Santa Cruz do Xingu,2018,"",1097,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107743,Santa Cruz do Xingu,2019,"",1145,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107743,Santa Cruz do Xingu,2020,"",1188,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107743,Santa Cruz do Xingu,2021,"",1228,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107743,Santa Cruz do Xingu,2022,"",1269,"",217.1,214.8,dcnt_obitos_30_69; dcnt_100k
+5107743,Santa Cruz do Xingu,2023,"",1292,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107743,Santa Cruz do Xingu,2024,"",1349,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107743,Santa Cruz do Xingu,2025,"",1387,"",198.61,197.9,dcnt_obitos_30_69; dcnt_100k
+5107750,Salto do Céu,2015,"",1821,"","","",dcnt_obitos_30_69; dcnt_100k
+5107750,Salto do Céu,2016,"",1845,"","","",dcnt_obitos_30_69; dcnt_100k
+5107750,Salto do Céu,2017,"",1872,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107750,Salto do Céu,2018,"",1889,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107750,Salto do Céu,2019,"",1908,"",317.52,294.7,dcnt_obitos_30_69; dcnt_100k
+5107750,Salto do Céu,2020,"",1933,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107750,Salto do Céu,2021,"",1943,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107750,Salto do Céu,2022,"",1956,"",222.91,190.5,dcnt_obitos_30_69; dcnt_100k
+5107750,Salto do Céu,2023,"",1959,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107750,Salto do Céu,2024,"",1969,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107750,Salto do Céu,2025,"",1971,"",288.18,231,dcnt_obitos_30_69; dcnt_100k
+5107768,Santa Rita do Trivelato,2015,"",1214,"","","",dcnt_obitos_30_69; dcnt_100k
+5107768,Santa Rita do Trivelato,2016,"",1260,"","","",dcnt_obitos_30_69; dcnt_100k
+5107768,Santa Rita do Trivelato,2017,"",1307,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107768,Santa Rita do Trivelato,2018,"",1355,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107768,Santa Rita do Trivelato,2019,"",1394,"",197.24,243.5,dcnt_obitos_30_69; dcnt_100k
+5107768,Santa Rita do Trivelato,2020,"",1446,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107768,Santa Rita do Trivelato,2021,"",1485,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107768,Santa Rita do Trivelato,2022,"",1527,"",134.59,167,dcnt_obitos_30_69; dcnt_100k
+5107768,Santa Rita do Trivelato,2023,"",1560,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107768,Santa Rita do Trivelato,2024,"",1620,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107768,Santa Rita do Trivelato,2025,"",1667,"",206.31,248.9,dcnt_obitos_30_69; dcnt_100k
+5107776,Santa Terezinha,2015,"",3072,"","","",dcnt_obitos_30_69; dcnt_100k
+5107776,Santa Terezinha,2016,"",3129,"","","",dcnt_obitos_30_69; dcnt_100k
+5107776,Santa Terezinha,2017,"",3178,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107776,Santa Terezinha,2018,"",3230,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107776,Santa Terezinha,2019,"",3275,"",103.27,101.6,dcnt_obitos_30_69; dcnt_100k
+5107776,Santa Terezinha,2020,"",3317,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107776,Santa Terezinha,2021,"",3352,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107776,Santa Terezinha,2022,"",3387,"",119.33,113.3,dcnt_obitos_30_69; dcnt_100k
+5107776,Santa Terezinha,2023,"",3431,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107776,Santa Terezinha,2024,"",3470,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107776,Santa Terezinha,2025,"",3508,"",230.57,219.1,dcnt_obitos_30_69; dcnt_100k
+5107792,Santo Antônio do Leste,2015,"",1652,"","","",dcnt_obitos_30_69; dcnt_100k
+5107792,Santo Antônio do Leste,2016,"",1672,"","","",dcnt_obitos_30_69; dcnt_100k
+5107792,Santo Antônio do Leste,2017,"",1689,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107792,Santo Antônio do Leste,2018,"",1709,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107792,Santo Antônio do Leste,2019,"",1731,"",175.47,193.8,dcnt_obitos_30_69; dcnt_100k
+5107792,Santo Antônio do Leste,2020,"",1750,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107792,Santo Antônio do Leste,2021,"",1766,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107792,Santo Antônio do Leste,2022,"",1786,"",150.89,197.4,dcnt_obitos_30_69; dcnt_100k
+5107792,Santo Antônio do Leste,2023,"",1800,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107792,Santo Antônio do Leste,2024,"",1841,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107792,Santo Antônio do Leste,2025,"",1869,"",235.93,245.7,dcnt_obitos_30_69; dcnt_100k
+5107800,Santo Antônio do Leverger,2015,28,7746,361.48,"","",""
+5107800,Santo Antônio do Leverger,2016,34,7861,432.51,"","",""
+5107800,Santo Antônio do Leverger,2017,37,7969,464.3,419.92,385.5,""
+5107800,Santo Antônio do Leverger,2018,22,8075,272.45,389.04,353.4,""
+5107800,Santo Antônio do Leverger,2019,23,8177,281.28,338.55,302,""
+5107800,Santo Antônio do Leverger,2020,35,8267,423.37,326.28,285.1,""
+5107800,Santo Antônio do Leverger,2021,22,8329,264.14,322.93,280.8,""
+5107800,Santo Antônio do Leverger,2022,34,8395,405,364.13,316,""
+5107800,Santo Antônio do Leverger,2023,31,8446,367.04,345.65,298.9,""
+5107800,Santo Antônio do Leverger,2024,39,8509,458.34,410.26,351.6,""
+5107800,Santo Antônio do Leverger,2025,37,8574,431.54,419.13,353.7,""
+5107859,São Félix do Araguaia,2015,5,5460,91.58,"","",""
+5107859,São Félix do Araguaia,2016,7,5626,124.42,"","",""
+5107859,São Félix do Araguaia,2017,10,5798,172.47,130.3,135.9,""
+5107859,São Félix do Araguaia,2018,10,5975,167.36,155.18,159,""
+5107859,São Félix do Araguaia,2019,9,6165,145.99,161.67,162.9,""
+5107859,São Félix do Araguaia,2020,9,6332,142.14,151.58,151.9,""
+5107859,São Félix do Araguaia,2021,6,6499,92.32,126.34,125.7,""
+5107859,São Félix do Araguaia,2022,20,6664,300.12,179.53,177.9,""
+5107859,São Félix do Araguaia,2023,12,6872,174.62,189.67,186.3,""
+5107859,São Félix do Araguaia,2024,8,7069,113.17,194.13,189.6,""
+5107859,São Félix do Araguaia,2025,19,7276,261.13,183.81,178.5,""
+5107875,Sapezal,2015,15,9119,164.49,"","",""
+5107875,Sapezal,2016,13,9601,135.4,"","",""
+5107875,Sapezal,2017,13,10095,128.78,142.29,233.1,""
+5107875,Sapezal,2018,13,10600,122.64,128.73,205.9,""
+5107875,Sapezal,2019,17,11124,152.82,135.14,225.9,""
+5107875,Sapezal,2020,10,11657,85.79,119.83,197.3,""
+5107875,Sapezal,2021,19,12195,155.8,131.52,206.5,""
+5107875,Sapezal,2022,20,12757,156.78,133.85,203.1,""
+5107875,Sapezal,2023,17,13369,127.16,146.13,215.9,""
+5107875,Sapezal,2024,21,13999,150.01,144.55,225.4,""
+5107875,Sapezal,2025,25,14532,172.03,150.36,225.7,""
+5107883,Serra Nova Dourada,2015,"",748,"","","",dcnt_obitos_30_69; dcnt_100k
+5107883,Serra Nova Dourada,2016,"",782,"","","",dcnt_obitos_30_69; dcnt_100k
+5107883,Serra Nova Dourada,2017,"",814,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107883,Serra Nova Dourada,2018,"",848,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107883,Serra Nova Dourada,2019,"",882,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107883,Serra Nova Dourada,2020,"",913,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107883,Serra Nova Dourada,2021,"",941,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107883,Serra Nova Dourada,2022,"",971,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107883,Serra Nova Dourada,2023,"",981,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107883,Serra Nova Dourada,2024,"",1023,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5107883,Serra Nova Dourada,2025,"",1050,"",327.44,297.9,dcnt_obitos_30_69; dcnt_100k
+5107909,Sinop,2015,144,63074,228.3,"","",""
+5107909,Sinop,2016,145,66753,217.22,"","",""
+5107909,Sinop,2017,172,70594,243.65,230.02,276.8,""
+5107909,Sinop,2018,179,74641,239.81,233.98,280.4,""
+5107909,Sinop,2019,175,78887,221.84,234.69,278.4,""
+5107909,Sinop,2020,171,83229,205.46,221.75,260.8,""
+5107909,Sinop,2021,184,87558,210.15,212.28,248.1,""
+5107909,Sinop,2022,198,92027,215.15,210.41,242.2,""
+5107909,Sinop,2023,201,96756,207.74,210.97,239.7,""
+5107909,Sinop,2024,200,101697,196.66,206.21,231.8,""
+5107909,Sinop,2025,242,106095,228.1,211.13,235.8,""
+5107925,Sorriso,2015,69,35667,193.46,"","",""
+5107925,Sorriso,2016,69,37566,183.68,"","",""
+5107925,Sorriso,2017,83,39537,209.93,195.97,250.9,""
+5107925,Sorriso,2018,72,41576,173.18,188.74,235.4,""
+5107925,Sorriso,2019,107,43697,244.87,209.92,264.2,""
+5107925,Sorriso,2020,90,45851,196.29,205.15,254,""
+5107925,Sorriso,2021,100,47973,208.45,215.97,266.4,""
+5107925,Sorriso,2022,99,50200,197.21,200.66,241.8,""
+5107925,Sorriso,2023,112,52579,213.01,206.3,244.1,""
+5107925,Sorriso,2024,124,55068,225.18,212.23,249.2,""
+5107925,Sorriso,2025,136,56991,238.63,225.95,263.2,""
+5107941,Tabaporã,2015,9,4581,196.46,"","",""
+5107941,Tabaporã,2016,8,4604,173.76,"","",""
+5107941,Tabaporã,2017,6,4625,129.73,166.55,187.9,""
+5107941,Tabaporã,2018,12,4652,257.95,187.31,208.8,""
+5107941,Tabaporã,2019,11,4683,234.89,207.74,223.9,""
+5107941,Tabaporã,2020,9,4706,191.25,227.9,243.4,""
+5107941,Tabaporã,2021,15,4724,317.53,248,254.4,""
+5107941,Tabaporã,2022,9,4732,190.19,233.02,235.3,""
+5107941,Tabaporã,2023,9,4758,189.16,232.17,231.2,""
+5107941,Tabaporã,2024,15,4788,313.28,231.12,231.8,""
+5107941,Tabaporã,2025,12,4823,248.81,250.54,248.5,""
+5107958,Tangará da Serra,2015,125,42639,293.16,"","",""
+5107958,Tangará da Serra,2016,96,44055,217.91,"","",""
+5107958,Tangará da Serra,2017,107,45465,235.35,248.19,272.5,""
+5107958,Tangará da Serra,2018,117,46865,249.65,234.63,253.7,""
+5107958,Tangará da Serra,2019,132,48276,273.43,253.19,269.6,""
+5107958,Tangará da Serra,2020,131,49650,263.85,262.45,274.1,""
+5107958,Tangará da Serra,2021,134,50925,263.13,266.71,274.1,""
+5107958,Tangará da Serra,2022,119,52229,227.84,251.3,253.9,""
+5107958,Tangará da Serra,2023,135,53615,251.8,247.5,246.8,""
+5107958,Tangará da Serra,2024,159,54987,289.16,256.79,252.9,""
+5107958,Tangará da Serra,2025,121,56381,214.61,251.54,244.7,""
+5108006,Tapurah,2015,9,5165,174.25,"","",""
+5108006,Tapurah,2016,19,5385,352.83,"","",""
+5108006,Tapurah,2017,6,5607,107.01,210.44,280.7,""
+5108006,Tapurah,2018,8,5815,137.58,196.35,248.9,""
+5108006,Tapurah,2019,17,6033,281.78,177.6,216.6,""
+5108006,Tapurah,2020,15,6242,240.31,221.12,265.9,""
+5108006,Tapurah,2021,8,6432,124.38,213.82,254,""
+5108006,Tapurah,2022,16,6623,241.58,202.1,234.9,""
+5108006,Tapurah,2023,16,6830,234.26,201.16,225.2,""
+5108006,Tapurah,2024,19,7020,270.66,249.11,275.2,""
+5108006,Tapurah,2025,21,7185,292.28,266.22,288.7,""
+5108055,Terra Nova do Norte,2015,15,5184,289.35,"","",""
+5108055,Terra Nova do Norte,2016,17,5208,326.42,"","",""
+5108055,Terra Nova do Norte,2017,12,5231,229.4,281.64,254.6,""
+5108055,Terra Nova do Norte,2018,7,5262,133.03,229.28,204.6,""
+5108055,Terra Nova do Norte,2019,13,5290,245.75,202.75,171.1,""
+5108055,Terra Nova do Norte,2020,20,5307,376.86,252.22,215.2,""
+5108055,Terra Nova do Norte,2021,24,5309,452.06,358.36,302.4,""
+5108055,Terra Nova do Norte,2022,10,5315,188.15,338.96,290.2,""
+5108055,Terra Nova do Norte,2023,18,5335,337.39,325.83,274.3,""
+5108055,Terra Nova do Norte,2024,13,5342,243.35,256.38,207.3,""
+5108055,Terra Nova do Norte,2025,12,5362,223.8,268.1,214.1,""
+5108105,Tesouro,2015,"",1637,"","","",dcnt_obitos_30_69; dcnt_100k
+5108105,Tesouro,2016,"",1637,"","","",dcnt_obitos_30_69; dcnt_100k
+5108105,Tesouro,2017,"",1635,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108105,Tesouro,2018,"",1632,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108105,Tesouro,2019,"",1628,"",306.44,254.4,dcnt_obitos_30_69; dcnt_100k
+5108105,Tesouro,2020,"",1621,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108105,Tesouro,2021,"",1613,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108105,Tesouro,2022,"",1608,"",371.75,307.3,dcnt_obitos_30_69; dcnt_100k
+5108105,Tesouro,2023,"",1582,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108105,Tesouro,2024,"",1588,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108105,Tesouro,2025,"",1572,"",295.23,229.5,dcnt_obitos_30_69; dcnt_100k
+5108204,Torixoréu,2015,"",2179,"","","",dcnt_obitos_30_69; dcnt_100k
+5108204,Torixoréu,2016,"",2205,"","","",dcnt_obitos_30_69; dcnt_100k
+5108204,Torixoréu,2017,"",2234,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108204,Torixoréu,2018,"",2256,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108204,Torixoréu,2019,"",2276,"",325.16,264.1,dcnt_obitos_30_69; dcnt_100k
+5108204,Torixoréu,2020,"",2304,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108204,Torixoréu,2021,"",2315,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108204,Torixoréu,2022,"",2326,"",273.58,224.1,dcnt_obitos_30_69; dcnt_100k
+5108204,Torixoréu,2023,"",2340,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108204,Torixoréu,2024,"",2349,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108204,Torixoréu,2025,"",2364,"",297.75,231.6,dcnt_obitos_30_69; dcnt_100k
+5108303,União do Sul,2015,"",1685,"","","",dcnt_obitos_30_69; dcnt_100k
+5108303,União do Sul,2016,"",1710,"","","",dcnt_obitos_30_69; dcnt_100k
+5108303,União do Sul,2017,"",1738,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108303,União do Sul,2018,"",1761,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108303,União do Sul,2019,"",1777,"",208.49,219,dcnt_obitos_30_69; dcnt_100k
+5108303,União do Sul,2020,"",1803,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108303,União do Sul,2021,"",1821,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108303,União do Sul,2022,"",1836,"",329.67,309.1,dcnt_obitos_30_69; dcnt_100k
+5108303,União do Sul,2023,"",1845,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108303,União do Sul,2024,"",1871,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108303,União do Sul,2025,"",1892,"",285.31,257.6,dcnt_obitos_30_69; dcnt_100k
+5108352,Vale de São Domingos,2015,"",1477,"","","",dcnt_obitos_30_69; dcnt_100k
+5108352,Vale de São Domingos,2016,"",1499,"","","",dcnt_obitos_30_69; dcnt_100k
+5108352,Vale de São Domingos,2017,"",1518,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108352,Vale de São Domingos,2018,"",1532,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108352,Vale de São Domingos,2019,"",1544,"",217.68,192.8,dcnt_obitos_30_69; dcnt_100k
+5108352,Vale de São Domingos,2020,"",1553,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108352,Vale de São Domingos,2021,"",1558,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108352,Vale de São Domingos,2022,"",1564,"",256.68,220.8,dcnt_obitos_30_69; dcnt_100k
+5108352,Vale de São Domingos,2023,"",1555,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108352,Vale de São Domingos,2024,"",1568,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108352,Vale de São Domingos,2025,"",1562,"",362.86,319.6,dcnt_obitos_30_69; dcnt_100k
+5108402,Várzea Grande,2015,395,126100,313.24,"","",""
+5108402,Várzea Grande,2016,432,129665,333.17,"","",""
+5108402,Várzea Grande,2017,479,133159,359.72,335.8,374.1,""
+5108402,Várzea Grande,2018,462,136566,338.3,343.77,376.2,""
+5108402,Várzea Grande,2019,417,139936,297.99,331.49,356.4,""
+5108402,Várzea Grande,2020,404,143152,282.22,305.73,324.1,""
+5108402,Várzea Grande,2021,433,146023,296.53,292.23,305.8,""
+5108402,Várzea Grande,2022,441,148834,296.3,291.77,301.6,""
+5108402,Várzea Grande,2023,489,151749,322.24,305.19,311.1,""
+5108402,Várzea Grande,2024,569,154572,368.11,329.34,331.2,""
+5108402,Várzea Grande,2025,512,157658,324.75,338.38,335.6,""
+5108501,Vera,2015,14,5074,275.92,"","",""
+5108501,Vera,2016,12,5211,230.28,"","",""
+5108501,Vera,2017,12,5351,224.26,243.03,260.2,""
+5108501,Vera,2018,16,5495,291.17,249.11,264.4,""
+5108501,Vera,2019,13,5633,230.78,248.8,260.5,""
+5108501,Vera,2020,12,5764,208.19,242.72,248.4,""
+5108501,Vera,2021,9,5880,153.06,196.79,197.3,""
+5108501,Vera,2022,12,6003,199.9,187,184.4,""
+5108501,Vera,2023,13,6152,211.31,188.52,183.4,""
+5108501,Vera,2024,17,6274,270.96,227.9,217,""
+5108501,Vera,2025,11,5149,213.63,233.29,216.1,""
+5108600,Vila Rica,2015,20,9009,222,"","",""
+5108600,Vila Rica,2016,12,9098,131.9,"","",""
+5108600,Vila Rica,2017,14,9170,152.67,168.64,188.7,""
+5108600,Vila Rica,2018,14,9235,151.6,145.44,158.6,""
+5108600,Vila Rica,2019,9,9298,96.8,133.56,143.2,""
+5108600,Vila Rica,2020,12,9333,128.58,125.6,132.1,""
+5108600,Vila Rica,2021,22,9359,235.07,153.63,159.1,""
+5108600,Vila Rica,2022,10,9390,106.5,156.68,159.9,""
+5108600,Vila Rica,2023,23,9451,243.36,195.04,195.6,""
+5108600,Vila Rica,2024,19,9510,199.79,183.42,180.9,""
+5108600,Vila Rica,2025,18,9552,188.44,210.43,204.4,""
+5108808,Nova Guarita,2015,"",2329,"","","",dcnt_obitos_30_69; dcnt_100k
+5108808,Nova Guarita,2016,"",2341,"","","",dcnt_obitos_30_69; dcnt_100k
+5108808,Nova Guarita,2017,"",2355,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108808,Nova Guarita,2018,"",2359,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108808,Nova Guarita,2019,"",2376,"",141.04,125.8,dcnt_obitos_30_69; dcnt_100k
+5108808,Nova Guarita,2020,"",2386,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108808,Nova Guarita,2021,"",2387,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108808,Nova Guarita,2022,"",2394,"",195.34,171.1,dcnt_obitos_30_69; dcnt_100k
+5108808,Nova Guarita,2023,"",2404,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108808,Nova Guarita,2024,"",2410,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108808,Nova Guarita,2025,"",2414,"",345.88,302.1,dcnt_obitos_30_69; dcnt_100k
+5108857,Nova Marilândia,2015,"",1392,"","","",dcnt_obitos_30_69; dcnt_100k
+5108857,Nova Marilândia,2016,"",1430,"","","",dcnt_obitos_30_69; dcnt_100k
+5108857,Nova Marilândia,2017,"",1468,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108857,Nova Marilândia,2018,"",1512,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108857,Nova Marilândia,2019,"",1558,"",220.36,232.1,dcnt_obitos_30_69; dcnt_100k
+5108857,Nova Marilândia,2020,"",1591,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108857,Nova Marilândia,2021,"",1627,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108857,Nova Marilândia,2022,"",1670,"",327.33,326.5,dcnt_obitos_30_69; dcnt_100k
+5108857,Nova Marilândia,2023,"",1702,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108857,Nova Marilândia,2024,"",1750,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108857,Nova Marilândia,2025,"",1781,"",382.19,370.1,dcnt_obitos_30_69; dcnt_100k
+5108907,Nova Maringá,2015,"",2734,"","","",dcnt_obitos_30_69; dcnt_100k
+5108907,Nova Maringá,2016,"",2737,"","","",dcnt_obitos_30_69; dcnt_100k
+5108907,Nova Maringá,2017,"",2733,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108907,Nova Maringá,2018,"",2735,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108907,Nova Maringá,2019,"",2732,"",243.9,268.9,dcnt_obitos_30_69; dcnt_100k
+5108907,Nova Maringá,2020,"",2733,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108907,Nova Maringá,2021,"",2721,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108907,Nova Maringá,2022,"",2716,"",171.36,171.6,dcnt_obitos_30_69; dcnt_100k
+5108907,Nova Maringá,2023,"",2738,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108907,Nova Maringá,2024,"",2761,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108907,Nova Maringá,2025,"",2751,"",266.67,261.2,dcnt_obitos_30_69; dcnt_100k
+5108956,Nova Monte Verde,2015,"",3875,"","","",dcnt_obitos_30_69; dcnt_100k
+5108956,Nova Monte Verde,2016,"",3938,"","","",dcnt_obitos_30_69; dcnt_100k
+5108956,Nova Monte Verde,2017,"",3999,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108956,Nova Monte Verde,2018,"",4051,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108956,Nova Monte Verde,2019,"",4105,"",156.31,158.8,dcnt_obitos_30_69; dcnt_100k
+5108956,Nova Monte Verde,2020,"",4150,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108956,Nova Monte Verde,2021,"",4185,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108956,Nova Monte Verde,2022,"",4220,"",223.02,215,dcnt_obitos_30_69; dcnt_100k
+5108956,Nova Monte Verde,2023,"",4266,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108956,Nova Monte Verde,2024,"",4304,"","","",dcnt_obitos_30_69; dcnt_100k; dcnt_100k_media3; dcnt_100k_media3_padronizada
+5108956,Nova Monte Verde,2025,"",4350,"",116.1,106.3,dcnt_obitos_30_69; dcnt_100k

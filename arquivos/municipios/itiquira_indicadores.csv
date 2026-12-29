@@ -25,18 +25,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2023,18.72
 5104609,Itiquira,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2024,23.01
 5104609,Itiquira,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2025,13.03
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2013,215618379.86
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2014,258916859.98
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2015,229610533.6
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2016,194973454.9
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2017,258578438.37
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2018,212676557.76
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2019,159073252.95
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2020,126434003.95
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2021,103767819.4
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2022,140826318.3
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2023,166960519.65
-5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2024,128258845.19
+5104609,Itiquira,D1,agricultura_familiar,Estabelecimentos da agricultura familiar,% dos estabelecimentos,2017,36.91
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2002,737.41
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2003,771.73
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2004,2062.98
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2005,3180.34
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2006,445.77
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2007,1665.49
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2008,393.24
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2009,77.01
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2010,724.78
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2011,1688.13
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2012,2377.17
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2013,1829.63
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2014,1928.93
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2015,1030.49
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2016,375.61
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2017,287.73
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2018,532.63
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2019,110.61
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2020,402.71
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2021,113.46
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2022,454.02
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2023,95.94
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2024,675.33
+5104609,Itiquira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2025,947.34
+5104609,Itiquira,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2022,29779.93
+5104609,Itiquira,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2023,25392.85
+5104609,Itiquira,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2024,11677.49
+5104609,Itiquira,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2025,20498.32
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2013,215618379.86
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2014,258916859.98
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2015,229610533.6
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2016,194973454.9
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2017,258578438.37
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2018,212676557.76
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2019,159073252.95
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2020,126434003.95
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2021,103767819.4
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2022,140826318.3
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2023,166960519.65
+5104609,Itiquira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2024,128258845.19
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2013,355387450.76
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2014,449383120.88
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2015,404654570.7
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2016,339502620.04
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2017,459674968.03
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2018,475829238.21
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2019,440609380.11
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2020,454222419.83
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2021,654694032.79
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2022,746047315.08
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2023,854131233.02
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2024,681374384.44
+5104609,Itiquira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2025,416542838.03
 5104609,Itiquira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2000,2993
 5104609,Itiquira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2001,4794
 5104609,Itiquira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2002,4138
@@ -62,24 +104,25 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2022,4109
 5104609,Itiquira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2023,4595
 5104609,Itiquira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2024,4694
+5104609,Itiquira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2025,4949
 5104609,Itiquira,D1,empresas_ativas,Empresas ativas (CNPJ),estabelecimentos ativos,2026,1343
 5104609,Itiquira,D1,empresas_ativas_por_1000_hab,Empresas ativas por mil habitantes,por 1.000 hab.,2026,106.7
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2006,23.21
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2007,19.33
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2008,16.17
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2009,22.35
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2010,24.22
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2011,26.77
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2012,29.18
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2013,27.42
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2014,21.72
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2015,20.69
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2016,21.08
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2017,18.92
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2018,18.08
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,20.76
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,20.73
-5104609,Itiquira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,21.49
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2006,23.21
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2007,19.33
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2008,16.17
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2009,22.35
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2010,24.22
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2011,26.77
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2012,29.18
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2013,27.42
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2014,21.72
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2015,20.69
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2016,21.08
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2017,18.92
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2018,18.08
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2019,20.76
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2020,20.73
+5104609,Itiquira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2021,21.49
 5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1985,11.9714
 5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1986,12.0007
 5104609,Itiquira,D1,lavoura_pct,Lavoura (% do território),%,1987,13.152
@@ -175,22 +218,23 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2023,0
 5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2024,0
 5104609,Itiquira,D1,mineracao_km2,Área de mineração,km²,2025,0.6028
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2006,234
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2007,235
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2008,205
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2009,291
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2010,278
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2011,312
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2012,345
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2013,332
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2014,267
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2015,258
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2016,266
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2017,242
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2018,238
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2019,277
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2020,281
-5104609,Itiquira,D1,numero_empresas,Empresas formais,empresas,2021,295
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2006,234
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2007,235
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2008,205
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2009,291
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2010,278
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2011,312
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2012,345
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2013,332
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2014,267
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2015,258
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2016,266
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2017,242
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2018,238
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2019,277
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2020,281
+5104609,Itiquira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2021,295
+5104609,Itiquira,D1,orientacao_tecnica,Estabelecimentos com orientação técnica,% dos estabelecimentos,2017,60.55
 5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,48.1302
 5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,48.4466
 5104609,Itiquira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,51.1756
@@ -277,6 +321,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D1,perc_superior,Empregados formais com ensino superior,%,2022,11.8520321246045
 5104609,Itiquira,D1,perc_superior,Empregados formais com ensino superior,%,2023,18.4548422198041
 5104609,Itiquira,D1,perc_superior,Empregados formais com ensino superior,%,2024,18.2147422241159
+5104609,Itiquira,D1,perc_superior,Empregados formais com ensino superior,%,2025,19.963629016
 5104609,Itiquira,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2002,342.9
 5104609,Itiquira,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2003,389.1
 5104609,Itiquira,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2004,444.6
@@ -343,6 +388,19 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2021,185657.38
 5104609,Itiquira,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2022,199624.01
 5104609,Itiquira,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2023,174315.52
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2013,4.13
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2014,3.28
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2015,1.68
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2016,0.61
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2017,0.5
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2018,0.09
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2019,0.23
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2020,0.18
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2021,0.23
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2022,0.25
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2023,0.41
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2024,0.29
+5104609,Itiquira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2025,0.85
 5104609,Itiquira,D1,rebanho_bovino,Rebanho bovino,cabeças,2000,269022
 5104609,Itiquira,D1,rebanho_bovino,Rebanho bovino,cabeças,2001,242000
 5104609,Itiquira,D1,rebanho_bovino,Rebanho bovino,cabeças,2002,276825
@@ -368,48 +426,53 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D1,rebanho_bovino,Rebanho bovino,cabeças,2022,387583
 5104609,Itiquira,D1,rebanho_bovino,Rebanho bovino,cabeças,2023,390608
 5104609,Itiquira,D1,rebanho_bovino,Rebanho bovino,cabeças,2024,374428
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2002,2192.14
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2003,2352.79
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2004,2443.05
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2005,2338.54
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2006,2468.46
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2007,2521.13
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2008,2599.88
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2009,2599.37
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2010,2396.41
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2011,2784.66
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2012,3178.03
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2013,3103.42
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2014,3289
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2015,3266.1
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2016,3388.67
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2017,3603.21
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2018,3625.3
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2019,3588.27
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2020,3576.12
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2021,3369.09
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2022,3552.59
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2023,3334.42
-5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2024,3454.53
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2007,-101
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2008,-234
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2009,-747
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2010,103
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2011,165
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2012,-151
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2013,15
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2014,-221
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2015,-321
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2016,78
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2017,38
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2018,106
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2019,7
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2020,134
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2021,194
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2022,200
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2023,134
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2024,-36
-5104609,Itiquira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2025,83
+5104609,Itiquira,D1,rebanho_bovino,Rebanho bovino,cabeças,2025,370067
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2000,2052.15
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2001,2326.62
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2002,2193.2
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2003,2352.79
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2004,2458.3
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2005,2370.07
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2006,2502.33
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2007,2574.98
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2008,2676.5
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2009,2658.28
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2010,2444.11
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2011,2820.39
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2012,3213.65
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2013,3165.99
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2014,3374.26
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2015,3346.07
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2016,3463.57
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2017,3694.81
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2018,3698.04
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2019,3679.63
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2020,3674.42
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2021,3450.51
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2022,3592.38
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2023,3786.86
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2024,3895.15
+5104609,Itiquira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2025,4029.06
+5104609,Itiquira,D1,rend_trabalho,Rendimento médio do trabalho,R$ de dezembro de 2024 por mês,2022,3291.53
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2007,-101
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2008,-234
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2009,-747
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2010,103
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2011,165
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2012,-151
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2013,15
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2014,-221
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2015,-321
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2016,78
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2017,38
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2018,106
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2019,7
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2020,134
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2021,194
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2022,200
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2023,134
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2024,-36
+5104609,Itiquira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2025,48
 5104609,Itiquira,D1,sh_adespss_va,Participação da administração pública no VAB,%,2002,6.15
 5104609,Itiquira,D1,sh_adespss_va,Participação da administração pública no VAB,%,2003,4.35
 5104609,Itiquira,D1,sh_adespss_va,Participação da administração pública no VAB,%,2004,3.32
@@ -491,32 +554,40 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D1,sh_serv_va,Participação dos serviços no VAB,%,2019,16.27
 5104609,Itiquira,D1,sh_serv_va,Participação dos serviços no VAB,%,2020,13.98
 5104609,Itiquira,D1,sh_serv_va,Participação dos serviços no VAB,%,2021,12.62
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,2161919.63
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,2903408.1
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,4393903.74
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,2398523.6
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,1660583.01
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,1865555.71
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,2447557.29
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,2508872.36
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,2529833.91
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,2730481.79
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,3255369.56
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,3313000.27
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,3201503.94
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,2974787.3
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,3283321.03
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,2351655.06
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,2661978.75
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,3742755.49
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,3227809.82
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,5715474.01
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,6676973
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,4902830.46
-5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,4347662
-5104609,Itiquira,D2,area_protegida_total_ha,Área protegida (UC + TI),hectares,2019,0
+5104609,Itiquira,D1,trabalho_sem_registro,Trabalho sem registro,% dos ocupados,2022,25.13
+5104609,Itiquira,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2022,1.0269
+5104609,Itiquira,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2023,1.0725
+5104609,Itiquira,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2024,0.8917
+5104609,Itiquira,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2025,0.9384
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2000,856263.51
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2001,941724.46
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,1085868.33
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,1456334.82
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,2201623.19
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,1205777.67
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,836189.95
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,938849.49
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,1230419.15
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,1260959.46
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,1287572.67
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,1371120.82
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,1633368.23
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,1660600.1
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,1604825.92
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,1491019.55
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,1650501.98
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,1185679.92
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,1340440.45
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,1881611.44
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,1624206.31
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,2872340.6
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,3351535.1
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,2473743.96
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,2196614.01
+5104609,Itiquira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2025,2604387.19
+5104609,Itiquira,D2,area_protegida_total_ha,Área protegida (UC e TI),hectares,2026,6.41
+5104609,Itiquira,D2,assentamentos,Projetos de assentamento,projetos,2026,1
 5104609,Itiquira,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2017,8
-5104609,Itiquira,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2019,9
 5104609,Itiquira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2017,4
 5104609,Itiquira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2018,1
 5104609,Itiquira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2019,2
@@ -526,123 +597,164 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2023,3
 5104609,Itiquira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2024,2
 5104609,Itiquira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2025,1
-5104609,Itiquira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2020,65
-5104609,Itiquira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2021,36
-5104609,Itiquira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2022,149
-5104609,Itiquira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2023,64
-5104609,Itiquira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2024,58
-5104609,Itiquira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2025,93
-5104609,Itiquira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2017,0
-5104609,Itiquira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2018,0
-5104609,Itiquira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2019,0
-5104609,Itiquira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2020,4.8
-5104609,Itiquira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2021,2.62
-5104609,Itiquira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2022,12.18
-5104609,Itiquira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2023,5.23
-5104609,Itiquira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2024,4.63
-5104609,Itiquira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2025,7.39
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2000,4
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2001,14
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2002,9
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2003,11
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2004,12
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2005,6
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2006,8
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2007,6
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2008,7
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2009,11
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2010,13
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2011,15
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2012,23
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2013,39
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2014,21
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2015,18
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2016,17
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2017,16
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2018,19
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2019,20
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2020,15
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2021,20
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2022,14
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2023,10
-5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações,países,2024,10
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2002,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2003,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2004,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2005,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2006,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2007,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2008,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2009,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2010,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2011,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2012,0
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2013,14864
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2014,45474
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2015,58156
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2016,82585
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2017,394449
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2018,82417
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2019,72197
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2020,67200
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2021,1058897
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2022,1237544
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2023,776332
-5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2024,364000
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2002,2002040
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2003,1653397
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2004,1125446
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2005,2495182
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2006,2287053
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2007,672820
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2008,2311953
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2009,2909836
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2010,2978386
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2011,3907415
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2012,1188546
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2013,1265257
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2014,1393959
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2015,556408
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2016,9730315
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2017,9835211
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2018,9084052
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2019,10066158
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2020,9544880
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2021,16681079
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2022,16410765
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2023,44952873
-5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2024,45566000
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2000,4986367
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2001,4986350
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2002,2449060
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2003,2863176
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2004,3919525
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2005,4013314
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2006,1492620
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2007,7710066
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2008,31205272
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2009,78940923
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2010,72506294
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2011,115885835
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2012,249176143
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2013,316798651
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2014,166956214
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2015,180287948
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2016,119231397
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2017,146197781
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2018,92538264
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2019,212985706
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2020,135380049
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2021,180583872
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2022,254470887
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2023,208650950
-5104609,Itiquira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2024,102888444
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2013,3169
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2014,3327
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2015,3397
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2016,3465
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2017,5000
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2018,4252
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2019,4358
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2020,4413
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2021,3530
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2022,3750
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2023,3369
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2024,2938
+5104609,Itiquira,D2,leite_mil_l,Produção de leite,mil litros,2025,2708
+5104609,Itiquira,D2,leitos_hospedagem,Leitos em meios de hospedagem,leitos,2026,100
+5104609,Itiquira,D2,leitos_hospedagem_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2026,7.9
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2013,2100
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2014,2184
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2015,2184
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2016,2010
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2017,1900
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2018,1700
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2019,2300
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2020,2500
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2021,2500
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2022,0
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2023,4750
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2024,6575
+5104609,Itiquira,D2,mel_kg,Produção de mel de abelha,kg,2025,12025
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2000,4
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2001,14
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2002,9
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2003,11
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2004,12
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2005,6
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2006,8
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2007,6
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2008,7
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2009,11
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2010,13
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2011,15
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2012,23
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2013,39
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2014,21
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2015,18
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2016,17
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2017,16
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2018,19
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2019,20
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2020,15
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2021,20
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2022,14
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2023,10
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2024,11
+5104609,Itiquira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2025,11
+5104609,Itiquira,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2022,7.93
+5104609,Itiquira,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2023,8.91
+5104609,Itiquira,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2024,9.59
+5104609,Itiquira,D2,organicos,Produtores orgânicos cadastrados,produtores,2026,0
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2013,1750
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2014,4332
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2015,4562
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2016,4636
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2017,28095
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2018,4123
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2019,3500
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2020,3720
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2021,81463
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2022,88200
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2023,43672
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2024,22532
+5104609,Itiquira,D2,peixes_kg,Produção de peixes de cultivo,kg,2025,19144
+5104609,Itiquira,D2,pescadores_1000,Pescadores com registro,por 1.000 hab.,2025,0.318
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2013,14864
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2014,45474
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2015,58156
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2016,82585
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2017,394449
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2018,82417
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2019,72197
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2020,67200
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2021,1058897
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2022,1237544
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2023,776332
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2024,364000
+5104609,Itiquira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2025,284895
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2013,1265257
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2014,1393959
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2015,556408
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2016,9730315
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2017,9835211
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2018,9084052
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2019,10066158
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2020,9544880
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2021,16681079
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2022,16410765
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2023,44952873
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2024,45566000
+5104609,Itiquira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2025,23585670
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2000,4986367
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2001,4986350
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2002,2449060
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2003,2863176
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2004,3919525
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2005,4013314
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2006,1492620
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2007,7710066
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2008,31205272
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2009,78940923
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2010,72506294
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2011,115885835
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2012,249176143
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2013,316798651
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2014,166956214
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2015,180287948
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2016,119231397
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2017,146197781
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2018,92538264
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2019,212985706
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2020,135380049
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2021,180583872
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2022,254470887
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2023,208685569
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2024,135975005
+5104609,Itiquira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2025,148130695
 5104609,Itiquira,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2017,2028
-5104609,Itiquira,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2019,2028
+5104609,Itiquira,D3,analfabetismo,Analfabetismo,% das pessoas de 15 anos ou mais,2022,6.47
+5104609,Itiquira,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2023,19.56
+5104609,Itiquira,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2024,15.87
+5104609,Itiquira,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2025,13.87
 5104609,Itiquira,D3,cagr_pop_2010_2025,Crescimento populacional 2010–2025,% ao ano,2025,0.62
+5104609,Itiquira,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2022,100
+5104609,Itiquira,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2023,100
+5104609,Itiquira,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2024,100
+5104609,Itiquira,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2025,100
+5104609,Itiquira,D3,creche_0a3,Crianças de 0 a 3 anos na escola ou creche,%,2022,30.39
+5104609,Itiquira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2018,337.88
+5104609,Itiquira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2019,630.54
+5104609,Itiquira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2020,818.71
+5104609,Itiquira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2021,533.23
+5104609,Itiquira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2022,767.91
+5104609,Itiquira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2023,1106.06
+5104609,Itiquira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2024,868.21
+5104609,Itiquira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2025,740.86
+5104609,Itiquira,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2010,25.45
+5104609,Itiquira,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2022,49.78
+5104609,Itiquira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2019,40
+5104609,Itiquira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2020,40
+5104609,Itiquira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2021,50
+5104609,Itiquira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2022,66.67
+5104609,Itiquira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2023,55.56
+5104609,Itiquira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2024,66.67
+5104609,Itiquira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2025,55.56
 5104609,Itiquira,D3,gini,Índice de Gini,índice 0–1,1991,0.48
 5104609,Itiquira,D3,gini,Índice de Gini,índice 0–1,2000,0.6
 5104609,Itiquira,D3,gini,Índice de Gini,índice 0–1,2010,0.47
+5104609,Itiquira,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2019,27.99
+5104609,Itiquira,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2025,13.39
+5104609,Itiquira,D3,icsap,Internações por condições sensíveis à atenção primária,% das internações,2025,22.6
 5104609,Itiquira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2005,3.6
 5104609,Itiquira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2007,4.2
 5104609,Itiquira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2009,4.3
@@ -653,6 +765,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2019,4.7
 5104609,Itiquira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2021,4.3
 5104609,Itiquira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2023,4.8
+5104609,Itiquira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2025,4.6
 5104609,Itiquira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2005,3.5
 5104609,Itiquira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2007,4.3
 5104609,Itiquira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2009,4.9
@@ -663,15 +776,58 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2019,5.7
 5104609,Itiquira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2021,5.1
 5104609,Itiquira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2023,5.4
-5104609,Itiquira,D3,idhm,IDHM,índice 0–1,1970,0.375
-5104609,Itiquira,D3,idhm,IDHM,índice 0–1,1980,0.682
-5104609,Itiquira,D3,idhm,IDHM,índice 0–1,1991,0.575
+5104609,Itiquira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2025,5.9
+5104609,Itiquira,D3,idhm,IDHM,índice 0–1,1991,0.405
 5104609,Itiquira,D3,idhm,IDHM,índice 0–1,2000,0.541
 5104609,Itiquira,D3,idhm,IDHM,índice 0–1,2010,0.693
 5104609,Itiquira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2010,1.83
 5104609,Itiquira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2015,2.89
 5104609,Itiquira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2020,2.66
 5104609,Itiquira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2023,3.02
+5104609,Itiquira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2024,2.96
+5104609,Itiquira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2025,2.94
+5104609,Itiquira,D3,leitos_uti,Leitos de UTI,leitos,2015,0
+5104609,Itiquira,D3,leitos_uti,Leitos de UTI,leitos,2020,0
+5104609,Itiquira,D3,leitos_uti,Leitos de UTI,leitos,2023,0
+5104609,Itiquira,D3,leitos_uti,Leitos de UTI,leitos,2024,0
+5104609,Itiquira,D3,leitos_uti,Leitos de UTI,leitos,2025,0
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2000,34.48
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2001,34.82
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2002,31.08
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2003,28.32
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2004,25.91
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2005,32.14
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2006,25.81
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2007,26.86
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2008,27.1
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2009,22.93
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2010,19.33
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2011,21.88
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2012,28.92
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2013,20.22
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2014,23.84
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2015,28.44
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2016,15.48
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2017,13.79
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2018,20.71
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2019,15.08
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2020,16.07
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2021,15.65
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2022,15.54
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2023,14.29
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2024,18.46
+5104609,Itiquira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2025,12.23
+5104609,Itiquira,D3,medicos_mil,Médicos,por 1.000 hab.,2015,0.72
+5104609,Itiquira,D3,medicos_mil,Médicos,por 1.000 hab.,2020,1.77
+5104609,Itiquira,D3,medicos_mil,Médicos,por 1.000 hab.,2023,2.21
+5104609,Itiquira,D3,medicos_mil,Médicos,por 1.000 hab.,2024,2.24
+5104609,Itiquira,D3,medicos_mil,Médicos,por 1.000 hab.,2025,2.46
+5104609,Itiquira,D3,moradias_mcmv,"Moradias subsidiadas do Minha Casa, Minha Vida",por 1.000 domicílios,2026,32.84
+5104609,Itiquira,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2019,190.8
+5104609,Itiquira,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2022,250.1
+5104609,Itiquira,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2025,201.1
+5104609,Itiquira,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2022,17.7
+5104609,Itiquira,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2025,26.8
 5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2013,7.17
 5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2014,8.31
 5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2015,7.81
@@ -681,34 +837,37 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2019,5.66
 5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2020,5.34
 5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,5.7
-5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,7.8
-5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,7.58
-5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,7.44
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,10.3819
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,11.5214
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,8.7177
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,13.6154
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,16.0387
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,12.3682
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,14.7229
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,15.9132
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,12.3044
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,16.3138
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,13.1443
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,13.3593
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,15.6572
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,9.6496
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,12.3498
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,9.7863
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,11.2517
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,11.3884
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,11.1708
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,12.6627
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,10.5122
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,12.5541
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,15.5818
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,11.6308
-5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,11.9077
+5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,8.16
+5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,7.92
+5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,7.72
+5104609,Itiquira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2025,6.4
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,10.7803
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,10.3636
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,10.1562
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,12.5969
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,13.7281
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,11.6802
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,13.7031
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,13.8398
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,12.304
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,16.0116
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,10.3182
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,9.9107
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,14.4571
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,10.9627
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,12.3326
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.4694
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,13.0902
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,13.1494
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,13.2907
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,12.3042
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,12.1882
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,14.5364
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,16.4798
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,12.6441
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,13.3771
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2023,14.6252
+5104609,Itiquira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2024,19.2315
 5104609,Itiquira,D3,populacao,População,habitantes,2000,9200
 5104609,Itiquira,D3,populacao,População,habitantes,2001,9349
 5104609,Itiquira,D3,populacao,População,habitantes,2002,9451
@@ -735,6 +894,9 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D3,populacao,População,habitantes,2023,12236
 5104609,Itiquira,D3,populacao,População,habitantes,2024,12519
 5104609,Itiquira,D3,populacao,População,habitantes,2025,12587
+5104609,Itiquira,D3,renda_ate_meio_sm,População com renda de até meio salário mínimo por pessoa,% dos moradores,2022,22.67
+5104609,Itiquira,D3,renda_dpc,Rendimento domiciliar por pessoa,R$ de dezembro de 2024 por mês,2022,1780.42
+5104609,Itiquira,D3,superior_completo,Ensino superior completo,% das pessoas de 25 anos ou mais,2022,14.86
 5104609,Itiquira,D3,taxa_desocupacao_pct,Taxa de desocupação (Censo 2022),% da força de trabalho,2022,1.6
 5104609,Itiquira,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2018,22.8
 5104609,Itiquira,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2019,7.5
@@ -764,45 +926,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2020,36.9
 5104609,Itiquira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2021,58.3
 5104609,Itiquira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,40.9
+5104609,Itiquira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2023,89.9
+5104609,Itiquira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2024,63.9
+5104609,Itiquira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2025,71.5
 5104609,Itiquira,D3,taxa_participacao_pct,Taxa de participação na força de trabalho (Censo 2022),%,2022,62.7
-5104609,Itiquira,D3,taxa_pobreza_pct,População em situação de pobreza,%,1991,70.38
-5104609,Itiquira,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,56.32
-5104609,Itiquira,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,28.41
+5104609,Itiquira,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,1991,70.38
+5104609,Itiquira,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2000,56.32
+5104609,Itiquira,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2010,28.41
 5104609,Itiquira,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,69.54
+5104609,Itiquira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2019,3.92
+5104609,Itiquira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2020,1.15
+5104609,Itiquira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2021,1.37
+5104609,Itiquira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2022,8.76
+5104609,Itiquira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2023,7.56
+5104609,Itiquira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2024,1.13
+5104609,Itiquira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2025,3.73
 5104609,Itiquira,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,27.5174
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,23.4
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,22.4
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,20.3
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2005,16.4
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2006,17.7
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2007,12.7
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2008,9.7
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2009,4.1
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2010,2.2
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2011,10.7
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2012,12.6
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2013,15.7
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2014,13.4
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2015,12.4
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2016,10.9
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2017,9
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2018,7.8
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2019,9.2
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2020,13.1
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2021,19.6
-5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2022,19.6
-5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,206.66
-5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,243.89
-5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,210.61
-5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,199.48
-5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,181.79
-5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,156.68
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2002,22.2
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2003,24.1
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2004,22
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2005,17.9
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2006,19.1
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2007,16.2
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2008,13.6
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2009,6.2
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2010,2.2
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2011,10.7
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2012,12.6
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2013,15.7
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2014,13.4
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2015,12.4
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2016,10.9
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2017,9
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2018,7.8
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2019,9.2
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2020,13.1
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2021,19.5
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2022,21.6
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2023,13.8
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2024,4.8
+5104609,Itiquira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2025,0
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,406.5
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,453.92
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,413.8
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,415.07
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,412.14
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,379.83
 5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2019,355.02
 5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2020,338.23
-5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,338.64
-5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,535.17
-5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,859.02
-5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,909.9
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,340.35
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,761.67
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,955.72
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,957.67
+5104609,Itiquira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2025,843.72
+5104609,Itiquira,D4,agrotoxicos,Estabelecimentos que usaram agrotóxico,% dos estabelecimentos,2017,30.86
 5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.9642
 5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,1.1504
 5104609,Itiquira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,1.4784
@@ -967,6 +1144,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,1.2034
 5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,0.9144
 5104609,Itiquira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.2922
+5104609,Itiquira,D4,barragens,Barragens cadastradas,barragens,2026,23
 5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1981,1492.3183
 5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1982,1815.2019
 5104609,Itiquira,D4,chuva_anual_mm,Chuva no ano,mm,1983,1472.5487
@@ -1057,6 +1235,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-23.5366
 5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-13.0368
 5104609,Itiquira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-7.5292
+5104609,Itiquira,D4,demanda_agua,Demanda de água,m³/s,2020,0.538951
 5104609,Itiquira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,28.26
 5104609,Itiquira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,37.57
 5104609,Itiquira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,20.22
@@ -1079,29 +1258,85 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2022,1.61
 5104609,Itiquira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2023,10.91
 5104609,Itiquira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2024,9.77
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2001,77.2999999999993
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2002,77.3000000000002
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2003,78.3000000000002
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2004,78.3000000000002
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2005,39.2000000000002
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2006,39.1999999999993
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2007,10.1000000000002
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2008,10.1000000000002
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2009,9.69999999999982
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2010,9.69999999999982
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2011,6.60000000000056
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2012,17.3999999999996
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2013,18.3000000000002
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2014,10.3999999999996
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2015,30.3000000000002
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2016,19.9000000000005
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2017,30.7999999999993
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2018,18.2
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2019,13.2000000000004
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2020,5.5
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2021,4.20000000000033
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2022,1.49999999999983
-5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2023,31.0999999999998
+5104609,Itiquira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2025,6.2
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2000,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2001,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2002,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2003,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2004,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2005,1
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2006,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2007,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2008,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2009,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2010,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2011,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2012,1
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2013,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2014,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2015,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2016,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2017,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2018,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2019,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2020,2
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2021,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2022,0
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2023,2
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2024,1
+5104609,Itiquira,D4,desastres,Registros de desastre,registros,2025,0
+5104609,Itiquira,D4,embargos_ibama,Área embargada pelo Ibama,ha,2026,9890.61
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2000,1984010.5
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2001,2206227.5
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2002,1963316.7
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2003,2604089.5
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2004,2469196.7
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2005,2090809.3
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2006,1269829.5
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2007,1145479.8
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2008,1096444.9
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2009,915303
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2010,1004449.9
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2011,943508.5
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2012,1189653.3
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2013,1249160.9
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2014,1184548.9
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2015,1481753.1
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2016,1403938.7
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2017,1544530
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2018,1562817.1
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2019,1431944.5
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2020,1436950.6
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2021,1432346.3
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2022,1748457.3
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2023,1730087.9
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2024,1632842.5
+5104609,Itiquira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2025,1602714.5
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2001,77.2999999999993
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2002,77.3000000000002
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2003,78.3000000000002
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2004,78.3000000000002
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2005,39.2000000000002
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2006,39.1999999999993
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2007,10.1000000000002
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2008,10.1000000000002
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2009,9.69999999999982
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2010,9.69999999999982
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2011,6.60000000000056
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2012,17.3999999999996
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2013,18.3000000000002
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2014,10.3999999999996
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2015,30.3000000000002
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2016,19.9000000000005
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2017,30.7999999999993
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2018,18.2
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2019,13.2000000000004
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2020,5.5
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2021,4.20000000000033
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2022,1.49999999999983
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2023,31.0999999999998
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2024,4.37
+5104609,Itiquira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2025,8.64
 5104609,Itiquira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2000,54.55
 5104609,Itiquira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2001,55.44
 5104609,Itiquira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2002,56.33
@@ -1126,32 +1361,63 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2021,61.49
 5104609,Itiquira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2022,61.51
 5104609,Itiquira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2023,61.87
-5104609,Itiquira,D4,perc_imoveis_conformes,Imóveis do CAR declarados conformes,%,2024,1.4
-5104609,Itiquira,D4,perc_territorio_protegido,Território em UC ou TI,%,2019,0
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2000,44.93
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2001,44.04
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2002,43.16
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2003,42.26
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2004,41.36
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2005,40.91
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2006,40.46
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2007,40.34
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2008,40.22
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2009,40.11
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2010,40
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2011,39.92
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2012,39.72
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2013,39.51
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2014,39.39
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2015,39.05
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2016,38.82
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2017,38.46
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2018,38.26
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2019,38.1
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2020,38.04
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,37.99
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,37.97
-5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,37.62
+5104609,Itiquira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2024,61.92
+5104609,Itiquira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2025,62.02
+5104609,Itiquira,D4,perc_imoveis_analisados,Imóveis do CAR com análise registrada,%,2026,39.9
+5104609,Itiquira,D4,perc_imoveis_conformes,Imóveis do CAR analisados e em conformidade,%,2026,5.4
+5104609,Itiquira,D4,perc_territorio_protegido,Território em UC ou TI,%,2026,0
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2000,44.93
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2001,44.04
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2002,43.16
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2003,42.26
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2004,41.36
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2005,40.91
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2006,40.46
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2007,40.34
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2008,40.22
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2009,40.11
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2010,40
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2011,39.92
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2012,39.72
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2013,39.51
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2014,39.39
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2015,39.05
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2016,38.82
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2017,38.46
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2018,38.26
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2019,38.1
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2020,38.04
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2021,37.99
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2022,37.97
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2023,37.62
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2024,37.57
+5104609,Itiquira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2025,37.47
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2000,755.54
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2001,775.07
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2002,777.64
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2003,769.01
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2004,737.1
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2005,839.29
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2006,1394.85
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2007,1464.81
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2008,1523.9
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2009,1393.36
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2010,1398.71
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2011,1409.03
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2012,1360.64
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2013,1337.32
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2014,1739.06
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2015,1731.7
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2016,1770.33
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2017,1842.49
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2018,1802.18
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2019,1661.72
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2020,1628.46
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2021,1593.73
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2022,1693.32
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2023,2019.92
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2024,2633.13
+5104609,Itiquira,D4,pivo_ha,Área irrigada por pivô central,ha,2025,2918.77
 5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,11.3796
 5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,1.9735
 5104609,Itiquira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,6.001
@@ -1276,44 +1542,89 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.5147
 5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.3955
 5104609,Itiquira,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.43
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2000,56.27
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2001,56.82
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2002,57.29
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2003,58.34
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2004,58.71
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2005,59.23
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2006,59.63
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2007,59.76
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2008,59.8
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2009,59.79
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2010,59.54
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2011,59.26
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2012,58.95
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2013,58.67
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2014,58.47
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2015,58.61
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2016,58.82
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2017,58.99
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2018,59.1
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2019,59.07
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2020,59.23
-5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2021,59.65
-5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2021,4
-5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2022,4
-5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2023,4
-5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2024,4
-5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2025,4
-5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2026,2
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2000,52.74
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2001,53.73
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2002,54.4
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2003,55.46
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2004,56.3
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2005,56.78
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2006,57.04
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2007,57.23
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2008,57.06
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2009,56.9
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2010,56.94
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2011,56.88
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2012,56.52
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2013,56.5
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2014,56.47
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2015,56.57
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2016,56.78
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2017,57.06
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2018,57.02
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2019,57.16
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2020,57.49
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2021,57.59
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2022,58.22
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2023,58.73
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2024,58.96
+5104609,Itiquira,D4,taxa_antropizacao,Taxa de antropização,%,2025,59.28
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2000,1
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2001,1
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2002,1
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2003,1
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2004,1
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2005,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2006,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2007,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2008,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2009,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2010,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2011,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2012,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2013,3
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2014,3
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2015,3
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2016,3
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2017,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2018,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2019,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2020,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2021,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2022,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2023,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2024,2
+5104609,Itiquira,D5,agencias_bancarias,Agências bancárias,agências,2025,2
+5104609,Itiquira,D5,agua_rede_censo,Domicílios abastecidos pela rede geral de água,% dos domicílios,2022,73.4
+5104609,Itiquira,D5,banda_larga,Banda larga fixa,acessos por 100 hab.,2025,17.6849130055
 5104609,Itiquira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2021,45.16
-5104609,Itiquira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,47.93
-5104609,Itiquira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,48.57
+5104609,Itiquira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,49.26
+5104609,Itiquira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,50.16
 5104609,Itiquira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2024,46.2
+5104609,Itiquira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2025,80
+5104609,Itiquira,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2024,0
+5104609,Itiquira,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2025,0
 5104609,Itiquira,D5,cobertura_area_agricultavel,Área agricultável coberta por sinal móvel,%,2024,15.27
 5104609,Itiquira,D5,consumo_per_capita_kwh,Consumo de energia por habitante,kWh por hab./ano,2023,3485.5
+5104609,Itiquira,D5,esgoto_rede_censo,Domicílios ligados à rede de esgoto,% dos domicílios,2022,1.21
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2013,24.5767610868
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2014,26.9584316278
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2015,28.4477228993
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2016,30.4754358162
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2017,32.2230041442
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2018,33.5561802021
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2019,35.3690520794
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2020,37.5737898465
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2021,39.1782618198
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2022,47.3275580255
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2023,50.5312193527
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2024,53.5905423756
+5104609,Itiquira,D5,frota_100hab,Frota de veículos,por 100 hab.,2025,57.1621514261
+5104609,Itiquira,D5,geracao_distribuida,Geração distribuída de energia,W por hab.,2026,1006.9606448554
 5104609,Itiquira,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2021,47.88
 5104609,Itiquira,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2022,50.78
 5104609,Itiquira,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2023,52.6
 5104609,Itiquira,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2024,49.94
+5104609,Itiquira,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2025,56.95
 5104609,Itiquira,D5,idx_atend_agua_total,População atendida com água,%,2002,69.1
 5104609,Itiquira,D5,idx_atend_agua_total,População atendida com água,%,2006,58.2
 5104609,Itiquira,D5,idx_atend_agua_total,População atendida com água,%,2007,48.6
@@ -1344,8 +1655,15 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D5,idx_perda_distrib,Perdas na distribuição de água,%,2020,6.9
 5104609,Itiquira,D5,idx_perda_distrib,Perdas na distribuição de água,%,2021,5.9
 5104609,Itiquira,D5,idx_perda_distrib,Perdas na distribuição de água,%,2022,6.5
-5104609,Itiquira,D5,perc_domic_com_energia,Domicílios com energia elétrica,%,2026,98.76
-5104609,Itiquira,D5,perc_pavimentado,Malha viária pavimentada,%,,78.3
+5104609,Itiquira,D5,internet_domicilio,Domicílios com internet,% dos domicílios,2022,85.85
+5104609,Itiquira,D5,internet_rural,Estabelecimentos agropecuários com internet,% dos estabelecimentos,2017,26.3671875
+5104609,Itiquira,D5,lixo_coletado_censo,Domicílios com coleta de lixo,% dos domicílios,2022,86.09
+5104609,Itiquira,D5,perc_pavimentado,Malha principal mapeada: trecho pavimentado,%,,75.8
+5104609,Itiquira,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2024,100
+5104609,Itiquira,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2025,100
+5104609,Itiquira,D5,rodovias_km_sinfra,Extensão das rodovias estaduais e federais,km,2026,458.8
+5104609,Itiquira,D5,rodovias_pav_sinfra,Rodovias estaduais e federais pavimentadas,% da extensão,2026,40.28
+5104609,Itiquira,D5,via_pavimentada,Domicílios em via pavimentada,% dos domicílios em setores urbanos,2022,96.44
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1989,0.03
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1990,0.79
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1991,0.76
@@ -1355,11 +1673,11 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1995,3.11
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1996,1.99
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1997,1.22
-5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,4.25
-5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,2
-5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,9.16
-5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,14.28
-5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,17.27
+5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,5.56
+5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,3.52
+5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,10.15
+5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,15.03
+5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,17.88
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2003,22.96
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2004,17.56
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2005,14.87
@@ -1372,17 +1690,18 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2012,12.01
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2013,9.72
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2014,9.55
-5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,14.85
-5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2016,9.77
-5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,12.58
+5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,14.59
+5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2016,9.53
+5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,12.24
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2018,14.55
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2019,13.58
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2020,10.54
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2021,8.83
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2022,11.87
 5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2023,15.22
+5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2024,13.36
+5104609,Itiquira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2025,16.82
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1989,27.06
-5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1990,0
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1991,24.86
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1992,28.53
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1993,24.97
@@ -1397,7 +1716,6 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2002,11.71
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2003,10.03
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2004,9.04
-5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2005,0.01
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2006,10.87
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2007,18.63
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2008,15.47
@@ -1416,19 +1734,34 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2021,11.24
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2022,14.31
 5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2023,13.04
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,171.16
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,54.48
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,97.38
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,97.14
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,99.98
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,198.14
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,200.06
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,205.21
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,101.69
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,95.08
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,97.67
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,90.49
-5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,84.14
+5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2024,14.18
+5104609,Itiquira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2025,13.34
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2013,41.9
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2014,44.4
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2015,41
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2016,39.3
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2017,34.06
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2018,33.27
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2019,33.85
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2020,34.81
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2021,41.43
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2022,35.48
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2023,30.54
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2024,30.35
+5104609,Itiquira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2025,31.73
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,99.11
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,27.24
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,94.8
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,95.56
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,95.46
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,93.4
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,96.43
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,96.63
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,98.4
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,93.77
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,96.15
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,89.51
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,83.38
 5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2002,75.93
 5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2003,74.89
 5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2004,79.3
@@ -1451,58 +1784,140 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2021,87.78
 5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2022,83.43
 5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2023,77.73
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2013,5781.96
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2014,6899.99
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2015,8303.63
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2016,7911.75
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2017,6682.59
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2018,6705.54
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2019,6173.7
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2020,6685.28
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2021,7577.09
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2022,11243.37
-5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2023,10749.51
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,32.46
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,27.08
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,28.13
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,29.48
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,34.09
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,33.54
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,31.87
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,25.35
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,30.21
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,32.63
-5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,32.26
-5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,26.25
-5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,29.34
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2024,79.29
+5104609,Itiquira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2025,74.86
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,5781.96
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,6899.99
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,8303.63
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,7911.75
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,6682.59
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,6705.54
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,6173.7
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,6685.28
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,7577.09
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,11243.37
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,10749.51
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,10915.21
+5104609,Itiquira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,12310.03
+5104609,Itiquira,D6,divida_rcl,Dívida consolidada líquida,% da receita corrente líquida,2025,-12.33
+5104609,Itiquira,D6,emendas_especiais_pc,Emendas em transferências especiais por habitante,R$ de dezembro de 2024 por hab.,2025,49.94
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2013,19.11
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2014,19.75
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2015,18.81
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2016,13.62
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2017,15.11
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2018,42.14
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2019,48.37
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2020,30.49
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2021,44.4
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2022,58.83
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2023,98.41
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2024,55.52
+5104609,Itiquira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2025,94.67
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2013,403.42
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2014,467.16
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2015,1078.69
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2016,449.39
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2017,400.05
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2018,453.76
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2019,393.14
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2020,408.55
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2021,375.14
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2022,607.49
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2023,866.3
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2024,749.3
+5104609,Itiquira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2025,784.5
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2013,31.09
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2014,26.07
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2015,27.07
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2016,28.16
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2017,30.23
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2018,26.37
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2019,26.99
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2020,21.59
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2021,24.38
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2022,28.55
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2023,26.92
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2024,28.33
+5104609,Itiquira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2025,28.01
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2013,21.84
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2014,22.09
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2015,21.3
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2016,23.22
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2017,26.83
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2018,21.68
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2019,18.34
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2020,26.51
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2021,23.64
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2022,24.47
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2023,23.07
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2024,19.66
+5104609,Itiquira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2025,15.67
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,29.53
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,22.59
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,22.82
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,23.69
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,27.36
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,27.41
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,26.1
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,20.25
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,24.28
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,27.66
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,26.18
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2024,27.69
+5104609,Itiquira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2025,27.2
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,24.71
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,26.1
 5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,22.12
-5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,23.79
-5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,27.23
-5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,25.56
-5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,26.14
-5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,33.36
-5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,30.91
-5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,26.24
-5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,26.25
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2002,5797.96
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2003,6100.61
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2004,6604.55
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2005,6080.01
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2006,6292.15
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2007,5531.64
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2008,6205.23
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2009,6230.07
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2010,6903.29
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2011,7551.31
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2012,7533.41
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2013,7657.79
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2014,8752.02
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2015,9859.86
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2016,9228.2
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2017,8124.47
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2018,8046.56
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2019,7233.93
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2020,8564.44
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2021,9565.97
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2022,12512.05
-5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2023,13522.07
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,22.45
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,25.68
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,24.46
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,24.04
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,30.9
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,28.05
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,23.53
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,24.96
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2024,25.47
+5104609,Itiquira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2025,24.47
+5104609,Itiquira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2019,64.14
+5104609,Itiquira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2020,65.6
+5104609,Itiquira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2021,67.82
+5104609,Itiquira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2023,77.72
+5104609,Itiquira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2024,86.59
+5104609,Itiquira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2025,89.85
+5104609,Itiquira,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2021,41.61
+5104609,Itiquira,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2022,45.08
+5104609,Itiquira,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2023,41.84
+5104609,Itiquira,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2024,46.9
+5104609,Itiquira,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2025,48.21
+5104609,Itiquira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2019,28.39
+5104609,Itiquira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2020,0
+5104609,Itiquira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2021,0
+5104609,Itiquira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2023,0
+5104609,Itiquira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2024,0
+5104609,Itiquira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2025,0
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2002,5797.96
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2003,6100.61
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2004,6604.55
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2005,6080.01
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2006,6292.15
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2007,5531.64
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2008,6205.23
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2009,6230.07
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2010,6903.29
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2011,7551.31
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2012,7533.41
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,7657.79
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,8752.02
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,9859.86
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,9228.2
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,8124.47
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,8046.56
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,7233.93
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,8564.44
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,9565.97
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,12512.05
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,13522.07
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,13029.19
+5104609,Itiquira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,14185.15
+5104609,Itiquira,D6,servicos_online,Serviços oferecidos na página da prefeitura,"serviços, de 13",2024,8

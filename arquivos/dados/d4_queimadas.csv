@@ -42,7 +42,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5100201,Água Boa,resto_mt,Demais MT,FALSE,2021,61,8.13,,,7504.70975
 5100201,Água Boa,resto_mt,Demais MT,FALSE,2022,53,7.06,,,7504.70975
 5100201,Água Boa,resto_mt,Demais MT,FALSE,2023,65,8.66,48.2,0.643,7504.70975
-5100201,Água Boa,resto_mt,Demais MT,FALSE,2024,185,24.65,53,-4.656,7504.70975
+5100201,Água Boa,resto_mt,Demais MT,FALSE,2024,185,24.65,53,0.748,7504.70975
 5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2003,761,84.5,,,9006.11428
 5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2004,1132,125.69,,,9006.11428
 5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2005,733,81.39,,,9006.11428
@@ -63,8 +63,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2020,209,23.21,,,9006.11428
 5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2021,132,14.66,,,9006.11428
 5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2022,98,10.88,,,9006.11428
-5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2023,114,12.66,47.4,-8.972,9006.11428
-5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2024,198,21.99,88.2,-4.27,9006.11428
+5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2023,114,12.66,47.4,0.367,9006.11428
+5100250,Alta Floresta,resto_mt,Demais MT,FALSE,2024,198,21.99,88.2,0.805,9006.11428
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2003,191,34.7,,,5504.45764
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2004,132,23.98,,,5504.45764
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2005,125,22.71,,,5504.45764
@@ -85,7 +85,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2020,164,29.79,,,5504.45764
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2021,46,8.36,,,5504.45764
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2022,41,7.45,,,5504.45764
-5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2023,22,4,19.3,-52.115,5504.45764
+5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2023,22,4,19.3,0.489,5504.45764
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2024,213,38.7,117.3,0.964,5504.45764
 5100359,Alto Boa Vista,resto_mt,Demais MT,FALSE,2003,174,77.59,,,2242.55948
 5100359,Alto Boa Vista,resto_mt,Demais MT,FALSE,2004,745,332.21,,,2242.55948
@@ -196,7 +196,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5100805,Apiacás,resto_mt,Demais MT,FALSE,2021,315,15.47,,,20364.58875
 5100805,Apiacás,resto_mt,Demais MT,FALSE,2022,764,37.52,,,20364.58875
 5100805,Apiacás,resto_mt,Demais MT,FALSE,2023,409,20.08,81.7,0.432,20364.58875
-5100805,Apiacás,resto_mt,Demais MT,FALSE,2024,935,45.91,70.9,-0.166,20364.58875
+5100805,Apiacás,resto_mt,Demais MT,FALSE,2024,935,45.91,70.9,0.905,20364.58875
 5101001,Araguaiana,resto_mt,Demais MT,FALSE,2003,178,27.77,,,6409.19522
 5101001,Araguaiana,resto_mt,Demais MT,FALSE,2004,226,35.26,,,6409.19522
 5101001,Araguaiana,resto_mt,Demais MT,FALSE,2005,178,27.77,,,6409.19522
@@ -225,7 +225,9 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2006,13,18.9,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2007,8,11.63,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2008,8,11.63,,,687.88847
+5101209,Araguainha,resto_mt,Demais MT,FALSE,2009,0,0,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2010,91,132.29,,,687.88847
+5101209,Araguainha,resto_mt,Demais MT,FALSE,2011,0,0,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2012,3,4.36,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2013,7,10.18,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2014,24,34.89,,,687.88847
@@ -233,6 +235,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2016,7,10.18,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2017,4,5.81,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2018,1,1.45,,,687.88847
+5101209,Araguainha,resto_mt,Demais MT,FALSE,2019,0,0,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2020,28,40.7,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2021,3,4.36,,,687.88847
 5101209,Araguainha,resto_mt,Demais MT,FALSE,2022,6,8.72,,,687.88847
@@ -253,11 +256,13 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5101258,Araputanga,resto_mt,Demais MT,FALSE,2015,1,0.63,,,1594.55144
 5101258,Araputanga,resto_mt,Demais MT,FALSE,2016,2,1.25,,,1594.55144
 5101258,Araputanga,resto_mt,Demais MT,FALSE,2017,1,0.63,,,1594.55144
+5101258,Araputanga,resto_mt,Demais MT,FALSE,2018,0,0,,,1594.55144
+5101258,Araputanga,resto_mt,Demais MT,FALSE,2019,0,0,,,1594.55144
 5101258,Araputanga,resto_mt,Demais MT,FALSE,2020,26,16.31,,,1594.55144
 5101258,Araputanga,resto_mt,Demais MT,FALSE,2021,5,3.14,,,1594.55144
 5101258,Araputanga,resto_mt,Demais MT,FALSE,2022,9,5.64,,,1594.55144
 5101258,Araputanga,resto_mt,Demais MT,FALSE,2023,0,0,,,1594.55144
-5101258,Araputanga,resto_mt,Demais MT,FALSE,2024,95,59.58,197.6,-20.053,1594.55144
+5101258,Araputanga,resto_mt,Demais MT,FALSE,2024,95,59.58,197.6,1,1594.55144
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2003,10,24.21,,,413.06821
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2004,12,29.05,,,413.06821
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2005,16,38.73,,,413.06821
@@ -269,6 +274,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2011,8,19.37,,,413.06821
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2012,5,12.1,,,413.06821
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2013,7,16.95,,,413.06821
+5101308,Arenápolis,resto_mt,Demais MT,FALSE,2014,0,0,,,413.06821
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2015,3,7.26,,,413.06821
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2016,5,12.1,,,413.06821
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2017,7,16.95,,,413.06821
@@ -277,7 +283,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2020,10,24.21,,,413.06821
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2021,5,12.1,,,413.06821
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2022,2,4.84,,,413.06821
-5101308,Arenápolis,resto_mt,Demais MT,FALSE,2023,7,16.95,19.6,-142.05,413.06821
+5101308,Arenápolis,resto_mt,Demais MT,FALSE,2023,7,16.95,19.6,0.775,413.06821
 5101308,Arenápolis,resto_mt,Demais MT,FALSE,2024,8,19.37,13.6,0.546,413.06821
 5101407,Aripuanã,resto_mt,Demais MT,FALSE,2003,1934,77.22,,,25044.78932
 5101407,Aripuanã,resto_mt,Demais MT,FALSE,2004,2756,110.04,,,25044.78932
@@ -299,8 +305,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5101407,Aripuanã,resto_mt,Demais MT,FALSE,2020,1001,39.97,,,25044.78932
 5101407,Aripuanã,resto_mt,Demais MT,FALSE,2021,1087,43.4,,,25044.78932
 5101407,Aripuanã,resto_mt,Demais MT,FALSE,2022,1394,55.66,,,25044.78932
-5101407,Aripuanã,resto_mt,Demais MT,FALSE,2023,666,26.59,62.3,-1.147,25044.78932
-5101407,Aripuanã,resto_mt,Demais MT,FALSE,2024,1187,47.4,63.9,-8.417,25044.78932
+5101407,Aripuanã,resto_mt,Demais MT,FALSE,2023,666,26.59,62.3,0.395,25044.78932
+5101407,Aripuanã,resto_mt,Demais MT,FALSE,2024,1187,47.4,63.9,0.865,25044.78932
 5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2003,320,27.95,,,11448.69456
 5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2004,673,58.78,,,11448.69456
 5101605,Barão de Melgaço,pantanal_norte,Pantanal-13,TRUE,2005,1347,117.66,,,11448.69456
@@ -343,8 +349,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2020,251,41.49,,,6049.81985
 5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2021,59,9.75,,,6049.81985
 5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2022,63,10.41,,,6049.81985
-5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2023,67,11.07,80.2,-47.947,6049.81985
-5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2024,249,41.16,132.9,-3.167,6049.81985
+5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2023,67,11.07,80.2,0.412,6049.81985
+5101704,Barra do Bugres,resto_mt,Demais MT,FALSE,2024,249,41.16,132.9,0.865,6049.81985
 5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2003,308,33.75,,,9125.18385
 5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2004,500,54.79,,,9125.18385
 5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2005,314,34.41,,,9125.18385
@@ -365,8 +371,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2020,532,58.3,,,9125.18385
 5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2021,410,44.93,,,9125.18385
 5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2022,265,29.04,,,9125.18385
-5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2023,91,9.97,32.9,-21.976,9125.18385
-5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2024,580,63.56,55.7,-0.778,9125.18385
+5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2023,91,9.97,32.9,0.745,9125.18385
+5101803,Barra do Garças,resto_mt,Demais MT,FALSE,2024,580,63.56,55.7,0.946,9125.18385
 5101852,Bom Jesus do Araguaia,resto_mt,Demais MT,FALSE,2003,312,73.17,,,4263.7716199999995
 5101852,Bom Jesus do Araguaia,resto_mt,Demais MT,FALSE,2004,606,142.13,,,4263.7716199999995
 5101852,Bom Jesus do Araguaia,resto_mt,Demais MT,FALSE,2005,268,62.86,,,4263.7716199999995
@@ -409,8 +415,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5101902,Brasnorte,resto_mt,Demais MT,FALSE,2020,424,26.52,,,15985.285619999999
 5101902,Brasnorte,resto_mt,Demais MT,FALSE,2021,259,16.2,,,15985.285619999999
 5101902,Brasnorte,resto_mt,Demais MT,FALSE,2022,288,18.02,,,15985.285619999999
-5101902,Brasnorte,resto_mt,Demais MT,FALSE,2023,328,20.52,71.1,-2.95,15985.285619999999
-5101902,Brasnorte,resto_mt,Demais MT,FALSE,2024,640,40.04,57.4,-1.177,15985.285619999999
+5101902,Brasnorte,resto_mt,Demais MT,FALSE,2023,328,20.52,71.1,0.337,15985.285619999999
+5101902,Brasnorte,resto_mt,Demais MT,FALSE,2024,640,40.04,57.4,0.387,15985.285619999999
 5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2003,784,32.23,,,24324.642509999998
 5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2004,2005,82.43,,,24324.642509999998
 5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2005,1376,56.57,,,24324.642509999998
@@ -431,8 +437,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2020,2755,113.26,,,24324.642509999998
 5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2021,1226,50.4,,,24324.642509999998
 5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2022,133,5.47,,,24324.642509999998
-5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2023,514,21.13,82.7,-1.44,24324.642509999998
-5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2024,2836,116.59,100.2,-20.4,24324.642509999998
+5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2023,514,21.13,82.7,0.536,24324.642509999998
+5102504,Cáceres,pantanal_norte,Pantanal-13,TRUE,2024,2836,116.59,100.2,0.881,24324.642509999998
 5102603,Campinápolis,resto_mt,Demais MT,FALSE,2003,434,72.64,,,5974.259840000001
 5102603,Campinápolis,resto_mt,Demais MT,FALSE,2004,684,114.49,,,5974.259840000001
 5102603,Campinápolis,resto_mt,Demais MT,FALSE,2005,477,79.84,,,5974.259840000001
@@ -498,7 +504,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5102678,Campo Verde,resto_mt,Demais MT,FALSE,2021,40,7.38,,,5421.22013
 5102678,Campo Verde,resto_mt,Demais MT,FALSE,2022,32,5.9,,,5421.22013
 5102678,Campo Verde,resto_mt,Demais MT,FALSE,2023,7,1.29,25.8,0.149,5421.22013
-5102678,Campo Verde,resto_mt,Demais MT,FALSE,2024,34,6.27,25.3,-61.977,5421.22013
+5102678,Campo Verde,resto_mt,Demais MT,FALSE,2024,34,6.27,25.3,0.491,5421.22013
 5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2003,297,43.69,,,6798.59104
 5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2004,409,60.16,,,6798.59104
 5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2005,132,19.42,,,6798.59104
@@ -520,7 +526,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2021,80,11.77,,,6798.59104
 5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2022,109,16.03,,,6798.59104
 5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2023,43,6.32,42.6,0.303,6798.59104
-5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2024,181,26.62,95.2,-10.3,6798.59104
+5102686,Campos de Júlio,resto_mt,Demais MT,FALSE,2024,181,26.62,95.2,0.747,6798.59104
 5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2003,115,33.44,,,3439.40107
 5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2004,472,137.23,,,3439.40107
 5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2005,136,39.54,,,3439.40107
@@ -542,7 +548,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2021,122,35.47,,,3439.40107
 5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2022,189,54.95,,,3439.40107
 5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2023,57,16.57,93.5,0.598,3439.40107
-5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2024,116,33.73,59.1,-7.863,3439.40107
+5102694,Canabrava do Norte,resto_mt,Demais MT,FALSE,2024,116,33.73,59.1,0.755,3439.40107
 5102702,Canarana,resto_mt,Demais MT,FALSE,2003,623,57.31,,,10870.96131
 5102702,Canarana,resto_mt,Demais MT,FALSE,2004,735,67.61,,,10870.96131
 5102702,Canarana,resto_mt,Demais MT,FALSE,2005,469,43.14,,,10870.96131
@@ -564,7 +570,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5102702,Canarana,resto_mt,Demais MT,FALSE,2021,410,37.72,,,10870.96131
 5102702,Canarana,resto_mt,Demais MT,FALSE,2022,271,24.93,,,10870.96131
 5102702,Canarana,resto_mt,Demais MT,FALSE,2023,253,23.27,51.8,0.542,10870.96131
-5102702,Canarana,resto_mt,Demais MT,FALSE,2024,598,55.01,90.1,-0.849,10870.96131
+5102702,Canarana,resto_mt,Demais MT,FALSE,2024,598,55.01,90.1,0.823,10870.96131
 5102793,Carlinda,resto_mt,Demais MT,FALSE,2003,160,67.02,,,2387.48013
 5102793,Carlinda,resto_mt,Demais MT,FALSE,2004,169,70.79,,,2387.48013
 5102793,Carlinda,resto_mt,Demais MT,FALSE,2005,141,59.06,,,2387.48013
@@ -629,8 +635,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2020,292,45.71,,,6388.20423
 5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2021,84,13.15,,,6388.20423
 5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2022,137,21.45,,,6388.20423
-5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2023,74,11.58,30.4,-26.991,6388.20423
-5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2024,346,54.16,71.5,-10.597,6388.20423
+5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2023,74,11.58,30.4,0.78,6388.20423
+5103007,Chapada dos Guimarães,resto_mt,Demais MT,FALSE,2024,346,54.16,71.5,0.963,6388.20423
 5103056,Cláudia,resto_mt,Demais MT,FALSE,2003,488,126.73,,,3850.6553
 5103056,Cláudia,resto_mt,Demais MT,FALSE,2004,981,254.76,,,3850.6553
 5103056,Cláudia,resto_mt,Demais MT,FALSE,2005,357,92.71,,,3850.6553
@@ -652,7 +658,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103056,Cláudia,resto_mt,Demais MT,FALSE,2021,162,42.07,,,3850.6553
 5103056,Cláudia,resto_mt,Demais MT,FALSE,2022,292,75.83,,,3850.6553
 5103056,Cláudia,resto_mt,Demais MT,FALSE,2023,155,40.25,60.7,0.502,3850.6553
-5103056,Cláudia,resto_mt,Demais MT,FALSE,2024,204,52.98,58.1,-14.011,3850.6553
+5103056,Cláudia,resto_mt,Demais MT,FALSE,2024,204,52.98,58.1,0.69,3850.6553
 5103106,Cocalinho,resto_mt,Demais MT,FALSE,2003,518,31.3,,,16547.02174
 5103106,Cocalinho,resto_mt,Demais MT,FALSE,2004,574,34.69,,,16547.02174
 5103106,Cocalinho,resto_mt,Demais MT,FALSE,2005,633,38.25,,,16547.02174
@@ -674,7 +680,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103106,Cocalinho,resto_mt,Demais MT,FALSE,2021,316,19.1,,,16547.02174
 5103106,Cocalinho,resto_mt,Demais MT,FALSE,2022,287,17.34,,,16547.02174
 5103106,Cocalinho,resto_mt,Demais MT,FALSE,2023,232,14.02,54,0.8,16547.02174
-5103106,Cocalinho,resto_mt,Demais MT,FALSE,2024,966,58.38,90.1,-0.067,16547.02174
+5103106,Cocalinho,resto_mt,Demais MT,FALSE,2024,966,58.38,90.1,0.968,16547.02174
 5103205,Colíder,resto_mt,Demais MT,FALSE,2003,70,23.08,,,3032.59843
 5103205,Colíder,resto_mt,Demais MT,FALSE,2004,96,31.66,,,3032.59843
 5103205,Colíder,resto_mt,Demais MT,FALSE,2005,117,38.58,,,3032.59843
@@ -718,7 +724,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103254,Colniza,resto_mt,Demais MT,FALSE,2021,1462,52.31,,,27951.16004
 5103254,Colniza,resto_mt,Demais MT,FALSE,2022,3046,108.98,,,27951.16004
 5103254,Colniza,resto_mt,Demais MT,FALSE,2023,1337,47.83,54.6,0.281,27951.16004
-5103254,Colniza,resto_mt,Demais MT,FALSE,2024,2686,96.1,87.2,0.475,27951.16004
+5103254,Colniza,resto_mt,Demais MT,FALSE,2024,2686,96.1,87.2,0.848,27951.16004
 5103304,Comodoro,resto_mt,Demais MT,FALSE,2003,1139,52.44,,,21720.160799999998
 5103304,Comodoro,resto_mt,Demais MT,FALSE,2004,1676,77.16,,,21720.160799999998
 5103304,Comodoro,resto_mt,Demais MT,FALSE,2005,1515,69.75,,,21720.160799999998
@@ -740,7 +746,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103304,Comodoro,resto_mt,Demais MT,FALSE,2021,270,12.43,,,21720.160799999998
 5103304,Comodoro,resto_mt,Demais MT,FALSE,2022,366,16.85,,,21720.160799999998
 5103304,Comodoro,resto_mt,Demais MT,FALSE,2023,208,9.58,41.9,0.373,21720.160799999998
-5103304,Comodoro,resto_mt,Demais MT,FALSE,2024,1279,58.89,63.4,-1.453,21720.160799999998
+5103304,Comodoro,resto_mt,Demais MT,FALSE,2024,1279,58.89,63.4,0.896,21720.160799999998
 5103353,Confresa,resto_mt,Demais MT,FALSE,2003,1407,242.84,,,5794.01001
 5103353,Confresa,resto_mt,Demais MT,FALSE,2004,1672,288.57,,,5794.01001
 5103353,Confresa,resto_mt,Demais MT,FALSE,2005,1556,268.55,,,5794.01001
@@ -761,7 +767,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103353,Confresa,resto_mt,Demais MT,FALSE,2020,293,50.57,,,5794.01001
 5103353,Confresa,resto_mt,Demais MT,FALSE,2021,188,32.45,,,5794.01001
 5103353,Confresa,resto_mt,Demais MT,FALSE,2022,382,65.93,,,5794.01001
-5103353,Confresa,resto_mt,Demais MT,FALSE,2023,186,32.1,85.6,-5.47,5794.01001
+5103353,Confresa,resto_mt,Demais MT,FALSE,2023,186,32.1,85.6,0.48,5794.01001
 5103353,Confresa,resto_mt,Demais MT,FALSE,2024,367,63.34,69.6,0.768,5794.01001
 5103361,Conquista D'Oeste,resto_mt,Demais MT,FALSE,2003,74,27.57,,,2684.1417
 5103361,Conquista D'Oeste,resto_mt,Demais MT,FALSE,2004,101,37.63,,,2684.1417
@@ -827,8 +833,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2020,270,82.57,,,3270.03225
 5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2021,127,38.84,,,3270.03225
 5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2022,73,22.32,,,3270.03225
-5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2023,99,30.27,40.8,-31.742,3270.03225
-5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2024,607,185.63,79.2,-7.289,3270.03225
+5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2023,99,30.27,40.8,0.862,3270.03225
+5103403,Cuiabá,polo_metropolitano,Polo Metropolitano,FALSE,2024,607,185.63,79.2,0.975,3270.03225
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2003,18,50.17,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2004,20,55.74,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2005,12,33.45,,,358.79068
@@ -837,12 +843,15 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2008,5,13.94,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2009,1,2.79,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2010,3,8.36,,,358.79068
+5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2011,0,0,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2012,1,2.79,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2013,5,13.94,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2014,2,5.57,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2015,1,2.79,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2016,4,11.15,,,358.79068
+5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2017,0,0,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2018,1,2.79,,,358.79068
+5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2019,0,0,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2020,16,44.59,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2021,1,2.79,,,358.79068
 5103437,Curvelândia,pantanal_norte,Pantanal-13,TRUE,2022,1,2.79,,,358.79068
@@ -890,8 +899,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103502,Diamantino,resto_mt,Demais MT,FALSE,2020,256,30.79,,,8314.624
 5103502,Diamantino,resto_mt,Demais MT,FALSE,2021,69,8.3,,,8314.624
 5103502,Diamantino,resto_mt,Demais MT,FALSE,2022,53,6.37,,,8314.624
-5103502,Diamantino,resto_mt,Demais MT,FALSE,2023,92,11.06,154.5,-10.307,8314.624
-5103502,Diamantino,resto_mt,Demais MT,FALSE,2024,425,51.11,94.3,-1.617,8314.624
+5103502,Diamantino,resto_mt,Demais MT,FALSE,2023,92,11.06,154.5,0.557,8314.624
+5103502,Diamantino,resto_mt,Demais MT,FALSE,2024,425,51.11,94.3,0.741,8314.624
 5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2003,21,9.56,,,2195.90917
 5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2004,40,18.22,,,2195.90917
 5103601,Dom Aquino,resto_mt,Demais MT,FALSE,2005,56,25.5,,,2195.90917
@@ -943,6 +952,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2007,15,16.93,,,885.88088
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2008,13,14.67,,,885.88088
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2009,7,7.9,,,885.88088
+5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2010,0,0,,,885.88088
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2011,8,9.03,,,885.88088
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2012,2,2.26,,,885.88088
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2013,1,1.13,,,885.88088
@@ -954,6 +964,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2019,5,5.64,,,885.88088
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2020,2,2.26,,,885.88088
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2021,4,4.52,,,885.88088
+5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2022,0,0,,,885.88088
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2023,0,0,,,885.88088
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2024,5,5.64,13.1,0.71,885.88088
 5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2003,1269,75.09,,,16898.69521
@@ -977,7 +988,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2021,558,33.02,,,16898.69521
 5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2022,379,22.43,,,16898.69521
 5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2023,345,20.42,42,0.421,16898.69521
-5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2024,527,31.19,58.1,-10.76,16898.69521
+5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2024,527,31.19,58.1,0.621,16898.69521
 5103908,General Carneiro,resto_mt,Demais MT,FALSE,2003,219,58.89,,,3718.76064
 5103908,General Carneiro,resto_mt,Demais MT,FALSE,2004,136,36.57,,,3718.76064
 5103908,General Carneiro,resto_mt,Demais MT,FALSE,2005,170,45.71,,,3718.76064
@@ -1013,11 +1024,13 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2013,4,4.69,,,852.08996
 5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2014,4,4.69,,,852.08996
 5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2015,4,4.69,,,852.08996
+5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2016,0,0,,,852.08996
 5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2017,6,7.04,,,852.08996
 5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2018,6,7.04,,,852.08996
 5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2019,3,3.52,,,852.08996
 5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2020,11,12.91,,,852.08996
 5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2021,2,2.35,,,852.08996
+5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2022,0,0,,,852.08996
 5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2023,1,1.17,15.7,0,852.08996
 5103957,Glória D'Oeste,pantanal_norte,Pantanal-13,TRUE,2024,7,8.22,33.5,0.86,852.08996
 5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2003,464,97.88,,,4740.38757
@@ -1041,7 +1054,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2021,93,19.62,,,4740.38757
 5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2022,240,50.63,,,4740.38757
 5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2023,65,13.71,33.5,0.661,4740.38757
-5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2024,259,54.64,71.6,-6.793,4740.38757
+5104104,Guarantã do Norte,resto_mt,Demais MT,FALSE,2024,259,54.64,71.6,0.929,4740.38757
 5104203,Guiratinga,resto_mt,Demais MT,FALSE,2003,150,29.78,,,5037.0386
 5104203,Guiratinga,resto_mt,Demais MT,FALSE,2004,322,63.93,,,5037.0386
 5104203,Guiratinga,resto_mt,Demais MT,FALSE,2005,141,27.99,,,5037.0386
@@ -1073,9 +1086,13 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2009,3,4.96,,,604.7893200000001
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2010,14,23.15,,,604.7893200000001
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2011,14,23.15,,,604.7893200000001
+5104500,Indiavaí,resto_mt,Demais MT,FALSE,2012,0,0,,,604.7893200000001
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2013,2,3.31,,,604.7893200000001
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2014,3,4.96,,,604.7893200000001
+5104500,Indiavaí,resto_mt,Demais MT,FALSE,2015,0,0,,,604.7893200000001
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2016,4,6.61,,,604.7893200000001
+5104500,Indiavaí,resto_mt,Demais MT,FALSE,2017,0,0,,,604.7893200000001
+5104500,Indiavaí,resto_mt,Demais MT,FALSE,2018,0,0,,,604.7893200000001
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2019,2,3.31,,,604.7893200000001
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2020,6,9.92,,,604.7893200000001
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2021,3,4.96,,,604.7893200000001
@@ -1103,7 +1120,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2021,40,11.64,,,3437.12846
 5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2022,43,12.51,,,3437.12846
 5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2023,27,7.86,30.7,0.237,3437.12846
-5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2024,44,12.8,39.8,-22.429,3437.12846
+5104526,Ipiranga do Norte,resto_mt,Demais MT,FALSE,2024,44,12.8,39.8,0.282,3437.12846
 5104542,Itanhangá,resto_mt,Demais MT,FALSE,2003,1046,355.94,,,2938.7113
 5104542,Itanhangá,resto_mt,Demais MT,FALSE,2004,1673,569.3,,,2938.7113
 5104542,Itanhangá,resto_mt,Demais MT,FALSE,2005,1161,395.07,,,2938.7113
@@ -1125,7 +1142,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5104542,Itanhangá,resto_mt,Demais MT,FALSE,2021,76,25.86,,,2938.7113
 5104542,Itanhangá,resto_mt,Demais MT,FALSE,2022,55,18.72,,,2938.7113
 5104542,Itanhangá,resto_mt,Demais MT,FALSE,2023,71,24.16,40.7,0.304,2938.7113
-5104542,Itanhangá,resto_mt,Demais MT,FALSE,2024,134,45.6,134.2,-6.706,2938.7113
+5104542,Itanhangá,resto_mt,Demais MT,FALSE,2024,134,45.6,134.2,0.755,2938.7113
 5104559,Itaúba,resto_mt,Demais MT,FALSE,2003,403,87,,,4632.0151
 5104559,Itaúba,resto_mt,Demais MT,FALSE,2004,765,165.15,,,4632.0151
 5104559,Itaúba,resto_mt,Demais MT,FALSE,2005,397,85.71,,,4632.0151
@@ -1147,7 +1164,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5104559,Itaúba,resto_mt,Demais MT,FALSE,2021,96,20.73,,,4632.0151
 5104559,Itaúba,resto_mt,Demais MT,FALSE,2022,111,23.96,,,4632.0151
 5104559,Itaúba,resto_mt,Demais MT,FALSE,2023,123,26.55,36.1,0.448,4632.0151
-5104559,Itaúba,resto_mt,Demais MT,FALSE,2024,248,53.54,86.2,-3.507,4632.0151
+5104559,Itaúba,resto_mt,Demais MT,FALSE,2024,248,53.54,86.2,0.54,4632.0151
 5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2003,246,28.26,,,8704.20405
 5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2004,327,37.57,,,8704.20405
 5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2005,176,20.22,,,8704.20405
@@ -1168,7 +1185,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2020,165,18.96,,,8704.20405
 5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2021,25,2.87,,,8704.20405
 5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2022,14,1.61,,,8704.20405
-5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2023,95,10.91,65.2,-10.77,8704.20405
+5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2023,95,10.91,65.2,0.589,8704.20405
 5104609,Itiquira,pantanal_norte,Pantanal-13,TRUE,2024,85,9.77,176,0.671,8704.20405
 5104807,Jaciara,resto_mt,Demais MT,FALSE,2003,29,12.04,,,2408.09555
 5104807,Jaciara,resto_mt,Demais MT,FALSE,2004,31,12.87,,,2408.09555
@@ -1256,7 +1273,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5105101,Juara,resto_mt,Demais MT,FALSE,2020,593,26.07,,,22750.78884
 5105101,Juara,resto_mt,Demais MT,FALSE,2021,602,26.46,,,22750.78884
 5105101,Juara,resto_mt,Demais MT,FALSE,2022,817,35.91,,,22750.78884
-5105101,Juara,resto_mt,Demais MT,FALSE,2023,685,30.11,54.3,-1.217,22750.78884
+5105101,Juara,resto_mt,Demais MT,FALSE,2023,685,30.11,54.3,0.367,22750.78884
 5105101,Juara,resto_mt,Demais MT,FALSE,2024,1193,52.44,66.2,0.794,22750.78884
 5105150,Juína,resto_mt,Demais MT,FALSE,2003,943,36,,,26196.43324
 5105150,Juína,resto_mt,Demais MT,FALSE,2004,1733,66.15,,,26196.43324
@@ -1278,8 +1295,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5105150,Juína,resto_mt,Demais MT,FALSE,2020,473,18.06,,,26196.43324
 5105150,Juína,resto_mt,Demais MT,FALSE,2021,271,10.34,,,26196.43324
 5105150,Juína,resto_mt,Demais MT,FALSE,2022,329,12.56,,,26196.43324
-5105150,Juína,resto_mt,Demais MT,FALSE,2023,237,9.05,62,-17.337,26196.43324
-5105150,Juína,resto_mt,Demais MT,FALSE,2024,871,33.25,49.6,-0.297,26196.43324
+5105150,Juína,resto_mt,Demais MT,FALSE,2023,237,9.05,62,0.351,26196.43324
+5105150,Juína,resto_mt,Demais MT,FALSE,2024,871,33.25,49.6,0.854,26196.43324
 5105176,Juruena,resto_mt,Demais MT,FALSE,2003,634,224.98,,,2818.03539
 5105176,Juruena,resto_mt,Demais MT,FALSE,2004,722,256.21,,,2818.03539
 5105176,Juruena,resto_mt,Demais MT,FALSE,2005,780,276.79,,,2818.03539
@@ -1366,7 +1383,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2020,59,16.14,,,3655.63979
 5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2021,26,7.11,,,3655.63979
 5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2022,14,3.83,,,3655.63979
-5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2023,44,12.04,38.5,-69.323,3655.63979
+5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2023,44,12.04,38.5,0.403,3655.63979
 5105259,Lucas do Rio Verde,resto_mt,Demais MT,FALSE,2024,68,18.6,32.5,0.281,3655.63979
 5105309,Luciara,resto_mt,Demais MT,FALSE,2003,259,62.43,,,4148.76082
 5105309,Luciara,resto_mt,Demais MT,FALSE,2004,278,67.01,,,4148.76082
@@ -1411,7 +1428,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2021,164,12.16,,,13481.36455
 5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2022,214,15.87,,,13481.36455
 5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2023,171,12.68,67.5,0.358,13481.36455
-5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2024,534,39.61,58.4,-23.576,13481.36455
+5105507,Vila Bela da Santíssima Trindade,resto_mt,Demais MT,FALSE,2024,534,39.61,58.4,0.904,13481.36455
 5105580,Marcelândia,resto_mt,Demais MT,FALSE,2003,921,75.08,,,12267.61848
 5105580,Marcelândia,resto_mt,Demais MT,FALSE,2004,1485,121.05,,,12267.61848
 5105580,Marcelândia,resto_mt,Demais MT,FALSE,2005,946,77.11,,,12267.61848
@@ -1454,8 +1471,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5105606,Matupá,resto_mt,Demais MT,FALSE,2020,173,33.52,,,5160.38035
 5105606,Matupá,resto_mt,Demais MT,FALSE,2021,64,12.4,,,5160.38035
 5105606,Matupá,resto_mt,Demais MT,FALSE,2022,177,34.3,,,5160.38035
-5105606,Matupá,resto_mt,Demais MT,FALSE,2023,57,11.05,37.5,-17.984,5160.38035
-5105606,Matupá,resto_mt,Demais MT,FALSE,2024,201,38.95,47.7,-4.153,5160.38035
+5105606,Matupá,resto_mt,Demais MT,FALSE,2023,57,11.05,37.5,0.526,5160.38035
+5105606,Matupá,resto_mt,Demais MT,FALSE,2024,201,38.95,47.7,0.822,5160.38035
 5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2003,111,103.12,,,1076.41515
 5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2004,140,130.06,,,1076.41515
 5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2005,69,64.1,,,1076.41515
@@ -1476,7 +1493,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2020,13,12.08,,,1076.41515
 5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2021,16,14.86,,,1076.41515
 5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2022,11,10.22,,,1076.41515
-5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2023,3,2.79,19.8,-332.953,1076.41515
+5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2023,3,2.79,19.8,0.07,1076.41515
 5105622,Mirassol D'Oeste,pantanal_norte,Pantanal-13,TRUE,2024,14,13.01,79.7,0.865,1076.41515
 5105903,Nobres,resto_mt,Demais MT,FALSE,2003,225,59.67,,,3770.52642
 5105903,Nobres,resto_mt,Demais MT,FALSE,2004,350,92.83,,,3770.52642
@@ -1499,7 +1516,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5105903,Nobres,resto_mt,Demais MT,FALSE,2021,52,13.79,,,3770.52642
 5105903,Nobres,resto_mt,Demais MT,FALSE,2022,51,13.53,,,3770.52642
 5105903,Nobres,resto_mt,Demais MT,FALSE,2023,19,5.04,18.3,0.516,3770.52642
-5105903,Nobres,resto_mt,Demais MT,FALSE,2024,219,58.08,91.9,-3.64,3770.52642
+5105903,Nobres,resto_mt,Demais MT,FALSE,2024,219,58.08,91.9,0.926,3770.52642
 5106000,Nortelândia,resto_mt,Demais MT,FALSE,2003,28,20.7,,,1352.8320899999999
 5106000,Nortelândia,resto_mt,Demais MT,FALSE,2004,28,20.7,,,1352.8320899999999
 5106000,Nortelândia,resto_mt,Demais MT,FALSE,2005,31,22.91,,,1352.8320899999999
@@ -1542,7 +1559,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2020,434,79.92,,,5430.49191
 5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2021,49,9.02,,,5430.49191
 5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2022,57,10.5,,,5430.49191
-5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2023,104,19.15,38,-9.244,5430.49191
+5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2023,104,19.15,38,0.855,5430.49191
 5106109,Nossa Senhora do Livramento,pantanal_norte,Pantanal-13,TRUE,2024,357,65.74,61.8,0.971,5430.49191
 5106158,Nova Bandeirantes,resto_mt,Demais MT,FALSE,2003,1645,172.32,,,9546.42875
 5106158,Nova Bandeirantes,resto_mt,Demais MT,FALSE,2004,2049,214.64,,,9546.42875
@@ -1696,7 +1713,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2020,246,25.76,,,9549.24383
 5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2021,99,10.37,,,9549.24383
 5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2022,95,9.95,,,9549.24383
-5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2023,121,12.67,43.9,-8.302,9549.24383
+5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2023,121,12.67,43.9,0.465,9549.24383
 5106224,Nova Mutum,resto_mt,Demais MT,FALSE,2024,326,34.14,54,0.534,9549.24383
 5106232,Nova Olímpia,resto_mt,Demais MT,FALSE,2003,83,60.92,,,1362.37565
 5106232,Nova Olímpia,resto_mt,Demais MT,FALSE,2004,38,27.89,,,1362.37565
@@ -1740,7 +1757,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2020,447,35.25,,,12680.75001
 5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2021,292,23.03,,,12680.75001
 5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2022,903,71.21,,,12680.75001
-5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2023,357,28.15,53.2,-2.743,12680.75001
+5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2023,357,28.15,53.2,0.399,12680.75001
 5106240,Nova Ubiratã,resto_mt,Demais MT,FALSE,2024,257,20.27,44.2,0.307,12680.75001
 5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2003,201,36.4,,,5521.2615
 5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2004,179,32.42,,,5521.2615
@@ -1762,7 +1779,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2020,130,23.55,,,5521.2615
 5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2021,84,15.21,,,5521.2615
 5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2022,85,15.4,,,5521.2615
-5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2023,47,8.51,27.3,-22.765,5521.2615
+5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2023,47,8.51,27.3,0.479,5521.2615
 5106257,Nova Xavantina,resto_mt,Demais MT,FALSE,2024,142,25.72,59,0.819,5521.2615
 5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2003,1074,185.69,,,5783.74584
 5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2004,998,172.55,,,5783.74584
@@ -1785,7 +1802,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2021,102,17.64,,,5783.74584
 5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2022,224,38.73,,,5783.74584
 5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2023,83,14.35,56,0.318,5783.74584
-5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2024,368,63.63,80.1,-1.787,5783.74584
+5106265,Novo Mundo,resto_mt,Demais MT,FALSE,2024,368,63.63,80.1,0.93,5783.74584
 5106273,Novo Horizonte do Norte,resto_mt,Demais MT,FALSE,2003,92,103.32,,,890.44969
 5106273,Novo Horizonte do Norte,resto_mt,Demais MT,FALSE,2004,97,108.93,,,890.44969
 5106273,Novo Horizonte do Norte,resto_mt,Demais MT,FALSE,2005,80,89.84,,,890.44969
@@ -1851,7 +1868,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106299,Paranaíta,resto_mt,Demais MT,FALSE,2021,111,23.13,,,4798.89
 5106299,Paranaíta,resto_mt,Demais MT,FALSE,2022,440,91.69,,,4798.89
 5106299,Paranaíta,resto_mt,Demais MT,FALSE,2023,101,21.05,37.5,0.657,4798.89
-5106299,Paranaíta,resto_mt,Demais MT,FALSE,2024,669,139.41,75.9,-8.034,4798.89
+5106299,Paranaíta,resto_mt,Demais MT,FALSE,2024,669,139.41,75.9,0.934,4798.89
 5106307,Paranatinga,resto_mt,Demais MT,FALSE,2003,1278,52.85,,,24183.37302
 5106307,Paranatinga,resto_mt,Demais MT,FALSE,2004,2156,89.15,,,24183.37302
 5106307,Paranatinga,resto_mt,Demais MT,FALSE,2005,972,40.19,,,24183.37302
@@ -1873,7 +1890,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106307,Paranatinga,resto_mt,Demais MT,FALSE,2021,909,37.59,,,24183.37302
 5106307,Paranatinga,resto_mt,Demais MT,FALSE,2022,695,28.74,,,24183.37302
 5106307,Paranatinga,resto_mt,Demais MT,FALSE,2023,613,25.35,88.5,0.642,24183.37302
-5106307,Paranatinga,resto_mt,Demais MT,FALSE,2024,1054,43.58,76.1,-0.104,24183.37302
+5106307,Paranatinga,resto_mt,Demais MT,FALSE,2024,1054,43.58,76.1,0.845,24183.37302
 5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2003,189,43.22,,,4373.07505
 5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2004,167,38.19,,,4373.07505
 5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2005,318,72.72,,,4373.07505
@@ -1895,7 +1912,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2021,247,56.48,,,4373.07505
 5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2022,169,38.65,,,4373.07505
 5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2023,95,21.72,64,0.625,4373.07505
-5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2024,336,76.83,68.8,-16.946,4373.07505
+5106315,Novo Santo Antônio,resto_mt,Demais MT,FALSE,2024,336,76.83,68.8,0.91,4373.07505
 5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2003,114,28.43,,,4009.85086
 5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2004,134,33.42,,,4009.85086
 5106372,Pedra Preta,resto_mt,Demais MT,FALSE,2005,67,16.71,,,4009.85086
@@ -1938,7 +1955,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2020,638,44.27,,,14411.64886
 5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2021,294,20.4,,,14411.64886
 5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2022,825,57.25,,,14411.64886
-5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2023,413,28.66,78.1,-1.966,14411.64886
+5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2023,413,28.66,78.1,0.571,14411.64886
 5106422,Peixoto de Azevedo,resto_mt,Demais MT,FALSE,2024,1598,110.88,94.9,0.918,14411.64886
 5106455,Planalto da Serra,resto_mt,Demais MT,FALSE,2003,101,41.16,,,2453.85718
 5106455,Planalto da Serra,resto_mt,Demais MT,FALSE,2004,121,49.31,,,2453.85718
@@ -1982,8 +1999,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2020,5641,327.74,,,17211.92155
 5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2021,771,44.79,,,17211.92155
 5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2022,227,13.19,,,17211.92155
-5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2023,2372,137.81,137.8,-14.703,17211.92155
-5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2024,1333,77.45,115.8,-37.675,17211.92155
+5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2023,2372,137.81,137.8,0.485,17211.92155
+5106505,Poconé,pantanal_norte,Pantanal-13,TRUE,2024,1333,77.45,115.8,0.838,17211.92155
 5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2003,113,41.22,,,2741.37953
 5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2004,109,39.76,,,2741.37953
 5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2005,124,45.23,,,2741.37953
@@ -2005,7 +2022,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2021,7,2.55,,,2741.37953
 5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2022,12,4.38,,,2741.37953
 5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2023,28,10.21,103.9,0.657,2741.37953
-5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2024,20,7.3,45.8,-49.269,2741.37953
+5106653,Pontal do Araguaia,resto_mt,Demais MT,FALSE,2024,20,7.3,45.8,0.717,2741.37953
 5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2003,41,59.02,,,694.63236
 5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2004,37,53.27,,,694.63236
 5106703,Ponte Branca,resto_mt,Demais MT,FALSE,2005,16,23.03,,,694.63236
@@ -2048,8 +2065,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2020,249,28.88,,,8622.01458
 5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2021,163,18.91,,,8622.01458
 5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2022,142,16.47,,,8622.01458
-5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2023,126,14.61,42,-33.584,8622.01458
-5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2024,401,46.51,83.3,-11.574,8622.01458
+5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2023,126,14.61,42,0.59,8622.01458
+5106752,Pontes e Lacerda,resto_mt,Demais MT,FALSE,2024,401,46.51,83.3,0.894,8622.01458
 5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2003,311,78.09,,,3982.42614
 5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2004,547,137.35,,,3982.42614
 5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2005,364,91.4,,,3982.42614
@@ -2202,8 +2219,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107065,Querência,resto_mt,Demais MT,FALSE,2020,481,27,,,17816.0819
 5107065,Querência,resto_mt,Demais MT,FALSE,2021,409,22.96,,,17816.0819
 5107065,Querência,resto_mt,Demais MT,FALSE,2022,642,36.03,,,17816.0819
-5107065,Querência,resto_mt,Demais MT,FALSE,2023,464,26.04,148.8,-2.122,17816.0819
-5107065,Querência,resto_mt,Demais MT,FALSE,2024,486,27.28,63.9,-3.723,17816.0819
+5107065,Querência,resto_mt,Demais MT,FALSE,2023,464,26.04,148.8,0.292,17816.0819
+5107065,Querência,resto_mt,Demais MT,FALSE,2024,486,27.28,63.9,0.407,17816.0819
 5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2003,59,45.88,,,1285.92494
 5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2004,54,41.99,,,1285.92494
 5107107,São José dos Quatro Marcos,resto_mt,Demais MT,FALSE,2005,56,43.55,,,1285.92494
@@ -2269,7 +2286,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2021,444,39.1,,,11356.844939999999
 5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2022,410,36.1,,,11356.844939999999
 5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2023,319,28.09,49.7,0.648,11356.844939999999
-5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2024,745,65.6,96.6,-0.448,11356.844939999999
+5107180,Ribeirão Cascalheira,resto_mt,Demais MT,FALSE,2024,745,65.6,96.6,0.896,11356.844939999999
 5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2003,18,29.12,,,618.19219
 5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2004,17,27.5,,,618.19219
 5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2005,5,8.09,,,618.19219
@@ -2278,6 +2295,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2008,5,8.09,,,618.19219
 5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2009,4,6.47,,,618.19219
 5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2010,13,21.03,,,618.19219
+5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2011,0,0,,,618.19219
 5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2012,2,3.24,,,618.19219
 5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2013,15,24.26,,,618.19219
 5107198,Ribeirãozinho,resto_mt,Demais MT,FALSE,2014,8,12.94,,,618.19219
@@ -2301,6 +2319,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2010,9,16.91,,,532.17225
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2011,8,15.03,,,532.17225
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2012,25,46.98,,,532.17225
+5107206,Rio Branco,resto_mt,Demais MT,FALSE,2013,0,0,,,532.17225
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2014,2,3.76,,,532.17225
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2015,4,7.52,,,532.17225
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2016,7,13.15,,,532.17225
@@ -2309,6 +2328,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2019,2,3.76,,,532.17225
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2020,8,15.03,,,532.17225
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2021,5,9.4,,,532.17225
+5107206,Rio Branco,resto_mt,Demais MT,FALSE,2022,0,0,,,532.17225
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2023,0,0,,,532.17225
 5107206,Rio Branco,resto_mt,Demais MT,FALSE,2024,19,35.7,39.9,0.874,532.17225
 5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2003,874,228.28,,,3828.71477
@@ -2332,7 +2352,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2021,150,39.18,,,3828.71477
 5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2022,214,55.89,,,3828.71477
 5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2023,140,36.57,28.7,0.353,3828.71477
-5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2024,196,51.19,71,-4.659,3828.71477
+5107248,Santa Carmem,resto_mt,Demais MT,FALSE,2024,196,51.19,71,0.441,3828.71477
 5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2003,50,42.76,,,1169.43767
 5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2004,85,72.68,,,1169.43767
 5107263,Santo Afonso,resto_mt,Demais MT,FALSE,2005,132,112.87,,,1169.43767
@@ -2363,12 +2383,18 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2008,6,13.61,,,440.9974
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2009,1,2.27,,,440.9974
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2010,6,13.61,,,440.9974
+5107297,São José do Povo,resto_mt,Demais MT,FALSE,2011,0,0,,,440.9974
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2012,11,24.94,,,440.9974
+5107297,São José do Povo,resto_mt,Demais MT,FALSE,2013,0,0,,,440.9974
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2014,2,4.54,,,440.9974
+5107297,São José do Povo,resto_mt,Demais MT,FALSE,2015,0,0,,,440.9974
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2016,3,6.8,,,440.9974
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2017,7,15.87,,,440.9974
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2018,3,6.8,,,440.9974
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2019,4,9.07,,,440.9974
+5107297,São José do Povo,resto_mt,Demais MT,FALSE,2020,0,0,,,440.9974
+5107297,São José do Povo,resto_mt,Demais MT,FALSE,2021,0,0,,,440.9974
+5107297,São José do Povo,resto_mt,Demais MT,FALSE,2022,0,0,,,440.9974
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2023,0,0,,,440.9974
 5107297,São José do Povo,resto_mt,Demais MT,FALSE,2024,1,2.27,12.1,0.04,440.9974
 5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2003,742,162.59,,,4563.67268
@@ -2391,7 +2417,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2020,172,37.69,,,4563.67268
 5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2021,80,17.53,,,4563.67268
 5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2022,277,60.7,,,4563.67268
-5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2023,157,34.4,47.4,-5.893,4563.67268
+5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2023,157,34.4,47.4,0.556,4563.67268
 5107305,São José do Rio Claro,resto_mt,Demais MT,FALSE,2024,189,41.41,85.1,0.696,4563.67268
 5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2003,248,33.24,,,7461.71293
 5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2004,258,34.58,,,7461.71293
@@ -2413,8 +2439,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2020,301,40.34,,,7461.71293
 5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2021,106,14.21,,,7461.71293
 5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2022,207,27.74,,,7461.71293
-5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2023,175,23.45,50.3,-6.875,7461.71293
-5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2024,388,52,76.8,-1.811,7461.71293
+5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2023,175,23.45,50.3,0.42,7461.71293
+5107354,São José do Xingu,resto_mt,Demais MT,FALSE,2024,388,52,76.8,0.766,7461.71293
 5107404,São Pedro da Cipa,resto_mt,Demais MT,FALSE,2003,7,20.34,,,344.17919
 5107404,São Pedro da Cipa,resto_mt,Demais MT,FALSE,2004,6,17.43,,,344.17919
 5107404,São Pedro da Cipa,resto_mt,Demais MT,FALSE,2005,7,20.34,,,344.17919
@@ -2479,8 +2505,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2020,193,40.97,,,4711.25792
 5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2021,36,7.64,,,4711.25792
 5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2022,50,10.61,,,4711.25792
-5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2023,26,5.52,38.3,-44.872,4711.25792
-5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2024,117,24.83,58.1,-33.294,4711.25792
+5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2023,26,5.52,38.3,0.563,4711.25792
+5107602,Rondonópolis,pantanal_norte,Pantanal-13,TRUE,2024,117,24.83,58.1,0.89,4711.25792
 5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2003,315,43.88,,,7179.03578
 5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2004,555,77.31,,,7179.03578
 5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2005,278,38.72,,,7179.03578
@@ -2590,7 +2616,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2021,229,35.51,,,6448.1717100000005
 5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2022,360,55.83,,,6448.1717100000005
 5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2023,249,38.62,55.6,0.77,6448.1717100000005
-5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2024,1047,162.37,72.8,-3.817,6448.1717100000005
+5107776,Santa Terezinha,resto_mt,Demais MT,FALSE,2024,1047,162.37,72.8,0.959,6448.1717100000005
 5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2003,98,27.17,,,3606.82669
 5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2004,186,51.57,,,3606.82669
 5107792,Santo Antônio do Leste,resto_mt,Demais MT,FALSE,2005,114,31.61,,,3606.82669
@@ -2656,7 +2682,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2021,554,32.87,,,16853.134299999998
 5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2022,653,38.75,,,16853.134299999998
 5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2023,363,21.54,44.3,0.481,16853.134299999998
-5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2024,580,34.41,60.2,-1.053,16853.134299999998
+5107859,São Félix do Araguaia,resto_mt,Demais MT,FALSE,2024,580,34.41,60.2,0.671,16853.134299999998
 5107875,Sapezal,resto_mt,Demais MT,FALSE,2003,450,33.03,,,13625.03177
 5107875,Sapezal,resto_mt,Demais MT,FALSE,2004,688,50.5,,,13625.03177
 5107875,Sapezal,resto_mt,Demais MT,FALSE,2005,341,25.03,,,13625.03177
@@ -2677,8 +2703,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107875,Sapezal,resto_mt,Demais MT,FALSE,2020,132,9.69,,,13625.03177
 5107875,Sapezal,resto_mt,Demais MT,FALSE,2021,132,9.69,,,13625.03177
 5107875,Sapezal,resto_mt,Demais MT,FALSE,2022,96,7.05,,,13625.03177
-5107875,Sapezal,resto_mt,Demais MT,FALSE,2023,182,13.36,42.8,-5.491,13625.03177
-5107875,Sapezal,resto_mt,Demais MT,FALSE,2024,677,49.69,119.8,-2.114,13625.03177
+5107875,Sapezal,resto_mt,Demais MT,FALSE,2023,182,13.36,42.8,0.458,13625.03177
+5107875,Sapezal,resto_mt,Demais MT,FALSE,2024,677,49.69,119.8,0.845,13625.03177
 5107883,Serra Nova Dourada,resto_mt,Demais MT,FALSE,2003,68,45.48,,,1495.2963
 5107883,Serra Nova Dourada,resto_mt,Demais MT,FALSE,2004,210,140.44,,,1495.2963
 5107883,Serra Nova Dourada,resto_mt,Demais MT,FALSE,2005,124,82.93,,,1495.2963
@@ -2721,8 +2747,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107909,Sinop,resto_mt,Demais MT,FALSE,2020,112,28.32,,,3954.62188
 5107909,Sinop,resto_mt,Demais MT,FALSE,2021,85,21.49,,,3954.62188
 5107909,Sinop,resto_mt,Demais MT,FALSE,2022,102,25.79,,,3954.62188
-5107909,Sinop,resto_mt,Demais MT,FALSE,2023,62,15.68,78.9,-75.282,3954.62188
-5107909,Sinop,resto_mt,Demais MT,FALSE,2024,80,20.23,41.9,-111.98,3954.62188
+5107909,Sinop,resto_mt,Demais MT,FALSE,2023,62,15.68,78.9,0.123,3954.62188
+5107909,Sinop,resto_mt,Demais MT,FALSE,2024,80,20.23,41.9,0.459,3954.62188
 5107925,Sorriso,resto_mt,Demais MT,FALSE,2003,1223,130.7,,,9357.313549999999
 5107925,Sorriso,resto_mt,Demais MT,FALSE,2004,1055,112.75,,,9357.313549999999
 5107925,Sorriso,resto_mt,Demais MT,FALSE,2005,375,40.08,,,9357.313549999999
@@ -2788,7 +2814,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2021,297,25.77,,,11526.2533
 5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2022,516,44.77,,,11526.2533
 5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2023,261,22.64,59.1,0.71,11526.2533
-5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2024,1013,87.89,101.7,-0.102,11526.2533
+5107958,Tangará da Serra,resto_mt,Demais MT,FALSE,2024,1013,87.89,101.7,0.89,11526.2533
 5108006,Tapurah,resto_mt,Demais MT,FALSE,2003,882,196.55,,,4487.5046999999995
 5108006,Tapurah,resto_mt,Demais MT,FALSE,2004,1413,314.87,,,4487.5046999999995
 5108006,Tapurah,resto_mt,Demais MT,FALSE,2005,599,133.48,,,4487.5046999999995
@@ -2876,7 +2902,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5108204,Torixoréu,resto_mt,Demais MT,FALSE,2021,17,7.08,,,2399.77922
 5108204,Torixoréu,resto_mt,Demais MT,FALSE,2022,28,11.67,,,2399.77922
 5108204,Torixoréu,resto_mt,Demais MT,FALSE,2023,66,27.5,40.7,0.696,2399.77922
-5108204,Torixoréu,resto_mt,Demais MT,FALSE,2024,17,7.08,41.1,-58.391,2399.77922
+5108204,Torixoréu,resto_mt,Demais MT,FALSE,2024,17,7.08,41.1,0.397,2399.77922
 5108303,União do Sul,resto_mt,Demais MT,FALSE,2003,316,68.9,,,4586.31652
 5108303,União do Sul,resto_mt,Demais MT,FALSE,2004,867,189.04,,,4586.31652
 5108303,União do Sul,resto_mt,Demais MT,FALSE,2005,541,117.96,,,4586.31652
@@ -2941,8 +2967,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2020,49,51.97,,,942.88829
 5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2021,33,35,,,942.88829
 5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2022,28,29.7,,,942.88829
-5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2023,58,61.51,35.1,-147.186,942.88829
-5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2024,80,84.85,63.3,-61.52,942.88829
+5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2023,58,61.51,35.1,0.955,942.88829
+5108402,Várzea Grande,polo_metropolitano,Polo Metropolitano,FALSE,2024,80,84.85,63.3,0.978,942.88829
 5108501,Vera,resto_mt,Demais MT,FALSE,2003,1329,449.82,,,2954.5132
 5108501,Vera,resto_mt,Demais MT,FALSE,2004,1403,474.87,,,2954.5132
 5108501,Vera,resto_mt,Demais MT,FALSE,2005,437,147.91,,,2954.5132
@@ -2986,7 +3012,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5108600,Vila Rica,resto_mt,Demais MT,FALSE,2021,117,15.7,,,7453.68615
 5108600,Vila Rica,resto_mt,Demais MT,FALSE,2022,180,24.15,,,7453.68615
 5108600,Vila Rica,resto_mt,Demais MT,FALSE,2023,121,16.23,49.4,0.521,7453.68615
-5108600,Vila Rica,resto_mt,Demais MT,FALSE,2024,305,40.92,73.9,-2.415,7453.68615
+5108600,Vila Rica,resto_mt,Demais MT,FALSE,2024,305,40.92,73.9,0.863,7453.68615
 5108808,Nova Guarita,resto_mt,Demais MT,FALSE,2003,82,76.38,,,1073.57631
 5108808,Nova Guarita,resto_mt,Demais MT,FALSE,2004,117,108.98,,,1073.57631
 5108808,Nova Guarita,resto_mt,Demais MT,FALSE,2005,48,44.71,,,1073.57631
@@ -3051,8 +3077,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,n_focos,densidade_focos
 5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2020,774,67,,,11552.6838
 5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2021,399,34.54,,,11552.6838
 5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2022,774,67,,,11552.6838
-5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2023,923,79.89,85,-4.187,11552.6838
-5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2024,1098,95.04,78.9,-1.16,11552.6838
+5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2023,923,79.89,85,0.473,11552.6838
+5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2024,1098,95.04,78.9,0.661,11552.6838
 5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2003,1010,192.45,,,5248.0563
 5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2004,1019,194.17,,,5248.0563
 5108956,Nova Monte Verde,resto_mt,Demais MT,FALSE,2005,946,180.26,,,5248.0563

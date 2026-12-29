@@ -1,0 +1,142 @@
+id_municipio,municipio,ano,backhaul_fibra,backhaul_prestadoras_n,backhaul_meio
+5100102,Acorizal,2025,sim,4,Fibra
+5100201,Água Boa,2025,sim,2,Fibra
+5100250,Alta Floresta,2025,sim,2,Fibra
+5100300,Alto Araguaia,2025,sim,8,Fibra
+5100359,Alto Boa Vista,2025,sim,2,Fibra
+5100409,Alto Garças,2025,sim,7,Fibra
+5100508,Alto Paraguai,2025,sim,2,Fibra
+5100607,Alto Taquari,2025,sim,3,Fibra
+5100805,Apiacás,2025,nao,0,Sem backhaul declarado
+5101001,Araguaiana,2025,sim,1,Fibra
+5101209,Araguainha,2025,nao,0,Sem backhaul declarado
+5101258,Araputanga,2025,sim,5,Fibra
+5101308,Arenápolis,2025,sim,2,Fibra
+5101407,Aripuanã,2025,sim,1,Fibra
+5101605,Barão de Melgaço,2025,nao,0,Somente rádio ou cabo metálico
+5101704,Barra do Bugres,2025,sim,7,Fibra
+5101803,Barra do Garças,2025,sim,6,Fibra
+5101852,Bom Jesus do Araguaia,2025,sim,3,Fibra
+5101902,Brasnorte,2025,sim,1,Fibra
+5102504,Cáceres,2025,sim,4,Fibra
+5102603,Campinápolis,2025,sim,1,Fibra
+5102637,Campo Novo do Parecis,2025,sim,1,Fibra
+5102678,Campo Verde,2025,sim,5,Fibra
+5102686,Campos de Júlio,2025,sim,2,Fibra
+5102694,Canabrava do Norte,2025,sim,2,Fibra
+5102702,Canarana,2025,sim,2,Fibra
+5102793,Carlinda,2025,sim,2,Fibra
+5102850,Castanheira,2025,sim,1,Fibra
+5103007,Chapada dos Guimarães,2025,sim,4,Fibra
+5103056,Cláudia,2025,sim,2,Fibra
+5103106,Cocalinho,2025,sim,1,Fibra
+5103205,Colíder,2025,sim,3,Fibra
+5103254,Colniza,2025,sim,1,Fibra
+5103304,Comodoro,2025,sim,3,Fibra
+5103353,Confresa,2025,sim,4,Fibra
+5103361,Conquista D'Oeste,2025,sim,1,Fibra
+5103379,Cotriguaçu,2025,nao,0,Sem backhaul declarado
+5103403,Cuiabá,2025,sim,14,Fibra
+5103437,Curvelândia,2025,sim,2,Fibra
+5103452,Denise,2025,sim,2,Fibra
+5103502,Diamantino,2025,sim,3,Fibra
+5103601,Dom Aquino,2025,sim,1,Fibra
+5103700,Feliz Natal,2025,sim,1,Fibra
+5103809,Figueirópolis D'Oeste,2025,sim,3,Fibra
+5103858,Gaúcha do Norte,2025,sim,1,Fibra
+5103908,General Carneiro,2025,sim,2,Fibra
+5103957,Glória D'Oeste,2025,sim,2,Fibra
+5104104,Guarantã do Norte,2025,sim,3,Fibra
+5104203,Guiratinga,2025,sim,1,Fibra
+5104500,Indiavaí,2025,sim,3,Fibra
+5104526,Ipiranga do Norte,2025,sim,3,Fibra
+5104542,Itanhangá,2025,sim,2,Fibra
+5104559,Itaúba,2025,sim,5,Fibra
+5104609,Itiquira,2025,sim,4,Fibra
+5104807,Jaciara,2025,sim,10,Fibra
+5104906,Jangada,2025,sim,5,Fibra
+5105002,Jauru,2025,sim,4,Fibra
+5105101,Juara,2025,sim,1,Fibra
+5105150,Juína,2025,sim,1,Fibra
+5105176,Juruena,2025,sim,2,Fibra
+5105200,Juscimeira,2025,sim,7,Fibra
+5105234,Lambari D'Oeste,2025,sim,1,Fibra
+5105259,Lucas do Rio Verde,2025,sim,5,Fibra
+5105309,Luciara,2025,nao,0,Sem backhaul declarado
+5105507,Vila Bela da Santíssima Trindade,2025,sim,1,Fibra
+5105580,Marcelândia,2025,sim,1,Fibra
+5105606,Matupá,2025,sim,5,Fibra
+5105622,Mirassol D'Oeste,2025,sim,4,Fibra
+5105903,Nobres,2025,sim,4,Fibra
+5106000,Nortelândia,2025,sim,2,Fibra
+5106109,Nossa Senhora do Livramento,2025,sim,4,Fibra
+5106158,Nova Bandeirantes,2025,sim,1,Fibra
+5106174,Nova Nazaré,2025,sim,1,Fibra
+5106182,Nova Lacerda,2025,sim,2,Fibra
+5106190,Nova Santa Helena,2025,sim,4,Fibra
+5106208,Nova Brasilândia,2025,sim,1,Fibra
+5106216,Nova Canaã do Norte,2025,sim,2,Fibra
+5106224,Nova Mutum,2025,sim,4,Fibra
+5106232,Nova Olímpia,2025,sim,2,Fibra
+5106240,Nova Ubiratã,2025,sim,2,Fibra
+5106257,Nova Xavantina,2025,sim,2,Fibra
+5106265,Novo Mundo,2025,sim,1,Fibra
+5106273,Novo Horizonte do Norte,2025,sim,1,Fibra
+5106281,Novo São Joaquim,2025,sim,2,Fibra
+5106299,Paranaíta,2025,sim,1,Fibra
+5106307,Paranatinga,2025,sim,3,Fibra
+5106315,Novo Santo Antônio,2025,sim,1,Fibra
+5106372,Pedra Preta,2025,sim,5,Fibra
+5106422,Peixoto de Azevedo,2025,sim,5,Fibra
+5106455,Planalto da Serra,2025,sim,1,Fibra
+5106505,Poconé,2025,sim,3,Fibra
+5106653,Pontal do Araguaia,2025,sim,2,Fibra
+5106703,Ponte Branca,2025,nao,0,Sem backhaul declarado
+5106752,Pontes e Lacerda,2025,sim,4,Fibra
+5106778,Porto Alegre do Norte,2025,sim,3,Fibra
+5106802,Porto dos Gaúchos,2025,sim,1,Fibra
+5106828,Porto Esperidião,2025,sim,1,Fibra
+5106851,Porto Estrela,2025,sim,1,Fibra
+5107008,Poxoréu,2025,sim,4,Fibra
+5107040,Primavera do Leste,2025,sim,3,Fibra
+5107065,Querência,2025,sim,2,Fibra
+5107107,São José dos Quatro Marcos,2025,sim,4,Fibra
+5107156,Reserva do Cabaçal,2025,sim,3,Fibra
+5107180,Ribeirão Cascalheira,2025,sim,3,Fibra
+5107198,Ribeirãozinho,2025,sim,3,Fibra
+5107206,Rio Branco,2025,sim,1,Fibra
+5107248,Santa Carmem,2025,nao,0,Somente rádio ou cabo metálico
+5107263,Santo Afonso,2025,nao,0,Somente rádio ou cabo metálico
+5107297,São José do Povo,2025,nao,0,Somente rádio ou cabo metálico
+5107305,São José do Rio Claro,2025,nao,0,Somente rádio ou cabo metálico
+5107354,São José do Xingu,2025,sim,2,Fibra
+5107404,São Pedro da Cipa,2025,sim,2,Fibra
+5107578,Rondolândia,2025,nao,0,Sem backhaul declarado
+5107602,Rondonópolis,2025,sim,12,Fibra
+5107701,Rosário Oeste,2025,sim,2,Fibra
+5107743,Santa Cruz do Xingu,2025,sim,1,Fibra
+5107750,Salto do Céu,2025,nao,0,Somente rádio ou cabo metálico
+5107768,Santa Rita do Trivelato,2025,sim,2,Fibra
+5107776,Santa Terezinha,2025,nao,0,Somente rádio ou cabo metálico
+5107792,Santo Antônio do Leste,2025,sim,1,Fibra
+5107800,Santo Antônio do Leverger,2025,sim,2,Fibra
+5107859,São Félix do Araguaia,2025,sim,2,Fibra
+5107875,Sapezal,2025,sim,2,Fibra
+5107883,Serra Nova Dourada,2025,sim,2,Fibra
+5107909,Sinop,2025,sim,7,Fibra
+5107925,Sorriso,2025,sim,4,Fibra
+5107941,Tabaporã,2025,sim,1,Fibra
+5107958,Tangará da Serra,2025,sim,4,Fibra
+5108006,Tapurah,2025,sim,2,Fibra
+5108055,Terra Nova do Norte,2025,sim,3,Fibra
+5108105,Tesouro,2025,nao,0,Somente rádio ou cabo metálico
+5108204,Torixoréu,2025,sim,2,Fibra
+5108303,União do Sul,2025,nao,0,Sem backhaul declarado
+5108352,Vale de São Domingos,2025,nao,0,Somente rádio ou cabo metálico
+5108402,Várzea Grande,2025,sim,7,Fibra
+5108501,Vera,2025,sim,1,Fibra
+5108600,Vila Rica,2025,sim,2,Fibra
+5108808,Nova Guarita,2025,sim,1,Fibra
+5108857,Nova Marilândia,2025,sim,1,Fibra
+5108907,Nova Maringá,2025,nao,0,Somente rádio ou cabo metálico
+5108956,Nova Monte Verde,2025,sim,1,Fibra

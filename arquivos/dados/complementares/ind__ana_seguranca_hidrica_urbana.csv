@@ -1,0 +1,142 @@
+id_municipio,municipio,ano,ish_urbano_classe,manancial_tipo,manancial_vulneravel,sistema_produtor_avaliacao,cobertura_rede_classe,plano_acao_agua
+5100102,Acorizal,2021,Média,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5100201,Água Boa,2021,Alta,Preponderantemente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5100250,Alta Floresta,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5100300,Alto Araguaia,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5100359,Alto Boa Vista,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5100409,Alto Garças,2021,Média,Preponderantemente Superficial,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5100508,Alto Paraguai,2021,Média,Preponderantemente Superficial,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5100607,Alto Taquari,2021,Baixa,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura < 50%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5100805,Apiacás,2021,Média,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Ampliação do sistema,70 ≥ Índice de Cobertura > 90%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5101001,Araguaiana,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5101209,Araguainha,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5101258,Araputanga,2021,Alta,Preponderantemente Superficial,Manancial Não Vulnerável,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5101308,Arenápolis,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5101407,Aripuanã,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5101605,Barão de Melgaço,2021,Média,Preponderantemente Superficial,Manancial Não Vulnerável,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5101704,Barra do Bugres,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5101803,Barra do Garças,2021,Alta,Preponderantemente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5101852,Bom Jesus do Araguaia,2021,Baixa,Não Possui Sistema de Abastecimento,Não possui sistema produtor,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Novo Manancial
+5101902,Brasnorte,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5102504,Cáceres,2021,Média,Preponderantemente Superficial,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5102603,Campinápolis,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5102637,Campo Novo do Parecis,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5102678,Campo Verde,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5102686,Campos de Júlio,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5102694,Canabrava do Norte,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5102702,Canarana,2021,Alta,Preponderantemente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5102793,Carlinda,2021,Alta,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5102850,Castanheira,2021,Média,Exclusivamente Superficial,Manancial com Média Vulnerabilidade,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Novo Manancial
+5103007,Chapada dos Guimarães,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5103056,Cláudia,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5103106,Cocalinho,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,50 ≥ Índice de Cobertura > 70%,Medida de Gestão
+5103205,Colíder,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5103254,Colniza,2021,Baixa,Preponderantemente Superficial,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura < 50%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5103304,Comodoro,2021,Média,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5103353,Confresa,2021,Máxima,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5103361,Conquista D'Oeste,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5103379,Cotriguaçu,2021,Baixa,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Ampliação do sistema,Índice de Cobertura < 50%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5103403,Cuiabá,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5103437,Curvelândia,2021,Média,Preponderantemente Superficial,Manancial Não Vulnerável,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5103452,Denise,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5103502,Diamantino,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5103601,Dom Aquino,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,70 ≥ Índice de Cobertura > 90%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5103700,Feliz Natal,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5103809,Figueirópolis D'Oeste,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5103858,Gaúcha do Norte,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5103908,General Carneiro,2021,Alta,Preponderantemente Superficial,Manancial Não Vulnerável,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5103957,Glória D'Oeste,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5104104,Guarantã do Norte,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5104203,Guiratinga,2021,Alta,Preponderantemente Superficial,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5104500,Indiavaí,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5104526,Ipiranga do Norte,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5104542,Itanhangá,2021,Baixa,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura < 50%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5104559,Itaúba,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5104609,Itiquira,2021,Máxima,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5104807,Jaciara,2021,Média,Preponderantemente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5104906,Jangada,2021,Alta,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5105002,Jauru,2021,Alta,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5105101,Juara,2021,Média,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5105150,Juína,2021,Baixa,Exclusivamente Superficial,Manancial com Média Vulnerabilidade,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Novo Manancial
+5105176,Juruena,2021,Média,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5105200,Juscimeira,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5105234,Lambari D'Oeste,2021,Média,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5105259,Lucas do Rio Verde,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5105309,Luciara,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5105507,Vila Bela da Santíssima Trindade,2021,Alta,Preponderantemente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5105580,Marcelândia,2021,Alta,Preponderantemente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5105606,Matupá,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5105622,Mirassol D'Oeste,2021,Alta,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5105903,Nobres,2021,Baixa,Exclusivamente Superficial,Manancial com Média Vulnerabilidade,Satisfatório,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Novo Manancial
+5106000,Nortelândia,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106109,Nossa Senhora do Livramento,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5106158,Nova Bandeirantes,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,50 ≥ Índice de Cobertura > 70%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5106174,Nova Nazaré,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,70 ≥ Índice de Cobertura > 90%,Medida de Gestão
+5106182,Nova Lacerda,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5106190,Nova Santa Helena,2021,Alta,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106208,Nova Brasilândia,2021,Máxima,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106216,Nova Canaã do Norte,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106224,Nova Mutum,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106232,Nova Olímpia,2021,Média,Exclusivamente Superficial,Manancial com Média Vulnerabilidade,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Novo Manancial
+5106240,Nova Ubiratã,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5106257,Nova Xavantina,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106265,Novo Mundo,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5106273,Novo Horizonte do Norte,2021,Média,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Satisfatório,50 ≥ Índice de Cobertura > 70%,Medida de Gestão
+5106281,Novo São Joaquim,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5106299,Paranaíta,2021,Alta,Preponderantemente Superficial,Manancial Não Vulnerável,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5106307,Paranatinga,2021,Média,Preponderantemente Superficial,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5106315,Novo Santo Antônio,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5106372,Pedra Preta,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106422,Peixoto de Azevedo,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106455,Planalto da Serra,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5106505,Poconé,2021,Alta,Preponderantemente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5106653,Pontal do Araguaia,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106703,Ponte Branca,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,70 ≥ Índice de Cobertura > 90%,Medida de Gestão
+5106752,Pontes e Lacerda,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5106778,Porto Alegre do Norte,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106802,Porto dos Gaúchos,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106828,Porto Esperidião,2021,Máxima,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5106851,Porto Estrela,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5107008,Poxoréu,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5107040,Primavera do Leste,2021,Alta,Preponderantemente Superficial,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5107065,Querência,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107107,São José dos Quatro Marcos,2021,Alta,Preponderantemente Superficial,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107156,Reserva do Cabaçal,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5107180,Ribeirão Cascalheira,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107198,Ribeirãozinho,2021,Máxima,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107206,Rio Branco,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107248,Santa Carmem,2021,Máxima,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107263,Santo Afonso,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107297,São José do Povo,2021,Máxima,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5107305,São José do Rio Claro,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107354,São José do Xingu,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107404,São Pedro da Cipa,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107578,Rondolândia,2021,Alta,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5107602,Rondonópolis,2021,Média,Preponderantemente Superficial,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5107701,Rosário Oeste,2021,Máxima,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107743,Santa Cruz do Xingu,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,70 ≥ Índice de Cobertura > 90%,Medida de Gestão
+5107750,Salto do Céu,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107768,Santa Rita do Trivelato,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5107776,Santa Terezinha,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5107792,Santo Antônio do Leste,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,70 ≥ Índice de Cobertura > 90%,Medida de Gestão
+5107800,Santo Antônio do Leverger,2021,Média,Preponderantemente Superficial,Manancial Não Vulnerável,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5107859,São Félix do Araguaia,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5107875,Sapezal,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5107883,Serra Nova Dourada,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5107909,Sinop,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5107925,Sorriso,2021,Máxima,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5107941,Tabaporã,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5107958,Tangará da Serra,2021,Alta,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5108006,Tapurah,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5108055,Terra Nova do Norte,2021,Máxima,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5108105,Tesouro,2021,Média,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,90 ≥ Índice de Cobertura > 97%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5108204,Torixoréu,2021,Média,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5108303,União do Sul,2021,Máxima,Exclusivamente Subterrânea,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5108352,Vale de São Domingos,2021,Máxima,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5108402,Várzea Grande,2021,Média,Exclusivamente Superficial,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5108501,Vera,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura ≥ 97% (Pleno),Infraestrutura Recomendada
+5108600,Vila Rica,2021,Baixa,Preponderantemente Superficial,Manancial Não Vulnerável,Ampliação do sistema,Índice de Cobertura < 50%,Infraestrutura que Requer Estudo de Alternativas - Ampliação do Sistema
+5108808,Nova Guarita,2021,Máxima,Exclusivamente Superficial,Manancial Não Vulnerável,Satisfatório,90 ≥ Índice de Cobertura > 97%,Medida de Gestão
+5108857,Nova Marilândia,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5108907,Nova Maringá,2021,Alta,Exclusivamente Subterrânea,Manancial Não Vulnerável,Adequação do sistema,Índice de Cobertura ≥ 97% (Pleno),Medida de Gestão
+5108956,Nova Monte Verde,2021,Média,Exclusivamente Superficial,Manancial com Baixa Vulnerabilidade,Adequação do sistema,Índice de Cobertura < 50%,Medida de Gestão

@@ -25,18 +25,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2023,12.2
 5105200,Juscimeira,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2024,17.81
 5105200,Juscimeira,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2025,15.75
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2013,44162802.13
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2014,41188161.78
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2015,46672232.07
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2016,24970398.02
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2017,29776620.92
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2018,31807730.53
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2019,20964285.76
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2020,35850970.62
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2021,45587095.09
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2022,40104898.34
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2023,52602281.42
-5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2024,52405175.95
+5105200,Juscimeira,D1,agricultura_familiar,Estabelecimentos da agricultura familiar,% dos estabelecimentos,2017,78.91
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2002,26.09
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2003,267.62
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2004,815.68
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2005,180.93
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2006,213.36
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2007,71.07
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2008,2078.97
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2009,88.78
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2010,121.1
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2011,264.98
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2012,82.04
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2013,198.16
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2014,62.58
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2015,137.55
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2016,30.99
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2017,108.08
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2018,477.13
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2019,7.74
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2020,1328.16
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2021,1753.19
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2022,261.22
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2023,1615.05
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2024,0
+5105200,Juscimeira,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2025,0
+5105200,Juscimeira,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2022,7937.56
+5105200,Juscimeira,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2023,10644.52
+5105200,Juscimeira,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2024,4930.74
+5105200,Juscimeira,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2025,17559.49
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2013,44162802.13
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2014,41188161.78
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2015,46672232.07
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2016,24970398.02
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2017,29776620.92
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2018,31807730.53
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2019,20964285.76
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2020,35850970.62
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2021,45587095.09
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2022,40104898.34
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2023,52602281.42
+5105200,Juscimeira,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2024,52405175.95
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2013,74617687.54
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2014,149425706.3
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2015,77339543.81
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2016,45398887.79
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2017,50029905.99
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2018,68333467.83
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2019,82956715.14
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2020,103924680.35
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2021,206499601.09
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2022,161245577.72
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2023,212999542.16
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2024,134717059.36
+5105200,Juscimeira,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2025,118038260.11
 5105200,Juscimeira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2000,522
 5105200,Juscimeira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2001,593
 5105200,Juscimeira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2002,780
@@ -62,24 +104,25 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2022,1742
 5105200,Juscimeira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2023,1880
 5105200,Juscimeira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2024,2011
+5105200,Juscimeira,D1,empregos_formais,Empregos formais,vínculos em 31/12,2025,2092
 5105200,Juscimeira,D1,empresas_ativas,Empresas ativas (CNPJ),estabelecimentos ativos,2026,1054
 5105200,Juscimeira,D1,empresas_ativas_por_1000_hab,Empresas ativas por mil habitantes,por 1.000 hab.,2026,90.7
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2006,14.9
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2007,14.45
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2008,18.57
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2009,16.85
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2010,18.55
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2011,19.59
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2012,19.5
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2013,18.66
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2014,16.82
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2015,17.38
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2016,17.48
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2017,16.04
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2018,16.94
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,16.58
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,18.43
-5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,17.26
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2006,14.9
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2007,14.45
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2008,18.57
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2009,16.85
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2010,18.55
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2011,19.59
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2012,19.5
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2013,18.66
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2014,16.82
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2015,17.38
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2016,17.48
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2017,16.04
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2018,16.94
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2019,16.58
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2020,18.43
+5105200,Juscimeira,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2021,17.26
 5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1985,1.1694
 5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1986,1.1726
 5105200,Juscimeira,D1,lavoura_pct,Lavoura (% do território),%,1987,1.5749
@@ -175,22 +218,23 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2023,0
 5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2024,0
 5105200,Juscimeira,D1,mineracao_km2,Área de mineração,km²,2025,0
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2006,192
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2007,171
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2008,226
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2009,205
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2010,212
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2011,223
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2012,221
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2013,210
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2014,188
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2015,193
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2016,193
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2017,176
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2018,191
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2019,186
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2020,206
-5105200,Juscimeira,D1,numero_empresas,Empresas formais,empresas,2021,192
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2006,192
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2007,171
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2008,226
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2009,205
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2010,212
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2011,223
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2012,221
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2013,210
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2014,188
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2015,193
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2016,193
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2017,176
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2018,191
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2019,186
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2020,206
+5105200,Juscimeira,D1,numero_empresas,Empresas e outras organizações formais,organizações,2021,192
+5105200,Juscimeira,D1,orientacao_tecnica,Estabelecimentos com orientação técnica,% dos estabelecimentos,2017,18.91
 5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,18.4619
 5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,18.5021
 5105200,Juscimeira,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,15.1208
@@ -277,6 +321,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D1,perc_superior,Empregados formais com ensino superior,%,2022,18.886337543054
 5105200,Juscimeira,D1,perc_superior,Empregados formais com ensino superior,%,2023,21.6489361702128
 5105200,Juscimeira,D1,perc_superior,Empregados formais com ensino superior,%,2024,22.2277473893585
+5105200,Juscimeira,D1,perc_superior,Empregados formais com ensino superior,%,2025,22.7055449331
 5105200,Juscimeira,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2002,64.7
 5105200,Juscimeira,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2003,63.2
 5105200,Juscimeira,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2004,66.4
@@ -343,6 +388,19 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2021,56466.06
 5105200,Juscimeira,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2022,52907.56
 5105200,Juscimeira,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2023,50321.7
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2013,16.2
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2014,7.37
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2015,12.4
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2016,17.42
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2017,14.94
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2018,13.54
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2019,10.09
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2020,6.36
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2021,5.87
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2022,5.64
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2023,6.78
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2024,6.82
+5105200,Juscimeira,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2025,8.14
 5105200,Juscimeira,D1,rebanho_bovino,Rebanho bovino,cabeças,2000,152347
 5105200,Juscimeira,D1,rebanho_bovino,Rebanho bovino,cabeças,2001,137160
 5105200,Juscimeira,D1,rebanho_bovino,Rebanho bovino,cabeças,2002,164598
@@ -368,48 +426,53 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D1,rebanho_bovino,Rebanho bovino,cabeças,2022,186920
 5105200,Juscimeira,D1,rebanho_bovino,Rebanho bovino,cabeças,2023,199668
 5105200,Juscimeira,D1,rebanho_bovino,Rebanho bovino,cabeças,2024,178540
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2002,1472.98
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2003,1640.98
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2004,1784.38
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2005,1853.71
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2006,2437.79
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2007,2357.81
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2008,2110.85
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2009,2417.26
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2010,2522.66
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2011,2546.59
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2012,2480.9
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2013,2636.45
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2014,2753.48
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2015,2720.38
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2016,2736.65
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2017,3005.92
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2018,2904.5
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2019,2944.62
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2020,3014.47
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2021,2814.02
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2022,3350.6
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2023,3030.31
-5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2024,3151.94
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2007,164
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2008,-135
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2009,-46
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2010,29
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2011,26
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2012,-8
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2013,-59
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2014,-66
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2015,-19
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2016,-66
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2017,30
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2018,-20
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2019,287
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2020,61
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2021,192
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2022,40
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2023,156
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2024,41
-5105200,Juscimeira,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2025,62
+5105200,Juscimeira,D1,rebanho_bovino,Rebanho bovino,cabeças,2025,166317
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2000,1453.04
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2001,1490.08
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2002,1478.68
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2003,1640.98
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2004,1784.38
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2005,1862.15
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2006,2444.44
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2007,2378.95
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2008,2124.24
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2009,2436.73
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2010,2552.46
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2011,2561.94
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2012,2524.71
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2013,2682.25
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2014,2820.16
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2015,2777.85
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2016,2799.93
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2017,3062.63
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2018,2941.64
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2019,3105.32
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2020,3161.57
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2021,2904.5
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2022,3250.55
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2023,3281.68
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2024,3396.88
+5105200,Juscimeira,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2025,3440.72
+5105200,Juscimeira,D1,rend_trabalho,Rendimento médio do trabalho,R$ de dezembro de 2024 por mês,2022,2544.48
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2007,164
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2008,-135
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2009,-46
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2010,29
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2011,26
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2012,-8
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2013,-59
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2014,-66
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2015,-19
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2016,-66
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2017,30
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2018,-20
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2019,287
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2020,61
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2021,192
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2022,40
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2023,156
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2024,41
+5105200,Juscimeira,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2025,93
 5105200,Juscimeira,D1,sh_adespss_va,Participação da administração pública no VAB,%,2002,25.24
 5105200,Juscimeira,D1,sh_adespss_va,Participação da administração pública no VAB,%,2003,20.4
 5105200,Juscimeira,D1,sh_adespss_va,Participação da administração pública no VAB,%,2004,17.9
@@ -491,32 +554,40 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D1,sh_serv_va,Participação dos serviços no VAB,%,2019,23.41
 5105200,Juscimeira,D1,sh_serv_va,Participação dos serviços no VAB,%,2020,19.34
 5105200,Juscimeira,D1,sh_serv_va,Participação dos serviços no VAB,%,2021,15.29
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,276946.24
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,428426.02
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,667883.18
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,394299.92
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,332548.69
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,441102.88
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,507129.78
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,554609.88
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,347775.41
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,554207.93
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,605406.31
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,617113.79
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,602985.71
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,550408.21
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,522056.59
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,431221.76
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,541447.9
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,574392.87
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,730723.7
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,1130385
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,1142246.36
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,765201.09
-5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,760895
-5105200,Juscimeira,D2,area_protegida_total_ha,Área protegida (UC + TI),hectares,2019,21.3429581219181
+5105200,Juscimeira,D1,trabalho_sem_registro,Trabalho sem registro,% dos ocupados,2022,34.55
+5105200,Juscimeira,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2022,0.2228
+5105200,Juscimeira,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2023,0.2439
+5105200,Juscimeira,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2024,0.2501
+5105200,Juscimeira,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2025,0.2797
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2000,112304.67
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2001,113098.69
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,145872.16
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,220730
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,341201.31
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,203836.12
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,172114.5
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,228053.58
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,260098.76
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,283502.52
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,180446.41
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,284368.1
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,318631.23
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,319046.29
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,313080.93
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,285496.99
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,270350.19
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,223047.3
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,280167.58
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,296050.63
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,373962.57
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,576404.09
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,577938.06
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,386377.09
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,386340
+5105200,Juscimeira,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2025,417227.53
+5105200,Juscimeira,D2,area_protegida_total_ha,Área protegida (UC e TI),hectares,2026,43.79
+5105200,Juscimeira,D2,assentamentos,Projetos de assentamento,projetos,2026,4
 5105200,Juscimeira,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2017,38
-5105200,Juscimeira,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2019,28
 5105200,Juscimeira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2017,4
 5105200,Juscimeira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2018,1
 5105200,Juscimeira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2019,2
@@ -526,84 +597,165 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2023,8
 5105200,Juscimeira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2024,8
 5105200,Juscimeira,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2025,6
-5105200,Juscimeira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2017,211
-5105200,Juscimeira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2020,381
-5105200,Juscimeira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2021,88
-5105200,Juscimeira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2022,160
-5105200,Juscimeira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2023,64
-5105200,Juscimeira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2024,192
-5105200,Juscimeira,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2025,972
-5105200,Juscimeira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2017,19.23
-5105200,Juscimeira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2018,0
-5105200,Juscimeira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2019,0
-5105200,Juscimeira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2020,34.09
-5105200,Juscimeira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2021,7.91
-5105200,Juscimeira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2022,13.94
-5105200,Juscimeira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2023,5.57
-5105200,Juscimeira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2024,16.52
-5105200,Juscimeira,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2025,83.63
-5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações,países,2005,2
-5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações,países,2006,2
-5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações,países,2007,1
-5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações,países,2023,1
-5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações,países,2024,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2002,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2003,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2004,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2005,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2006,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2007,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2008,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2009,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2010,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2011,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2012,0
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2013,282407
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2014,1654562
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2015,1875126
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2016,6415106
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2017,956502
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2018,3675248
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2019,4263644
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2020,2739969
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2021,8116675
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2022,2249092
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2023,3974904
-5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2024,6748000
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2002,2362893
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2003,2495812
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2004,2129463
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2005,2173769
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2006,2961651
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2007,2920768
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2008,2657277
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2009,2448778
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2010,1878062
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2011,1441328
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2012,1017913
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2013,7779191
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2014,10242191
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2015,9881743
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2016,7089061
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2017,1752624
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2018,4403034
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2019,4978931
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2020,3415769
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2021,8593179
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2022,2659796
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2023,7603026
-5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2024,11785000
-5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2005,396771
-5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2006,505814
-5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2007,6376
-5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2023,1316
-5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2024,0
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2013,7250
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2014,7613
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2015,6166
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2016,6259
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2017,5515
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2018,5529
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2019,5478
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2020,5617
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2021,5150
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2022,4500
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2023,2872
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2024,2433
+5105200,Juscimeira,D2,leite_mil_l,Produção de leite,mil litros,2025,2445
+5105200,Juscimeira,D2,leitos_hospedagem,Leitos em meios de hospedagem,leitos,2026,318
+5105200,Juscimeira,D2,leitos_hospedagem_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2026,27.11
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2013,1250
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2014,1300
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2015,1150
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2016,1035
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2017,1012
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2018,908
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2019,1200
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2020,1300
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2021,1300
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2022,0
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2023,1125
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2024,1450
+5105200,Juscimeira,D2,mel_kg,Produção de mel de abelha,kg,2025,1950
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2000,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2001,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2002,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2003,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2004,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2005,2
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2006,2
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2007,1
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2008,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2009,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2010,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2011,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2012,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2013,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2014,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2015,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2016,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2017,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2018,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2019,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2020,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2021,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2022,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2023,1
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2024,0
+5105200,Juscimeira,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2025,0
+5105200,Juscimeira,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2022,7.49
+5105200,Juscimeira,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2023,9.06
+5105200,Juscimeira,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2024,8.26
+5105200,Juscimeira,D2,organicos,Produtores orgânicos cadastrados,produtores,2026,0
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2013,26670
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2014,164983
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2015,169356
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2016,477560
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2017,95763
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2018,454842
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2019,421000
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2020,268497
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2021,533980
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2022,192000
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2023,390290
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2024,743538
+5105200,Juscimeira,D2,peixes_kg,Produção de peixes de cultivo,kg,2025,1479189
+5105200,Juscimeira,D2,pescadores_1000,Pescadores com registro,por 1.000 hab.,2025,2.753
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2013,282407
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2014,1654562
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2015,1875126
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2016,6415106
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2017,956502
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2018,3675248
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2019,4263644
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2020,2739969
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2021,8116675
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2022,2249092
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2023,3974904
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2024,6748000
+5105200,Juscimeira,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2025,15521017
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2013,7779191
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2014,10242191
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2015,9881743
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2016,7089061
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2017,1752624
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2018,4403034
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2019,4978931
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2020,3415769
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2021,8593179
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2022,2659796
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2023,7603026
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2024,11785000
+5105200,Juscimeira,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2025,16469064
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2000,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2001,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2002,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2003,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2004,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2005,396771
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2006,505814
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2007,6376
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2008,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2009,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2010,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2011,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2012,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2013,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2014,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2015,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2016,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2017,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2018,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2019,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2020,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2021,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2022,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2023,1316
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2024,0
+5105200,Juscimeira,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2025,0
 5105200,Juscimeira,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2017,284
-5105200,Juscimeira,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2019,284
+5105200,Juscimeira,D3,analfabetismo,Analfabetismo,% das pessoas de 15 anos ou mais,2022,11.2
+5105200,Juscimeira,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2023,16.33
+5105200,Juscimeira,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2024,15.16
+5105200,Juscimeira,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2025,14.09
 5105200,Juscimeira,D3,cagr_pop_2010_2025,Crescimento populacional 2010–2025,% ao ano,2025,0.11
+5105200,Juscimeira,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2022,100
+5105200,Juscimeira,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2023,100
+5105200,Juscimeira,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2024,100
+5105200,Juscimeira,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2025,100
+5105200,Juscimeira,D3,creche_0a3,Crianças de 0 a 3 anos na escola ou creche,%,2022,35.92
+5105200,Juscimeira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2018,208.74
+5105200,Juscimeira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2019,206.79
+5105200,Juscimeira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2020,296.33
+5105200,Juscimeira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2021,493.12
+5105200,Juscimeira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2022,426.47
+5105200,Juscimeira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2023,504.59
+5105200,Juscimeira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2024,886.08
+5105200,Juscimeira,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2025,886.16
+5105200,Juscimeira,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2010,51.43
+5105200,Juscimeira,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2022,89.27
+5105200,Juscimeira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2019,40
+5105200,Juscimeira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2020,40
+5105200,Juscimeira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2021,40
+5105200,Juscimeira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2022,35.71
+5105200,Juscimeira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2023,42.86
+5105200,Juscimeira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2024,45.45
+5105200,Juscimeira,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2025,60
 5105200,Juscimeira,D3,gini,Índice de Gini,índice 0–1,1991,0.61
 5105200,Juscimeira,D3,gini,Índice de Gini,índice 0–1,2000,0.6
 5105200,Juscimeira,D3,gini,Índice de Gini,índice 0–1,2010,0.43
+5105200,Juscimeira,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2019,29.88
+5105200,Juscimeira,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2022,26.64
+5105200,Juscimeira,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2025,28.8
+5105200,Juscimeira,D3,icsap,Internações por condições sensíveis à atenção primária,% das internações,2025,28.42
 5105200,Juscimeira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2005,3.6
 5105200,Juscimeira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2007,3.7
 5105200,Juscimeira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2009,4.1
@@ -614,6 +766,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2019,4.5
 5105200,Juscimeira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2021,4.8
 5105200,Juscimeira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2023,4.5
+5105200,Juscimeira,D3,ideb_finais,IDEB — anos finais,índice 0–10,2025,4.9
 5105200,Juscimeira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2005,3.5
 5105200,Juscimeira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2007,4
 5105200,Juscimeira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2009,4.9
@@ -624,14 +777,58 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2019,5.8
 5105200,Juscimeira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2021,6
 5105200,Juscimeira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2023,5.5
-5105200,Juscimeira,D3,idhm,IDHM,índice 0–1,1980,0.47
-5105200,Juscimeira,D3,idhm,IDHM,índice 0–1,1991,0.643
+5105200,Juscimeira,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2025,6.1
+5105200,Juscimeira,D3,idhm,IDHM,índice 0–1,1991,0.431
 5105200,Juscimeira,D3,idhm,IDHM,índice 0–1,2000,0.568
 5105200,Juscimeira,D3,idhm,IDHM,índice 0–1,2010,0.714
 5105200,Juscimeira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2010,1.14
 5105200,Juscimeira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2015,1.17
 5105200,Juscimeira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2020,2.77
 5105200,Juscimeira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2023,1.31
+5105200,Juscimeira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2024,1.29
+5105200,Juscimeira,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2025,1.29
+5105200,Juscimeira,D3,leitos_uti,Leitos de UTI,leitos,2015,0
+5105200,Juscimeira,D3,leitos_uti,Leitos de UTI,leitos,2020,0
+5105200,Juscimeira,D3,leitos_uti,Leitos de UTI,leitos,2023,0
+5105200,Juscimeira,D3,leitos_uti,Leitos de UTI,leitos,2024,0
+5105200,Juscimeira,D3,leitos_uti,Leitos de UTI,leitos,2025,0
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2000,29.63
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2001,30.82
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2002,37.27
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2003,28
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2004,22.29
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2005,30.32
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2006,21.58
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2007,18.71
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2008,22.37
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2009,25.62
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2010,20.41
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2011,23.6
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2012,23.64
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2013,19.86
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2014,20.5
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2015,17.48
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2016,13.04
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2017,16.15
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2018,13.24
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2019,14.29
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2020,15.49
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2021,14.42
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2022,13.16
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2023,20.39
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2024,20.37
+5105200,Juscimeira,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2025,12.73
+5105200,Juscimeira,D3,medicos_mil,Médicos,por 1.000 hab.,2015,0.36
+5105200,Juscimeira,D3,medicos_mil,Médicos,por 1.000 hab.,2020,0.54
+5105200,Juscimeira,D3,medicos_mil,Médicos,por 1.000 hab.,2023,0.35
+5105200,Juscimeira,D3,medicos_mil,Médicos,por 1.000 hab.,2024,0.6
+5105200,Juscimeira,D3,medicos_mil,Médicos,por 1.000 hab.,2025,0.43
+5105200,Juscimeira,D3,moradias_mcmv,"Moradias subsidiadas do Minha Casa, Minha Vida",por 1.000 domicílios,2026,8.55
+5105200,Juscimeira,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2019,263.1
+5105200,Juscimeira,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2022,210
+5105200,Juscimeira,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2025,266.4
+5105200,Juscimeira,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2022,14.8
+5105200,Juscimeira,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2025,28.8
 5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2013,8.1
 5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2014,7.78
 5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2015,7.25
@@ -640,35 +837,38 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2018,5.95
 5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2019,5.36
 5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2020,5.1
-5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,5.39
-5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,5.98
-5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,6.26
-5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,6.2
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,10.6661
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,12.0993
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,9.1563
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,14.6563
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,16.6641
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,13.8065
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,16.2123
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,16.6208
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,13.3657
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,17.8763
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,12.8741
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,13.1269
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,17.0138
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,10.4413
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,13.3606
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,10.1265
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,11.3781
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,11.7669
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,11.6307
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,12.7057
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,10.4218
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,12.6554
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,16.1967
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,11.3663
-5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,12.198
+5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,5.4
+5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,6.18
+5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,6.46
+5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,6.4
+5105200,Juscimeira,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2025,5.72
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,10.8422
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,10.7167
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,10.6905
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,13.3938
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,14.3636
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,13.0504
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,14.7468
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,15.2322
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,12.8243
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,17.0546
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,11.2049
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,10.6387
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,15.6968
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,11.1955
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,13.0726
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.5326
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,13.2804
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,13.2775
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,13.8145
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,12.6117
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,12.1101
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,14.525
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,16.7406
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,12.3455
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,13.8074
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2023,14.0949
+5105200,Juscimeira,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2024,18.3283
 5105200,Juscimeira,D3,populacao,População,habitantes,2000,12063
 5105200,Juscimeira,D3,populacao,População,habitantes,2001,12197
 5105200,Juscimeira,D3,populacao,População,habitantes,2002,12298
@@ -695,6 +895,9 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D3,populacao,População,habitantes,2023,11480
 5105200,Juscimeira,D3,populacao,População,habitantes,2024,11620
 5105200,Juscimeira,D3,populacao,População,habitantes,2025,11622
+5105200,Juscimeira,D3,renda_ate_meio_sm,População com renda de até meio salário mínimo por pessoa,% dos moradores,2022,29.49
+5105200,Juscimeira,D3,renda_dpc,Rendimento domiciliar por pessoa,R$ de dezembro de 2024 por mês,2022,1328.55
+5105200,Juscimeira,D3,superior_completo,Ensino superior completo,% das pessoas de 25 anos ou mais,2022,11.73
 5105200,Juscimeira,D3,taxa_desocupacao_pct,Taxa de desocupação (Censo 2022),% da força de trabalho,2022,5.1
 5105200,Juscimeira,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2018,8.9
 5105200,Juscimeira,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2019,44.6
@@ -724,45 +927,62 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2020,98.4
 5105200,Juscimeira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2021,116.9
 5105200,Juscimeira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,78.4
+5105200,Juscimeira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2023,69.7
+5105200,Juscimeira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2024,111.9
+5105200,Juscimeira,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2025,60.2
 5105200,Juscimeira,D3,taxa_participacao_pct,Taxa de participação na força de trabalho (Censo 2022),%,2022,46.4
-5105200,Juscimeira,D3,taxa_pobreza_pct,População em situação de pobreza,%,1991,64.03
-5105200,Juscimeira,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,60.62
-5105200,Juscimeira,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,28.28
+5105200,Juscimeira,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,1991,64.03
+5105200,Juscimeira,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2000,60.62
+5105200,Juscimeira,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2010,28.28
 5105200,Juscimeira,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,68.41
+5105200,Juscimeira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2019,2.54
+5105200,Juscimeira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2020,2.59
+5105200,Juscimeira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2021,0
+5105200,Juscimeira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2022,7.44
+5105200,Juscimeira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2023,28.35
+5105200,Juscimeira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2024,24.04
+5105200,Juscimeira,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2025,24.2
 5105200,Juscimeira,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,23.4094
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,28.5
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,27.7
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,25.6
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2005,17.3
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2006,24.4
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2007,24.5
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2008,24.7
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2009,23.4
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2010,23.8
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2011,16.3
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2012,12.7
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2013,10.7
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2014,17.1
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2015,11.2
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2016,9
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2017,2.4
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2018,5
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2019,7.5
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2020,4.9
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2021,5.3
-5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2022,11.1
-5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,238.64
-5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,235.12
-5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,209.73
-5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,208.91
-5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,200.7
-5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,164.03
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2002,28.5
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2003,27.7
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2004,25.6
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2005,17.3
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2006,24.4
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2007,24.5
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2008,24.7
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2009,23.4
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2010,23.8
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2011,16.3
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2012,12.7
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2013,10.7
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2014,17.1
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2015,11.2
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2016,9
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2017,2.4
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2018,5
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2019,7.5
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2020,4.9
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2021,7.9
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2022,13.9
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2023,21.8
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2024,24.6
+5105200,Juscimeira,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2025,15.6
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,566.67
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,570.58
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,528.28
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,538.11
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,546.34
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,497.92
 5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2019,471.39
 5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2020,448.42
-5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,430.06
-5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,531.92
-5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,847.32
-5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,894.12
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,431.33
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,697.35
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,906.85
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,921.29
+5105200,Juscimeira,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2025,862.71
+5105200,Juscimeira,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2019,26.89
+5105200,Juscimeira,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2025,28.8
+5105200,Juscimeira,D4,agrotoxicos,Estabelecimentos que usaram agrotóxico,% dos estabelecimentos,2017,29.13
 5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.4537
 5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,0.4589
 5105200,Juscimeira,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,0.5551
@@ -927,6 +1147,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,0.2051
 5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,1.8447
 5105200,Juscimeira,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.305
+5105200,Juscimeira,D4,barragens,Barragens cadastradas,barragens,2026,5
 5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1981,1826.827
 5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1982,1716.2519
 5105200,Juscimeira,D4,chuva_anual_mm,Chuva no ano,mm,1983,1686.9742
@@ -1017,6 +1238,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-26.9279
 5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-22.8328
 5105200,Juscimeira,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-8.5615
+5105200,Juscimeira,D4,demanda_agua,Demanda de água,m³/s,2020,0.156147
 5105200,Juscimeira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,22.63
 5105200,Juscimeira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,36.36
 5105200,Juscimeira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,21.89
@@ -1039,29 +1261,85 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2022,11.13
 5105200,Juscimeira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2023,4.82
 5105200,Juscimeira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2024,22.26
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2001,30.9000000000001
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2002,30.8999999999999
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2003,42.3000000000002
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2004,42.2999999999997
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2005,7.90000000000009
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2006,7.90000000000009
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2007,4.19999999999982
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2008,4.20000000000027
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2009,3.40000000000009
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2010,3.39999999999964
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2011,1.80000000000018
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2012,1.80000000000018
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2013,3.29999999999973
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2014,0.900000000000091
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2015,2.30000000000018
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2016,0.699999999999818
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2017,1.69999999999982
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2018,1.60000000000036
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2019,0.199999999999818
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2020,1
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2021,0.900000000000091
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2022,0.400000000000091
-5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano,km²,2023,0.699999999999818
+5105200,Juscimeira,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2025,2.97
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2000,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2001,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2002,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2003,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2004,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2005,1
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2006,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2007,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2008,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2009,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2010,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2011,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2012,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2013,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2014,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2015,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2016,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2017,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2018,1
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2019,3
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2020,3
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2021,1
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2022,0
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2023,3
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2024,2
+5105200,Juscimeira,D4,desastres,Registros de desastre,registros,2025,1
+5105200,Juscimeira,D4,embargos_ibama,Área embargada pelo Ibama,ha,2026,56.05
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2000,1000429.4
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2001,1011733
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2002,1027720.4
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2003,1122660.5
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2004,1402958.7
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2005,825026.8
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2006,691407.1
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2007,611150.6
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2008,660994
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2009,576855.7
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2010,516955.1
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2011,578026.3
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2012,533475.4
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2013,567669.7
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2014,565033.7
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2015,622229.2
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2016,614468.1
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2017,586592.6
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2018,566272.8
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2019,620104.9
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2020,616181.2
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2021,636195.1
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2022,619811.8
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2023,601791.3
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2024,568820.4
+5105200,Juscimeira,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2025,545110.9
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2001,30.9000000000001
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2002,30.8999999999999
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2003,42.3000000000002
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2004,42.2999999999997
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2005,7.90000000000009
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2006,7.90000000000009
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2007,4.19999999999982
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2008,4.20000000000027
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2009,3.40000000000009
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2010,3.39999999999964
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2011,1.80000000000018
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2012,1.80000000000018
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2013,3.29999999999973
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2014,0.900000000000091
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2015,2.30000000000018
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2016,0.699999999999818
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2017,1.69999999999982
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2018,1.60000000000036
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2019,0.199999999999818
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2020,1
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2021,0.900000000000091
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2022,0.400000000000091
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2023,0.699999999999818
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2024,0.65
+5105200,Juscimeira,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2025,0.25
 5105200,Juscimeira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2000,73.28
 5105200,Juscimeira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2001,74.43
 5105200,Juscimeira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2002,75.58
@@ -1086,32 +1364,63 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2021,80.47
 5105200,Juscimeira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2022,80.48
 5105200,Juscimeira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2023,80.51
-5105200,Juscimeira,D4,perc_imoveis_conformes,Imóveis do CAR declarados conformes,%,2024,1.1
-5105200,Juscimeira,D4,perc_territorio_protegido,Território em UC ou TI,%,2019,0.01
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2000,26.51
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2001,25.37
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2002,24.22
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2003,22.65
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2004,21.08
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2005,20.79
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2006,20.49
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2007,20.34
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2008,20.18
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2009,20.06
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2010,19.93
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2011,19.86
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2012,19.8
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2013,19.67
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2014,19.64
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2015,19.55
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2016,19.53
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2017,19.47
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2018,19.41
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2019,19.4
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2020,19.36
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,19.33
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,19.31
-5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,19.29
+5105200,Juscimeira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2024,80.53
+5105200,Juscimeira,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2025,80.54
+5105200,Juscimeira,D4,perc_imoveis_analisados,Imóveis do CAR com análise registrada,%,2026,32.7
+5105200,Juscimeira,D4,perc_imoveis_conformes,Imóveis do CAR analisados e em conformidade,%,2026,2.3
+5105200,Juscimeira,D4,perc_territorio_protegido,Território em UC ou TI,%,2026,0.02
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2000,26.51
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2001,25.37
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2002,24.22
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2003,22.65
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2004,21.08
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2005,20.79
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2006,20.49
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2007,20.34
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2008,20.18
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2009,20.06
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2010,19.93
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2011,19.86
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2012,19.8
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2013,19.67
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2014,19.64
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2015,19.55
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2016,19.53
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2017,19.47
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2018,19.41
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2019,19.4
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2020,19.36
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2021,19.33
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2022,19.31
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2023,19.29
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2024,19.26
+5105200,Juscimeira,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2025,19.25
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2000,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2001,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2002,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2003,48.27
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2004,71.1
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2005,39.93
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2006,15.03
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2007,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2008,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2009,5.5
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2010,5.5
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2011,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2012,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2013,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2014,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2015,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2016,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2017,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2018,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2019,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2020,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2021,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2022,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2023,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2024,0
+5105200,Juscimeira,D4,pivo_ha,Área irrigada por pivô central,ha,2025,0
 5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,5.5053
 5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,1.5255
 5105200,Juscimeira,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,3.7678
@@ -1236,44 +1545,89 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.5641
 5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.5662
 5105200,Juscimeira,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.5678
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2000,60.51
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2001,61.07
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2002,62.18
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2003,62.78
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2004,64.1
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2005,64.54
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2006,64.87
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2007,64.84
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2008,65.17
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2009,64.93
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2010,64.64
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2011,64.5
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2012,64.29
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2013,64.21
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2014,64.11
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2015,64.23
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2016,64.31
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2017,64.28
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2018,64.45
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2019,64.61
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2020,64.87
-5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2021,65.93
-5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2021,2
-5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2022,2
-5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2023,2
-5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2024,2
-5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2025,2
-5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2026,1
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2000,55.02
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2001,56.23
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2002,57.48
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2003,58.43
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2004,60.04
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2005,60.61
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2006,61
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2007,61.23
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2008,61.56
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2009,61.51
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2010,61.28
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2011,61.36
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2012,61.14
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2013,61.15
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2014,61.02
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2015,61.03
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2016,61.24
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2017,61.41
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2018,61.71
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2019,62.11
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2020,62.62
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2021,62.97
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2022,63.3
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2023,63.52
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2024,63.74
+5105200,Juscimeira,D4,taxa_antropizacao,Taxa de antropização,%,2025,64.34
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2000,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2001,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2002,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2003,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2004,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2005,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2006,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2007,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2008,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2009,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2010,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2011,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2012,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2013,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2014,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2015,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2016,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2017,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2018,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2019,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2020,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2021,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2022,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2023,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2024,1
+5105200,Juscimeira,D5,agencias_bancarias,Agências bancárias,agências,2025,1
+5105200,Juscimeira,D5,agua_rede_censo,Domicílios abastecidos pela rede geral de água,% dos domicílios,2022,70.9
+5105200,Juscimeira,D5,banda_larga,Banda larga fixa,acessos por 100 hab.,2025,19.9621407675
 5105200,Juscimeira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2021,81.34
-5105200,Juscimeira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,77.83
-5105200,Juscimeira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,84.58
+5105200,Juscimeira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,78.39
+5105200,Juscimeira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,85.05
 5105200,Juscimeira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2024,83.25
+5105200,Juscimeira,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2025,79.97
+5105200,Juscimeira,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2024,0
+5105200,Juscimeira,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2025,0
 5105200,Juscimeira,D5,cobertura_area_agricultavel,Área agricultável coberta por sinal móvel,%,2024,24.54
 5105200,Juscimeira,D5,consumo_per_capita_kwh,Consumo de energia por habitante,kWh por hab./ano,2023,1750
+5105200,Juscimeira,D5,esgoto_rede_censo,Domicílios ligados à rede de esgoto,% dos domicílios,2022,12.58
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2013,31.1411304657
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2014,33.8044547813
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2015,36.2023948861
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2016,38.5542168675
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2017,40.2606872664
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2018,41.7472283814
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2019,44.5236609928
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2020,47.1904080172
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2021,50.3236245955
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2022,50.618466899
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2023,54.1637630662
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2024,57.1170395869
+5105200,Juscimeira,D5,frota_100hab,Frota de veículos,por 100 hab.,2025,60.5833763552
+5105200,Juscimeira,D5,geracao_distribuida,Geração distribuída de energia,W por hab.,2026,923.4788540246
 5105200,Juscimeira,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2021,57.3
 5105200,Juscimeira,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2022,58.59
 5105200,Juscimeira,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2023,61.3
 5105200,Juscimeira,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2024,59.09
+5105200,Juscimeira,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2025,60.26
 5105200,Juscimeira,D5,idx_atend_agua_total,População atendida com água,%,2004,81.5
 5105200,Juscimeira,D5,idx_atend_agua_total,População atendida com água,%,2005,80.7
 5105200,Juscimeira,D5,idx_atend_agua_total,População atendida com água,%,2006,80.7
@@ -1285,12 +1639,12 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D5,idx_atend_agua_total,População atendida com água,%,2015,82.2
 5105200,Juscimeira,D5,idx_atend_agua_total,População atendida com água,%,2016,82.7
 5105200,Juscimeira,D5,idx_atend_agua_total,População atendida com água,%,2022,68.2
-5105200,Juscimeira,D5,idx_coleta_esgoto,Esgoto coletado,%,2012,3.6
-5105200,Juscimeira,D5,idx_coleta_esgoto,Esgoto coletado,%,2013,3.1
-5105200,Juscimeira,D5,idx_coleta_esgoto,Esgoto coletado,%,2014,1.4
-5105200,Juscimeira,D5,idx_coleta_esgoto,Esgoto coletado,%,2015,1.5
-5105200,Juscimeira,D5,idx_coleta_esgoto,Esgoto coletado,%,2016,1.5
-5105200,Juscimeira,D5,idx_coleta_esgoto,Esgoto coletado,%,2022,18.5
+5105200,Juscimeira,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2012,3.6
+5105200,Juscimeira,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2013,3.1
+5105200,Juscimeira,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2014,1.4
+5105200,Juscimeira,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2015,1.5
+5105200,Juscimeira,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2016,1.5
+5105200,Juscimeira,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2022,18.5
 5105200,Juscimeira,D5,idx_perda_distrib,Perdas na distribuição de água,%,2004,0
 5105200,Juscimeira,D5,idx_perda_distrib,Perdas na distribuição de água,%,2005,0
 5105200,Juscimeira,D5,idx_perda_distrib,Perdas na distribuição de água,%,2006,0
@@ -1302,8 +1656,14 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D5,idx_perda_distrib,Perdas na distribuição de água,%,2015,0
 5105200,Juscimeira,D5,idx_perda_distrib,Perdas na distribuição de água,%,2016,0
 5105200,Juscimeira,D5,idx_perda_distrib,Perdas na distribuição de água,%,2022,83
-5105200,Juscimeira,D5,perc_domic_com_energia,Domicílios com energia elétrica,%,2026,99.09
-5105200,Juscimeira,D5,perc_pavimentado,Malha viária pavimentada,%,,71.1
+5105200,Juscimeira,D5,internet_domicilio,Domicílios com internet,% dos domicílios,2022,79.73
+5105200,Juscimeira,D5,internet_rural,Estabelecimentos agropecuários com internet,% dos estabelecimentos,2017,21.5217391304
+5105200,Juscimeira,D5,lixo_coletado_censo,Domicílios com coleta de lixo,% dos domicílios,2022,77
+5105200,Juscimeira,D5,perc_pavimentado,Malha principal mapeada: trecho pavimentado,%,,73.7
+5105200,Juscimeira,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2024,0
+5105200,Juscimeira,D5,rodovias_km_sinfra,Extensão das rodovias estaduais e federais,km,2026,226.8
+5105200,Juscimeira,D5,rodovias_pav_sinfra,Rodovias estaduais e federais pavimentadas,% da extensão,2026,36.13
+5105200,Juscimeira,D5,via_pavimentada,Domicílios em via pavimentada,% dos domicílios em setores urbanos,2022,64.22
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1989,0.02
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1990,0.31
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1991,1.5
@@ -1313,11 +1673,11 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1995,2.64
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1996,1.87
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1997,0.91
-5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,1.33
-5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,2.39
-5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,2.62
-5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,1.23
-5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,1.59
+5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,1.45
+5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,2.53
+5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,3.03
+5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,2.36
+5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,2.74
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2003,3.64
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2004,3.9
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2005,4.62
@@ -1329,15 +1689,17 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2012,5.4
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2013,9.05
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2014,11.33
-5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,8.87
+5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,8.79
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2016,12.46
-5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,14.46
+5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,14.22
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2018,17.15
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2019,9.48
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2020,10.73
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2021,16.17
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2022,11.71
 5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2023,16.36
+5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2024,16.82
+5105200,Juscimeira,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2025,22.71
 5105200,Juscimeira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1989,10.65
 5105200,Juscimeira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1990,34.12
 5105200,Juscimeira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1991,46.74
@@ -1372,19 +1734,34 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2021,23.41
 5105200,Juscimeira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2022,24.92
 5105200,Juscimeira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2023,21.66
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,177.8
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,93.82
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,101.57
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,98.59
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,101.39
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,213.2
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,201.61
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,226.63
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,128.54
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,94.83
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,83
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,91.57
-5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,95.02
+5105200,Juscimeira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2024,18.94
+5105200,Juscimeira,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2025,16.81
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2013,19.24
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2014,19.83
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2015,19.11
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2016,20.01
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2017,22.91
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2018,18.61
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2019,20.34
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2020,20.3
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2021,22.69
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2022,20.98
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2023,19.72
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2024,18.36
+5105200,Juscimeira,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2025,18.16
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,94.22
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,93.37
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,94.59
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,97.8
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,94.45
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,96.96
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,95.5
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,96.42
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,97.82
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,94.7
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,82.87
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,91.16
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,93.9
 5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2002,93.6
 5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2003,93.26
 5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2004,92.92
@@ -1406,57 +1783,136 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2021,77.73
 5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2022,82.18
 5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2023,77.41
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2013,0
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2014,3527.17
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2015,3434.65
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2016,3743.41
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2017,3889.73
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2018,4316.94
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2019,4551.39
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2020,4834.35
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2021,5168.58
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2022,6055.91
-5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2023,6403.27
-5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,2.40001828e+17
-5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,38.56
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2024,75.3
+5105200,Juscimeira,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2025,67.21
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,3527.17
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,3434.65
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,3743.41
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,3889.73
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,4316.94
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,4551.39
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,4834.35
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,5168.58
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,6055.91
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,6403.27
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,8200.1
+5105200,Juscimeira,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,7987.47
+5105200,Juscimeira,D6,divida_rcl,Dívida consolidada líquida,% da receita corrente líquida,2025,-18.96
+5105200,Juscimeira,D6,emendas_especiais_pc,Emendas em transferências especiais por habitante,R$ de dezembro de 2024 por hab.,2025,325.51
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2013,6.74
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2014,6.14
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2015,4.69
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2016,6.46
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2017,14.4
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2018,20.57
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2019,4
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2020,43.19
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2021,60.97
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2022,52.48
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2023,58.07
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2024,60.83
+5105200,Juscimeira,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2025,111.47
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2013,121.04
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2014,340.63
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2015,207.68
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2016,329.47
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2017,346.22
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2018,514.93
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2019,353.13
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2020,342.23
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2021,273.21
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2022,299.7
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2023,553.2
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2024,813.8
+5105200,Juscimeira,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2025,1648.58
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2013,27.78
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2014,25.34
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2015,28.25
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2016,29.88
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2017,30.3
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2018,30.5
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2019,31.7
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2020,32.32
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2021,23.65
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2022,30.32
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2023,25.64
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2024,29.64
+5105200,Juscimeira,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2025,27.1
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2013,24.25
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2014,26.66
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2015,28.22
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2016,28.3
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2017,26.16
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2018,21.39
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2019,21.92
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2020,24.96
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2021,26.17
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2022,28.28
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2023,26.34
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2024,19.77
+5105200,Juscimeira,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2025,20.04
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,26.58
 5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,26.2
-5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,39.74
-5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,39.34
-5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,39.8
-5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,42.76
-5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,37.33
-5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,35.72
-5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,41.71
-5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,40.89
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,0
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,33.27
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,31.56
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,33.45
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,29.64
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,29.98
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,30.92
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,33.67
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,31.15
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,28.49
-5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,29.34
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2002,1620.76
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2003,1537.24
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2004,1751.07
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2005,2005.45
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2006,2086.05
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2008,2546.71
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2009,2607.99
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2010,3144.52
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2011,3286.93
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2012,3279.62
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2013,3719.55
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2014,3839.54
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2015,3828.23
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2016,4234.14
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2017,4420.04
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2018,4742.86
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2019,4809.06
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2020,5236.63
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2021,5669.34
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2022,6127.59
-5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2023,6945.22
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,27.33
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,26.5
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,26.52
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,27.99
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,23.55
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,23.12
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,27.33
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,27.12
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2024,24.12
+5105200,Juscimeira,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2025,27.39
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,29.84
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,29.41
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,31.06
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,26.95
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,25.82
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,25.98
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,29.89
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,27.07
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,25.07
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,26.04
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2024,25.29
+5105200,Juscimeira,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2025,25.79
+5105200,Juscimeira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2019,50.35
+5105200,Juscimeira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2020,39.1
+5105200,Juscimeira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2021,38.3
+5105200,Juscimeira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2023,42.77
+5105200,Juscimeira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2024,45.27
+5105200,Juscimeira,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2025,51.02
+5105200,Juscimeira,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2021,49.23
+5105200,Juscimeira,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2022,51.82
+5105200,Juscimeira,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2023,48.72
+5105200,Juscimeira,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2024,47.49
+5105200,Juscimeira,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2025,37.87
+5105200,Juscimeira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2019,31.5
+5105200,Juscimeira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2020,13.73
+5105200,Juscimeira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2021,2.82
+5105200,Juscimeira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2023,0
+5105200,Juscimeira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2024,0
+5105200,Juscimeira,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2025,10.12
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2002,1620.76
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2003,1537.24
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2004,1751.07
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2005,2005.45
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2006,2086.05
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2008,2546.71
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2009,2607.99
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2010,3144.52
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2011,3286.93
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2012,3279.62
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,3719.55
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,3839.54
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,3828.23
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,4234.14
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,4420.04
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,4742.86
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,4809.06
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,5236.63
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,5669.34
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,6127.59
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,6945.22
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,8609.67
+5105200,Juscimeira,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,10234.66
+5105200,Juscimeira,D6,servicos_online,Serviços oferecidos na página da prefeitura,"serviços, de 13",2024,11

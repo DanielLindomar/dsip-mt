@@ -25,18 +25,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2023,11.12
 5106505,Poconé,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2024,15.86
 5106505,Poconé,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2025,18.4
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2013,81192074.95
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2014,65926856.67
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2015,79055592.92
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2016,39684592.61
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2017,80169991.65
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2018,91337668.68
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2019,48159567.23
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2020,53591793.13
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2021,81380292.31
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2022,82418125.42
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2023,71361308.1
-5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2024,61833427.44
+5106505,Poconé,D1,agricultura_familiar,Estabelecimentos da agricultura familiar,% dos estabelecimentos,2017,66.01
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2002,33.46
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2003,30.08
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2004,119.52
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2005,258.57
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2006,246.22
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2007,272.43
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2008,101.76
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2009,279.14
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2010,613.3
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2011,611.31
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2012,945.28
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2013,510.8
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2014,143.84
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2015,54.41
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2016,71.48
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2017,83.66
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2018,18.37
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2019,0
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2020,41.88
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2021,8.96
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2022,0
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2023,18.62
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2024,7.36
+5106505,Poconé,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2025,4.63
+5106505,Poconé,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2022,13642488.31
+5106505,Poconé,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2023,9316904.91
+5106505,Poconé,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2024,6969508.93
+5106505,Poconé,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2025,14444055.15
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2013,81192074.95
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2014,65926856.67
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2015,79055592.92
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2016,39684592.61
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2017,80169991.65
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2018,91337668.68
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2019,48159567.23
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2020,53591793.13
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2021,81380292.31
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2022,82418125.42
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2023,71361308.1
+5106505,Poconé,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2024,61833427.44
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2013,116316850.69
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2014,113141863.62
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2015,107423136.02
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2016,66145779.74
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2017,103071389.25
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2018,120989309.93
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2019,120806071.85
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2020,121347203.8
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2021,218004506.46
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2022,260157818.86
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2023,278858450.24
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2024,175594272.41
+5106505,Poconé,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2025,155089719.48
 5106505,Poconé,D1,empregos_formais,Empregos formais,vínculos em 31/12,2000,1388
 5106505,Poconé,D1,empregos_formais,Empregos formais,vínculos em 31/12,2001,1478
 5106505,Poconé,D1,empregos_formais,Empregos formais,vínculos em 31/12,2002,1572
@@ -62,24 +104,25 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D1,empregos_formais,Empregos formais,vínculos em 31/12,2022,4757
 5106505,Poconé,D1,empregos_formais,Empregos formais,vínculos em 31/12,2023,4545
 5106505,Poconé,D1,empregos_formais,Empregos formais,vínculos em 31/12,2024,4924
+5106505,Poconé,D1,empregos_formais,Empregos formais,vínculos em 31/12,2025,5716
 5106505,Poconé,D1,empresas_ativas,Empresas ativas (CNPJ),estabelecimentos ativos,2026,3174
 5106505,Poconé,D1,empresas_ativas_por_1000_hab,Empresas ativas por mil habitantes,por 1.000 hab.,2026,101.7
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2006,16.63
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2007,20.12
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2008,18.19
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2009,18.47
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2010,17.97
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2011,16.86
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2012,14.88
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2013,16.94
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2014,16.58
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2015,18.61
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2016,16.61
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2017,16.22
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2018,16.14
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,17.26
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,17.92
-5106505,Poconé,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,16.35
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2006,16.63
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2007,20.12
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2008,18.19
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2009,18.47
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2010,17.97
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2011,16.86
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2012,14.88
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2013,16.94
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2014,16.58
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2015,18.61
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2016,16.61
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2017,16.22
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2018,16.14
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2019,17.26
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2020,17.92
+5106505,Poconé,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2021,16.35
 5106505,Poconé,D1,lavoura_pct,Lavoura (% do território),%,1985,0.0217
 5106505,Poconé,D1,lavoura_pct,Lavoura (% do território),%,1986,0.0183
 5106505,Poconé,D1,lavoura_pct,Lavoura (% do território),%,1987,0.0374
@@ -175,22 +218,23 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D1,mineracao_km2,Área de mineração,km²,2023,69.2211
 5106505,Poconé,D1,mineracao_km2,Área de mineração,km²,2024,72.6228
 5106505,Poconé,D1,mineracao_km2,Área de mineração,km²,2025,76.0952
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2006,523
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2007,626
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2008,583
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2009,594
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2010,571
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2011,537
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2012,475
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2013,543
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2014,532
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2015,598
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2016,535
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2017,523
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2018,529
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2019,567
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2020,597
-5106505,Poconé,D1,numero_empresas,Empresas formais,empresas,2021,546
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2006,523
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2007,626
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2008,583
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2009,594
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2010,571
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2011,537
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2012,475
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2013,543
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2014,532
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2015,598
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2016,535
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2017,523
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2018,529
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2019,567
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2020,597
+5106505,Poconé,D1,numero_empresas,Empresas e outras organizações formais,organizações,2021,546
+5106505,Poconé,D1,orientacao_tecnica,Estabelecimentos com orientação técnica,% dos estabelecimentos,2017,7.88
 5106505,Poconé,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,29.6147
 5106505,Poconé,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,29.754
 5106505,Poconé,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,29.1261
@@ -277,6 +321,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D1,perc_superior,Empregados formais com ensino superior,%,2022,18.3939457641371
 5106505,Poconé,D1,perc_superior,Empregados formais com ensino superior,%,2023,23.8723872387239
 5106505,Poconé,D1,perc_superior,Empregados formais com ensino superior,%,2024,21.3038180341186
+5106505,Poconé,D1,perc_superior,Empregados formais com ensino superior,%,2025,20.2414275717
 5106505,Poconé,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2002,39.5
 5106505,Poconé,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2003,36.2
 5106505,Poconé,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2004,31.6
@@ -343,6 +388,19 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2021,25250
 5106505,Poconé,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2022,28560
 5106505,Poconé,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2023,28735.49
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2013,3.12
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2014,3.64
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2015,2.1
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2016,0.71
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2017,0.55
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2018,0.38
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2019,1.02
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2020,0.05
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2021,0.49
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2022,0.61
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2023,0.65
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2024,1.08
+5106505,Poconé,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2025,2.58
 5106505,Poconé,D1,rebanho_bovino,Rebanho bovino,cabeças,2000,290761
 5106505,Poconé,D1,rebanho_bovino,Rebanho bovino,cabeças,2001,290761
 5106505,Poconé,D1,rebanho_bovino,Rebanho bovino,cabeças,2002,346468
@@ -368,48 +426,53 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D1,rebanho_bovino,Rebanho bovino,cabeças,2022,549344
 5106505,Poconé,D1,rebanho_bovino,Rebanho bovino,cabeças,2023,605000
 5106505,Poconé,D1,rebanho_bovino,Rebanho bovino,cabeças,2024,605788
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2002,1538.09
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2003,1579.72
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2004,1566.94
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2005,1644.21
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2006,2082.97
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2007,2069.49
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2008,2039.58
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2009,2226.92
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2010,2417.35
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2011,2520.2
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2012,2409.8
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2013,2789.03
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2014,2860.8
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2015,2860.49
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2016,2847.94
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2017,2888.92
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2018,3050.37
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2019,2811.64
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2020,3030.18
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2021,2891.6
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2022,3192.95
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2023,3047.87
-5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2024,3246.04
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2007,-169
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2008,-34
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2009,140
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2010,-430
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2011,8
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2012,-69
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2013,72
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2014,13
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2015,-36
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2016,63
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2017,5
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2018,99
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2019,247
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2020,106
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2021,167
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2022,121
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2023,104
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2024,229
-5106505,Poconé,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2025,436
+5106505,Poconé,D1,rebanho_bovino,Rebanho bovino,cabeças,2025,570914
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2000,1539.51
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2001,1537.12
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2002,1546.95
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2003,1587.01
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2004,1578.77
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2005,1665.16
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2006,2111.01
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2007,2086.39
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2008,2057.34
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2009,2240.62
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2010,2427.25
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2011,2536.97
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2012,2422.32
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2013,2802.58
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2014,2870.17
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2015,2874.92
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2016,2869.77
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2017,2910.13
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2018,3075.25
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2019,2883.6
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2020,3142.73
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2021,2949.02
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2022,3108.41
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2023,3263.28
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2024,3470.15
+5106505,Poconé,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2025,3579.61
+5106505,Poconé,D1,rend_trabalho,Rendimento médio do trabalho,R$ de dezembro de 2024 por mês,2022,2066.31
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2007,-169
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2008,-34
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2009,140
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2010,-430
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2011,8
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2012,-69
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2013,72
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2014,13
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2015,-36
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2016,63
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2017,5
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2018,99
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2019,247
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2020,106
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2021,167
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2022,121
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2023,104
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2024,229
+5106505,Poconé,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2025,571
 5106505,Poconé,D1,sh_adespss_va,Participação da administração pública no VAB,%,2002,37.46
 5106505,Poconé,D1,sh_adespss_va,Participação da administração pública no VAB,%,2003,34.3
 5106505,Poconé,D1,sh_adespss_va,Participação da administração pública no VAB,%,2004,33.67
@@ -491,32 +554,40 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D1,sh_serv_va,Participação dos serviços no VAB,%,2019,45.96
 5106505,Poconé,D1,sh_serv_va,Participação dos serviços no VAB,%,2020,40.72
 5106505,Poconé,D1,sh_serv_va,Participação dos serviços no VAB,%,2021,38.44
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,110158.53
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,137893.2
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,115856.7
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,70347.4
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,285728.1
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,152259.08
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,109005.35
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,147356.85
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,133233.43
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,45669.31
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,55489.19
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,161398.45
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,127572.14
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,60327.64
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,110081.47
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,114387.46
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,109380.47
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,101842.1
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,138330.27
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,160579.46
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,310184.75
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,207348.57
-5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,185381
-5106505,Poconé,D2,area_protegida_total_ha,Área protegida (UC + TI),hectares,2019,196706.989114516
+5106505,Poconé,D1,trabalho_sem_registro,Trabalho sem registro,% dos ocupados,2022,45.52
+5106505,Poconé,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2022,0.215
+5106505,Poconé,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2023,0.2023
+5106505,Poconé,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2024,0.2811
+5106505,Poconé,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2025,0.4259
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2000,37639.85
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2001,49216.51
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,60057.88
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,74028.8
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,63105.15
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,39347.96
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,147090.7
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,80427.51
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,58926.22
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,77995.07
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,70841.11
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,28790.96
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,31860.5
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,105339.56
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,70688.96
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,34558.72
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,59111.05
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,61193.88
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,58936.5
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,54975.9
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,73151.49
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,85247.3
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,159520.7
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,105893.78
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,95215.99
+5106505,Poconé,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2025,146319.63
+5106505,Poconé,D2,area_protegida_total_ha,Área protegida (UC e TI),hectares,2026,274214.23
+5106505,Poconé,D2,assentamentos,Projetos de assentamento,projetos,2026,17
 5106505,Poconé,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2017,271
-5106505,Poconé,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2019,299
 5106505,Poconé,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2017,28
 5106505,Poconé,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2018,8
 5106505,Poconé,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2019,9
@@ -526,104 +597,165 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2023,34
 5106505,Poconé,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2024,38
 5106505,Poconé,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2025,40
-5106505,Poconé,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2017,2721
-5106505,Poconé,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2020,1456
-5106505,Poconé,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2021,1335
-5106505,Poconé,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2022,3292
-5106505,Poconé,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2023,1214
-5106505,Poconé,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2024,3639
-5106505,Poconé,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2025,6001
-5106505,Poconé,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2017,84.4
-5106505,Poconé,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2018,0
-5106505,Poconé,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2019,0
-5106505,Poconé,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2020,43.7
-5106505,Poconé,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2021,39.99
-5106505,Poconé,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2022,105.46
-5106505,Poconé,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2023,38.89
-5106505,Poconé,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2024,116.38
-5106505,Poconé,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2025,192.32
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2004,5
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2005,0
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2008,3
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2009,2
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2010,1
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2012,1
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2013,1
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2017,1
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2018,1
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2019,2
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2020,3
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2021,4
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2022,3
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2023,4
-5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações,países,2024,3
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2002,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2003,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2004,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2005,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2006,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2007,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2008,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2009,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2010,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2011,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2012,0
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2013,37314843
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2014,4846501
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2015,2390668
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2016,2321236
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2017,1855209
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2018,2533980
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2019,2346408
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2020,2648679
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2021,4728205
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2022,4416695
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2023,4063957
-5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2024,4665000
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2002,919481
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2003,773262
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2004,1406808
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2005,1311028
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2006,1563094
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2007,1408227
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2008,1347007
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2009,1446685
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2010,1243940
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2011,1366346
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2012,1425863
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2013,38351573
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2014,5647547
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2015,3057100
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2016,2788728
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2017,2197643
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2018,2874824
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2019,2744829
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2020,3087378
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2021,5185142
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2022,4833918
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2023,4468362
-5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2024,5051000
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2004,146420
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2005,0
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2008,8965
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2009,88759
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2010,16139
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2012,5160
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2013,195000
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2017,203439
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2018,26054904
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2019,64789401
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2020,178406181
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2021,476973251
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2022,181317148
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2023,37732449
-5106505,Poconé,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2024,15546420
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2013,3348
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2014,3528
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2015,2646
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2016,2474
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2017,2667
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2018,2538
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2019,2287
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2020,1815
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2021,1651
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2022,1660
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2023,1290
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2024,1100
+5106505,Poconé,D2,leite_mil_l,Produção de leite,mil litros,2025,850
+5106505,Poconé,D2,leitos_hospedagem,Leitos em meios de hospedagem,leitos,2026,1665
+5106505,Poconé,D2,leitos_hospedagem_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2026,53.47
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2013,6892
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2014,9214
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2015,10000
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2016,8200
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2017,8100
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2018,6500
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2019,8000
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2020,4500
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2021,4770
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2022,4100
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2023,20000
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2024,20200
+5106505,Poconé,D2,mel_kg,Produção de mel de abelha,kg,2025,20950
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2000,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2001,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2002,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2003,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2004,5
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2005,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2006,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2007,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2008,3
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2009,2
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2010,1
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2011,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2012,1
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2013,1
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2014,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2015,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2016,0
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2017,1
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2018,1
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2019,2
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2020,3
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2021,4
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2022,3
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2023,4
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2024,3
+5106505,Poconé,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2025,2
+5106505,Poconé,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2022,15.02
+5106505,Poconé,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2023,14.45
+5106505,Poconé,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2024,14.93
+5106505,Poconé,D2,organicos,Produtores orgânicos cadastrados,produtores,2026,0
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2013,5015595
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2014,391437
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2015,216368
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2016,204962
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2017,212253
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2018,234793
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2019,238660
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2020,264120
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2021,384010
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2022,368000
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2023,338330
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2024,408753
+5106505,Poconé,D2,peixes_kg,Produção de peixes de cultivo,kg,2025,998490
+5106505,Poconé,D2,pescadores_1000,Pescadores com registro,por 1.000 hab.,2025,41.855
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2013,37314843
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2014,4846501
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2015,2390668
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2016,2321236
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2017,1855209
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2018,2533980
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2019,2346408
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2020,2648679
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2021,4728205
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2022,4416695
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2023,4063957
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2024,4665000
+5106505,Poconé,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2025,9560354
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2013,38351573
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2014,5647547
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2015,3057100
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2016,2788728
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2017,2197643
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2018,2874824
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2019,2744829
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2020,3087378
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2021,5185142
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2022,4833918
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2023,4468362
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2024,5051000
+5106505,Poconé,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2025,9903961
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2000,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2001,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2002,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2003,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2004,146420
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2005,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2006,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2007,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2008,8965
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2009,88759
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2010,16139
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2011,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2012,5160
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2013,195000
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2014,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2015,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2016,0
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2017,203439
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2018,26054904
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2019,64789401
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2020,178406181
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2021,476973251
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2022,181317148
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2023,37732449
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2024,15546420
+5106505,Poconé,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2025,4030944
 5106505,Poconé,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2017,14093
-5106505,Poconé,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2019,14093
+5106505,Poconé,D3,analfabetismo,Analfabetismo,% das pessoas de 15 anos ou mais,2022,11.12
+5106505,Poconé,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2023,43.51
+5106505,Poconé,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2024,38.42
+5106505,Poconé,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2025,37.1
 5106505,Poconé,D3,cagr_pop_2010_2025,Crescimento populacional 2010–2025,% ao ano,2025,-0.12
+5106505,Poconé,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2022,94.35
+5106505,Poconé,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2023,100
+5106505,Poconé,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2024,100
+5106505,Poconé,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2025,100
+5106505,Poconé,D3,creche_0a3,Crianças de 0 a 3 anos na escola ou creche,%,2022,24.26
+5106505,Poconé,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2018,333.26
+5106505,Poconé,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2019,311.37
+5106505,Poconé,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2020,283.4
+5106505,Poconé,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2021,293.52
+5106505,Poconé,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2022,398.71
+5106505,Poconé,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2023,265.47
+5106505,Poconé,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2024,456.35
+5106505,Poconé,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2025,518.03
+5106505,Poconé,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2010,39.86
+5106505,Poconé,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2022,68.68
+5106505,Poconé,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2019,35.71
+5106505,Poconé,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2020,32.14
+5106505,Poconé,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2021,35.71
+5106505,Poconé,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2022,38.46
+5106505,Poconé,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2023,36
+5106505,Poconé,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2024,40.91
+5106505,Poconé,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2025,36.36
 5106505,Poconé,D3,gini,Índice de Gini,índice 0–1,1991,0.62
 5106505,Poconé,D3,gini,Índice de Gini,índice 0–1,2000,0.57
 5106505,Poconé,D3,gini,Índice de Gini,índice 0–1,2010,0.52
+5106505,Poconé,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2019,31.68
+5106505,Poconé,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2022,27.57
+5106505,Poconé,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2025,96.06
+5106505,Poconé,D3,icsap,Internações por condições sensíveis à atenção primária,% das internações,2025,24.46
 5106505,Poconé,D3,ideb_finais,IDEB — anos finais,índice 0–10,2005,3.1
 5106505,Poconé,D3,ideb_finais,IDEB — anos finais,índice 0–10,2007,3.1
 5106505,Poconé,D3,ideb_finais,IDEB — anos finais,índice 0–10,2009,3.7
@@ -634,6 +766,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D3,ideb_finais,IDEB — anos finais,índice 0–10,2019,3.5
 5106505,Poconé,D3,ideb_finais,IDEB — anos finais,índice 0–10,2021,3.9
 5106505,Poconé,D3,ideb_finais,IDEB — anos finais,índice 0–10,2023,3.7
+5106505,Poconé,D3,ideb_finais,IDEB — anos finais,índice 0–10,2025,4.2
 5106505,Poconé,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2005,2.9
 5106505,Poconé,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2007,3.7
 5106505,Poconé,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2009,3.9
@@ -644,15 +777,58 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2019,4.4
 5106505,Poconé,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2021,4.6
 5106505,Poconé,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2023,4.3
-5106505,Poconé,D3,idhm,IDHM,índice 0–1,1970,0.393
-5106505,Poconé,D3,idhm,IDHM,índice 0–1,1980,0.501
-5106505,Poconé,D3,idhm,IDHM,índice 0–1,1991,0.61
+5106505,Poconé,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2025,4.6
+5106505,Poconé,D3,idhm,IDHM,índice 0–1,1991,0.419
 5106505,Poconé,D3,idhm,IDHM,índice 0–1,2000,0.528
 5106505,Poconé,D3,idhm,IDHM,índice 0–1,2010,0.652
 5106505,Poconé,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2010,1.89
 5106505,Poconé,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2015,1.87
 5106505,Poconé,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2020,1.8
 5106505,Poconé,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2023,1.92
+5106505,Poconé,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2024,1.41
+5106505,Poconé,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2025,1.41
+5106505,Poconé,D3,leitos_uti,Leitos de UTI,leitos,2015,0
+5106505,Poconé,D3,leitos_uti,Leitos de UTI,leitos,2020,0
+5106505,Poconé,D3,leitos_uti,Leitos de UTI,leitos,2023,0
+5106505,Poconé,D3,leitos_uti,Leitos de UTI,leitos,2024,0
+5106505,Poconé,D3,leitos_uti,Leitos de UTI,leitos,2025,0
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2000,31.75
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2001,33.98
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2002,37.02
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2003,30.36
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2004,35.02
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2005,31.92
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2006,28.98
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2007,28.94
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2008,27.59
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2009,29.44
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2010,26.5
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2011,22.5
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2012,27.51
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2013,27.47
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2014,25.1
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2015,24.05
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2016,23.09
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2017,22.08
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2018,23.14
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2019,20.36
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2020,22.87
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2021,24.85
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2022,19.83
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2023,20.63
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2024,20.47
+5106505,Poconé,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2025,18.03
+5106505,Poconé,D3,medicos_mil,Médicos,por 1.000 hab.,2015,0.44
+5106505,Poconé,D3,medicos_mil,Médicos,por 1.000 hab.,2020,0.33
+5106505,Poconé,D3,medicos_mil,Médicos,por 1.000 hab.,2023,0.48
+5106505,Poconé,D3,medicos_mil,Médicos,por 1.000 hab.,2024,0.51
+5106505,Poconé,D3,medicos_mil,Médicos,por 1.000 hab.,2025,0.74
+5106505,Poconé,D3,moradias_mcmv,"Moradias subsidiadas do Minha Casa, Minha Vida",por 1.000 domicílios,2026,32.08
+5106505,Poconé,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2019,357.3
+5106505,Poconé,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2022,307.8
+5106505,Poconé,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2025,328.5
+5106505,Poconé,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2022,25.5
+5106505,Poconé,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2025,23.5
 5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2013,11.82
 5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2014,12.75
 5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2015,12.75
@@ -661,35 +837,38 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2018,12.69
 5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2019,11.84
 5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2020,11.48
-5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,11.35
-5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,13.97
-5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,15.13
-5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,14.91
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,13.5999
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,17.0711
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,12.8357
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,16.8323
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,21.539
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,15.6122
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,20.4026
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,22.139
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,16.4148
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,24.6045
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,15.033
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,13.8216
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,19.7271
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,13.1267
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,15.0665
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.2
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,13.1223
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,13.4189
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,12.3127
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,15.344
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,12.5257
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,15.8271
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,26.3611
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,15.486
-5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,16.1592
+5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,11.36
+5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,14.33
+5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,15.72
+5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,15.34
+5106505,Poconé,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2025,13.77
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,15.9829
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,15.6223
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,14.9264
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,17.3285
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,18.698
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,16.3611
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,21.518
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,21.4037
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,16.9342
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,22.9712
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,13.7811
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,13.0518
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,18.44
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,13.094
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,15.0701
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,12.6559
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,15.8009
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,15.0791
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,15.3542
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,14.8082
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,14.3221
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,17.4834
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,25.7618
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,17.0819
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,16.7352
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2023,19.0524
+5106505,Poconé,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2024,28.6424
 5106505,Poconé,D3,populacao,População,habitantes,2000,30773
 5106505,Poconé,D3,populacao,População,habitantes,2001,30902
 5106505,Poconé,D3,populacao,População,habitantes,2002,30966
@@ -716,6 +895,9 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D3,populacao,População,habitantes,2023,31217
 5106505,Poconé,D3,populacao,População,habitantes,2024,31269
 5106505,Poconé,D3,populacao,População,habitantes,2025,31203
+5106505,Poconé,D3,renda_ate_meio_sm,População com renda de até meio salário mínimo por pessoa,% dos moradores,2022,34.96
+5106505,Poconé,D3,renda_dpc,Rendimento domiciliar por pessoa,R$ de dezembro de 2024 por mês,2022,1158.98
+5106505,Poconé,D3,superior_completo,Ensino superior completo,% das pessoas de 25 anos ou mais,2022,8.85
 5106505,Poconé,D3,taxa_desocupacao_pct,Taxa de desocupação (Censo 2022),% da força de trabalho,2022,3.6
 5106505,Poconé,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2018,54.9
 5106505,Poconé,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2019,42.6
@@ -744,46 +926,64 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2019,82.2
 5106505,Poconé,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2020,75
 5106505,Poconé,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2021,98.8
-5106505,Poconé,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,102.5
+5106505,Poconé,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,112.1
+5106505,Poconé,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2023,92.9
+5106505,Poconé,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2024,108.7
+5106505,Poconé,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2025,92.9
 5106505,Poconé,D3,taxa_participacao_pct,Taxa de participação na força de trabalho (Censo 2022),%,2022,49.5
-5106505,Poconé,D3,taxa_pobreza_pct,População em situação de pobreza,%,1991,73.28
-5106505,Poconé,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,71.21
-5106505,Poconé,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,48.84
+5106505,Poconé,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,1991,73.28
+5106505,Poconé,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2000,71.21
+5106505,Poconé,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2010,48.84
 5106505,Poconé,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,74.98
+5106505,Poconé,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2019,8.92
+5106505,Poconé,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2020,0
+5106505,Poconé,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2021,0
+5106505,Poconé,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2022,1.74
+5106505,Poconé,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2023,14.61
+5106505,Poconé,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2024,2.72
+5106505,Poconé,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2025,14.57
 5106505,Poconé,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,27.2641
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,21.2
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,18.9
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,17
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2005,21.8
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2006,23.4
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2007,25.3
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2008,20.5
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2009,17.9
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2010,12.4
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2011,13
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2012,15.2
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2013,16.3
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2014,14.9
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2015,11.8
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2016,11.6
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2017,12.8
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2018,18.1
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2019,16.8
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2020,13.7
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2021,8
-5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2022,8.1
-5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,430.24
-5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,453.4
-5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,415.53
-5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,380.88
-5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,376.91
-5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,381.39
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2002,22.3
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2003,19.5
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2004,17.6
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2005,22.9
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2006,25.7
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2007,27.6
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2008,22.2
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2009,18.5
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2010,13.1
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2011,13
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2012,15.2
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2013,17
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2014,17.7
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2015,14.5
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2016,14.3
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2017,13.5
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2018,18.9
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2019,16.8
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2020,13.7
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2021,8
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2022,8.1
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2023,15.4
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2024,19.2
+5106505,Poconé,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2025,21.4
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,1205.48
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,1209.5
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,1130.91
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,1116.16
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,1144.06
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,1105.72
 5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2019,1040.74
 5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2020,979.52
-5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,923.77
-5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,1222.45
-5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1896.03
-5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1973.46
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,920.87
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,1580.74
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,2053.95
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,2047.9
+5106505,Poconé,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2025,1903.32
+5106505,Poconé,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2019,67.45
+5106505,Poconé,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2022,41.87
+5106505,Poconé,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2025,66.18
+5106505,Poconé,D4,agrotoxicos,Estabelecimentos que usaram agrotóxico,% dos estabelecimentos,2017,4.31
 5106505,Poconé,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,2.095
 5106505,Poconé,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,2.2542
 5106505,Poconé,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,2.7152
@@ -948,6 +1148,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,12.0712
 5106505,Poconé,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,13.2049
 5106505,Poconé,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.5699
+5106505,Poconé,D4,barragens,Barragens cadastradas,barragens,2026,61
 5106505,Poconé,D4,chuva_anual_mm,Chuva no ano,mm,1981,1468.319
 5106505,Poconé,D4,chuva_anual_mm,Chuva no ano,mm,1982,1508.8863
 5106505,Poconé,D4,chuva_anual_mm,Chuva no ano,mm,1983,1268.2967
@@ -1038,6 +1239,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-12.8634
 5106505,Poconé,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-23.756
 5106505,Poconé,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-2.4205
+5106505,Poconé,D4,demanda_agua,Demanda de água,m³/s,2020,0.443426
 5106505,Poconé,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,13.36
 5106505,Poconé,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,29.75
 5106505,Poconé,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,30.56
@@ -1060,29 +1262,85 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2022,13.19
 5106505,Poconé,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2023,137.81
 5106505,Poconé,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2024,77.45
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2001,105.2
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2002,105.2
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2003,144.2
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2004,144.2
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2005,69.9
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2006,69.9
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2007,73.7999999999999
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2008,73.8000000000001
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2009,43.8
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2010,43.8
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2011,28.8
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2012,29.7000000000003
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2013,72.0999999999998
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2014,38.8000000000001
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2015,63.2000000000001
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2016,63
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2017,31.5
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2018,60.4999999999998
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2019,43.7000000000003
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2020,52.1999999999998
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2021,37
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2022,27
-5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano,km²,2023,25.2000000000001
+5106505,Poconé,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2025,2.44
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2000,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2001,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2002,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2003,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2004,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2005,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2006,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2007,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2008,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2009,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2010,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2011,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2012,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2013,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2014,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2015,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2016,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2017,1
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2018,1
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2019,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2020,5
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2021,1
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2022,0
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2023,1
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2024,3
+5106505,Poconé,D4,desastres,Registros de desastre,registros,2025,1
+5106505,Poconé,D4,embargos_ibama,Área embargada pelo Ibama,ha,2026,6685.48
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2000,1413193.6
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2001,1527332.6
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2002,1555895.5
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2003,2078004.5
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2004,2127913.5
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2005,1698556.9
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2006,1481948.7
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2007,1352760.7
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2008,1462117.6
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2009,1386209.3
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2010,1377881.3
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2011,1374523.4
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2012,1443356.3
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2013,1650438.7
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2014,1566331
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2015,1522827.3
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2016,1593089.1
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2017,1688811.3
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2018,1763596.7
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2019,1785495.3
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2020,1768896.3
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2021,1725783.3
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2022,1803696.1
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2023,1918595.8
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2024,1755335.4
+5106505,Poconé,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2025,1645840.4
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2001,105.2
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2002,105.2
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2003,144.2
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2004,144.2
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2005,69.9
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2006,69.9
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2007,73.7999999999999
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2008,73.8000000000001
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2009,43.8
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2010,43.8
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2011,28.8
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2012,29.7000000000003
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2013,72.0999999999998
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2014,38.8000000000001
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2015,63.2000000000001
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2016,63
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2017,31.5
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2018,60.4999999999998
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2019,43.7000000000003
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2020,52.1999999999998
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2021,37
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2022,27
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2023,25.2000000000001
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2024,23.34
+5106505,Poconé,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2025,18.35
 5106505,Poconé,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2000,10.83
 5106505,Poconé,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2001,11.44
 5106505,Poconé,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2002,12.05
@@ -1107,32 +1365,63 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2021,18.93
 5106505,Poconé,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2022,19.08
 5106505,Poconé,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2023,19.23
-5106505,Poconé,D4,perc_imoveis_conformes,Imóveis do CAR declarados conformes,%,2024,1.2
-5106505,Poconé,D4,perc_territorio_protegido,Território em UC ou TI,%,2019,11.43
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2000,84.16
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2001,83.55
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2002,82.94
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2003,82.1
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2004,81.26
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2005,80.86
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2006,80.45
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2007,80.02
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2008,79.59
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2009,79.34
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2010,79.08
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2011,78.92
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2012,78.74
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2013,78.32
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2014,78.1
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2015,77.73
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2016,77.37
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2017,77.18
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2018,76.83
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2019,76.58
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2020,76.27
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,76.06
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,75.9
-5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,75.76
+5106505,Poconé,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2024,19.37
+5106505,Poconé,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2025,19.47
+5106505,Poconé,D4,perc_imoveis_analisados,Imóveis do CAR com análise registrada,%,2026,11.1
+5106505,Poconé,D4,perc_imoveis_conformes,Imóveis do CAR analisados e em conformidade,%,2026,1.2
+5106505,Poconé,D4,perc_territorio_protegido,Território em UC ou TI,%,2026,15.93
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2000,84.16
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2001,83.55
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2002,82.94
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2003,82.1
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2004,81.26
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2005,80.86
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2006,80.45
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2007,80.02
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2008,79.59
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2009,79.34
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2010,79.08
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2011,78.92
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2012,78.74
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2013,78.32
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2014,78.1
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2015,77.73
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2016,77.37
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2017,77.18
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2018,76.83
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2019,76.58
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2020,76.27
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2021,76.06
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2022,75.9
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2023,75.76
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2024,75.62
+5106505,Poconé,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2025,75.51
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2000,0.43
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2001,9.12
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2002,9.8
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2003,0.94
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2004,0.94
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2005,6.96
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2006,25.88
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2007,44.27
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2008,55.2
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2009,54.34
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2010,28.56
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2011,7.65
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2012,3.95
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2013,3.95
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2014,3.69
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2015,30.41
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2016,30.32
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2017,27.4
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2018,0
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2019,0
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2020,123.8
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2021,145.98
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2022,161.81
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2023,162.84
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2024,161.72
+5106505,Poconé,D4,pivo_ha,Área irrigada por pivô central,ha,2025,165.93
 5106505,Poconé,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,0.9083
 5106505,Poconé,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,2.1202
 5106505,Poconé,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,0.9335
@@ -1257,44 +1546,89 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,3.3327
 5106505,Poconé,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,2.0443
 5106505,Poconé,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,3.8623
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2000,9.2
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2001,9.21
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2002,9.15
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2003,9.49
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2004,9.79
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2005,9.94
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2006,9.98
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2007,9.87
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2008,9.9
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2009,10.14
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2010,10.35
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2011,10.47
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2012,10.58
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2013,10.54
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2014,10.59
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2015,10.67
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2016,10.95
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2017,11.15
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2018,11.5
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2019,11.78
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2020,12.71
-5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2021,14.38
-5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2021,4
-5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2022,4
-5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2023,4
-5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2024,4
-5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2025,4
-5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2026,2
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2000,8.65
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2001,8.75
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2002,9.01
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2003,9.39
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2004,9.78
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2005,10
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2006,10.14
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2007,10.27
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2008,10.45
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2009,10.57
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2010,10.74
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2011,10.88
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2012,11.07
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2013,11.31
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2014,11.41
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2015,11.51
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2016,11.61
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2017,11.7
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2018,11.89
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2019,12.1
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2020,12.34
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2021,12.49
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2022,12.61
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2023,12.86
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2024,12.99
+5106505,Poconé,D4,taxa_antropizacao,Taxa de antropização,%,2025,13.26
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2000,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2001,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2002,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2003,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2004,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2005,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2006,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2007,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2008,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2009,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2010,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2011,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2012,1
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2013,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2014,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2015,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2016,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2017,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2018,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2019,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2020,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2021,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2022,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2023,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2024,2
+5106505,Poconé,D5,agencias_bancarias,Agências bancárias,agências,2025,2
+5106505,Poconé,D5,agua_rede_censo,Domicílios abastecidos pela rede geral de água,% dos domicílios,2022,71.8
+5106505,Poconé,D5,banda_larga,Banda larga fixa,acessos por 100 hab.,2025,17.0496426626
 5106505,Poconé,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2021,74.47
-5106505,Poconé,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,74.06
-5106505,Poconé,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,73.91
+5106505,Poconé,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,74.72
+5106505,Poconé,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,74.71
 5106505,Poconé,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2024,74.3
+5106505,Poconé,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2025,79.3
+5106505,Poconé,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2024,0
+5106505,Poconé,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2025,0
 5106505,Poconé,D5,cobertura_area_agricultavel,Área agricultável coberta por sinal móvel,%,2024,10.1
 5106505,Poconé,D5,consumo_per_capita_kwh,Consumo de energia por habitante,kWh por hab./ano,2023,3613.6
+5106505,Poconé,D5,esgoto_rede_censo,Domicílios ligados à rede de esgoto,% dos domicílios,2022,1.05
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2013,30.1126259632
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2014,32.5657484731
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2015,35.1591920575
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2016,37.2550846142
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2017,38.8139325703
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2018,40.8050537109
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2019,42.9010748105
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2020,44.4904697584
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2021,46.5464565986
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2022,51.4495307044
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2023,53.4708652337
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2024,56.2761840801
+5106505,Poconé,D5,frota_100hab,Frota de veículos,por 100 hab.,2025,60.1672916066
+5106505,Poconé,D5,geracao_distribuida,Geração distribuída de energia,W por hab.,2026,1544.7902883936
 5106505,Poconé,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2021,54.9
 5106505,Poconé,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2022,58.17
 5106505,Poconé,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2023,57.64
 5106505,Poconé,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2024,50.67
+5106505,Poconé,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2025,53.29
 5106505,Poconé,D5,idx_atend_agua_total,População atendida com água,%,2004,55.7
 5106505,Poconé,D5,idx_atend_agua_total,População atendida com água,%,2005,67
 5106505,Poconé,D5,idx_atend_agua_total,População atendida com água,%,2006,66.8
@@ -1333,8 +1667,13 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D5,idx_perda_distrib,Perdas na distribuição de água,%,2020,43.4
 5106505,Poconé,D5,idx_perda_distrib,Perdas na distribuição de água,%,2021,45.6
 5106505,Poconé,D5,idx_perda_distrib,Perdas na distribuição de água,%,2022,53.2
-5106505,Poconé,D5,perc_domic_com_energia,Domicílios com energia elétrica,%,2026,98.49
-5106505,Poconé,D5,perc_pavimentado,Malha viária pavimentada,%,,98.8
+5106505,Poconé,D5,internet_domicilio,Domicílios com internet,% dos domicílios,2022,77.72
+5106505,Poconé,D5,internet_rural,Estabelecimentos agropecuários com internet,% dos estabelecimentos,2017,11.2896903175
+5106505,Poconé,D5,lixo_coletado_censo,Domicílios com coleta de lixo,% dos domicílios,2022,76.03
+5106505,Poconé,D5,perc_pavimentado,Malha principal mapeada: trecho pavimentado,%,,97.4
+5106505,Poconé,D5,rodovias_km_sinfra,Extensão das rodovias estaduais e federais,km,2026,476.9
+5106505,Poconé,D5,rodovias_pav_sinfra,Rodovias estaduais e federais pavimentadas,% da extensão,2026,44.67
+5106505,Poconé,D5,via_pavimentada,Domicílios em via pavimentada,% dos domicílios em setores urbanos,2022,91.53
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1989,1.04
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1990,0.86
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1991,4.28
@@ -1344,12 +1683,11 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1995,2.8
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1996,2.39
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1997,2.98
-5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,2.83
-5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,6.6
-5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,3
-5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,1.92
-5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,2.55
-5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2003,0.01
+5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,3.01
+5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,7.26
+5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,3.27
+5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,2.38
+5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,2.6
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2004,4.97
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2005,3.39
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2006,3.74
@@ -1359,14 +1697,16 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2010,5.79
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2013,6.97
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2014,7.83
-5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2016,6.83
-5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,7.28
+5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2016,6.61
+5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,6.66
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2018,7.95
-5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2019,9.45
+5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2019,9.46
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2020,5.44
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2021,9.93
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2022,9.51
 5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2023,9.23
+5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2024,11.08
+5106505,Poconé,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2025,11.68
 5106505,Poconé,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1989,48.55
 5106505,Poconé,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1990,58.71
 5106505,Poconé,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1991,44.17
@@ -1399,19 +1739,33 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2021,21.15
 5106505,Poconé,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2022,21.96
 5106505,Poconé,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2023,19.53
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,129.6
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,101.66
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,113.01
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,114.16
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,108.75
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,198.08
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,200.21
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,221.72
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,113.65
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,94.45
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,91.32
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,74.8
-5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,93.9
+5106505,Poconé,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2024,20.74
+5106505,Poconé,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2025,18.73
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2013,13.78
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2014,14.02
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2016,13.52
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2017,13.76
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2018,13.66
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2019,12.88
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2020,11.43
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2021,14.78
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2022,13.68
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2023,12.13
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2024,13.33
+5106505,Poconé,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2025,10.82
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,89.07
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,93.2
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,88.91
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,92.98
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,89.54
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,91.13
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,94.45
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,96.72
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,92.47
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,94.28
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,90.66
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,74.53
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,92.41
 5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2002,91.17
 5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2003,94.89
 5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2004,86.49
@@ -1431,26 +1785,84 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2021,83.27
 5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2022,82.3
 5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2023,83.66
-5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2014,2501.12
-5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2016,2788.22
-5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2017,2677.89
-5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2018,2722.46
-5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2019,3104.61
-5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2020,3461.68
-5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2021,3679.01
-5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2022,5269.75
-5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2023,5230.73
-5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,40.14
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2024,83.8
+5106505,Poconé,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2025,83.47
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,2501.12
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,2788.22
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,2677.89
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,2722.46
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,3104.61
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,3461.68
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,3679.01
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,5269.75
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,5230.73
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,5842.29
+5106505,Poconé,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,6380.9
+5106505,Poconé,D6,divida_rcl,Dívida consolidada líquida,% da receita corrente líquida,2025,3.48
+5106505,Poconé,D6,emendas_especiais_pc,Emendas em transferências especiais por habitante,R$ de dezembro de 2024 por hab.,2025,144.51
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2013,10.39
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2014,8.6
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2016,6.51
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2017,17.92
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2018,38.79
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2019,42.51
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2020,31.53
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2021,94.15
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2022,92.87
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2023,123.02
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2024,112.69
+5106505,Poconé,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2025,136.37
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2013,80
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2014,89.73
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2016,78.28
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2017,91.11
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2018,112.21
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2019,176.73
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2020,101.13
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2021,125.04
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2022,168.33
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2023,215.34
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2024,265.75
+5106505,Poconé,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2025,264.77
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2013,35.76
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2014,35.92
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2015,31.31
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2016,31.81
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2017,27.58
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2018,34.91
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2019,34.08
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2020,27.29
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2021,19.47
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2022,34.56
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2023,28.01
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2024,25.95
+5106505,Poconé,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2025,26.82
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2013,22.31
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2014,31.24
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2015,25.48
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2016,25.48
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2017,32.27
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2018,26.21
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2019,23.17
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2020,32.98
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2021,28.95
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2022,29.27
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2023,29.91
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2024,25.34
+5106505,Poconé,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2025,21.06
+5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,31.99
 5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,34.71
 5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,32.75
 5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,30.02
-5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,39.61
-5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,30.82
-5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,35.47
-5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,41.09
-5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,45.64
+5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,28.85
+5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,20.97
+5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,23.34
+5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,27.59
+5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,31.05
+5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2024,28.45
+5106505,Poconé,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2025,28.83
 5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,32.87
-5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,25.39
+5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,25.29
 5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,27.16
 5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,28.29
 5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,26.65
@@ -1458,22 +1870,44 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,34.23
 5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,28.79
 5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,29.56
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2002,1137.82
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2003,1181.73
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2004,1502.61
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2005,1538.51
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2006,1763.26
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2007,1902.57
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2008,2071.41
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2009,2010.69
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2010,2205.39
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2013,2546.03
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2014,2432.91
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2016,2700.06
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2017,2725.27
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2018,3001.3
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2019,3384.42
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2020,3818.81
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2021,4181.53
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2022,5114.91
-5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2023,5663.09
+5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2024,27.66
+5106505,Poconé,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2025,29.27
+5106505,Poconé,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2019,19.36
+5106505,Poconé,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2020,26.23
+5106505,Poconé,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2021,30.49
+5106505,Poconé,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2023,35.24
+5106505,Poconé,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2024,35.85
+5106505,Poconé,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2025,34.29
+5106505,Poconé,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2021,35.38
+5106505,Poconé,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2022,43.77
+5106505,Poconé,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2023,39.82
+5106505,Poconé,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2024,38.46
+5106505,Poconé,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2025,36.16
+5106505,Poconé,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2019,0
+5106505,Poconé,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2020,20.94
+5106505,Poconé,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2021,0
+5106505,Poconé,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2023,0
+5106505,Poconé,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2024,0.54
+5106505,Poconé,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2025,1.31
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2002,1137.82
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2003,1181.73
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2004,1502.61
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2005,1538.51
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2006,1763.26
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2007,1902.57
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2008,2071.41
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2009,2010.69
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2010,2205.39
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,2546.03
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,2432.91
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,2700.06
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,2725.27
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,3001.3
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,3384.42
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,3818.81
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,4181.53
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,5114.91
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,5663.09
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,5841.92
+5106505,Poconé,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,6840.28
+5106505,Poconé,D6,servicos_online,Serviços oferecidos na página da prefeitura,"serviços, de 13",2024,11

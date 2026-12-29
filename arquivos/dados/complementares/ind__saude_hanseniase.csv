@@ -1,0 +1,1552 @@
+id_municipio,municipio,ano,hans_casos_novos,hans_100k,hans_100k_media3,omitidos_sigilo
+5100102,Acorizal,2015,"","","",hans_casos_novos; hans_100k
+5100102,Acorizal,2016,"","","",hans_casos_novos; hans_100k
+5100102,Acorizal,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100102,Acorizal,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100102,Acorizal,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100102,Acorizal,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100102,Acorizal,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100102,Acorizal,2022,"","",31.93,hans_casos_novos; hans_100k
+5100102,Acorizal,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100102,Acorizal,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100102,Acorizal,2025,"","",127.07,hans_casos_novos; hans_100k
+5100201,Água Boa,2015,198,840.73,"",""
+5100201,Água Boa,2016,164,682.42,"",""
+5100201,Água Boa,2017,114,465.29,660.34,""
+5100201,Água Boa,2018,51,202.15,446.03,""
+5100201,Água Boa,2019,43,167.18,275.68,""
+5100201,Água Boa,2020,95,362.54,244.96,""
+5100201,Água Boa,2021,134,502.27,346.04,""
+5100201,Água Boa,2022,57,195.08,348.35,""
+5100201,Água Boa,2023,102,349.09,344.23,""
+5100201,Água Boa,2024,67,213.96,251.8,""
+5100201,Água Boa,2025,46,143.31,232.1,""
+5100250,Alta Floresta,2015,130,260.05,"",""
+5100250,Alta Floresta,2016,90,179.71,"",""
+5100250,Alta Floresta,2017,79,157.41,198.99,""
+5100250,Alta Floresta,2018,85,164.68,167.23,""
+5100250,Alta Floresta,2019,27,52.14,124.36,""
+5100250,Alta Floresta,2020,21,40.42,85.61,""
+5100250,Alta Floresta,2021,26,49.9,47.48,""
+5100250,Alta Floresta,2022,32,54.6,48.56,""
+5100250,Alta Floresta,2023,33,56.3,53.74,""
+5100250,Alta Floresta,2024,26,42.42,50.98,""
+5100250,Alta Floresta,2025,48,77.22,58.77,""
+5100300,Alto Araguaia,2015,"","","",hans_casos_novos; hans_100k
+5100300,Alto Araguaia,2016,"","","",hans_casos_novos; hans_100k
+5100300,Alto Araguaia,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100300,Alto Araguaia,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100300,Alto Araguaia,2019,"","",32.19,hans_casos_novos; hans_100k
+5100300,Alto Araguaia,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100300,Alto Araguaia,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100300,Alto Araguaia,2022,"","",15.99,hans_casos_novos; hans_100k
+5100300,Alto Araguaia,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100300,Alto Araguaia,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100300,Alto Araguaia,2025,"","",11.41,hans_casos_novos; hans_100k
+5100359,Alto Boa Vista,2015,"","","",hans_casos_novos; hans_100k
+5100359,Alto Boa Vista,2016,"","","",hans_casos_novos; hans_100k
+5100359,Alto Boa Vista,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100359,Alto Boa Vista,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100359,Alto Boa Vista,2019,"","",55.15,hans_casos_novos; hans_100k
+5100359,Alto Boa Vista,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100359,Alto Boa Vista,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100359,Alto Boa Vista,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100359,Alto Boa Vista,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100359,Alto Boa Vista,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100359,Alto Boa Vista,2025,"","",148.49,hans_casos_novos; hans_100k
+5100409,Alto Garças,2015,"","","",hans_casos_novos; hans_100k
+5100409,Alto Garças,2016,"","","",hans_casos_novos; hans_100k
+5100409,Alto Garças,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100409,Alto Garças,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100409,Alto Garças,2019,"","",42.34,hans_casos_novos; hans_100k
+5100409,Alto Garças,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100409,Alto Garças,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100409,Alto Garças,2022,"","",21.32,hans_casos_novos; hans_100k
+5100409,Alto Garças,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100409,Alto Garças,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100409,Alto Garças,2025,"","",39.3,hans_casos_novos; hans_100k
+5100508,Alto Paraguai,2015,"","","",hans_casos_novos; hans_100k
+5100508,Alto Paraguai,2016,"","","",hans_casos_novos; hans_100k
+5100508,Alto Paraguai,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100508,Alto Paraguai,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100508,Alto Paraguai,2019,"","",65.64,hans_casos_novos; hans_100k
+5100508,Alto Paraguai,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100508,Alto Paraguai,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100508,Alto Paraguai,2022,"","",19.31,hans_casos_novos; hans_100k
+5100508,Alto Paraguai,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100508,Alto Paraguai,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100508,Alto Paraguai,2025,"","",34.41,hans_casos_novos; hans_100k
+5100607,Alto Taquari,2015,"","","",hans_casos_novos; hans_100k
+5100607,Alto Taquari,2016,"","","",hans_casos_novos; hans_100k
+5100607,Alto Taquari,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100607,Alto Taquari,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100607,Alto Taquari,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100607,Alto Taquari,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100607,Alto Taquari,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100607,Alto Taquari,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100607,Alto Taquari,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100607,Alto Taquari,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100607,Alto Taquari,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100805,Apiacás,2015,"","","",hans_casos_novos; hans_100k
+5100805,Apiacás,2016,"","","",hans_casos_novos; hans_100k
+5100805,Apiacás,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100805,Apiacás,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100805,Apiacás,2019,"","",100.65,hans_casos_novos; hans_100k
+5100805,Apiacás,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100805,Apiacás,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100805,Apiacás,2022,"","",54.6,hans_casos_novos; hans_100k
+5100805,Apiacás,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100805,Apiacás,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5100805,Apiacás,2025,"","",53.9,hans_casos_novos; hans_100k
+5101001,Araguaiana,2015,"","","",hans_casos_novos; hans_100k
+5101001,Araguaiana,2016,"","","",hans_casos_novos; hans_100k
+5101001,Araguaiana,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101001,Araguaiana,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101001,Araguaiana,2019,"","",140.46,hans_casos_novos; hans_100k
+5101001,Araguaiana,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101001,Araguaiana,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101001,Araguaiana,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101001,Araguaiana,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101001,Araguaiana,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101001,Araguaiana,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101209,Araguainha,2015,"","","",hans_casos_novos; hans_100k
+5101209,Araguainha,2016,"","","",hans_casos_novos; hans_100k
+5101209,Araguainha,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101209,Araguainha,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101209,Araguainha,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101209,Araguainha,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101209,Araguainha,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101209,Araguainha,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101209,Araguainha,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101209,Araguainha,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101209,Araguainha,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101258,Araputanga,2015,17,105.94,"",""
+5101258,Araputanga,2016,7,43.45,"",""
+5101258,Araputanga,2017,8,49.31,66.14,""
+5101258,Araputanga,2018,11,65.91,53.04,""
+5101258,Araputanga,2019,11,65.39,60.32,""
+5101258,Araputanga,2020,8,47.19,59.45,""
+5101258,Araputanga,2021,9,52.7,55.06,""
+5101258,Araputanga,2022,6,40.58,47.12,""
+5101258,Araputanga,2023,9,60.87,51.45,""
+5101258,Araputanga,2024,10,67.32,56.27,""
+5101258,Araputanga,2025,35,236.41,121.5,""
+5101308,Arenápolis,2015,"","","",hans_casos_novos; hans_100k
+5101308,Arenápolis,2016,"","","",hans_casos_novos; hans_100k
+5101308,Arenápolis,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101308,Arenápolis,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101308,Arenápolis,2019,"","",52.13,hans_casos_novos; hans_100k
+5101308,Arenápolis,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101308,Arenápolis,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101308,Arenápolis,2022,"","",37.32,hans_casos_novos; hans_100k
+5101308,Arenápolis,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101308,Arenápolis,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101308,Arenápolis,2025,"","",18.7,hans_casos_novos; hans_100k
+5101407,Aripuanã,2015,"","","",hans_casos_novos; hans_100k
+5101407,Aripuanã,2016,"","","",hans_casos_novos; hans_100k
+5101407,Aripuanã,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101407,Aripuanã,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101407,Aripuanã,2019,"","",38.05,hans_casos_novos; hans_100k
+5101407,Aripuanã,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101407,Aripuanã,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101407,Aripuanã,2022,"","",59.65,hans_casos_novos; hans_100k
+5101407,Aripuanã,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101407,Aripuanã,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101407,Aripuanã,2025,"","",334.22,hans_casos_novos; hans_100k
+5101605,Barão de Melgaço,2015,"","","",hans_casos_novos; hans_100k
+5101605,Barão de Melgaço,2016,"","","",hans_casos_novos; hans_100k
+5101605,Barão de Melgaço,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101605,Barão de Melgaço,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101605,Barão de Melgaço,2019,"","",240.01,hans_casos_novos; hans_100k
+5101605,Barão de Melgaço,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101605,Barão de Melgaço,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101605,Barão de Melgaço,2022,"","",148.42,hans_casos_novos; hans_100k
+5101605,Barão de Melgaço,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101605,Barão de Melgaço,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101605,Barão de Melgaço,2025,"","",208.39,hans_casos_novos; hans_100k
+5101704,Barra do Bugres,2015,15,44.51,"",""
+5101704,Barra do Bugres,2016,11,33,"",""
+5101704,Barra do Bugres,2017,19,56.47,44.7,""
+5101704,Barra do Bugres,2018,9,26,38.39,""
+5101704,Barra do Bugres,2019,10,28.6,36.81,""
+5101704,Barra do Bugres,2020,12,33.99,29.55,""
+5101704,Barra do Bugres,2021,13,36.47,33.05,""
+5101704,Barra do Bugres,2022,9,30.61,33.88,""
+5101704,Barra do Bugres,2023,12,40.81,36,""
+5101704,Barra do Bugres,2024,12,40.57,37.34,""
+5101704,Barra do Bugres,2025,15,51.01,44.13,""
+5101803,Barra do Garças,2015,51,87.33,"",""
+5101803,Barra do Garças,2016,47,80.08,"",""
+5101803,Barra do Garças,2017,76,128.87,98.83,""
+5101803,Barra do Garças,2018,66,108.8,105.99,""
+5101803,Barra do Garças,2019,39,63.92,100.2,""
+5101803,Barra do Garças,2020,38,62.16,78.22,""
+5101803,Barra do Garças,2021,27,43.76,56.57,""
+5101803,Barra do Garças,2022,36,52.02,52.59,""
+5101803,Barra do Garças,2023,28,40.46,45.47,""
+5101803,Barra do Garças,2024,13,17.88,36.47,""
+5101803,Barra do Garças,2025,19,25.72,27.81,""
+5101852,Bom Jesus do Araguaia,2015,"","","",hans_casos_novos; hans_100k
+5101852,Bom Jesus do Araguaia,2016,"","","",hans_casos_novos; hans_100k
+5101852,Bom Jesus do Araguaia,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101852,Bom Jesus do Araguaia,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101852,Bom Jesus do Araguaia,2019,"","",145.09,hans_casos_novos; hans_100k
+5101852,Bom Jesus do Araguaia,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101852,Bom Jesus do Araguaia,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101852,Bom Jesus do Araguaia,2022,"","",72.06,hans_casos_novos; hans_100k
+5101852,Bom Jesus do Araguaia,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101852,Bom Jesus do Araguaia,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5101852,Bom Jesus do Araguaia,2025,"","",21.81,hans_casos_novos; hans_100k
+5101902,Brasnorte,2015,7,39.29,"",""
+5101902,Brasnorte,2016,5,27.39,"",""
+5101902,Brasnorte,2017,13,69.56,45.65,""
+5101902,Brasnorte,2018,27,140.27,80.08,""
+5101902,Brasnorte,2019,14,71.08,93.7,""
+5101902,Brasnorte,2020,12,59.58,89.7,""
+5101902,Brasnorte,2021,9,43.75,57.94,""
+5101902,Brasnorte,2022,7,41.17,48.51,""
+5101902,Brasnorte,2023,16,94.1,58.63,""
+5101902,Brasnorte,2024,12,68.59,67.96,""
+5101902,Brasnorte,2025,43,243.7,136.16,""
+5102504,Cáceres,2015,39,43.09,"",""
+5102504,Cáceres,2016,30,33.01,"",""
+5102504,Cáceres,2017,26,28.49,34.84,""
+5102504,Cáceres,2018,23,24.5,28.62,""
+5102504,Cáceres,2019,27,28.61,27.19,""
+5102504,Cáceres,2020,12,12.65,21.9,""
+5102504,Cáceres,2021,13,13.64,18.27,""
+5102504,Cáceres,2022,16,17.84,14.65,""
+5102504,Cáceres,2023,31,34.57,21.84,""
+5102504,Cáceres,2024,38,41.47,31.37,""
+5102504,Cáceres,2025,65,70.83,49.07,""
+5102603,Campinápolis,2015,"","","",hans_casos_novos; hans_100k
+5102603,Campinápolis,2016,"","","",hans_casos_novos; hans_100k
+5102603,Campinápolis,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102603,Campinápolis,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102603,Campinápolis,2019,"","",165.27,hans_casos_novos; hans_100k
+5102603,Campinápolis,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102603,Campinápolis,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102603,Campinápolis,2022,"","",33,hans_casos_novos; hans_100k
+5102603,Campinápolis,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102603,Campinápolis,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102603,Campinápolis,2025,"","",46.94,hans_casos_novos; hans_100k
+5102637,Campo Novo do Parecis,2015,28,87.54,"",""
+5102637,Campo Novo do Parecis,2016,25,76.27,"",""
+5102637,Campo Novo do Parecis,2017,20,59.61,74.25,""
+5102637,Campo Novo do Parecis,2018,21,60.77,65.42,""
+5102637,Campo Novo do Parecis,2019,36,101.81,74.42,""
+5102637,Campo Novo do Parecis,2020,33,91.3,84.86,""
+5102637,Campo Novo do Parecis,2021,22,59.59,83.93,""
+5102637,Campo Novo do Parecis,2022,14,30.5,58,""
+5102637,Campo Novo do Parecis,2023,21,45.75,44.28,""
+5102637,Campo Novo do Parecis,2024,24,47.97,41.6,""
+5102637,Campo Novo do Parecis,2025,60,116,71.11,""
+5102678,Campo Verde,2015,86,226.38,"",""
+5102678,Campo Verde,2016,60,154.58,"",""
+5102678,Campo Verde,2017,29,72.62,149.91,""
+5102678,Campo Verde,2018,16,37.32,86.34,""
+5102678,Campo Verde,2019,18,40.87,49.67,""
+5102678,Campo Verde,2020,22,48.1,42.22,""
+5102678,Campo Verde,2021,5,11.36,33.63,""
+5102678,Campo Verde,2022,15,33.64,31.26,""
+5102678,Campo Verde,2023,33,74.02,39.79,""
+5102678,Campo Verde,2024,41,85.72,64.96,""
+5102678,Campo Verde,2025,42,85.62,82,""
+5102686,Campos de Júlio,2015,"","","",hans_casos_novos; hans_100k
+5102686,Campos de Júlio,2016,"","","",hans_casos_novos; hans_100k
+5102686,Campos de Júlio,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102686,Campos de Júlio,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102686,Campos de Júlio,2019,"","",34.8,hans_casos_novos; hans_100k
+5102686,Campos de Júlio,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102686,Campos de Júlio,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102686,Campos de Júlio,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102686,Campos de Júlio,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102686,Campos de Júlio,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102686,Campos de Júlio,2025,"","",17.62,hans_casos_novos; hans_100k
+5102694,Canabrava do Norte,2015,"","","",hans_casos_novos; hans_100k
+5102694,Canabrava do Norte,2016,"","","",hans_casos_novos; hans_100k
+5102694,Canabrava do Norte,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102694,Canabrava do Norte,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102694,Canabrava do Norte,2019,"","",35.38,hans_casos_novos; hans_100k
+5102694,Canabrava do Norte,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102694,Canabrava do Norte,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102694,Canabrava do Norte,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102694,Canabrava do Norte,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102694,Canabrava do Norte,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102694,Canabrava do Norte,2025,"","",1237.33,hans_casos_novos; hans_100k
+5102702,Canarana,2015,32,158.35,"",""
+5102702,Canarana,2016,36,175.94,"",""
+5102702,Canarana,2017,38,183.51,172.71,""
+5102702,Canarana,2018,76,356.62,240.08,""
+5102702,Canarana,2019,18,83.41,207.56,""
+5102702,Canarana,2020,18,82.41,173.02,""
+5102702,Canarana,2021,18,81.44,82.42,""
+5102702,Canarana,2022,19,73.48,78.8,""
+5102702,Canarana,2023,27,104.42,86.7,""
+5102702,Canarana,2024,10,36.16,70.55,""
+5102702,Canarana,2025,22,77.67,72.09,""
+5102793,Carlinda,2015,"","","",hans_casos_novos; hans_100k
+5102793,Carlinda,2016,"","","",hans_casos_novos; hans_100k
+5102793,Carlinda,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102793,Carlinda,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102793,Carlinda,2019,"","",200.95,hans_casos_novos; hans_100k
+5102793,Carlinda,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102793,Carlinda,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102793,Carlinda,2022,"","",48.98,hans_casos_novos; hans_100k
+5102793,Carlinda,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102793,Carlinda,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102793,Carlinda,2025,"","",48.52,hans_casos_novos; hans_100k
+5102850,Castanheira,2015,"","","",hans_casos_novos; hans_100k
+5102850,Castanheira,2016,"","","",hans_casos_novos; hans_100k
+5102850,Castanheira,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102850,Castanheira,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102850,Castanheira,2019,"","",208.67,hans_casos_novos; hans_100k
+5102850,Castanheira,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102850,Castanheira,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102850,Castanheira,2022,"","",399.41,hans_casos_novos; hans_100k
+5102850,Castanheira,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102850,Castanheira,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5102850,Castanheira,2025,"","",3095.23,hans_casos_novos; hans_100k
+5103007,Chapada dos Guimarães,2015,"","","",hans_casos_novos; hans_100k
+5103007,Chapada dos Guimarães,2016,"","","",hans_casos_novos; hans_100k
+5103007,Chapada dos Guimarães,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103007,Chapada dos Guimarães,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103007,Chapada dos Guimarães,2019,"","",29.12,hans_casos_novos; hans_100k
+5103007,Chapada dos Guimarães,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103007,Chapada dos Guimarães,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103007,Chapada dos Guimarães,2022,"","",31.17,hans_casos_novos; hans_100k
+5103007,Chapada dos Guimarães,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103007,Chapada dos Guimarães,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103007,Chapada dos Guimarães,2025,"","",259.42,hans_casos_novos; hans_100k
+5103056,Cláudia,2015,8,69.29,"",""
+5103056,Cláudia,2016,12,103.16,"",""
+5103056,Cláudia,2017,58,495.05,223.53,""
+5103056,Cláudia,2018,139,1153.34,590.4,""
+5103056,Cláudia,2019,143,1177.05,946.63,""
+5103056,Cláudia,2020,48,392,905.45,""
+5103056,Cláudia,2021,20,162.1,574.43,""
+5103056,Cláudia,2022,16,166.79,245.79,""
+5103056,Cláudia,2023,77,802.67,358.46,""
+5103056,Cláudia,2024,59,625.26,531.06,""
+5103056,Cláudia,2025,10,107.52,515.35,""
+5103106,Cocalinho,2015,"","","",hans_casos_novos; hans_100k
+5103106,Cocalinho,2016,"","","",hans_casos_novos; hans_100k
+5103106,Cocalinho,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103106,Cocalinho,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103106,Cocalinho,2019,"","",313.13,hans_casos_novos; hans_100k
+5103106,Cocalinho,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103106,Cocalinho,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103106,Cocalinho,2022,"","",39.73,hans_casos_novos; hans_100k
+5103106,Cocalinho,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103106,Cocalinho,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103106,Cocalinho,2025,"","",31.34,hans_casos_novos; hans_100k
+5103205,Colíder,2015,10,31.35,"",""
+5103205,Colíder,2016,18,56.04,"",""
+5103205,Colíder,2017,20,61.92,49.84,""
+5103205,Colíder,2018,18,54.18,57.35,""
+5103205,Colíder,2019,12,35.89,50.53,""
+5103205,Colíder,2020,14,41.61,43.86,""
+5103205,Colíder,2021,10,29.54,35.66,""
+5103205,Colíder,2022,11,35.07,35.4,""
+5103205,Colíder,2023,10,31.88,32.09,""
+5103205,Colíder,2024,12,37.49,34.83,""
+5103205,Colíder,2025,18,56.16,41.91,""
+5103254,Colniza,2015,9,26.81,"",""
+5103254,Colniza,2016,7,20.07,"",""
+5103254,Colniza,2017,5,13.83,20.07,""
+5103254,Colniza,2018,15,40.24,24.92,""
+5103254,Colniza,2019,21,54.43,36.6,""
+5103254,Colniza,2020,17,42.65,45.8,""
+5103254,Colniza,2021,13,31.62,42.66,""
+5103254,Colniza,2022,26,100.91,52.46,""
+5103254,Colniza,2023,77,298.84,125.2,""
+5103254,Colniza,2024,262,1004.22,470.23,""
+5103254,Colniza,2025,338,1298.7,869.26,""
+5103304,Comodoro,2015,"","","",hans_casos_novos; hans_100k
+5103304,Comodoro,2016,"","","",hans_casos_novos; hans_100k
+5103304,Comodoro,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103304,Comodoro,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103304,Comodoro,2019,"","",32.68,hans_casos_novos; hans_100k
+5103304,Comodoro,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103304,Comodoro,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103304,Comodoro,2022,"","",34.71,hans_casos_novos; hans_100k
+5103304,Comodoro,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103304,Comodoro,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103304,Comodoro,2025,"","",48.94,hans_casos_novos; hans_100k
+5103353,Confresa,2015,51,179.96,"",""
+5103353,Confresa,2016,33,114.14,"",""
+5103353,Confresa,2017,40,135.73,142.98,""
+5103353,Confresa,2018,40,131.81,127.35,""
+5103353,Confresa,2019,43,139.01,135.54,""
+5103353,Confresa,2020,27,85.69,118.55,""
+5103353,Confresa,2021,26,81.06,101.57,""
+5103353,Confresa,2022,63,179.62,117.57,""
+5103353,Confresa,2023,202,575.91,284.66,""
+5103353,Confresa,2024,215,572.71,445.72,""
+5103353,Confresa,2025,234,608.42,586.09,""
+5103361,Conquista D'Oeste,2015,"","","",hans_casos_novos; hans_100k
+5103361,Conquista D'Oeste,2016,"","","",hans_casos_novos; hans_100k
+5103361,Conquista D'Oeste,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103361,Conquista D'Oeste,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103361,Conquista D'Oeste,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103361,Conquista D'Oeste,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103361,Conquista D'Oeste,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103361,Conquista D'Oeste,2022,"","",133.07,hans_casos_novos; hans_100k
+5103361,Conquista D'Oeste,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103361,Conquista D'Oeste,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103361,Conquista D'Oeste,2025,"","",537.17,hans_casos_novos; hans_100k
+5103379,Cotriguaçu,2015,"","","",hans_casos_novos; hans_100k
+5103379,Cotriguaçu,2016,"","","",hans_casos_novos; hans_100k
+5103379,Cotriguaçu,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103379,Cotriguaçu,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103379,Cotriguaçu,2019,"","",32.93,hans_casos_novos; hans_100k
+5103379,Cotriguaçu,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103379,Cotriguaçu,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103379,Cotriguaçu,2022,"","",32.71,hans_casos_novos; hans_100k
+5103379,Cotriguaçu,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103379,Cotriguaçu,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103379,Cotriguaçu,2025,"","",508.92,hans_casos_novos; hans_100k
+5103403,Cuiabá,2015,369,63.57,"",""
+5103403,Cuiabá,2016,162,27.67,"",""
+5103403,Cuiabá,2017,232,39.31,43.45,""
+5103403,Cuiabá,2018,282,46.45,37.92,""
+5103403,Cuiabá,2019,318,51.91,45.97,""
+5103403,Cuiabá,2020,198,32.03,43.42,""
+5103403,Cuiabá,2021,147,23.57,35.76,""
+5103403,Cuiabá,2022,258,39.64,31.86,""
+5103403,Cuiabá,2023,545,83.73,49.34,""
+5103403,Cuiabá,2024,685,100.3,74.97,""
+5103403,Cuiabá,2025,798,115.34,100.11,""
+5103437,Curvelândia,2015,"","","",hans_casos_novos; hans_100k
+5103437,Curvelândia,2016,"","","",hans_casos_novos; hans_100k
+5103437,Curvelândia,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103437,Curvelândia,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103437,Curvelândia,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103437,Curvelândia,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103437,Curvelândia,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103437,Curvelândia,2022,"","",38.93,hans_casos_novos; hans_100k
+5103437,Curvelândia,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103437,Curvelândia,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103437,Curvelândia,2025,"","",40.43,hans_casos_novos; hans_100k
+5103452,Denise,2015,"","","",hans_casos_novos; hans_100k
+5103452,Denise,2016,"","","",hans_casos_novos; hans_100k
+5103452,Denise,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103452,Denise,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103452,Denise,2019,"","",28.62,hans_casos_novos; hans_100k
+5103452,Denise,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103452,Denise,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103452,Denise,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103452,Denise,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103452,Denise,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103452,Denise,2025,"","",34.14,hans_casos_novos; hans_100k
+5103502,Diamantino,2015,"","","",hans_casos_novos; hans_100k
+5103502,Diamantino,2016,"","","",hans_casos_novos; hans_100k
+5103502,Diamantino,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103502,Diamantino,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103502,Diamantino,2019,"","",44.45,hans_casos_novos; hans_100k
+5103502,Diamantino,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103502,Diamantino,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103502,Diamantino,2022,"","",21.07,hans_casos_novos; hans_100k
+5103502,Diamantino,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103502,Diamantino,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103502,Diamantino,2025,"","",41.76,hans_casos_novos; hans_100k
+5103601,Dom Aquino,2015,"","","",hans_casos_novos; hans_100k
+5103601,Dom Aquino,2016,"","","",hans_casos_novos; hans_100k
+5103601,Dom Aquino,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103601,Dom Aquino,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103601,Dom Aquino,2019,"","",36.95,hans_casos_novos; hans_100k
+5103601,Dom Aquino,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103601,Dom Aquino,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103601,Dom Aquino,2022,"","",29.02,hans_casos_novos; hans_100k
+5103601,Dom Aquino,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103601,Dom Aquino,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103601,Dom Aquino,2025,"","",25.34,hans_casos_novos; hans_100k
+5103700,Feliz Natal,2015,"","","",hans_casos_novos; hans_100k
+5103700,Feliz Natal,2016,"","","",hans_casos_novos; hans_100k
+5103700,Feliz Natal,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103700,Feliz Natal,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103700,Feliz Natal,2019,"","",106.02,hans_casos_novos; hans_100k
+5103700,Feliz Natal,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103700,Feliz Natal,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103700,Feliz Natal,2022,"","",97.77,hans_casos_novos; hans_100k
+5103700,Feliz Natal,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103700,Feliz Natal,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103700,Feliz Natal,2025,"","",104.4,hans_casos_novos; hans_100k
+5103809,Figueirópolis D'Oeste,2015,"","","",hans_casos_novos; hans_100k
+5103809,Figueirópolis D'Oeste,2016,"","","",hans_casos_novos; hans_100k
+5103809,Figueirópolis D'Oeste,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103809,Figueirópolis D'Oeste,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103809,Figueirópolis D'Oeste,2019,"","",133.65,hans_casos_novos; hans_100k
+5103809,Figueirópolis D'Oeste,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103809,Figueirópolis D'Oeste,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103809,Figueirópolis D'Oeste,2022,"","",49.75,hans_casos_novos; hans_100k
+5103809,Figueirópolis D'Oeste,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103809,Figueirópolis D'Oeste,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103809,Figueirópolis D'Oeste,2025,"","",117.58,hans_casos_novos; hans_100k
+5103858,Gaúcha do Norte,2015,"","","",hans_casos_novos; hans_100k
+5103858,Gaúcha do Norte,2016,"","","",hans_casos_novos; hans_100k
+5103858,Gaúcha do Norte,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103858,Gaúcha do Norte,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103858,Gaúcha do Norte,2019,"","",31.17,hans_casos_novos; hans_100k
+5103858,Gaúcha do Norte,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103858,Gaúcha do Norte,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103858,Gaúcha do Norte,2022,"","",20.54,hans_casos_novos; hans_100k
+5103858,Gaúcha do Norte,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103858,Gaúcha do Norte,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103858,Gaúcha do Norte,2025,"","",36.74,hans_casos_novos; hans_100k
+5103908,General Carneiro,2015,"","","",hans_casos_novos; hans_100k
+5103908,General Carneiro,2016,"","","",hans_casos_novos; hans_100k
+5103908,General Carneiro,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103908,General Carneiro,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103908,General Carneiro,2019,"","",30.56,hans_casos_novos; hans_100k
+5103908,General Carneiro,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103908,General Carneiro,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103908,General Carneiro,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103908,General Carneiro,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103908,General Carneiro,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103908,General Carneiro,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103957,Glória D'Oeste,2015,"","","",hans_casos_novos; hans_100k
+5103957,Glória D'Oeste,2016,"","","",hans_casos_novos; hans_100k
+5103957,Glória D'Oeste,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103957,Glória D'Oeste,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103957,Glória D'Oeste,2019,"","",55.34,hans_casos_novos; hans_100k
+5103957,Glória D'Oeste,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103957,Glória D'Oeste,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103957,Glória D'Oeste,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103957,Glória D'Oeste,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103957,Glória D'Oeste,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5103957,Glória D'Oeste,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104104,Guarantã do Norte,2015,125,368.42,"",""
+5104104,Guarantã do Norte,2016,130,379.92,"",""
+5104104,Guarantã do Norte,2017,111,321.74,356.56,""
+5104104,Guarantã do Norte,2018,102,287.35,329.13,""
+5104104,Guarantã do Norte,2019,191,533.28,381.81,""
+5104104,Guarantã do Norte,2020,44,121.78,313.65,""
+5104104,Guarantã do Norte,2021,27,74.1,241.73,""
+5104104,Guarantã do Norte,2022,29,93.48,96.53,""
+5104104,Guarantã do Norte,2023,35,112.82,92.4,""
+5104104,Guarantã do Norte,2024,18,57.46,87.82,""
+5104104,Guarantã do Norte,2025,45,144.19,104.74,""
+5104203,Guiratinga,2015,"","","",hans_casos_novos; hans_100k
+5104203,Guiratinga,2016,"","","",hans_casos_novos; hans_100k
+5104203,Guiratinga,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104203,Guiratinga,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104203,Guiratinga,2019,"","",13.4,hans_casos_novos; hans_100k
+5104203,Guiratinga,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104203,Guiratinga,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104203,Guiratinga,2022,"","",33.37,hans_casos_novos; hans_100k
+5104203,Guiratinga,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104203,Guiratinga,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104203,Guiratinga,2025,"","",85.04,hans_casos_novos; hans_100k
+5104500,Indiavaí,2015,"","","",hans_casos_novos; hans_100k
+5104500,Indiavaí,2016,"","","",hans_casos_novos; hans_100k
+5104500,Indiavaí,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104500,Indiavaí,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104500,Indiavaí,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104500,Indiavaí,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104500,Indiavaí,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104500,Indiavaí,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104500,Indiavaí,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104500,Indiavaí,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104500,Indiavaí,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104526,Ipiranga do Norte,2015,"","","",hans_casos_novos; hans_100k
+5104526,Ipiranga do Norte,2016,"","","",hans_casos_novos; hans_100k
+5104526,Ipiranga do Norte,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104526,Ipiranga do Norte,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104526,Ipiranga do Norte,2019,"","",341.83,hans_casos_novos; hans_100k
+5104526,Ipiranga do Norte,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104526,Ipiranga do Norte,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104526,Ipiranga do Norte,2022,"","",175.61,hans_casos_novos; hans_100k
+5104526,Ipiranga do Norte,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104526,Ipiranga do Norte,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104526,Ipiranga do Norte,2025,"","",192.91,hans_casos_novos; hans_100k
+5104542,Itanhangá,2015,"","","",hans_casos_novos; hans_100k
+5104542,Itanhangá,2016,"","","",hans_casos_novos; hans_100k
+5104542,Itanhangá,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104542,Itanhangá,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104542,Itanhangá,2019,"","",410.75,hans_casos_novos; hans_100k
+5104542,Itanhangá,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104542,Itanhangá,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104542,Itanhangá,2022,"","",279.67,hans_casos_novos; hans_100k
+5104542,Itanhangá,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104542,Itanhangá,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104542,Itanhangá,2025,"","",134.2,hans_casos_novos; hans_100k
+5104559,Itaúba,2015,"","","",hans_casos_novos; hans_100k
+5104559,Itaúba,2016,"","","",hans_casos_novos; hans_100k
+5104559,Itaúba,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104559,Itaúba,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104559,Itaúba,2019,"","",765.02,hans_casos_novos; hans_100k
+5104559,Itaúba,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104559,Itaúba,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104559,Itaúba,2022,"","",145.95,hans_casos_novos; hans_100k
+5104559,Itaúba,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104559,Itaúba,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104559,Itaúba,2025,"","",201.53,hans_casos_novos; hans_100k
+5104609,Itiquira,2015,"","","",hans_casos_novos; hans_100k
+5104609,Itiquira,2016,"","","",hans_casos_novos; hans_100k
+5104609,Itiquira,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104609,Itiquira,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104609,Itiquira,2019,"","",27.99,hans_casos_novos; hans_100k
+5104609,Itiquira,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104609,Itiquira,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104609,Itiquira,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104609,Itiquira,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104609,Itiquira,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104609,Itiquira,2025,"","",13.39,hans_casos_novos; hans_100k
+5104807,Jaciara,2015,"","","",hans_casos_novos; hans_100k
+5104807,Jaciara,2016,"","","",hans_casos_novos; hans_100k
+5104807,Jaciara,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104807,Jaciara,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104807,Jaciara,2019,"","",37.79,hans_casos_novos; hans_100k
+5104807,Jaciara,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104807,Jaciara,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104807,Jaciara,2022,"","",97.54,hans_casos_novos; hans_100k
+5104807,Jaciara,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104807,Jaciara,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104807,Jaciara,2025,"","",28.43,hans_casos_novos; hans_100k
+5104906,Jangada,2015,"","","",hans_casos_novos; hans_100k
+5104906,Jangada,2016,"","","",hans_casos_novos; hans_100k
+5104906,Jangada,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104906,Jangada,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104906,Jangada,2019,"","",92.85,hans_casos_novos; hans_100k
+5104906,Jangada,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104906,Jangada,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104906,Jangada,2022,"","",49.39,hans_casos_novos; hans_100k
+5104906,Jangada,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104906,Jangada,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5104906,Jangada,2025,"","",44.87,hans_casos_novos; hans_100k
+5105002,Jauru,2015,"","","",hans_casos_novos; hans_100k
+5105002,Jauru,2016,"","","",hans_casos_novos; hans_100k
+5105002,Jauru,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105002,Jauru,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105002,Jauru,2019,"","",218.25,hans_casos_novos; hans_100k
+5105002,Jauru,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105002,Jauru,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105002,Jauru,2022,"","",31.59,hans_casos_novos; hans_100k
+5105002,Jauru,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105002,Jauru,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105002,Jauru,2025,"","",230.23,hans_casos_novos; hans_100k
+5105101,Juara,2015,46,136.86,"",""
+5105101,Juara,2016,51,151.2,"",""
+5105101,Juara,2017,96,283.6,190.73,""
+5105101,Juara,2018,43,123.51,185.55,""
+5105101,Juara,2019,61,174.42,192.98,""
+5105101,Juara,2020,29,82.57,126.78,""
+5105101,Juara,2021,21,59.53,105.34,""
+5105101,Juara,2022,70,200.54,113.96,""
+5105101,Juara,2023,34,97.4,118.95,""
+5105101,Juara,2024,57,158.78,152.3,""
+5105101,Juara,2025,31,85.9,114.13,""
+5105150,Juína,2015,66,166.3,"",""
+5105150,Juína,2016,37,93.12,"",""
+5105150,Juína,2017,59,148.32,135.9,""
+5105150,Juína,2018,617,1508.37,592.1,""
+5105150,Juína,2019,298,726.88,800.45,""
+5105150,Juína,2020,165,401.45,878.03,""
+5105150,Juína,2021,164,398.15,508.57,""
+5105150,Juína,2022,193,420.76,407.3,""
+5105150,Juína,2023,535,1166.37,671.04,""
+5105150,Juína,2024,458,958.16,849.95,""
+5105150,Juína,2025,264,545.5,884.81,""
+5105176,Juruena,2015,"","","",hans_casos_novos; hans_100k
+5105176,Juruena,2016,"","","",hans_casos_novos; hans_100k
+5105176,Juruena,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105176,Juruena,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105176,Juruena,2019,"","",80.18,hans_casos_novos; hans_100k
+5105176,Juruena,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105176,Juruena,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105176,Juruena,2022,"","",198.34,hans_casos_novos; hans_100k
+5105176,Juruena,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105176,Juruena,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105176,Juruena,2025,"","",1015.81,hans_casos_novos; hans_100k
+5105200,Juscimeira,2015,"","","",hans_casos_novos; hans_100k
+5105200,Juscimeira,2016,"","","",hans_casos_novos; hans_100k
+5105200,Juscimeira,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105200,Juscimeira,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105200,Juscimeira,2019,"","",29.88,hans_casos_novos; hans_100k
+5105200,Juscimeira,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105200,Juscimeira,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105200,Juscimeira,2022,"","",26.64,hans_casos_novos; hans_100k
+5105200,Juscimeira,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105200,Juscimeira,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105200,Juscimeira,2025,"","",28.8,hans_casos_novos; hans_100k
+5105234,Lambari D'Oeste,2015,"","","",hans_casos_novos; hans_100k
+5105234,Lambari D'Oeste,2016,"","","",hans_casos_novos; hans_100k
+5105234,Lambari D'Oeste,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105234,Lambari D'Oeste,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105234,Lambari D'Oeste,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105234,Lambari D'Oeste,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105234,Lambari D'Oeste,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105234,Lambari D'Oeste,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105234,Lambari D'Oeste,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105234,Lambari D'Oeste,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105234,Lambari D'Oeste,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105259,Lucas do Rio Verde,2015,75,130.92,"",""
+5105259,Lucas do Rio Verde,2016,104,174.98,"",""
+5105259,Lucas do Rio Verde,2017,108,175.57,161.02,""
+5105259,Lucas do Rio Verde,2018,91,143.51,164.35,""
+5105259,Lucas do Rio Verde,2019,97,148.01,155.41,""
+5105259,Lucas do Rio Verde,2020,34,50.28,112.94,""
+5105259,Lucas do Rio Verde,2021,38,54.54,83.32,""
+5105259,Lucas do Rio Verde,2022,52,62.05,56.09,""
+5105259,Lucas do Rio Verde,2023,71,84.73,67.86,""
+5105259,Lucas do Rio Verde,2024,147,159.34,103.91,""
+5105259,Lucas do Rio Verde,2025,99,103.35,116.61,""
+5105309,Luciara,2015,"","","",hans_casos_novos; hans_100k
+5105309,Luciara,2016,"","","",hans_casos_novos; hans_100k
+5105309,Luciara,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105309,Luciara,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105309,Luciara,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105309,Luciara,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105309,Luciara,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105309,Luciara,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105309,Luciara,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105309,Luciara,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105309,Luciara,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105507,Vila Bela da Santíssima Trindade,2015,"","","",hans_casos_novos; hans_100k
+5105507,Vila Bela da Santíssima Trindade,2016,"","","",hans_casos_novos; hans_100k
+5105507,Vila Bela da Santíssima Trindade,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105507,Vila Bela da Santíssima Trindade,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105507,Vila Bela da Santíssima Trindade,2019,"","",29.38,hans_casos_novos; hans_100k
+5105507,Vila Bela da Santíssima Trindade,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105507,Vila Bela da Santíssima Trindade,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105507,Vila Bela da Santíssima Trindade,2022,"","",18.2,hans_casos_novos; hans_100k
+5105507,Vila Bela da Santíssima Trindade,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105507,Vila Bela da Santíssima Trindade,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105507,Vila Bela da Santíssima Trindade,2025,"","",50.24,hans_casos_novos; hans_100k
+5105580,Marcelândia,2015,19,174.94,"",""
+5105580,Marcelândia,2016,18,169.19,"",""
+5105580,Marcelândia,2017,22,211.09,184.83,""
+5105580,Marcelândia,2018,11,102.8,160.57,""
+5105580,Marcelândia,2019,26,247.64,186.58,""
+5105580,Marcelândia,2020,16,155.32,168.25,""
+5105580,Marcelândia,2021,21,207.78,203.84,""
+5105580,Marcelândia,2022,18,157.95,172.93,""
+5105580,Marcelândia,2023,5,43.88,133.74,""
+5105580,Marcelândia,2024,10,87.61,96.47,""
+5105580,Marcelândia,2025,12,105.68,79.03,""
+5105606,Matupá,2015,40,259.18,"",""
+5105606,Matupá,2016,6,38.33,"",""
+5105606,Matupá,2017,18,113.42,136.29,""
+5105606,Matupá,2018,15,91.83,81.49,""
+5105606,Matupá,2019,32,193.17,133.28,""
+5105606,Matupá,2020,8,47.64,110.68,""
+5105606,Matupá,2021,5,29.38,89.33,""
+5105606,Matupá,2022,5,24.89,33.39,""
+5105606,Matupá,2023,6,29.86,27.97,""
+5105606,Matupá,2024,12,56.04,37.34,""
+5105606,Matupá,2025,14,63.76,50.42,""
+5105622,Mirassol D'Oeste,2015,46,174.45,"",""
+5105622,Mirassol D'Oeste,2016,24,90.24,"",""
+5105622,Mirassol D'Oeste,2017,51,190.53,151.76,""
+5105622,Mirassol D'Oeste,2018,37,134.37,138.44,""
+5105622,Mirassol D'Oeste,2019,82,295.61,207.21,""
+5105622,Mirassol D'Oeste,2020,28,100.21,176.65,""
+5105622,Mirassol D'Oeste,2021,7,24.88,139.59,""
+5105622,Mirassol D'Oeste,2022,10,37.33,54.31,""
+5105622,Mirassol D'Oeste,2023,13,48.53,36.72,""
+5105622,Mirassol D'Oeste,2024,34,123.59,70.3,""
+5105622,Mirassol D'Oeste,2025,44,159.21,111.07,""
+5105903,Nobres,2015,"","","",hans_casos_novos; hans_100k
+5105903,Nobres,2016,"","","",hans_casos_novos; hans_100k
+5105903,Nobres,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105903,Nobres,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105903,Nobres,2019,"","",63.61,hans_casos_novos; hans_100k
+5105903,Nobres,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105903,Nobres,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105903,Nobres,2022,"","",43.33,hans_casos_novos; hans_100k
+5105903,Nobres,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105903,Nobres,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5105903,Nobres,2025,"","",38.26,hans_casos_novos; hans_100k
+5106000,Nortelândia,2015,"","","",hans_casos_novos; hans_100k
+5106000,Nortelândia,2016,"","","",hans_casos_novos; hans_100k
+5106000,Nortelândia,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106000,Nortelândia,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106000,Nortelândia,2019,"","",44.59,hans_casos_novos; hans_100k
+5106000,Nortelândia,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106000,Nortelândia,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106000,Nortelândia,2022,"","",67.66,hans_casos_novos; hans_100k
+5106000,Nortelândia,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106000,Nortelândia,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106000,Nortelândia,2025,"","",67.49,hans_casos_novos; hans_100k
+5106109,Nossa Senhora do Livramento,2015,"","","",hans_casos_novos; hans_100k
+5106109,Nossa Senhora do Livramento,2016,"","","",hans_casos_novos; hans_100k
+5106109,Nossa Senhora do Livramento,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106109,Nossa Senhora do Livramento,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106109,Nossa Senhora do Livramento,2019,"","",66.78,hans_casos_novos; hans_100k
+5106109,Nossa Senhora do Livramento,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106109,Nossa Senhora do Livramento,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106109,Nossa Senhora do Livramento,2022,"","",40.88,hans_casos_novos; hans_100k
+5106109,Nossa Senhora do Livramento,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106109,Nossa Senhora do Livramento,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106109,Nossa Senhora do Livramento,2025,"","",115.84,hans_casos_novos; hans_100k
+5106158,Nova Bandeirantes,2015,14,101.97,"",""
+5106158,Nova Bandeirantes,2016,28,198.5,"",""
+5106158,Nova Bandeirantes,2017,23,158.92,153.64,""
+5106158,Nova Bandeirantes,2018,32,214.64,190.86,""
+5106158,Nova Bandeirantes,2019,21,137.36,170.14,""
+5106158,Nova Bandeirantes,2020,12,76.51,141.67,""
+5106158,Nova Bandeirantes,2021,27,168.2,127.59,""
+5106158,Nova Bandeirantes,2022,55,403.37,207.18,""
+5106158,Nova Bandeirantes,2023,34,249.36,267.76,""
+5106158,Nova Bandeirantes,2024,22,155.37,267.92,""
+5106158,Nova Bandeirantes,2025,26,181.31,194.61,""
+5106174,Nova Nazaré,2015,"","","",hans_casos_novos; hans_100k
+5106174,Nova Nazaré,2016,"","","",hans_casos_novos; hans_100k
+5106174,Nova Nazaré,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106174,Nova Nazaré,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106174,Nova Nazaré,2019,"","",399.33,hans_casos_novos; hans_100k
+5106174,Nova Nazaré,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106174,Nova Nazaré,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106174,Nova Nazaré,2022,"","",156.44,hans_casos_novos; hans_100k
+5106174,Nova Nazaré,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106174,Nova Nazaré,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106174,Nova Nazaré,2025,"","",90.62,hans_casos_novos; hans_100k
+5106182,Nova Lacerda,2015,"","","",hans_casos_novos; hans_100k
+5106182,Nova Lacerda,2016,"","","",hans_casos_novos; hans_100k
+5106182,Nova Lacerda,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106182,Nova Lacerda,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106182,Nova Lacerda,2019,"","",51.27,hans_casos_novos; hans_100k
+5106182,Nova Lacerda,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106182,Nova Lacerda,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106182,Nova Lacerda,2022,"","",44.37,hans_casos_novos; hans_100k
+5106182,Nova Lacerda,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106182,Nova Lacerda,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106182,Nova Lacerda,2025,"","",72.44,hans_casos_novos; hans_100k
+5106190,Nova Santa Helena,2015,"","","",hans_casos_novos; hans_100k
+5106190,Nova Santa Helena,2016,"","","",hans_casos_novos; hans_100k
+5106190,Nova Santa Helena,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106190,Nova Santa Helena,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106190,Nova Santa Helena,2019,"","",826.3,hans_casos_novos; hans_100k
+5106190,Nova Santa Helena,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106190,Nova Santa Helena,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106190,Nova Santa Helena,2022,"","",417.7,hans_casos_novos; hans_100k
+5106190,Nova Santa Helena,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106190,Nova Santa Helena,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106190,Nova Santa Helena,2025,"","",129.06,hans_casos_novos; hans_100k
+5106208,Nova Brasilândia,2015,"","","",hans_casos_novos; hans_100k
+5106208,Nova Brasilândia,2016,"","","",hans_casos_novos; hans_100k
+5106208,Nova Brasilândia,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106208,Nova Brasilândia,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106208,Nova Brasilândia,2019,"","",77.69,hans_casos_novos; hans_100k
+5106208,Nova Brasilândia,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106208,Nova Brasilândia,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106208,Nova Brasilândia,2022,"","",87.77,hans_casos_novos; hans_100k
+5106208,Nova Brasilândia,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106208,Nova Brasilândia,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106208,Nova Brasilândia,2025,"","",69.11,hans_casos_novos; hans_100k
+5106216,Nova Canaã do Norte,2015,"","","",hans_casos_novos; hans_100k
+5106216,Nova Canaã do Norte,2016,"","","",hans_casos_novos; hans_100k
+5106216,Nova Canaã do Norte,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106216,Nova Canaã do Norte,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106216,Nova Canaã do Norte,2019,"","",55.39,hans_casos_novos; hans_100k
+5106216,Nova Canaã do Norte,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106216,Nova Canaã do Norte,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106216,Nova Canaã do Norte,2022,"","",61.47,hans_casos_novos; hans_100k
+5106216,Nova Canaã do Norte,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106216,Nova Canaã do Norte,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106216,Nova Canaã do Norte,2025,"","",142,hans_casos_novos; hans_100k
+5106224,Nova Mutum,2015,10,25.18,"",""
+5106224,Nova Mutum,2016,29,70.43,"",""
+5106224,Nova Mutum,2017,23,53.98,50.2,""
+5106224,Nova Mutum,2018,44,100.18,75.17,""
+5106224,Nova Mutum,2019,29,63.91,72.78,""
+5106224,Nova Mutum,2020,13,27.77,63.18,""
+5106224,Nova Mutum,2021,11,22.81,37.75,""
+5106224,Nova Mutum,2022,23,41.19,31.15,""
+5106224,Nova Mutum,2023,29,51.94,39.4,""
+5106224,Nova Mutum,2024,21,34.3,42.22,""
+5106224,Nova Mutum,2025,96,151.29,80.88,""
+5106232,Nova Olímpia,2015,"","","",hans_casos_novos; hans_100k
+5106232,Nova Olímpia,2016,"","","",hans_casos_novos; hans_100k
+5106232,Nova Olímpia,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106232,Nova Olímpia,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106232,Nova Olímpia,2019,"","",80.27,hans_casos_novos; hans_100k
+5106232,Nova Olímpia,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106232,Nova Olímpia,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106232,Nova Olímpia,2022,"","",45.03,hans_casos_novos; hans_100k
+5106232,Nova Olímpia,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106232,Nova Olímpia,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106232,Nova Olímpia,2025,"","",81.85,hans_casos_novos; hans_100k
+5106240,Nova Ubiratã,2015,"","","",hans_casos_novos; hans_100k
+5106240,Nova Ubiratã,2016,"","","",hans_casos_novos; hans_100k
+5106240,Nova Ubiratã,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106240,Nova Ubiratã,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106240,Nova Ubiratã,2019,"","",179.86,hans_casos_novos; hans_100k
+5106240,Nova Ubiratã,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106240,Nova Ubiratã,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106240,Nova Ubiratã,2022,"","",143.17,hans_casos_novos; hans_100k
+5106240,Nova Ubiratã,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106240,Nova Ubiratã,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106240,Nova Ubiratã,2025,"","",143.72,hans_casos_novos; hans_100k
+5106257,Nova Xavantina,2015,29,142.16,"",""
+5106257,Nova Xavantina,2016,13,63.36,"",""
+5106257,Nova Xavantina,2017,25,121.13,108.84,""
+5106257,Nova Xavantina,2018,50,235.5,141.05,""
+5106257,Nova Xavantina,2019,22,102.93,153.37,""
+5106257,Nova Xavantina,2020,19,90.72,143.2,""
+5106257,Nova Xavantina,2021,12,55.31,82.8,""
+5106257,Nova Xavantina,2022,11,45.18,62.7,""
+5106257,Nova Xavantina,2023,9,36.97,45.46,""
+5106257,Nova Xavantina,2024,28,109.86,64.71,""
+5106257,Nova Xavantina,2025,6,23.15,56.77,""
+5106265,Novo Mundo,2015,"","","",hans_casos_novos; hans_100k
+5106265,Novo Mundo,2016,"","","",hans_casos_novos; hans_100k
+5106265,Novo Mundo,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106265,Novo Mundo,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106265,Novo Mundo,2019,"","",115.25,hans_casos_novos; hans_100k
+5106265,Novo Mundo,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106265,Novo Mundo,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106265,Novo Mundo,2022,"","",90.45,hans_casos_novos; hans_100k
+5106265,Novo Mundo,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106265,Novo Mundo,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106265,Novo Mundo,2025,"","",46.55,hans_casos_novos; hans_100k
+5106273,Novo Horizonte do Norte,2015,"","","",hans_casos_novos; hans_100k
+5106273,Novo Horizonte do Norte,2016,"","","",hans_casos_novos; hans_100k
+5106273,Novo Horizonte do Norte,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106273,Novo Horizonte do Norte,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106273,Novo Horizonte do Norte,2019,"","",59,hans_casos_novos; hans_100k
+5106273,Novo Horizonte do Norte,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106273,Novo Horizonte do Norte,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106273,Novo Horizonte do Norte,2022,"","",113.35,hans_casos_novos; hans_100k
+5106273,Novo Horizonte do Norte,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106273,Novo Horizonte do Norte,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106273,Novo Horizonte do Norte,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106281,Novo São Joaquim,2015,"","","",hans_casos_novos; hans_100k
+5106281,Novo São Joaquim,2016,"","","",hans_casos_novos; hans_100k
+5106281,Novo São Joaquim,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106281,Novo São Joaquim,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106281,Novo São Joaquim,2019,"","",117.35,hans_casos_novos; hans_100k
+5106281,Novo São Joaquim,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106281,Novo São Joaquim,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106281,Novo São Joaquim,2022,"","",53.91,hans_casos_novos; hans_100k
+5106281,Novo São Joaquim,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106281,Novo São Joaquim,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106281,Novo São Joaquim,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106299,Paranaíta,2015,"","","",hans_casos_novos; hans_100k
+5106299,Paranaíta,2016,"","","",hans_casos_novos; hans_100k
+5106299,Paranaíta,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106299,Paranaíta,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106299,Paranaíta,2019,"","",57.05,hans_casos_novos; hans_100k
+5106299,Paranaíta,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106299,Paranaíta,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106299,Paranaíta,2022,"","",17.54,hans_casos_novos; hans_100k
+5106299,Paranaíta,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106299,Paranaíta,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106299,Paranaíta,2025,"","",19.59,hans_casos_novos; hans_100k
+5106307,Paranatinga,2015,"","","",hans_casos_novos; hans_100k
+5106307,Paranatinga,2016,"","","",hans_casos_novos; hans_100k
+5106307,Paranatinga,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106307,Paranatinga,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106307,Paranatinga,2019,"","",55.71,hans_casos_novos; hans_100k
+5106307,Paranatinga,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106307,Paranatinga,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106307,Paranatinga,2022,"","",22.06,hans_casos_novos; hans_100k
+5106307,Paranatinga,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106307,Paranatinga,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106307,Paranatinga,2025,"","",20.35,hans_casos_novos; hans_100k
+5106315,Novo Santo Antônio,2015,"","","",hans_casos_novos; hans_100k
+5106315,Novo Santo Antônio,2016,"","","",hans_casos_novos; hans_100k
+5106315,Novo Santo Antônio,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106315,Novo Santo Antônio,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106315,Novo Santo Antônio,2019,"","",90.77,hans_casos_novos; hans_100k
+5106315,Novo Santo Antônio,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106315,Novo Santo Antônio,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106315,Novo Santo Antônio,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106315,Novo Santo Antônio,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106315,Novo Santo Antônio,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106315,Novo Santo Antônio,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106372,Pedra Preta,2015,"","","",hans_casos_novos; hans_100k
+5106372,Pedra Preta,2016,"","","",hans_casos_novos; hans_100k
+5106372,Pedra Preta,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106372,Pedra Preta,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106372,Pedra Preta,2019,"","",61.48,hans_casos_novos; hans_100k
+5106372,Pedra Preta,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106372,Pedra Preta,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106372,Pedra Preta,2022,"","",39.58,hans_casos_novos; hans_100k
+5106372,Pedra Preta,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106372,Pedra Preta,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106372,Pedra Preta,2025,"","",28.71,hans_casos_novos; hans_100k
+5106422,Peixoto de Azevedo,2015,62,188.92,"",""
+5106422,Peixoto de Azevedo,2016,36,108.12,"",""
+5106422,Peixoto de Azevedo,2017,105,312.22,203.52,""
+5106422,Peixoto de Azevedo,2018,311,898.66,445.18,""
+5106422,Peixoto de Azevedo,2019,380,1086.46,771.22,""
+5106422,Peixoto de Azevedo,2020,50,141.49,706.25,""
+5106422,Peixoto de Azevedo,2021,78,218.52,479.2,""
+5106422,Peixoto de Azevedo,2022,44,134.5,165.79,""
+5106422,Peixoto de Azevedo,2023,36,110.04,156.25,""
+5106422,Peixoto de Azevedo,2024,31,92.26,112.09,""
+5106422,Peixoto de Azevedo,2025,22,65.18,88.94,""
+5106455,Planalto da Serra,2015,"","","",hans_casos_novos; hans_100k
+5106455,Planalto da Serra,2016,"","","",hans_casos_novos; hans_100k
+5106455,Planalto da Serra,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106455,Planalto da Serra,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106455,Planalto da Serra,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106455,Planalto da Serra,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106455,Planalto da Serra,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106455,Planalto da Serra,2022,"","",82.82,hans_casos_novos; hans_100k
+5106455,Planalto da Serra,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106455,Planalto da Serra,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106455,Planalto da Serra,2025,"","",51.12,hans_casos_novos; hans_100k
+5106505,Poconé,2015,"","","",hans_casos_novos; hans_100k
+5106505,Poconé,2016,"","","",hans_casos_novos; hans_100k
+5106505,Poconé,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106505,Poconé,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106505,Poconé,2019,"","",31.68,hans_casos_novos; hans_100k
+5106505,Poconé,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106505,Poconé,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106505,Poconé,2022,"","",27.57,hans_casos_novos; hans_100k
+5106505,Poconé,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106505,Poconé,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106505,Poconé,2025,"","",96.06,hans_casos_novos; hans_100k
+5106653,Pontal do Araguaia,2015,"","","",hans_casos_novos; hans_100k
+5106653,Pontal do Araguaia,2016,"","","",hans_casos_novos; hans_100k
+5106653,Pontal do Araguaia,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106653,Pontal do Araguaia,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106653,Pontal do Araguaia,2019,"","",60.99,hans_casos_novos; hans_100k
+5106653,Pontal do Araguaia,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106653,Pontal do Araguaia,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106653,Pontal do Araguaia,2022,"","",53.02,hans_casos_novos; hans_100k
+5106653,Pontal do Araguaia,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106653,Pontal do Araguaia,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106653,Pontal do Araguaia,2025,"","",36.91,hans_casos_novos; hans_100k
+5106703,Ponte Branca,2015,"","","",hans_casos_novos; hans_100k
+5106703,Ponte Branca,2016,"","","",hans_casos_novos; hans_100k
+5106703,Ponte Branca,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106703,Ponte Branca,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106703,Ponte Branca,2019,"","",759.81,hans_casos_novos; hans_100k
+5106703,Ponte Branca,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106703,Ponte Branca,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106703,Ponte Branca,2022,"","",196.73,hans_casos_novos; hans_100k
+5106703,Ponte Branca,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106703,Ponte Branca,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106703,Ponte Branca,2025,"","",97.06,hans_casos_novos; hans_100k
+5106752,Pontes e Lacerda,2015,21,48.57,"",""
+5106752,Pontes e Lacerda,2016,37,84.98,"",""
+5106752,Pontes e Lacerda,2017,22,50.19,61.25,""
+5106752,Pontes e Lacerda,2018,38,84.27,73.23,""
+5106752,Pontes e Lacerda,2019,23,50.62,61.77,""
+5106752,Pontes e Lacerda,2020,38,83.02,72.63,""
+5106752,Pontes e Lacerda,2021,37,80.25,71.37,""
+5106752,Pontes e Lacerda,2022,47,90.35,84.78,""
+5106752,Pontes e Lacerda,2023,21,40.37,69.93,""
+5106752,Pontes e Lacerda,2024,163,297.47,145.44,""
+5106752,Pontes e Lacerda,2025,203,364.05,238.04,""
+5106778,Porto Alegre do Norte,2015,"","","",hans_casos_novos; hans_100k
+5106778,Porto Alegre do Norte,2016,"","","",hans_casos_novos; hans_100k
+5106778,Porto Alegre do Norte,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106778,Porto Alegre do Norte,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106778,Porto Alegre do Norte,2019,"","",94.96,hans_casos_novos; hans_100k
+5106778,Porto Alegre do Norte,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106778,Porto Alegre do Norte,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106778,Porto Alegre do Norte,2022,"","",50.45,hans_casos_novos; hans_100k
+5106778,Porto Alegre do Norte,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106778,Porto Alegre do Norte,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106778,Porto Alegre do Norte,2025,"","",195.71,hans_casos_novos; hans_100k
+5106802,Porto dos Gaúchos,2015,"","","",hans_casos_novos; hans_100k
+5106802,Porto dos Gaúchos,2016,"","","",hans_casos_novos; hans_100k
+5106802,Porto dos Gaúchos,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106802,Porto dos Gaúchos,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106802,Porto dos Gaúchos,2019,"","",80.64,hans_casos_novos; hans_100k
+5106802,Porto dos Gaúchos,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106802,Porto dos Gaúchos,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106802,Porto dos Gaúchos,2022,"","",79.75,hans_casos_novos; hans_100k
+5106802,Porto dos Gaúchos,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106802,Porto dos Gaúchos,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106802,Porto dos Gaúchos,2025,"","",147.16,hans_casos_novos; hans_100k
+5106828,Porto Esperidião,2015,"","","",hans_casos_novos; hans_100k
+5106828,Porto Esperidião,2016,"","","",hans_casos_novos; hans_100k
+5106828,Porto Esperidião,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106828,Porto Esperidião,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106828,Porto Esperidião,2019,"","",16.88,hans_casos_novos; hans_100k
+5106828,Porto Esperidião,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106828,Porto Esperidião,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106828,Porto Esperidião,2022,"","",20.3,hans_casos_novos; hans_100k
+5106828,Porto Esperidião,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106828,Porto Esperidião,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106828,Porto Esperidião,2025,"","",72.23,hans_casos_novos; hans_100k
+5106851,Porto Estrela,2015,"","","",hans_casos_novos; hans_100k
+5106851,Porto Estrela,2016,"","","",hans_casos_novos; hans_100k
+5106851,Porto Estrela,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106851,Porto Estrela,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106851,Porto Estrela,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106851,Porto Estrela,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106851,Porto Estrela,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106851,Porto Estrela,2022,"","",0,hans_casos_novos; hans_100k
+5106851,Porto Estrela,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106851,Porto Estrela,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5106851,Porto Estrela,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107008,Poxoréu,2015,"","","",hans_casos_novos; hans_100k
+5107008,Poxoréu,2016,"","","",hans_casos_novos; hans_100k
+5107008,Poxoréu,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107008,Poxoréu,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107008,Poxoréu,2019,"","",55.53,hans_casos_novos; hans_100k
+5107008,Poxoréu,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107008,Poxoréu,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107008,Poxoréu,2022,"","",36.27,hans_casos_novos; hans_100k
+5107008,Poxoréu,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107008,Poxoréu,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107008,Poxoréu,2025,"","",26.04,hans_casos_novos; hans_100k
+5107040,Primavera do Leste,2015,30,52.24,"",""
+5107040,Primavera do Leste,2016,19,32.55,"",""
+5107040,Primavera do Leste,2017,19,32.04,38.84,""
+5107040,Primavera do Leste,2018,22,36.04,33.58,""
+5107040,Primavera do Leste,2019,25,40.31,36.19,""
+5107040,Primavera do Leste,2020,12,19.02,31.7,""
+5107040,Primavera do Leste,2021,18,28.18,29.1,""
+5107040,Primavera do Leste,2022,11,12.92,19.33,""
+5107040,Primavera do Leste,2023,14,16.44,18.36,""
+5107040,Primavera do Leste,2024,20,21.52,17.1,""
+5107040,Primavera do Leste,2025,36,37.5,25.54,""
+5107065,Querência,2015,68,435.98,"",""
+5107065,Querência,2016,118,734.7,"",""
+5107065,Querência,2017,146,884.21,689.23,""
+5107065,Querência,2018,113,664.16,760.28,""
+5107065,Querência,2019,73,417.64,650.92,""
+5107065,Querência,2020,60,334.5,469.2,""
+5107065,Querência,2021,19,103.34,282.52,""
+5107065,Querência,2022,8,29.89,137.89,""
+5107065,Querência,2023,9,33.62,50.05,""
+5107065,Querência,2024,11,36.89,33.59,""
+5107065,Querência,2025,44,141.48,72.99,""
+5107107,São José dos Quatro Marcos,2015,"","","",hans_casos_novos; hans_100k
+5107107,São José dos Quatro Marcos,2016,"","","",hans_casos_novos; hans_100k
+5107107,São José dos Quatro Marcos,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107107,São José dos Quatro Marcos,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107107,São José dos Quatro Marcos,2019,"","",67.47,hans_casos_novos; hans_100k
+5107107,São José dos Quatro Marcos,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107107,São José dos Quatro Marcos,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107107,São José dos Quatro Marcos,2022,"","",27.04,hans_casos_novos; hans_100k
+5107107,São José dos Quatro Marcos,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107107,São José dos Quatro Marcos,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107107,São José dos Quatro Marcos,2025,"","",58.05,hans_casos_novos; hans_100k
+5107156,Reserva do Cabaçal,2015,"","","",hans_casos_novos; hans_100k
+5107156,Reserva do Cabaçal,2016,"","","",hans_casos_novos; hans_100k
+5107156,Reserva do Cabaçal,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107156,Reserva do Cabaçal,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107156,Reserva do Cabaçal,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107156,Reserva do Cabaçal,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107156,Reserva do Cabaçal,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107156,Reserva do Cabaçal,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107156,Reserva do Cabaçal,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107156,Reserva do Cabaçal,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107156,Reserva do Cabaçal,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107180,Ribeirão Cascalheira,2015,"","","",hans_casos_novos; hans_100k
+5107180,Ribeirão Cascalheira,2016,"","","",hans_casos_novos; hans_100k
+5107180,Ribeirão Cascalheira,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107180,Ribeirão Cascalheira,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107180,Ribeirão Cascalheira,2019,"","",189.48,hans_casos_novos; hans_100k
+5107180,Ribeirão Cascalheira,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107180,Ribeirão Cascalheira,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107180,Ribeirão Cascalheira,2022,"","",48.59,hans_casos_novos; hans_100k
+5107180,Ribeirão Cascalheira,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107180,Ribeirão Cascalheira,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107180,Ribeirão Cascalheira,2025,"","",109.46,hans_casos_novos; hans_100k
+5107198,Ribeirãozinho,2015,"","","",hans_casos_novos; hans_100k
+5107198,Ribeirãozinho,2016,"","","",hans_casos_novos; hans_100k
+5107198,Ribeirãozinho,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107198,Ribeirãozinho,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107198,Ribeirãozinho,2019,"","",239,hans_casos_novos; hans_100k
+5107198,Ribeirãozinho,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107198,Ribeirãozinho,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107198,Ribeirãozinho,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107198,Ribeirãozinho,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107198,Ribeirãozinho,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107198,Ribeirãozinho,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107206,Rio Branco,2015,"","","",hans_casos_novos; hans_100k
+5107206,Rio Branco,2016,"","","",hans_casos_novos; hans_100k
+5107206,Rio Branco,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107206,Rio Branco,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107206,Rio Branco,2019,"","",78.26,hans_casos_novos; hans_100k
+5107206,Rio Branco,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107206,Rio Branco,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107206,Rio Branco,2022,"","",33.71,hans_casos_novos; hans_100k
+5107206,Rio Branco,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107206,Rio Branco,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107206,Rio Branco,2025,"","",185.68,hans_casos_novos; hans_100k
+5107248,Santa Carmem,2015,"","","",hans_casos_novos; hans_100k
+5107248,Santa Carmem,2016,"","","",hans_casos_novos; hans_100k
+5107248,Santa Carmem,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107248,Santa Carmem,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107248,Santa Carmem,2019,"","",418.82,hans_casos_novos; hans_100k
+5107248,Santa Carmem,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107248,Santa Carmem,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107248,Santa Carmem,2022,"","",715.42,hans_casos_novos; hans_100k
+5107248,Santa Carmem,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107248,Santa Carmem,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107248,Santa Carmem,2025,"","",213.7,hans_casos_novos; hans_100k
+5107263,Santo Afonso,2015,"","","",hans_casos_novos; hans_100k
+5107263,Santo Afonso,2016,"","","",hans_casos_novos; hans_100k
+5107263,Santo Afonso,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107263,Santo Afonso,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107263,Santo Afonso,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107263,Santo Afonso,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107263,Santo Afonso,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107263,Santo Afonso,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107263,Santo Afonso,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107263,Santo Afonso,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107263,Santo Afonso,2025,"","",175.79,hans_casos_novos; hans_100k
+5107297,São José do Povo,2015,"","","",hans_casos_novos; hans_100k
+5107297,São José do Povo,2016,"","","",hans_casos_novos; hans_100k
+5107297,São José do Povo,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107297,São José do Povo,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107297,São José do Povo,2019,"","",50.03,hans_casos_novos; hans_100k
+5107297,São José do Povo,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107297,São José do Povo,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107297,São José do Povo,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107297,São José do Povo,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107297,São José do Povo,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107297,São José do Povo,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107305,São José do Rio Claro,2015,"","","",hans_casos_novos; hans_100k
+5107305,São José do Rio Claro,2016,"","","",hans_casos_novos; hans_100k
+5107305,São José do Rio Claro,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107305,São José do Rio Claro,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107305,São José do Rio Claro,2019,"","",79.07,hans_casos_novos; hans_100k
+5107305,São José do Rio Claro,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107305,São José do Rio Claro,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107305,São José do Rio Claro,2022,"","",29.68,hans_casos_novos; hans_100k
+5107305,São José do Rio Claro,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107305,São José do Rio Claro,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107305,São José do Rio Claro,2025,"","",156.72,hans_casos_novos; hans_100k
+5107354,São José do Xingu,2015,"","","",hans_casos_novos; hans_100k
+5107354,São José do Xingu,2016,"","","",hans_casos_novos; hans_100k
+5107354,São José do Xingu,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107354,São José do Xingu,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107354,São José do Xingu,2019,"","",72.38,hans_casos_novos; hans_100k
+5107354,São José do Xingu,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107354,São José do Xingu,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107354,São José do Xingu,2022,"","",121.88,hans_casos_novos; hans_100k
+5107354,São José do Xingu,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107354,São José do Xingu,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107354,São José do Xingu,2025,"","",76.23,hans_casos_novos; hans_100k
+5107404,São Pedro da Cipa,2015,"","","",hans_casos_novos; hans_100k
+5107404,São Pedro da Cipa,2016,"","","",hans_casos_novos; hans_100k
+5107404,São Pedro da Cipa,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107404,São Pedro da Cipa,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107404,São Pedro da Cipa,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107404,São Pedro da Cipa,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107404,São Pedro da Cipa,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107404,São Pedro da Cipa,2022,"","",79.8,hans_casos_novos; hans_100k
+5107404,São Pedro da Cipa,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107404,São Pedro da Cipa,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107404,São Pedro da Cipa,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107578,Rondolândia,2015,"","","",hans_casos_novos; hans_100k
+5107578,Rondolândia,2016,"","","",hans_casos_novos; hans_100k
+5107578,Rondolândia,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107578,Rondolândia,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107578,Rondolândia,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107578,Rondolândia,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107578,Rondolândia,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107578,Rondolândia,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107578,Rondolândia,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107578,Rondolândia,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107578,Rondolândia,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107602,Rondonópolis,2015,142,65.95,"",""
+5107602,Rondonópolis,2016,100,45.68,"",""
+5107602,Rondonópolis,2017,82,36.88,49.35,""
+5107602,Rondonópolis,2018,89,38.89,40.44,""
+5107602,Rondonópolis,2019,98,42.15,39.35,""
+5107602,Rondonópolis,2020,80,33.89,38.29,""
+5107602,Rondonópolis,2021,68,28.38,34.74,""
+5107602,Rondonópolis,2022,46,18.78,26.92,""
+5107602,Rondonópolis,2023,88,35.93,27.69,""
+5107602,Rondonópolis,2024,66,25.47,26.7,""
+5107602,Rondonópolis,2025,65,24.65,28.52,""
+5107701,Rosário Oeste,2015,15,87.41,"",""
+5107701,Rosário Oeste,2016,14,82.28,"",""
+5107701,Rosário Oeste,2017,25,147.86,105.71,""
+5107701,Rosário Oeste,2018,102,591.75,275.6,""
+5107701,Rosário Oeste,2019,19,110.78,284.62,""
+5107701,Rosário Oeste,2020,13,76.23,260.49,""
+5107701,Rosário Oeste,2021,16,94.12,93.74,""
+5107701,Rosário Oeste,2022,11,71.18,80.8,""
+5107701,Rosário Oeste,2023,26,168.25,110.64,""
+5107701,Rosário Oeste,2024,41,269.1,169.04,""
+5107701,Rosário Oeste,2025,45,299.18,244.92,""
+5107743,Santa Cruz do Xingu,2015,"","","",hans_casos_novos; hans_100k
+5107743,Santa Cruz do Xingu,2016,"","","",hans_casos_novos; hans_100k
+5107743,Santa Cruz do Xingu,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107743,Santa Cruz do Xingu,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107743,Santa Cruz do Xingu,2019,"","",147.06,hans_casos_novos; hans_100k
+5107743,Santa Cruz do Xingu,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107743,Santa Cruz do Xingu,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107743,Santa Cruz do Xingu,2022,"","",100.08,hans_casos_novos; hans_100k
+5107743,Santa Cruz do Xingu,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107743,Santa Cruz do Xingu,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107743,Santa Cruz do Xingu,2025,"","",83.34,hans_casos_novos; hans_100k
+5107750,Salto do Céu,2015,"","","",hans_casos_novos; hans_100k
+5107750,Salto do Céu,2016,"","","",hans_casos_novos; hans_100k
+5107750,Salto do Céu,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107750,Salto do Céu,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107750,Salto do Céu,2019,"","",147.8,hans_casos_novos; hans_100k
+5107750,Salto do Céu,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107750,Salto do Céu,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107750,Salto do Céu,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107750,Salto do Céu,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107750,Salto do Céu,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107750,Salto do Céu,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107768,Santa Rita do Trivelato,2015,"","","",hans_casos_novos; hans_100k
+5107768,Santa Rita do Trivelato,2016,"","","",hans_casos_novos; hans_100k
+5107768,Santa Rita do Trivelato,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107768,Santa Rita do Trivelato,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107768,Santa Rita do Trivelato,2019,"","",130.13,hans_casos_novos; hans_100k
+5107768,Santa Rita do Trivelato,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107768,Santa Rita do Trivelato,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107768,Santa Rita do Trivelato,2022,"","",67.41,hans_casos_novos; hans_100k
+5107768,Santa Rita do Trivelato,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107768,Santa Rita do Trivelato,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107768,Santa Rita do Trivelato,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107776,Santa Terezinha,2015,"","","",hans_casos_novos; hans_100k
+5107776,Santa Terezinha,2016,"","","",hans_casos_novos; hans_100k
+5107776,Santa Terezinha,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107776,Santa Terezinha,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107776,Santa Terezinha,2019,"","",64.77,hans_casos_novos; hans_100k
+5107776,Santa Terezinha,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107776,Santa Terezinha,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107776,Santa Terezinha,2022,"","",24.39,hans_casos_novos; hans_100k
+5107776,Santa Terezinha,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107776,Santa Terezinha,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107776,Santa Terezinha,2025,"","",56.39,hans_casos_novos; hans_100k
+5107792,Santo Antônio do Leste,2015,"","","",hans_casos_novos; hans_100k
+5107792,Santo Antônio do Leste,2016,"","","",hans_casos_novos; hans_100k
+5107792,Santo Antônio do Leste,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107792,Santo Antônio do Leste,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107792,Santo Antônio do Leste,2019,"","",33.17,hans_casos_novos; hans_100k
+5107792,Santo Antônio do Leste,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107792,Santo Antônio do Leste,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107792,Santo Antônio do Leste,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107792,Santo Antônio do Leste,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107792,Santo Antônio do Leste,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107792,Santo Antônio do Leste,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107800,Santo Antônio do Leverger,2015,8,41.54,"",""
+5107800,Santo Antônio do Leverger,2016,14,76.98,"",""
+5107800,Santo Antônio do Leverger,2017,47,255.55,123.58,""
+5107800,Santo Antônio do Leverger,2018,95,578.11,294.28,""
+5107800,Santo Antônio do Leverger,2019,52,312.73,377.04,""
+5107800,Santo Antônio do Leverger,2020,56,329.43,405.51,""
+5107800,Santo Antônio do Leverger,2021,14,81.45,240.09,""
+5107800,Santo Antônio do Leverger,2022,33,216.45,208.36,""
+5107800,Santo Antônio do Leverger,2023,93,610,293.62,""
+5107800,Santo Antônio do Leverger,2024,27,160.76,323.56,""
+5107800,Santo Antônio do Leverger,2025,20,118.77,286.42,""
+5107859,São Félix do Araguaia,2015,"","","",hans_casos_novos; hans_100k
+5107859,São Félix do Araguaia,2016,"","","",hans_casos_novos; hans_100k
+5107859,São Félix do Araguaia,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107859,São Félix do Araguaia,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107859,São Félix do Araguaia,2019,"","",83.78,hans_casos_novos; hans_100k
+5107859,São Félix do Araguaia,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107859,São Félix do Araguaia,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107859,São Félix do Araguaia,2022,"","",32.09,hans_casos_novos; hans_100k
+5107859,São Félix do Araguaia,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107859,São Félix do Araguaia,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107859,São Félix do Araguaia,2025,"","",124.54,hans_casos_novos; hans_100k
+5107875,Sapezal,2015,21,92.65,"",""
+5107875,Sapezal,2016,12,51.07,"",""
+5107875,Sapezal,2017,13,53.49,65.28,""
+5107875,Sapezal,2018,27,107.77,71.37,""
+5107875,Sapezal,2019,10,38.64,66.45,""
+5107875,Sapezal,2020,18,67.45,70.86,""
+5107875,Sapezal,2021,9,32.75,46.22,""
+5107875,Sapezal,2022,14,48.37,49.33,""
+5107875,Sapezal,2023,9,31.09,37.48,""
+5107875,Sapezal,2024,14,44.45,41.39,""
+5107875,Sapezal,2025,41,126.1,68.85,""
+5107883,Serra Nova Dourada,2015,"","","",hans_casos_novos; hans_100k
+5107883,Serra Nova Dourada,2016,"","","",hans_casos_novos; hans_100k
+5107883,Serra Nova Dourada,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107883,Serra Nova Dourada,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107883,Serra Nova Dourada,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107883,Serra Nova Dourada,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107883,Serra Nova Dourada,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107883,Serra Nova Dourada,2022,"","",135.06,hans_casos_novos; hans_100k
+5107883,Serra Nova Dourada,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107883,Serra Nova Dourada,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107883,Serra Nova Dourada,2025,"","",106.35,hans_casos_novos; hans_100k
+5107909,Sinop,2015,98,75.43,"",""
+5107909,Sinop,2016,283,212.89,"",""
+5107909,Sinop,2017,563,414.35,236.76,""
+5107909,Sinop,2018,762,544.54,393.4,""
+5107909,Sinop,2019,673,470.64,477.07,""
+5107909,Sinop,2020,245,167.8,391.67,""
+5107909,Sinop,2021,265,177.9,270.12,""
+5107909,Sinop,2022,216,110.03,147.78,""
+5107909,Sinop,2023,257,130.91,136.27,""
+5107909,Sinop,2024,247,114.34,118.29,""
+5107909,Sinop,2025,213,95.18,112.71,""
+5107925,Sorriso,2015,50,62.27,"",""
+5107925,Sorriso,2016,69,83.34,"",""
+5107925,Sorriso,2017,78,91.52,79.34,""
+5107925,Sorriso,2018,135,153.73,110.23,""
+5107925,Sorriso,2019,203,224.77,157.96,""
+5107925,Sorriso,2020,65,70.07,148.77,""
+5107925,Sorriso,2021,59,62.14,117.62,""
+5107925,Sorriso,2022,42,37.96,55.64,""
+5107925,Sorriso,2023,138,124.73,75.58,""
+5107925,Sorriso,2024,121,100.01,87.95,""
+5107925,Sorriso,2025,122,97.86,106.94,""
+5107941,Tabaporã,2015,"","","",hans_casos_novos; hans_100k
+5107941,Tabaporã,2016,"","","",hans_casos_novos; hans_100k
+5107941,Tabaporã,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107941,Tabaporã,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107941,Tabaporã,2019,"","",112.82,hans_casos_novos; hans_100k
+5107941,Tabaporã,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107941,Tabaporã,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107941,Tabaporã,2022,"","",69.92,hans_casos_novos; hans_100k
+5107941,Tabaporã,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107941,Tabaporã,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5107941,Tabaporã,2025,"","",64.14,hans_casos_novos; hans_100k
+5107958,Tangará da Serra,2015,70,74.24,"",""
+5107958,Tangará da Serra,2016,36,37.14,"",""
+5107958,Tangará da Serra,2017,41,41.49,50.68,""
+5107958,Tangará da Serra,2018,53,52.08,43.69,""
+5107958,Tangará da Serra,2019,75,72.29,55.53,""
+5107958,Tangará da Serra,2020,64,60.54,61.69,""
+5107958,Tangará da Serra,2021,47,43.67,58.66,""
+5107958,Tangará da Serra,2022,61,57.31,53.79,""
+5107958,Tangará da Serra,2023,99,93.02,64.59,""
+5107958,Tangará da Serra,2024,107,95.07,82.05,""
+5107958,Tangará da Serra,2025,109,95.11,94.43,""
+5108006,Tapurah,2015,22,178.79,"",""
+5108006,Tapurah,2016,29,229.58,"",""
+5108006,Tapurah,2017,21,161.95,189.95,""
+5108006,Tapurah,2018,48,359.31,251.55,""
+5108006,Tapurah,2019,78,569.14,367.22,""
+5108006,Tapurah,2020,99,704.83,547.31,""
+5108006,Tapurah,2021,47,326.84,531.68,""
+5108006,Tapurah,2022,23,160.06,394.9,""
+5108006,Tapurah,2023,67,466.25,317.72,""
+5108006,Tapurah,2024,61,399.42,343.09,""
+5108006,Tapurah,2025,57,364.5,408.57,""
+5108055,Terra Nova do Norte,2015,"","","",hans_casos_novos; hans_100k
+5108055,Terra Nova do Norte,2016,"","","",hans_casos_novos; hans_100k
+5108055,Terra Nova do Norte,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108055,Terra Nova do Norte,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108055,Terra Nova do Norte,2019,"","",243.69,hans_casos_novos; hans_100k
+5108055,Terra Nova do Norte,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108055,Terra Nova do Norte,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108055,Terra Nova do Norte,2022,"","",88.52,hans_casos_novos; hans_100k
+5108055,Terra Nova do Norte,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108055,Terra Nova do Norte,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108055,Terra Nova do Norte,2025,"","",62.8,hans_casos_novos; hans_100k
+5108105,Tesouro,2015,"","","",hans_casos_novos; hans_100k
+5108105,Tesouro,2016,"","","",hans_casos_novos; hans_100k
+5108105,Tesouro,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108105,Tesouro,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108105,Tesouro,2019,"","",44.35,hans_casos_novos; hans_100k
+5108105,Tesouro,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108105,Tesouro,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108105,Tesouro,2022,"","",65.98,hans_casos_novos; hans_100k
+5108105,Tesouro,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108105,Tesouro,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108105,Tesouro,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108204,Torixoréu,2015,"","","",hans_casos_novos; hans_100k
+5108204,Torixoréu,2016,"","","",hans_casos_novos; hans_100k
+5108204,Torixoréu,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108204,Torixoréu,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108204,Torixoréu,2019,"","",82.9,hans_casos_novos; hans_100k
+5108204,Torixoréu,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108204,Torixoréu,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108204,Torixoréu,2022,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108204,Torixoréu,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108204,Torixoréu,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108204,Torixoréu,2025,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108303,União do Sul,2015,"","","",hans_casos_novos; hans_100k
+5108303,União do Sul,2016,"","","",hans_casos_novos; hans_100k
+5108303,União do Sul,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108303,União do Sul,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108303,União do Sul,2019,"","",198.96,hans_casos_novos; hans_100k
+5108303,União do Sul,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108303,União do Sul,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108303,União do Sul,2022,"","",296.76,hans_casos_novos; hans_100k
+5108303,União do Sul,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108303,União do Sul,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108303,União do Sul,2025,"","",137.47,hans_casos_novos; hans_100k
+5108352,Vale de São Domingos,2015,"","","",hans_casos_novos; hans_100k
+5108352,Vale de São Domingos,2016,"","","",hans_casos_novos; hans_100k
+5108352,Vale de São Domingos,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108352,Vale de São Domingos,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108352,Vale de São Domingos,2019,"","",86.06,hans_casos_novos; hans_100k
+5108352,Vale de São Domingos,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108352,Vale de São Domingos,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108352,Vale de São Domingos,2022,"","",54.62,hans_casos_novos; hans_100k
+5108352,Vale de São Domingos,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108352,Vale de São Domingos,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108352,Vale de São Domingos,2025,"","",57.45,hans_casos_novos; hans_100k
+5108402,Várzea Grande,2015,182,67.76,"",""
+5108402,Várzea Grande,2016,208,76.66,"",""
+5108402,Várzea Grande,2017,214,78.1,74.21,""
+5108402,Várzea Grande,2018,259,91.84,82.31,""
+5108402,Várzea Grande,2019,192,67.38,79.07,""
+5108402,Várzea Grande,2020,133,46.26,68.34,""
+5108402,Várzea Grande,2021,110,37.88,50.41,""
+5108402,Várzea Grande,2022,178,59.32,47.95,""
+5108402,Várzea Grande,2023,591,196.95,98.7,""
+5108402,Várzea Grande,2024,411,130.63,128.99,""
+5108402,Várzea Grande,2025,248,77.76,133.89,""
+5108501,Vera,2015,"","","",hans_casos_novos; hans_100k
+5108501,Vera,2016,"","","",hans_casos_novos; hans_100k
+5108501,Vera,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108501,Vera,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108501,Vera,2019,"","",68.81,hans_casos_novos; hans_100k
+5108501,Vera,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108501,Vera,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108501,Vera,2022,"","",100.19,hans_casos_novos; hans_100k
+5108501,Vera,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108501,Vera,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108501,Vera,2025,"","",73.08,hans_casos_novos; hans_100k
+5108600,Vila Rica,2015,23,96.09,"",""
+5108600,Vila Rica,2016,23,94.29,"",""
+5108600,Vila Rica,2017,36,144.96,112.08,""
+5108600,Vila Rica,2018,20,78.22,105.62,""
+5108600,Vila Rica,2019,17,65.29,95.5,""
+5108600,Vila Rica,2020,16,60.39,67.86,""
+5108600,Vila Rica,2021,15,55.67,60.39,""
+5108600,Vila Rica,2022,16,80.45,64.09,""
+5108600,Vila Rica,2023,16,80.45,70.44,""
+5108600,Vila Rica,2024,6,30.26,63.76,""
+5108600,Vila Rica,2025,61,309.86,139.73,""
+5108808,Nova Guarita,2015,"","","",hans_casos_novos; hans_100k
+5108808,Nova Guarita,2016,"","","",hans_casos_novos; hans_100k
+5108808,Nova Guarita,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108808,Nova Guarita,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108808,Nova Guarita,2019,"","",118.05,hans_casos_novos; hans_100k
+5108808,Nova Guarita,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108808,Nova Guarita,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108808,Nova Guarita,2022,"","",222.87,hans_casos_novos; hans_100k
+5108808,Nova Guarita,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108808,Nova Guarita,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108808,Nova Guarita,2025,"","",211.45,hans_casos_novos; hans_100k
+5108857,Nova Marilândia,2015,"","","",hans_casos_novos; hans_100k
+5108857,Nova Marilândia,2016,"","","",hans_casos_novos; hans_100k
+5108857,Nova Marilândia,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108857,Nova Marilândia,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108857,Nova Marilândia,2019,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108857,Nova Marilândia,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108857,Nova Marilândia,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108857,Nova Marilândia,2022,"","",108.21,hans_casos_novos; hans_100k
+5108857,Nova Marilândia,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108857,Nova Marilândia,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108857,Nova Marilândia,2025,"","",64,hans_casos_novos; hans_100k
+5108907,Nova Maringá,2015,"","","",hans_casos_novos; hans_100k
+5108907,Nova Maringá,2016,"","","",hans_casos_novos; hans_100k
+5108907,Nova Maringá,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108907,Nova Maringá,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108907,Nova Maringá,2019,"","",47.52,hans_casos_novos; hans_100k
+5108907,Nova Maringá,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108907,Nova Maringá,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108907,Nova Maringá,2022,"","",67.36,hans_casos_novos; hans_100k
+5108907,Nova Maringá,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108907,Nova Maringá,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108907,Nova Maringá,2025,"","",334.76,hans_casos_novos; hans_100k
+5108956,Nova Monte Verde,2015,"","","",hans_casos_novos; hans_100k
+5108956,Nova Monte Verde,2016,"","","",hans_casos_novos; hans_100k
+5108956,Nova Monte Verde,2017,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108956,Nova Monte Verde,2018,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108956,Nova Monte Verde,2019,"","",147.72,hans_casos_novos; hans_100k
+5108956,Nova Monte Verde,2020,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108956,Nova Monte Verde,2021,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108956,Nova Monte Verde,2022,"","",51.92,hans_casos_novos; hans_100k
+5108956,Nova Monte Verde,2023,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108956,Nova Monte Verde,2024,"","","",hans_casos_novos; hans_100k; hans_100k_media3
+5108956,Nova Monte Verde,2025,"","",59.44,hans_casos_novos; hans_100k

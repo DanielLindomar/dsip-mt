@@ -1,0 +1,142 @@
+id_municipio,municipio,ano,intox_total,intox_agrotoxico,intox_agrotoxico_uso_agricola,intox_agrotoxico_confirmada,intox_agrot_100k_10anos,periodo,omitidos_sigilo
+5100102,Acorizal,2025,11,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5100201,Água Boa,2025,20,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5100250,Alta Floresta,2025,108,12,"","",2.19,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5100300,Alto Araguaia,2025,10,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5100359,Alto Boa Vista,2025,0,0,0,0,0,2016-2025,""
+5100409,Alto Garças,2025,18,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5100508,Alto Paraguai,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5100607,Alto Taquari,2025,"","","","","",2016-2025,intox_total; intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5100805,Apiacás,2025,5,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5101001,Araguaiana,2025,65,6,"","",17.63,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5101209,Araguainha,2025,0,0,0,0,0,2016-2025,""
+5101258,Araputanga,2025,66,9,"","",5.66,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5101308,Arenápolis,2025,12,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5101407,Aripuanã,2025,64,9,"","",3.84,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5101605,Barão de Melgaço,2025,6,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5101704,Barra do Bugres,2025,66,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5101803,Barra do Garças,2025,1307,94,41,53,14.52,2016-2025,""
+5101852,Bom Jesus do Araguaia,2025,9,"",6,"","",2016-2025,intox_agrotoxico; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5101902,Brasnorte,2025,15,8,"","",4.31,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5102504,Cáceres,2025,467,35,25,"",3.79,2016-2025,intox_agrotoxico_confirmada
+5102603,Campinápolis,2025,19,9,"","",5.7,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5102637,Campo Novo do Parecis,2025,123,22,22,7,5.46,2016-2025,""
+5102678,Campo Verde,2025,334,54,35,21,12.23,2016-2025,""
+5102686,Campos de Júlio,2025,61,15,"",6,19.24,2016-2025,intox_agrotoxico_uso_agricola
+5102694,Canabrava do Norte,2025,10,"",6,"","",2016-2025,intox_agrotoxico; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5102702,Canarana,2025,25,7,7,"",2.97,2016-2025,intox_agrotoxico_confirmada
+5102793,Carlinda,2025,18,6,"","",5.84,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5102850,Castanheira,2025,6,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5103007,Chapada dos Guimarães,2025,34,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5103056,Cláudia,2025,102,16,"","",14.54,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5103106,Cocalinho,2025,12,7,7,"",11.82,2016-2025,intox_agrotoxico_confirmada
+5103205,Colíder,2025,107,17,6,"",5.22,2016-2025,intox_agrotoxico_confirmada
+5103254,Colniza,2025,87,30,22,10,9.05,2016-2025,""
+5103304,Comodoro,2025,37,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5103353,Confresa,2025,65,6,"","",1.82,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5103361,Conquista D'Oeste,2025,9,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5103379,Cotriguaçu,2025,7,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5103403,Cuiabá,2025,2562,76,22,49,1.2,2016-2025,""
+5103437,Curvelândia,2025,12,6,6,0,11.83,2016-2025,""
+5103452,Denise,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5103502,Diamantino,2025,21,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5103601,Dom Aquino,2025,10,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5103700,Feliz Natal,2025,38,13,6,"",10.31,2016-2025,intox_agrotoxico_confirmada
+5103809,Figueirópolis D'Oeste,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5103858,Gaúcha do Norte,2025,12,"",8,"","",2016-2025,intox_agrotoxico; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5103908,General Carneiro,2025,18,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5103957,Glória D'Oeste,2025,"","","","","",2016-2025,intox_total; intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5104104,Guarantã do Norte,2025,155,18,"",7,5.34,2016-2025,intox_agrotoxico_uso_agricola
+5104203,Guiratinga,2025,15,9,9,"",6.77,2016-2025,intox_agrotoxico_confirmada
+5104500,Indiavaí,2025,"","","","","",2016-2025,intox_total; intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5104526,Ipiranga do Norte,2025,20,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5104542,Itanhangá,2025,17,5,"","",7.02,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5104559,Itaúba,2025,33,7,"","",16.23,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5104609,Itiquira,2025,15,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5104807,Jaciara,2025,55,10,"","",3.56,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5104906,Jangada,2025,10,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5105002,Jauru,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5105101,Juara,2025,116,20,"",9,5.72,2016-2025,intox_agrotoxico_uso_agricola
+5105150,Juína,2025,49,12,7,"",2.78,2016-2025,intox_agrotoxico_confirmada
+5105176,Juruena,2025,47,13,"","",9.68,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5105200,Juscimeira,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5105234,Lambari D'Oeste,2025,10,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5105259,Lucas do Rio Verde,2025,729,76,56,38,10.23,2016-2025,""
+5105309,Luciara,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5105507,Vila Bela da Santíssima Trindade,2025,6,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5105580,Marcelândia,2025,106,37,"",19,34.19,2016-2025,intox_agrotoxico_uso_agricola
+5105606,Matupá,2025,86,9,"","",4.95,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5105622,Mirassol D'Oeste,2025,49,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5105903,Nobres,2025,5,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106000,Nortelândia,2025,14,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106109,Nossa Senhora do Livramento,2025,15,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106158,Nova Bandeirantes,2025,11,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106174,Nova Nazaré,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5106182,Nova Lacerda,2025,12,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106190,Nova Santa Helena,2025,48,33,13,6,83.55,2016-2025,""
+5106208,Nova Brasilândia,2025,5,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106216,Nova Canaã do Norte,2025,34,8,"","",6.51,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5106224,Nova Mutum,2025,670,94,62,25,18.63,2016-2025,""
+5106232,Nova Olímpia,2025,7,"",5,"","",2016-2025,intox_agrotoxico; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106240,Nova Ubiratã,2025,100,70,65,41,60.44,2016-2025,""
+5106257,Nova Xavantina,2025,25,6,6,"",2.65,2016-2025,intox_agrotoxico_confirmada
+5106265,Novo Mundo,2025,11,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106273,Novo Horizonte do Norte,2025,27,6,"","",16.16,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5106281,Novo São Joaquim,2025,22,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106299,Paranaíta,2025,27,12,"",5,10.52,2016-2025,intox_agrotoxico_uso_agricola
+5106307,Paranatinga,2025,57,16,16,8,6.56,2016-2025,""
+5106315,Novo Santo Antônio,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5106372,Pedra Preta,2025,9,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106422,Peixoto de Azevedo,2025,94,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106455,Planalto da Serra,2025,18,10,"","",34.73,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5106505,Poconé,2025,130,29,19,16,9.02,2016-2025,""
+5106653,Pontal do Araguaia,2025,89,6,"","",8.78,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5106703,Ponte Branca,2025,"","","","","",2016-2025,intox_total; intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106752,Pontes e Lacerda,2025,30,5,5,"",1.03,2016-2025,intox_agrotoxico_confirmada
+5106778,Porto Alegre do Norte,2025,10,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106802,Porto dos Gaúchos,2025,5,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5106828,Porto Esperidião,2025,13,6,"",6,5.36,2016-2025,intox_agrotoxico_uso_agricola
+5106851,Porto Estrela,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5107008,Poxoréu,2025,11,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107040,Primavera do Leste,2025,443,43,31,12,5.92,2016-2025,""
+5107065,Querência,2025,60,30,"",6,13.77,2016-2025,intox_agrotoxico_uso_agricola
+5107107,São José dos Quatro Marcos,2025,14,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107156,Reserva do Cabaçal,2025,8,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107180,Ribeirão Cascalheira,2025,40,26,20,13,25.57,2016-2025,""
+5107198,Ribeirãozinho,2025,28,5,5,"",20.08,2016-2025,intox_agrotoxico_confirmada
+5107206,Rio Branco,2025,6,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107248,Santa Carmem,2025,14,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107263,Santo Afonso,2025,"","","","","",2016-2025,intox_total; intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107297,São José do Povo,2025,"","","","","",2016-2025,intox_total; intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107305,São José do Rio Claro,2025,53,10,10,"",5.51,2016-2025,intox_agrotoxico_confirmada
+5107354,São José do Xingu,2025,27,17,"","",29.53,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5107404,São Pedro da Cipa,2025,"","","","","",2016-2025,intox_total; intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107578,Rondolândia,2025,"","","","","",2016-2025,intox_total; intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107602,Rondonópolis,2025,785,56,36,32,2.34,2016-2025,""
+5107701,Rosário Oeste,2025,8,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107743,Santa Cruz do Xingu,2025,8,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107750,Salto do Céu,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5107768,Santa Rita do Trivelato,2025,9,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107776,Santa Terezinha,2025,11,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107792,Santo Antônio do Leste,2025,30,20,20,8,42.33,2016-2025,""
+5107800,Santo Antônio do Leverger,2025,26,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107859,São Félix do Araguaia,2025,6,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5107875,Sapezal,2025,20,11,"","",4,2016-2025,intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada
+5107883,Serra Nova Dourada,2025,"","",0,0,"",2016-2025,intox_total; intox_agrotoxico; intox_agrot_100k_10anos
+5107909,Sinop,2025,1238,146,85,56,8.69,2016-2025,""
+5107925,Sorriso,2025,643,62,52,54,6.2,2016-2025,""
+5107941,Tabaporã,2025,13,8,8,"",8.33,2016-2025,intox_agrotoxico_confirmada
+5107958,Tangará da Serra,2025,261,32,21,10,3.03,2016-2025,""
+5108006,Tapurah,2025,40,15,"",10,10.66,2016-2025,intox_agrotoxico_uso_agricola
+5108055,Terra Nova do Norte,2025,21,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5108105,Tesouro,2025,6,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5108204,Torixoréu,2025,6,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5108303,União do Sul,2025,7,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5108352,Vale de São Domingos,2025,"","","","","",2016-2025,intox_total; intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5108402,Várzea Grande,2025,2366,58,17,28,1.98,2016-2025,""
+5108501,Vera,2025,34,5,"",0,4.27,2016-2025,intox_agrotoxico_uso_agricola
+5108600,Vila Rica,2025,8,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5108808,Nova Guarita,2025,15,10,5,"",22.1,2016-2025,intox_agrotoxico_confirmada
+5108857,Nova Marilândia,2025,13,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos
+5108907,Nova Maringá,2025,16,5,5,5,6.73,2016-2025,""
+5108956,Nova Monte Verde,2025,6,"","","","",2016-2025,intox_agrotoxico; intox_agrotoxico_uso_agricola; intox_agrotoxico_confirmada; intox_agrot_100k_10anos

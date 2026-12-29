@@ -25,18 +25,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2023,25.45
 5107602,Rondonópolis,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2024,30.63
 5107602,Rondonópolis,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2025,29.95
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2013,171423202.88
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2014,125807700.22
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2015,137119446.75
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2016,78178053.97
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2017,131436155.66
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2018,109156982.2
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2019,98143343.76
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2020,77396907.5
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2021,72254261.5
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2022,58694540.69
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2023,58675241.35
-5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2024,55842057.53
+5107602,Rondonópolis,D1,agricultura_familiar,Estabelecimentos da agricultura familiar,% dos estabelecimentos,2017,64.89
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2002,624.45
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2003,567.48
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2004,1702.32
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2005,888.94
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2006,469.79
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2007,1879.43
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2008,1264.04
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2009,1559.73
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2010,3116.13
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2011,1622.96
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2012,1383.95
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2013,2689.39
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2014,1818.8
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2015,334.21
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2016,233.63
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2017,736.93
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2018,788.21
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2019,510.85
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2020,766.91
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2021,513.23
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2022,1243.11
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2023,948.73
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2024,643.89
+5107602,Rondonópolis,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2025,521.17
+5107602,Rondonópolis,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2022,207036.54
+5107602,Rondonópolis,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2023,215638.57
+5107602,Rondonópolis,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2024,383273.7
+5107602,Rondonópolis,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2025,323710.48
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2013,171423202.88
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2014,125807700.22
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2015,137119446.75
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2016,78178053.97
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2017,131436155.66
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2018,109156982.2
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2019,98143343.76
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2020,77396907.5
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2021,72254261.5
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2022,58694540.69
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2023,58675241.35
+5107602,Rondonópolis,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2024,55842057.53
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2013,293003182.77
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2014,278549191.69
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2015,232615673.75
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2016,144375397.93
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2017,244791485.3
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2018,661061376.32
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2019,201417643.67
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2020,217844366.12
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2021,376466237.77
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2022,319877206.46
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2023,388463941.55
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2024,384690273.49
+5107602,Rondonópolis,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2025,297815168.56
 5107602,Rondonópolis,D1,empregos_formais,Empregos formais,vínculos em 31/12,2000,19915
 5107602,Rondonópolis,D1,empregos_formais,Empregos formais,vínculos em 31/12,2001,21301
 5107602,Rondonópolis,D1,empregos_formais,Empregos formais,vínculos em 31/12,2002,23658
@@ -62,24 +104,25 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D1,empregos_formais,Empregos formais,vínculos em 31/12,2022,75909
 5107602,Rondonópolis,D1,empregos_formais,Empregos formais,vínculos em 31/12,2023,80131
 5107602,Rondonópolis,D1,empregos_formais,Empregos formais,vínculos em 31/12,2024,82956
+5107602,Rondonópolis,D1,empregos_formais,Empregos formais,vínculos em 31/12,2025,84453
 5107602,Rondonópolis,D1,empresas_ativas,Empresas ativas (CNPJ),estabelecimentos ativos,2026,39814
 5107602,Rondonópolis,D1,empresas_ativas_por_1000_hab,Empresas ativas por mil habitantes,por 1.000 hab.,2026,151
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2006,26.33
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2007,27.53
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2008,28.87
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2009,29.59
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2010,31.17
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2011,31.01
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2012,31.52
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2013,32.71
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2014,30.66
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2015,32.11
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2016,30.74
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2017,31.26
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2018,29.7
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,33.06
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,35.3
-5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,36.86
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2006,26.33
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2007,27.53
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2008,28.87
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2009,29.59
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2010,31.17
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2011,31.01
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2012,31.52
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2013,32.71
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2014,30.66
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2015,32.11
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2016,30.74
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2017,31.26
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2018,29.7
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2019,33.06
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2020,35.3
+5107602,Rondonópolis,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2021,36.86
 5107602,Rondonópolis,D1,lavoura_pct,Lavoura (% do território),%,1985,12.3212
 5107602,Rondonópolis,D1,lavoura_pct,Lavoura (% do território),%,1986,12.3241
 5107602,Rondonópolis,D1,lavoura_pct,Lavoura (% do território),%,1987,13.1539
@@ -175,22 +218,23 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D1,mineracao_km2,Área de mineração,km²,2023,0
 5107602,Rondonópolis,D1,mineracao_km2,Área de mineração,km²,2024,0
 5107602,Rondonópolis,D1,mineracao_km2,Área de mineração,km²,2025,0
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2006,4471
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2007,4756
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2008,5170
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2009,5382
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2010,6093
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2011,6169
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2012,6376
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2013,6805
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2014,6492
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2015,6915
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2016,6729
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2017,6949
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2018,6797
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2019,7686
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2020,8332
-5107602,Rondonópolis,D1,numero_empresas,Empresas formais,empresas,2021,8833
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2006,4471
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2007,4756
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2008,5170
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2009,5382
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2010,6093
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2011,6169
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2012,6376
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2013,6805
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2014,6492
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2015,6915
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2016,6729
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2017,6949
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2018,6797
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2019,7686
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2020,8332
+5107602,Rondonópolis,D1,numero_empresas,Empresas e outras organizações formais,organizações,2021,8833
+5107602,Rondonópolis,D1,orientacao_tecnica,Estabelecimentos com orientação técnica,% dos estabelecimentos,2017,23.28
 5107602,Rondonópolis,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,21.7875
 5107602,Rondonópolis,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,22.6484
 5107602,Rondonópolis,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,18.1908
@@ -277,6 +321,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D1,perc_superior,Empregados formais com ensino superior,%,2022,15.0351078264764
 5107602,Rondonópolis,D1,perc_superior,Empregados formais com ensino superior,%,2023,21.2402191411564
 5107602,Rondonópolis,D1,perc_superior,Empregados formais com ensino superior,%,2024,22.0514489608949
+5107602,Rondonópolis,D1,perc_superior,Empregados formais com ensino superior,%,2025,22.4787751767
 5107602,Rondonópolis,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2002,117.7
 5107602,Rondonópolis,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2003,126.7
 5107602,Rondonópolis,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2004,121.8
@@ -343,6 +388,19 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2021,85766.98
 5107602,Rondonópolis,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2022,70921.91
 5107602,Rondonópolis,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2023,70409.99
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2013,2.96
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2014,4.35
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2015,6.46
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2016,5
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2017,4.87
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2018,1.93
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2019,3.96
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2020,3.72
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2021,2.1
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2022,3.7
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2023,2.74
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2024,3.3
+5107602,Rondonópolis,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2025,3.03
 5107602,Rondonópolis,D1,rebanho_bovino,Rebanho bovino,cabeças,2000,293374
 5107602,Rondonópolis,D1,rebanho_bovino,Rebanho bovino,cabeças,2001,293374
 5107602,Rondonópolis,D1,rebanho_bovino,Rebanho bovino,cabeças,2002,310952
@@ -368,48 +426,53 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D1,rebanho_bovino,Rebanho bovino,cabeças,2022,383643
 5107602,Rondonópolis,D1,rebanho_bovino,Rebanho bovino,cabeças,2023,396077
 5107602,Rondonópolis,D1,rebanho_bovino,Rebanho bovino,cabeças,2024,383997
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2002,2029.48
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2003,2084.14
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2004,2246.89
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2005,2413.91
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2006,2496.03
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2007,2512.8
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2008,2575.8
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2009,2713.76
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2010,2813.58
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2011,2810.13
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2012,2936.83
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2013,3135.19
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2014,3217.34
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2015,3150.53
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2016,3206.05
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2017,3320.61
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2018,3275.25
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2019,3077.59
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2020,2985.79
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2021,2957.48
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2022,3406.08
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2023,3042.13
-5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2024,3061.55
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2007,1441
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2008,718
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2009,287
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2010,1217
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2011,1034
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2012,1324
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2013,1491
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2014,603
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2015,-2126
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2016,-2011
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2017,1097
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2018,1539
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2019,761
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2020,2899
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2021,6465
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2022,5548
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2023,3657
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2024,2093
-5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2025,2826
+5107602,Rondonópolis,D1,rebanho_bovino,Rebanho bovino,cabeças,2025,372168
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2000,2131.11
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2001,2111.43
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2002,2031.62
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2003,2088.98
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2004,2254.36
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2005,2423.85
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2006,2517.47
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2007,2536.62
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2008,2598.29
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2009,2736.43
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2010,2841.77
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2011,2839.14
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2012,2970.01
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2013,3174.15
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2014,3262.17
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2015,3203.78
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2016,3261.42
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2017,3375.34
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2018,3330.98
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2019,3253.14
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2020,3155.39
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2021,3084.26
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2022,3231.2
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2023,3384.6
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2024,3444.83
+5107602,Rondonópolis,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2025,3502.96
+5107602,Rondonópolis,D1,rend_trabalho,Rendimento médio do trabalho,R$ de dezembro de 2024 por mês,2022,3708.58
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2007,1441
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2008,718
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2009,287
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2010,1217
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2011,1034
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2012,1324
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2013,1491
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2014,603
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2015,-2126
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2016,-2011
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2017,1097
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2018,1539
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2019,761
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2020,2899
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2021,6465
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2022,5548
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2023,3657
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2024,2093
+5107602,Rondonópolis,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2025,1017
 5107602,Rondonópolis,D1,sh_adespss_va,Participação da administração pública no VAB,%,2002,16.67
 5107602,Rondonópolis,D1,sh_adespss_va,Participação da administração pública no VAB,%,2003,12.59
 5107602,Rondonópolis,D1,sh_adespss_va,Participação da administração pública no VAB,%,2004,11.33
@@ -491,30 +554,39 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D1,sh_serv_va,Participação dos serviços no VAB,%,2019,53.84
 5107602,Rondonópolis,D1,sh_serv_va,Participação dos serviços no VAB,%,2020,49.2
 5107602,Rondonópolis,D1,sh_serv_va,Participação dos serviços no VAB,%,2021,55.7
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,1027522.35
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,1360756.51
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,1933137.15
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,1554102.07
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,739544.66
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,781113.19
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,890139.85
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,951667.43
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,954928.22
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,1062894.59
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,1173043.3
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,1177980.31
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,1427080.08
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,1415929.93
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,1407197.8
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,1093120.37
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,1447516.3
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,1591357.76
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,1503358.23
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,2501474
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,2860867.82
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,2134137.18
-5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,1793345
-5107602,Rondonópolis,D2,area_protegida_total_ha,Área protegida (UC + TI),hectares,2019,15961.4512027377
+5107602,Rondonópolis,D1,trabalho_sem_registro,Trabalho sem registro,% dos ocupados,2022,28.51
+5107602,Rondonópolis,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2022,7.9473
+5107602,Rondonópolis,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2023,7.9028
+5107602,Rondonópolis,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2024,7.6892
+5107602,Rondonópolis,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2025,7.0755
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2000,565091.97
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2001,555564.12
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,528290.86
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,698418.12
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,989502.32
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,796710.38
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,389430.95
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,413127.4
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,477703.7
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,505854.32
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,503310.72
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,556948.15
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,614983.62
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,610489.43
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,736585.67
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,731410.29
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,729302.12
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,570080.55
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,739212.29
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,812658.53
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,770139.93
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,1272785.87
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,1448919.96
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,1105198.19
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,919342
+5107602,Rondonópolis,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2025,1143655.76
+5107602,Rondonópolis,D2,area_protegida_total_ha,Área protegida (UC e TI),hectares,2026,21729.56
+5107602,Rondonópolis,D2,assentamentos,Projetos de assentamento,projetos,2026,10
 5107602,Rondonópolis,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2017,459
 5107602,Rondonópolis,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2017,47
 5107602,Rondonópolis,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2018,11
@@ -525,123 +597,165 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2023,60
 5107602,Rondonópolis,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2024,88
 5107602,Rondonópolis,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2025,89
-5107602,Rondonópolis,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2017,2894
-5107602,Rondonópolis,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2020,1484
-5107602,Rondonópolis,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2021,1299
-5107602,Rondonópolis,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2022,3614
-5107602,Rondonópolis,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2023,1010
-5107602,Rondonópolis,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2024,3146
-5107602,Rondonópolis,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2025,5748
-5107602,Rondonópolis,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2017,13.02
-5107602,Rondonópolis,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2018,0
-5107602,Rondonópolis,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2019,0
-5107602,Rondonópolis,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2020,6.29
-5107602,Rondonópolis,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2021,5.42
-5107602,Rondonópolis,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2022,14.76
-5107602,Rondonópolis,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2023,4.12
-5107602,Rondonópolis,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2024,12.14
-5107602,Rondonópolis,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2025,21.8
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2000,26
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2001,36
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2002,33
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2003,43
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2004,53
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2005,52
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2006,56
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2007,52
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2008,61
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2009,62
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2010,55
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2011,63
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2012,70
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2013,65
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2014,69
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2015,65
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2016,63
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2017,54
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2018,60
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2019,67
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2020,64
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2021,61
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2022,67
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2023,68
-5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações,países,2024,67
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2002,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2003,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2004,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2005,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2006,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2007,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2008,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2009,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2010,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2011,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2012,0
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2013,2874231
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2014,7254885
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2015,6533864
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2016,7012375
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2017,4320153
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2018,3453141
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2019,3903996
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2020,5247909
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2021,2353744
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2022,3106354
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2023,4500840
-5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2024,5579000
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2002,1169302
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2003,1559097
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2004,426485
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2005,826088
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2006,825423
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2007,1556873
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2008,4501451
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2009,5276282
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2010,7010696
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2011,7356605
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2012,8661086
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2013,13224808
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2014,16995110
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2015,16351164
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2016,20077071
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2017,21196201
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2018,9599509
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2019,11110344
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2020,11553261
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2021,12307375
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2022,13038213
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2023,76763628
-5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2024,45339000
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2000,114050323
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2001,177240280
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2002,190590665
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2003,234956396
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2004,351698918
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2005,945526866
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2006,671136700
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2007,642739974
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2008,846031157
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2009,1118441116
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2010,1122783672
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2011,1084317451
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2012,1216572642
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2013,1047066526
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2014,1312557367
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2015,1280628191
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2016,964739598
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2017,1021069527
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2018,1335950553
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2019,1569423264
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2020,1777581396
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2021,2169920129
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2022,2971665812
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2023,3002536503
-5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2024,2975952437
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2013,15829
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2014,16620
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2015,17718
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2016,18073
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2017,13230
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2018,11409
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2019,11751
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2020,11966
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2021,10682
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2022,8100
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2023,6861
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2024,6580
+5107602,Rondonópolis,D2,leite_mil_l,Produção de leite,mil litros,2025,6190
+5107602,Rondonópolis,D2,leitos_hospedagem,Leitos em meios de hospedagem,leitos,2026,1388
+5107602,Rondonópolis,D2,leitos_hospedagem_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2026,5.18
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2013,8360
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2014,8694
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2015,6086
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2016,5386
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2017,3770
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2018,3205
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2019,3240
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2020,3031
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2021,4925
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2022,5925
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2023,3100
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2024,14825
+5107602,Rondonópolis,D2,mel_kg,Produção de mel de abelha,kg,2025,24450
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2000,26
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2001,36
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2002,33
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2003,43
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2004,53
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2005,52
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2006,56
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2007,52
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2008,61
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2009,62
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2010,55
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2011,63
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2012,70
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2013,65
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2014,69
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2015,65
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2016,63
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2017,54
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2018,60
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2019,67
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2020,64
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2021,61
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2022,67
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2023,68
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2024,67
+5107602,Rondonópolis,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2025,68
+5107602,Rondonópolis,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2022,14.47
+5107602,Rondonópolis,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2023,15.09
+5107602,Rondonópolis,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2024,15.05
+5107602,Rondonópolis,D2,organicos,Produtores orgânicos cadastrados,produtores,2026,0
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2013,355635
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2014,656962
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2015,487716
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2016,474451
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2017,403086
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2018,335000
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2019,344000
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2020,396000
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2021,205451
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2022,280200
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2023,393713
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2024,486600
+5107602,Rondonópolis,D2,peixes_kg,Produção de peixes de cultivo,kg,2025,3106052
+5107602,Rondonópolis,D2,pescadores_1000,Pescadores com registro,por 1.000 hab.,2025,1.672
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2013,2874231
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2014,7254885
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2015,6533864
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2016,7012375
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2017,4320153
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2018,3453141
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2019,3903996
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2020,5247909
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2021,2353744
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2022,3106354
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2023,4500840
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2024,5579000
+5107602,Rondonópolis,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2025,48310922
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2013,13224808
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2014,16995110
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2015,16351164
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2016,20077071
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2017,21196201
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2018,9599509
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2019,11110344
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2020,11553261
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2021,12307375
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2022,13038213
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2023,76763628
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2024,45339000
+5107602,Rondonópolis,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2025,77449163
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2000,114050323
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2001,177240280
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2002,190590665
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2003,234956396
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2004,351698918
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2005,945526866
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2006,671136700
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2007,642739974
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2008,846031157
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2009,1118441116
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2010,1122783672
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2011,1084317451
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2012,1216572642
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2013,1047066526
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2014,1312557367
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2015,1280628191
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2016,964739598
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2017,1021069527
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2018,1335950553
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2019,1569423264
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2020,1777581396
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2021,2169920129
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2022,2971665812
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2023,2998213572
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2024,3034712423
+5107602,Rondonópolis,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2025,2444668888
 5107602,Rondonópolis,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2017,165958
+5107602,Rondonópolis,D3,analfabetismo,Analfabetismo,% das pessoas de 15 anos ou mais,2022,4.56
+5107602,Rondonópolis,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2023,14.2
+5107602,Rondonópolis,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2024,10.45
+5107602,Rondonópolis,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2025,9.73
 5107602,Rondonópolis,D3,cagr_pop_2010_2025,Crescimento populacional 2010–2025,% ao ano,2025,2.02
+5107602,Rondonópolis,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2022,84.72
+5107602,Rondonópolis,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2023,85.96
+5107602,Rondonópolis,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2024,91.13
+5107602,Rondonópolis,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2025,86.26
+5107602,Rondonópolis,D3,creche_0a3,Crianças de 0 a 3 anos na escola ou creche,%,2022,41.89
+5107602,Rondonópolis,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2018,79.85
+5107602,Rondonópolis,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2019,93.66
+5107602,Rondonópolis,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2020,164.85
+5107602,Rondonópolis,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2021,170.79
+5107602,Rondonópolis,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2022,190.12
+5107602,Rondonópolis,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2023,387.57
+5107602,Rondonópolis,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2024,400.85
+5107602,Rondonópolis,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2025,458.43
+5107602,Rondonópolis,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2010,34.55
+5107602,Rondonópolis,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2022,53.07
+5107602,Rondonópolis,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2019,43.69
+5107602,Rondonópolis,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2020,51.43
+5107602,Rondonópolis,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2021,50.93
+5107602,Rondonópolis,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2022,51.69
+5107602,Rondonópolis,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2023,55.28
+5107602,Rondonópolis,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2024,53.97
+5107602,Rondonópolis,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2025,52.34
 5107602,Rondonópolis,D3,gini,Índice de Gini,índice 0–1,1991,0.58
 5107602,Rondonópolis,D3,gini,Índice de Gini,índice 0–1,2000,0.58
 5107602,Rondonópolis,D3,gini,Índice de Gini,índice 0–1,2010,0.52
+5107602,Rondonópolis,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2019,39.35
+5107602,Rondonópolis,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2022,26.92
+5107602,Rondonópolis,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2025,28.52
+5107602,Rondonópolis,D3,icsap,Internações por condições sensíveis à atenção primária,% das internações,2025,15.75
 5107602,Rondonópolis,D3,ideb_finais,IDEB — anos finais,índice 0–10,2005,3.1
 5107602,Rondonópolis,D3,ideb_finais,IDEB — anos finais,índice 0–10,2007,3.8
 5107602,Rondonópolis,D3,ideb_finais,IDEB — anos finais,índice 0–10,2009,4.5
@@ -652,6 +766,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D3,ideb_finais,IDEB — anos finais,índice 0–10,2019,4.7
 5107602,Rondonópolis,D3,ideb_finais,IDEB — anos finais,índice 0–10,2021,5.1
 5107602,Rondonópolis,D3,ideb_finais,IDEB — anos finais,índice 0–10,2023,4.9
+5107602,Rondonópolis,D3,ideb_finais,IDEB — anos finais,índice 0–10,2025,5.1
 5107602,Rondonópolis,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2005,4.2
 5107602,Rondonópolis,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2007,4.5
 5107602,Rondonópolis,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2009,5.2
@@ -662,15 +777,58 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2019,6
 5107602,Rondonópolis,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2021,5.9
 5107602,Rondonópolis,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2023,5.6
-5107602,Rondonópolis,D3,idhm,IDHM,índice 0–1,1970,0.389
-5107602,Rondonópolis,D3,idhm,IDHM,índice 0–1,1980,0.634
-5107602,Rondonópolis,D3,idhm,IDHM,índice 0–1,1991,0.753
+5107602,Rondonópolis,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2025,6.1
+5107602,Rondonópolis,D3,idhm,IDHM,índice 0–1,1991,0.48
 5107602,Rondonópolis,D3,idhm,IDHM,índice 0–1,2000,0.638
 5107602,Rondonópolis,D3,idhm,IDHM,índice 0–1,2010,0.755
 5107602,Rondonópolis,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2010,1.91
 5107602,Rondonópolis,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2015,1.83
 5107602,Rondonópolis,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2020,2.52
 5107602,Rondonópolis,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2023,2.15
+5107602,Rondonópolis,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2024,1.92
+5107602,Rondonópolis,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2025,1.9
+5107602,Rondonópolis,D3,leitos_uti,Leitos de UTI,leitos,2015,41
+5107602,Rondonópolis,D3,leitos_uti,Leitos de UTI,leitos,2020,79
+5107602,Rondonópolis,D3,leitos_uti,Leitos de UTI,leitos,2023,130
+5107602,Rondonópolis,D3,leitos_uti,Leitos de UTI,leitos,2024,130
+5107602,Rondonópolis,D3,leitos_uti,Leitos de UTI,leitos,2025,120
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2000,28.25
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2001,29.26
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2002,26.92
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2003,27.18
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2004,24.5
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2005,24.67
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2006,23.73
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2007,24.05
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2008,22.4
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2009,20.72
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2010,20.69
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2011,20.03
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2012,20.43
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2013,19.76
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2014,18.4
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2015,17.26
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2016,17.07
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2017,15.54
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2018,13.54
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2019,13.51
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2020,13.24
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2021,12.48
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2022,11.76
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2023,11.43
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2024,10.68
+5107602,Rondonópolis,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2025,11.84
+5107602,Rondonópolis,D3,medicos_mil,Médicos,por 1.000 hab.,2015,1.36
+5107602,Rondonópolis,D3,medicos_mil,Médicos,por 1.000 hab.,2020,1.79
+5107602,Rondonópolis,D3,medicos_mil,Médicos,por 1.000 hab.,2023,2.04
+5107602,Rondonópolis,D3,medicos_mil,Médicos,por 1.000 hab.,2024,2.15
+5107602,Rondonópolis,D3,medicos_mil,Médicos,por 1.000 hab.,2025,2.25
+5107602,Rondonópolis,D3,moradias_mcmv,"Moradias subsidiadas do Minha Casa, Minha Vida",por 1.000 domicílios,2026,66.03
+5107602,Rondonópolis,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2019,280.1
+5107602,Rondonópolis,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2022,294
+5107602,Rondonópolis,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2025,291.1
+5107602,Rondonópolis,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2022,23.5
+5107602,Rondonópolis,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2025,17.1
 5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2013,4.27
 5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2014,4.66
 5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2015,4.23
@@ -679,35 +837,38 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2018,3.95
 5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2019,4.05
 5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2020,4.18
-5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,4.18
-5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,5.84
-5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,6.05
-5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,5.07
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,10.4919
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,11.5979
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,8.6827
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,13.8573
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,15.827
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,12.7801
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,15.0908
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,15.7596
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,12.5613
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,16.7978
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,12.2546
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,12.4086
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,16.2863
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,9.88
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,12.8597
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,9.5871
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,10.4125
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,11.1203
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,11.047
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,12.5941
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,10.0769
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,12.0804
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,15.5612
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,11.2563
-5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,11.8572
+5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,4.19
+5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,6.13
+5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,6.38
+5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,5.29
+5107602,Rondonópolis,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2025,4.41
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,10.4604
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,10.3677
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,10.4065
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,12.8773
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,13.795
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,12.3362
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,14.0565
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,14.2205
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,12.4009
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,16.1096
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,10.5393
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,10.0725
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,15.0154
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,10.6416
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,12.4994
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.2168
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,12.7739
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,12.871
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,13.0566
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,12.1661
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,11.5572
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,13.7323
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,15.9195
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,11.857
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,12.987
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2023,13.7159
+5107602,Rondonópolis,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2024,18.091
 5107602,Rondonópolis,D3,populacao,População,habitantes,2000,150227
 5107602,Rondonópolis,D3,populacao,População,habitantes,2001,153281
 5107602,Rondonópolis,D3,populacao,População,habitantes,2002,155803
@@ -734,6 +895,9 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D3,populacao,População,habitantes,2023,244911
 5107602,Rondonópolis,D3,populacao,População,habitantes,2024,259167
 5107602,Rondonópolis,D3,populacao,População,habitantes,2025,263708
+5107602,Rondonópolis,D3,renda_ate_meio_sm,População com renda de até meio salário mínimo por pessoa,% dos moradores,2022,19.3
+5107602,Rondonópolis,D3,renda_dpc,Rendimento domiciliar por pessoa,R$ de dezembro de 2024 por mês,2022,2129.96
+5107602,Rondonópolis,D3,superior_completo,Ensino superior completo,% das pessoas de 25 anos ou mais,2022,22.16
 5107602,Rondonópolis,D3,taxa_desocupacao_pct,Taxa de desocupação (Censo 2022),% da força de trabalho,2022,2.2
 5107602,Rondonópolis,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2018,19.7
 5107602,Rondonópolis,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2019,17.2
@@ -762,46 +926,64 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2019,70.1
 5107602,Rondonópolis,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2020,86
 5107602,Rondonópolis,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2021,77.6
-5107602,Rondonópolis,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,93.1
+5107602,Rondonópolis,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,94.7
+5107602,Rondonópolis,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2023,71
+5107602,Rondonópolis,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2024,82.2
+5107602,Rondonópolis,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2025,91.8
 5107602,Rondonópolis,D3,taxa_participacao_pct,Taxa de participação na força de trabalho (Censo 2022),%,2022,63.5
-5107602,Rondonópolis,D3,taxa_pobreza_pct,População em situação de pobreza,%,1991,55.39
-5107602,Rondonópolis,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,42.72
-5107602,Rondonópolis,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,18.98
+5107602,Rondonópolis,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,1991,55.39
+5107602,Rondonópolis,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2000,42.72
+5107602,Rondonópolis,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2010,18.98
 5107602,Rondonópolis,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,96.56
+5107602,Rondonópolis,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2019,3.21
+5107602,Rondonópolis,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2020,0.66
+5107602,Rondonópolis,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2021,1
+5107602,Rondonópolis,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2022,3.4
+5107602,Rondonópolis,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2023,10.42
+5107602,Rondonópolis,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2024,5.34
+5107602,Rondonópolis,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2025,7.26
 5107602,Rondonópolis,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,3.9325
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,19.4
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,17.6
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,17.1
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2005,14.5
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2006,13.2
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2007,10.8
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2008,10
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2009,10.8
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2010,12.4
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2011,13.1
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2012,11.8
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2013,11.6
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2014,11
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2015,10
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2016,9.5
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2017,9.7
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2018,10.2
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2019,8.4
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2020,8
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2021,8.1
-5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2022,9.2
-5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,117.24
-5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,125.47
-5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,106.43
-5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,91.83
-5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,82
-5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,83.45
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2002,21.8
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2003,19.2
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2004,18.5
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2005,15.7
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2006,14.4
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2007,11.8
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2008,10.6
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2009,11.7
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2010,13
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2011,13.6
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2012,11.8
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2013,11.9
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2014,11.5
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2015,11.1
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2016,10.5
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2017,10.8
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2018,11.1
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2019,9.6
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2020,9.3
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2021,9.2
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2022,9.6
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2023,9.7
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2024,10.4
+5107602,Rondonópolis,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2025,11.6
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,574.23
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,594.94
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,559.5
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,569.44
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,588.66
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,575.72
 5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2019,576.54
 5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2020,573.2
-5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,544.74
-5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,709.26
-5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1024.4
-5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,985.13
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,546.83
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,884.3
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1098.23
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1011.9
+5107602,Rondonópolis,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2025,968.1
+5107602,Rondonópolis,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2019,31.16
+5107602,Rondonópolis,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2022,33.03
+5107602,Rondonópolis,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2025,41.42
+5107602,Rondonópolis,D4,agrotoxicos,Estabelecimentos que usaram agrotóxico,% dos estabelecimentos,2017,36.57
 5107602,Rondonópolis,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,1.5852
 5107602,Rondonópolis,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,1.6987
 5107602,Rondonópolis,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,1.9987
@@ -966,6 +1148,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,0.2246
 5107602,Rondonópolis,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,2.1343
 5107602,Rondonópolis,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,0.1578
+5107602,Rondonópolis,D4,barragens,Barragens cadastradas,barragens,2026,11
 5107602,Rondonópolis,D4,chuva_anual_mm,Chuva no ano,mm,1981,1465.015
 5107602,Rondonópolis,D4,chuva_anual_mm,Chuva no ano,mm,1982,1478.2327
 5107602,Rondonópolis,D4,chuva_anual_mm,Chuva no ano,mm,1983,1537.1616
@@ -1056,6 +1239,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-27.5974
 5107602,Rondonópolis,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-18.7882
 5107602,Rondonópolis,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-10.1544
+5107602,Rondonópolis,D4,demanda_agua,Demanda de água,m³/s,2020,1.407951
 5107602,Rondonópolis,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,26.11
 5107602,Rondonópolis,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,18.25
 5107602,Rondonópolis,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,27.59
@@ -1078,29 +1262,85 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2022,10.61
 5107602,Rondonópolis,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2023,5.52
 5107602,Rondonópolis,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2024,24.83
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2001,38.5
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2002,38.5
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2003,27
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2004,27
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2005,15.4000000000001
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2006,15.4000000000001
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2007,10.5999999999999
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2008,10.5999999999999
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2009,2.90000000000009
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2010,2.90000000000009
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2011,1.5
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2012,1.5
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2013,3.09999999999991
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2014,3.80000000000018
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2015,8.39999999999991
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2016,3.09999999999973
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2017,2.60000000000018
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2018,3
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2019,1.5
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2020,2.59999999999991
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2021,2
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2022,1.30000000000018
-5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano,km²,2023,0.400000000000091
+5107602,Rondonópolis,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2025,5.09
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2000,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2001,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2002,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2003,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2004,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2005,2
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2006,3
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2007,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2008,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2009,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2010,1
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2011,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2012,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2013,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2014,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2015,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2016,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2017,3
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2018,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2019,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2020,2
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2021,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2022,0
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2023,2
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2024,3
+5107602,Rondonópolis,D4,desastres,Registros de desastre,registros,2025,1
+5107602,Rondonópolis,D4,embargos_ibama,Área embargada pelo Ibama,ha,2026,634.29
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2000,1349498.2
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2001,1374653.6
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2002,1494269.8
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2003,1706819.2
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2004,1625024.5
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2005,1331113.9
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2006,1160420.2
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2007,1578263.5
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2008,1636381.5
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2009,1753630.8
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2010,1804791.8
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2011,1876402.3
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2012,1969321.8
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2013,2218633.3
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2014,2134064.3
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2015,2178584.5
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2016,2087012.2
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2017,2123080.2
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2018,2118210.7
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2019,2119938.1
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2020,2237888.7
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2021,2142634.5
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2022,2236927.5
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2023,2351247.7
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2024,2336447.5
+5107602,Rondonópolis,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2025,2279083.4
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2001,38.5
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2002,38.5
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2003,27
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2004,27
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2005,15.4000000000001
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2006,15.4000000000001
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2007,10.5999999999999
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2008,10.5999999999999
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2009,2.90000000000009
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2010,2.90000000000009
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2011,1.5
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2012,1.5
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2013,3.09999999999991
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2014,3.80000000000018
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2015,8.39999999999991
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2016,3.09999999999973
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2017,2.60000000000018
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2018,3
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2019,1.5
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2020,2.59999999999991
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2021,2
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2022,1.30000000000018
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2023,0.400000000000091
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2024,0.81
+5107602,Rondonópolis,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2025,0.21
 5107602,Rondonópolis,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2000,77.07
 5107602,Rondonópolis,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2001,77.89
 5107602,Rondonópolis,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2002,78.71
@@ -1125,32 +1365,63 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2021,81.78
 5107602,Rondonópolis,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2022,81.81
 5107602,Rondonópolis,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2023,81.82
-5107602,Rondonópolis,D4,perc_imoveis_conformes,Imóveis do CAR declarados conformes,%,2024,1.3
-5107602,Rondonópolis,D4,perc_territorio_protegido,Território em UC ou TI,%,2019,3.39
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2000,22.62
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2001,21.8
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2002,20.98
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2003,20.41
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2004,19.84
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2005,19.51
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2006,19.18
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2007,18.96
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2008,18.73
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2009,18.67
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2010,18.61
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2011,18.58
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2012,18.54
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2013,18.48
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2014,18.4
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2015,18.22
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2016,18.15
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2017,18.1
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2018,18.04
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2019,18
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2020,17.95
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,17.91
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,17.88
-5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,17.87
+5107602,Rondonópolis,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2024,81.84
+5107602,Rondonópolis,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2025,81.84
+5107602,Rondonópolis,D4,perc_imoveis_analisados,Imóveis do CAR com análise registrada,%,2026,35.3
+5107602,Rondonópolis,D4,perc_imoveis_conformes,Imóveis do CAR analisados e em conformidade,%,2026,3.6
+5107602,Rondonópolis,D4,perc_territorio_protegido,Território em UC ou TI,%,2026,4.61
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2000,22.62
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2001,21.8
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2002,20.98
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2003,20.41
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2004,19.84
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2005,19.51
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2006,19.18
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2007,18.96
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2008,18.73
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2009,18.67
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2010,18.61
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2011,18.58
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2012,18.54
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2013,18.48
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2014,18.4
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2015,18.22
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2016,18.15
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2017,18.1
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2018,18.04
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2019,18
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2020,17.95
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2021,17.91
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2022,17.88
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2023,17.87
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2024,17.85
+5107602,Rondonópolis,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2025,17.85
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2000,111.54
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2001,138.29
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2002,155.45
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2003,130.66
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2004,145.84
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2005,132.45
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2006,116.93
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2007,6.77
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2008,5.48
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2009,5.48
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2010,2.14
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2011,2.14
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2012,68.1
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2013,72.73
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2014,6.34
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2015,6.34
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2016,0
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2017,46.85
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2018,58.42
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2019,226.52
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2020,485.73
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2021,506.09
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2022,570.87
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2023,829.96
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2024,773.4
+5107602,Rondonópolis,D4,pivo_ha,Área irrigada por pivô central,ha,2025,784.62
 5107602,Rondonópolis,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,3.9085
 5107602,Rondonópolis,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,0.5199
 5107602,Rondonópolis,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,1.0925
@@ -1275,44 +1546,89 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.4086
 5107602,Rondonópolis,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.4027
 5107602,Rondonópolis,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,0.4047
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2000,74.19
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2001,74.32
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2002,74.52
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2003,74.82
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2004,75.08
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2005,75.14
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2006,74.93
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2007,74.8
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2008,74.6
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2009,74.43
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2010,74.34
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2011,74.23
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2012,74.17
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2013,74.56
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2014,74.6
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2015,74.78
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2016,74.8
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2017,74.86
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2018,74.88
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2019,74.99
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2020,75.09
-5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2021,75.76
-5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2021,28
-5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2022,28
-5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2023,28
-5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2024,28
-5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2025,24
-5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2026,11
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2000,70.14
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2001,70.65
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2002,71.24
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2003,71.87
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2004,72.41
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2005,72.63
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2006,72.49
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2007,72.51
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2008,72.47
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2009,72.38
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2010,72.42
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2011,72.54
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2012,72.4
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2013,72.55
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2014,72.51
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2015,72.51
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2016,72.58
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2017,72.64
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2018,72.73
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2019,72.74
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2020,72.93
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2021,72.97
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2022,73.02
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2023,72.98
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2024,73.02
+5107602,Rondonópolis,D4,taxa_antropizacao,Taxa de antropização,%,2025,73.6
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2000,12
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2001,13
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2002,12
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2003,12
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2004,13
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2005,13
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2006,14
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2007,15
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2008,16
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2009,18
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2010,17
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2011,18
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2012,18
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2013,18
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2014,18
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2015,18
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2016,18
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2017,16
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2018,16
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2019,15
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2020,15
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2021,14
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2022,14
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2023,14
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2024,14
+5107602,Rondonópolis,D5,agencias_bancarias,Agências bancárias,agências,2025,12
+5107602,Rondonópolis,D5,agua_rede_censo,Domicílios abastecidos pela rede geral de água,% dos domicílios,2022,93.9
+5107602,Rondonópolis,D5,banda_larga,Banda larga fixa,acessos por 100 hab.,2025,29.6612161937
 5107602,Rondonópolis,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2021,97.39
-5107602,Rondonópolis,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,97.48
-5107602,Rondonópolis,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,97.46
+5107602,Rondonópolis,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,97.54
+5107602,Rondonópolis,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,97.54
 5107602,Rondonópolis,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2024,97.38
+5107602,Rondonópolis,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2025,97.63
+5107602,Rondonópolis,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2024,95.4692212564
+5107602,Rondonópolis,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2025,95.4464451576
 5107602,Rondonópolis,D5,cobertura_area_agricultavel,Área agricultável coberta por sinal móvel,%,2024,28.37
 5107602,Rondonópolis,D5,consumo_per_capita_kwh,Consumo de energia por habitante,kWh por hab./ano,2023,3903.5
+5107602,Rondonópolis,D5,esgoto_rede_censo,Domicílios ligados à rede de esgoto,% dos domicílios,2022,85.34
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2013,66.1107879569
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2014,70.1985660171
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2015,72.355563812
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2016,73.8669432021
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2017,75.4884938556
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2018,76.8903725907
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2019,79.8310472233
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2020,81.5104938952
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2021,83.2125135114
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2022,84.7115891079
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2023,88.014829877
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2024,86.9018817982
+5107602,Rondonópolis,D5,frota_100hab,Frota de veículos,por 100 hab.,2025,89.0666949808
+5107602,Rondonópolis,D5,geracao_distribuida,Geração distribuída de energia,W por hab.,2026,781.6602784468
 5107602,Rondonópolis,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2021,67.31
 5107602,Rondonópolis,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2022,70.01
 5107602,Rondonópolis,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2023,68.46
 5107602,Rondonópolis,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2024,67.71
+5107602,Rondonópolis,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2025,69.27
 5107602,Rondonópolis,D5,idx_atend_agua_total,População atendida com água,%,2001,97.9
 5107602,Rondonópolis,D5,idx_atend_agua_total,População atendida com água,%,2002,96.3
 5107602,Rondonópolis,D5,idx_atend_agua_total,População atendida com água,%,2003,94.7
@@ -1335,30 +1651,30 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D5,idx_atend_agua_total,População atendida com água,%,2020,100
 5107602,Rondonópolis,D5,idx_atend_agua_total,População atendida com água,%,2021,100
 5107602,Rondonópolis,D5,idx_atend_agua_total,População atendida com água,%,2022,100
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,1997,34.2
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2000,52.2
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2001,37.8
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2002,36.8
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2003,33.2
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2004,35.1
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2005,32
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2006,47.6
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2007,42.2
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2008,41.3
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2009,28.4
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2010,27.3
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2011,40.5
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2012,39.6
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2013,37.2
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2014,39.9
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2015,42.6
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2016,42.3
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2017,76.2
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2018,95.5
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2019,92
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2020,84.8
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2021,90.1
-5107602,Rondonópolis,D5,idx_coleta_esgoto,Esgoto coletado,%,2022,79.8
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,1997,34.2
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2000,52.2
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2001,37.8
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2002,36.8
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2003,33.2
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2004,35.1
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2005,32
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2006,47.6
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2007,42.2
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2008,41.3
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2009,28.4
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2010,27.3
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2011,40.5
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2012,39.6
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2013,37.2
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2014,39.9
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2015,42.6
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2016,42.3
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2017,76.2
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2018,95.5
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2019,92
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2020,84.8
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2021,90.1
+5107602,Rondonópolis,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2022,79.8
 5107602,Rondonópolis,D5,idx_perda_distrib,Perdas na distribuição de água,%,1999,47.4
 5107602,Rondonópolis,D5,idx_perda_distrib,Perdas na distribuição de água,%,2000,57.6
 5107602,Rondonópolis,D5,idx_perda_distrib,Perdas na distribuição de água,%,2001,64.8
@@ -1383,8 +1699,15 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D5,idx_perda_distrib,Perdas na distribuição de água,%,2020,39
 5107602,Rondonópolis,D5,idx_perda_distrib,Perdas na distribuição de água,%,2021,50.1
 5107602,Rondonópolis,D5,idx_perda_distrib,Perdas na distribuição de água,%,2022,62.3
-5107602,Rondonópolis,D5,perc_domic_com_energia,Domicílios com energia elétrica,%,2026,99.75
-5107602,Rondonópolis,D5,perc_pavimentado,Malha viária pavimentada,%,,76.5
+5107602,Rondonópolis,D5,internet_domicilio,Domicílios com internet,% dos domicílios,2022,90.83
+5107602,Rondonópolis,D5,internet_rural,Estabelecimentos agropecuários com internet,% dos estabelecimentos,2017,37.5480563862
+5107602,Rondonópolis,D5,lixo_coletado_censo,Domicílios com coleta de lixo,% dos domicílios,2022,97.43
+5107602,Rondonópolis,D5,perc_pavimentado,Malha principal mapeada: trecho pavimentado,%,,81
+5107602,Rondonópolis,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2024,0
+5107602,Rondonópolis,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2025,0
+5107602,Rondonópolis,D5,rodovias_km_sinfra,Extensão das rodovias estaduais e federais,km,2026,579.6
+5107602,Rondonópolis,D5,rodovias_pav_sinfra,Rodovias estaduais e federais pavimentadas,% da extensão,2026,62.95
+5107602,Rondonópolis,D5,via_pavimentada,Domicílios em via pavimentada,% dos domicílios em setores urbanos,2022,96.94
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1989,6.45
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1990,5.5
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1991,6.56
@@ -1394,11 +1717,11 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1995,12.81
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1996,9.78
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1997,11.37
-5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,10.15
-5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,7.07
-5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,8.33
-5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,9.7
-5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,11.13
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,12.22
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,8.2
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,10.32
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,10.82
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,12.27
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2003,11.29
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2004,12.45
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2005,11.87
@@ -1411,15 +1734,17 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2012,16.62
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2013,18.82
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2014,19.89
-5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,22.78
-5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2016,20.07
-5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,20.45
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2015,20.55
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2016,18.22
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,18.11
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2018,19.88
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2019,19.11
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2020,19.6
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2021,20.8
 5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2022,21.61
-5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2023,23.37
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2023,21.33
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2024,24.65
+5107602,Rondonópolis,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2025,25.35
 5107602,Rondonópolis,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1989,20.41
 5107602,Rondonópolis,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1990,23.08
 5107602,Rondonópolis,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1991,22.26
@@ -1454,20 +1779,35 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2020,5.6
 5107602,Rondonópolis,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2021,6.43
 5107602,Rondonópolis,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2022,7.43
-5107602,Rondonópolis,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2023,6.81
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,131.28
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,89.09
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,85.18
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,93.49
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,90.95
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,168.19
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,165.35
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,173.24
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,89.31
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,69.2
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,70.4
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,71.17
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,72
+5107602,Rondonópolis,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2023,7.05
+5107602,Rondonópolis,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2024,6.87
+5107602,Rondonópolis,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2025,6.93
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2013,21.18
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2014,19.91
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2015,19.29
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2016,21.93
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2017,23.02
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2018,23.24
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2019,23.61
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2020,23.5
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2021,27.55
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2022,23.64
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2023,22.1
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2024,17.99
+5107602,Rondonópolis,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2025,18.32
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,75.85
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,87.5
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,81.31
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,85.13
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,82.34
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,78.82
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,76.27
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,78.66
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,75.83
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,67.13
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,69.27
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,69.19
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,70.88
 5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2002,66
 5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2003,69.75
 5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2004,66.82
@@ -1489,56 +1829,138 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2020,64.16
 5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2021,63.18
 5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2022,59.72
-5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2023,58.36
-5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2014,4279.33
-5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2015,4344.15
-5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2016,4092.79
-5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2017,4553.46
-5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2018,5003.86
-5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2019,5267.23
-5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2020,5943.64
-5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2021,5595.72
-5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2022,6510.42
-5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2023,6925.72
-5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,25.79
-5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,24.47
-5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,28.82
-5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,26.81
-5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,28.54
-5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,27.3
-5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,24.67
-5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,25.92
-5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,26.58
-5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,29.73
-5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,50.81
-5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,46.4
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2023,60.31
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2024,57.17
+5107602,Rondonópolis,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2025,57.91
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,4279.33
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,4344.15
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,4092.79
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,4553.46
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,5003.86
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,5267.23
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,5943.64
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,5595.72
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,6510.42
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,6925.72
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,6668.62
+5107602,Rondonópolis,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,6427.74
+5107602,Rondonópolis,D6,divida_rcl,Dívida consolidada líquida,% da receita corrente líquida,2025,6.97
+5107602,Rondonópolis,D6,emendas_especiais_pc,Emendas em transferências especiais por habitante,R$ de dezembro de 2024 por hab.,2025,11.16
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2013,137.03
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2014,195.15
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2015,198.43
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2016,212.64
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2017,222.22
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2018,313.74
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2019,306.61
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2020,362.64
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2021,418.48
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2022,417.29
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2023,495.95
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2024,547.63
+5107602,Rondonópolis,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2025,532.67
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2013,419.68
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2014,433.34
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2015,486.24
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2016,427.96
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2017,460.57
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2018,493.79
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2019,504.68
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2020,548.46
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2021,572.82
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2022,660.62
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2023,630.15
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2024,820.16
+5107602,Rondonópolis,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2025,835.98
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2013,28.11
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2014,28.52
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2015,25.69
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2016,25.15
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2017,26.41
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2018,25.24
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2019,26.43
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2020,26.11
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2021,25.32
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2022,27.01
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2023,28.26
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2024,25.65
+5107602,Rondonópolis,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2025,26.33
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2013,26.91
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2014,26.31
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2015,27.93
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2016,30.73
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2017,29.23
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2018,29.18
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2019,27.11
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2020,20.55
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2021,24.5
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2022,26.9
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2023,28.73
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2024,26.38
+5107602,Rondonópolis,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2025,24.22
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2014,19.97
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2015,18.91
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2016,21.81
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,20.59
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,21.3
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,20.58
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,18.6
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,18.84
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,19.07
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,21.75
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2024,21.31
+5107602,Rondonópolis,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2025,23.47
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2014,31.2
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2015,31.4
 5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2016,35.47
-5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,52.02
-5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,53.79
-5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,54.09
-5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,46.93
-5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,47.3
-5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,43.07
-5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,44.72
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2002,2144.72
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2003,2328.24
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2004,2684.78
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2005,3069.51
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2006,3161.72
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2007,3396.77
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2008,3824.07
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2009,3899.88
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2010,3873.17
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2011,3945.23
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2012,4129.85
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2013,4077.39
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2014,4408.67
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2015,4280
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2016,4696.72
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2017,4965.14
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2018,5243.28
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2019,5572.32
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2020,6118.22
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2021,6350.73
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2022,6596.34
-5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2023,7061.11
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,33.58
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,32.11
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,32.75
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,30.86
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,30.99
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,26.86
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,27.65
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2024,26.92
+5107602,Rondonópolis,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2025,27.79
+5107602,Rondonópolis,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2019,18.02
+5107602,Rondonópolis,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2020,20.42
+5107602,Rondonópolis,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2021,20.58
+5107602,Rondonópolis,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2023,24.02
+5107602,Rondonópolis,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2024,25.23
+5107602,Rondonópolis,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2025,27.31
+5107602,Rondonópolis,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2021,37.13
+5107602,Rondonópolis,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2022,39.72
+5107602,Rondonópolis,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2023,41.52
+5107602,Rondonópolis,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2024,40.17
+5107602,Rondonópolis,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2025,41.85
+5107602,Rondonópolis,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2019,16.73
+5107602,Rondonópolis,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2020,12.04
+5107602,Rondonópolis,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2021,0
+5107602,Rondonópolis,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2023,21.06
+5107602,Rondonópolis,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2024,10.9
+5107602,Rondonópolis,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2025,13.22
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2002,2144.72
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2003,2328.24
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2004,2684.78
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2005,3069.51
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2006,3161.72
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2007,3396.77
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2008,3824.07
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2009,3899.88
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2010,3873.17
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2011,3945.23
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2012,4129.85
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,4077.39
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2014,4408.67
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2015,4280
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2016,4696.72
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2017,4965.14
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,5243.28
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,5572.32
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,6118.22
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,6350.73
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,6596.34
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,6821.44
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,7137.89
+5107602,Rondonópolis,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2025,7320.44
+5107602,Rondonópolis,D6,servicos_online,Serviços oferecidos na página da prefeitura,"serviços, de 13",2024,4

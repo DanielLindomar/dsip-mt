@@ -1,0 +1,1552 @@
+id_municipio,municipio,ano,lta_casos,lta_recidivas,lta_100k_media5,omitidos_sigilo
+5100102,Acorizal,2015,"","","",lta_casos; lta_recidivas
+5100102,Acorizal,2016,"","","",lta_casos; lta_recidivas
+5100102,Acorizal,2017,"","","",lta_casos; lta_recidivas
+5100102,Acorizal,2018,"","","",lta_casos; lta_recidivas
+5100102,Acorizal,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100102,Acorizal,2020,"","",41.16,lta_casos; lta_recidivas
+5100102,Acorizal,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100102,Acorizal,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100102,Acorizal,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100102,Acorizal,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100102,Acorizal,2025,"","",43.52,lta_casos; lta_recidivas
+5100201,Água Boa,2015,16,"","",lta_recidivas
+5100201,Água Boa,2016,9,"","",lta_recidivas
+5100201,Água Boa,2017,24,"","",lta_recidivas
+5100201,Água Boa,2018,21,"","",lta_recidivas
+5100201,Água Boa,2019,24,"",76.4,lta_recidivas
+5100201,Água Boa,2020,18,"",76.38,lta_recidivas
+5100201,Água Boa,2021,17,"",81.04,lta_recidivas
+5100201,Água Boa,2022,6,"",64.64,lta_recidivas
+5100201,Água Boa,2023,12,"",56.19,lta_recidivas
+5100201,Água Boa,2024,16,"",48.38,lta_recidivas
+5100201,Água Boa,2025,14,"",43.76,lta_recidivas
+5100250,Alta Floresta,2015,30,"","",lta_recidivas
+5100250,Alta Floresta,2016,37,"","",lta_recidivas
+5100250,Alta Floresta,2017,46,"","",lta_recidivas
+5100250,Alta Floresta,2018,17,"","",lta_recidivas
+5100250,Alta Floresta,2019,37,"",65.84,lta_recidivas
+5100250,Alta Floresta,2020,46,"",71.59,lta_recidivas
+5100250,Alta Floresta,2021,27,"",67.15,lta_recidivas
+5100250,Alta Floresta,2022,40,"",62.76,lta_recidivas
+5100250,Alta Floresta,2023,32,"",66.65,lta_recidivas
+5100250,Alta Floresta,2024,34,"",63.34,lta_recidivas
+5100250,Alta Floresta,2025,31,"",56.01,lta_recidivas
+5100300,Alto Araguaia,2015,"","","",lta_casos; lta_recidivas
+5100300,Alto Araguaia,2016,"","","",lta_casos; lta_recidivas
+5100300,Alto Araguaia,2017,"","","",lta_casos; lta_recidivas
+5100300,Alto Araguaia,2018,"","","",lta_casos; lta_recidivas
+5100300,Alto Araguaia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100300,Alto Araguaia,2020,"","",23.62,lta_casos; lta_recidivas
+5100300,Alto Araguaia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100300,Alto Araguaia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100300,Alto Araguaia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100300,Alto Araguaia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100300,Alto Araguaia,2025,"","",25.7,lta_casos; lta_recidivas
+5100359,Alto Boa Vista,2015,"","","",lta_casos; lta_recidivas
+5100359,Alto Boa Vista,2016,"","","",lta_casos; lta_recidivas
+5100359,Alto Boa Vista,2017,"","","",lta_casos; lta_recidivas
+5100359,Alto Boa Vista,2018,"","","",lta_casos; lta_recidivas
+5100359,Alto Boa Vista,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100359,Alto Boa Vista,2020,"","",180.77,lta_casos; lta_recidivas
+5100359,Alto Boa Vista,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100359,Alto Boa Vista,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100359,Alto Boa Vista,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100359,Alto Boa Vista,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100359,Alto Boa Vista,2025,"","",82.46,lta_casos; lta_recidivas
+5100409,Alto Garças,2015,"","","",lta_casos; lta_recidivas
+5100409,Alto Garças,2016,"","","",lta_casos; lta_recidivas
+5100409,Alto Garças,2017,"","","",lta_casos; lta_recidivas
+5100409,Alto Garças,2018,"","","",lta_casos; lta_recidivas
+5100409,Alto Garças,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100409,Alto Garças,2020,"","",30.53,lta_casos; lta_recidivas
+5100409,Alto Garças,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100409,Alto Garças,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100409,Alto Garças,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100409,Alto Garças,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100409,Alto Garças,2025,"","",24.21,lta_casos; lta_recidivas
+5100508,Alto Paraguai,2015,"","","",lta_casos; lta_recidivas
+5100508,Alto Paraguai,2016,"","","",lta_casos; lta_recidivas
+5100508,Alto Paraguai,2017,"","","",lta_casos; lta_recidivas
+5100508,Alto Paraguai,2018,"","","",lta_casos; lta_recidivas
+5100508,Alto Paraguai,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100508,Alto Paraguai,2020,"","",127.24,lta_casos; lta_recidivas
+5100508,Alto Paraguai,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100508,Alto Paraguai,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100508,Alto Paraguai,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100508,Alto Paraguai,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100508,Alto Paraguai,2025,"","",98.02,lta_casos; lta_recidivas
+5100607,Alto Taquari,2015,"","","",lta_casos; lta_recidivas
+5100607,Alto Taquari,2016,"","","",lta_casos; lta_recidivas
+5100607,Alto Taquari,2017,"","","",lta_casos; lta_recidivas
+5100607,Alto Taquari,2018,"","","",lta_casos; lta_recidivas
+5100607,Alto Taquari,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100607,Alto Taquari,2020,"","",22.75,lta_casos; lta_recidivas
+5100607,Alto Taquari,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100607,Alto Taquari,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100607,Alto Taquari,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100607,Alto Taquari,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100607,Alto Taquari,2025,"","",15.88,lta_casos; lta_recidivas
+5100805,Apiacás,2015,"","","",lta_casos; lta_recidivas
+5100805,Apiacás,2016,"","","",lta_casos; lta_recidivas
+5100805,Apiacás,2017,"","","",lta_casos; lta_recidivas
+5100805,Apiacás,2018,"","","",lta_casos; lta_recidivas
+5100805,Apiacás,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100805,Apiacás,2020,"","",118.86,lta_casos; lta_recidivas
+5100805,Apiacás,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100805,Apiacás,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100805,Apiacás,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100805,Apiacás,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5100805,Apiacás,2025,"","",113.34,lta_casos; lta_recidivas
+5101001,Araguaiana,2015,"","","",lta_casos; lta_recidivas
+5101001,Araguaiana,2016,"","","",lta_casos; lta_recidivas
+5101001,Araguaiana,2017,"","","",lta_casos; lta_recidivas
+5101001,Araguaiana,2018,"","","",lta_casos; lta_recidivas
+5101001,Araguaiana,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101001,Araguaiana,2020,"","",149.13,lta_casos; lta_recidivas
+5101001,Araguaiana,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101001,Araguaiana,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101001,Araguaiana,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101001,Araguaiana,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101001,Araguaiana,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101209,Araguainha,2015,"","","",lta_casos; lta_recidivas
+5101209,Araguainha,2016,"","","",lta_casos; lta_recidivas
+5101209,Araguainha,2017,"","","",lta_casos; lta_recidivas
+5101209,Araguainha,2018,"","","",lta_casos; lta_recidivas
+5101209,Araguainha,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101209,Araguainha,2020,"","",317.73,lta_casos; lta_recidivas
+5101209,Araguainha,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101209,Araguainha,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101209,Araguainha,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101209,Araguainha,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101209,Araguainha,2025,"","",304.14,lta_casos; lta_recidivas
+5101258,Araputanga,2015,"","","",lta_casos; lta_recidivas
+5101258,Araputanga,2016,"","","",lta_casos; lta_recidivas
+5101258,Araputanga,2017,"","","",lta_casos; lta_recidivas
+5101258,Araputanga,2018,"","","",lta_casos; lta_recidivas
+5101258,Araputanga,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101258,Araputanga,2020,"","",35.03,lta_casos; lta_recidivas
+5101258,Araputanga,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101258,Araputanga,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101258,Araputanga,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101258,Araputanga,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101258,Araputanga,2025,"","",19.66,lta_casos; lta_recidivas
+5101308,Arenápolis,2015,"","","",lta_casos; lta_recidivas
+5101308,Arenápolis,2016,"","","",lta_casos; lta_recidivas
+5101308,Arenápolis,2017,"","","",lta_casos; lta_recidivas
+5101308,Arenápolis,2018,"","","",lta_casos; lta_recidivas
+5101308,Arenápolis,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101308,Arenápolis,2020,"","",39.7,lta_casos; lta_recidivas
+5101308,Arenápolis,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101308,Arenápolis,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101308,Arenápolis,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101308,Arenápolis,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101308,Arenápolis,2025,"","",36.49,lta_casos; lta_recidivas
+5101407,Aripuanã,2015,17,"","",lta_recidivas
+5101407,Aripuanã,2016,33,"","",lta_recidivas
+5101407,Aripuanã,2017,41,"","",lta_recidivas
+5101407,Aripuanã,2018,64,"","",lta_recidivas
+5101407,Aripuanã,2019,58,"",198.39,lta_recidivas
+5101407,Aripuanã,2020,30,"",206.54,lta_recidivas
+5101407,Aripuanã,2021,29,"",199.14,lta_recidivas
+5101407,Aripuanã,2022,26,"",180.4,lta_recidivas
+5101407,Aripuanã,2023,57,"",170.38,lta_recidivas
+5101407,Aripuanã,2024,37,"",147.88,lta_recidivas
+5101407,Aripuanã,2025,34,"",146.53,lta_recidivas
+5101605,Barão de Melgaço,2015,"","","",lta_casos; lta_recidivas
+5101605,Barão de Melgaço,2016,"","","",lta_casos; lta_recidivas
+5101605,Barão de Melgaço,2017,"","","",lta_casos; lta_recidivas
+5101605,Barão de Melgaço,2018,"","","",lta_casos; lta_recidivas
+5101605,Barão de Melgaço,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101605,Barão de Melgaço,2020,"","",0,lta_casos; lta_recidivas
+5101605,Barão de Melgaço,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101605,Barão de Melgaço,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101605,Barão de Melgaço,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101605,Barão de Melgaço,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101605,Barão de Melgaço,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101704,Barra do Bugres,2015,"","","",lta_casos; lta_recidivas
+5101704,Barra do Bugres,2016,"","","",lta_casos; lta_recidivas
+5101704,Barra do Bugres,2017,"","","",lta_casos; lta_recidivas
+5101704,Barra do Bugres,2018,"","","",lta_casos; lta_recidivas
+5101704,Barra do Bugres,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101704,Barra do Bugres,2020,"","",38.4,lta_casos; lta_recidivas
+5101704,Barra do Bugres,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101704,Barra do Bugres,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101704,Barra do Bugres,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101704,Barra do Bugres,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101704,Barra do Bugres,2025,"","",37.15,lta_casos; lta_recidivas
+5101803,Barra do Garças,2015,110,"","",lta_recidivas
+5101803,Barra do Garças,2016,37,"","",lta_recidivas
+5101803,Barra do Garças,2017,78,"","",lta_recidivas
+5101803,Barra do Garças,2018,70,"","",lta_recidivas
+5101803,Barra do Garças,2019,94,"",130.65,lta_recidivas
+5101803,Barra do Garças,2020,128,"",135.45,lta_recidivas
+5101803,Barra do Garças,2021,60,"",141.69,lta_recidivas
+5101803,Barra do Garças,2022,39,"",124.63,lta_recidivas
+5101803,Barra do Garças,2023,68,"",120.71,lta_recidivas
+5101803,Barra do Garças,2024,44,"",101.51,lta_recidivas
+5101803,Barra do Garças,2025,93,"",87.69,lta_recidivas
+5101852,Bom Jesus do Araguaia,2015,"","","",lta_casos; lta_recidivas
+5101852,Bom Jesus do Araguaia,2016,"","","",lta_casos; lta_recidivas
+5101852,Bom Jesus do Araguaia,2017,"","","",lta_casos; lta_recidivas
+5101852,Bom Jesus do Araguaia,2018,"","","",lta_casos; lta_recidivas
+5101852,Bom Jesus do Araguaia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101852,Bom Jesus do Araguaia,2020,"","",251.96,lta_casos; lta_recidivas
+5101852,Bom Jesus do Araguaia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101852,Bom Jesus do Araguaia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101852,Bom Jesus do Araguaia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101852,Bom Jesus do Araguaia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5101852,Bom Jesus do Araguaia,2025,"","",48.61,lta_casos; lta_recidivas
+5101902,Brasnorte,2015,55,"","",lta_recidivas
+5101902,Brasnorte,2016,30,"","",lta_recidivas
+5101902,Brasnorte,2017,51,"","",lta_recidivas
+5101902,Brasnorte,2018,46,"","",lta_recidivas
+5101902,Brasnorte,2019,45,"",242.25,lta_recidivas
+5101902,Brasnorte,2020,45,"",225.97,lta_recidivas
+5101902,Brasnorte,2021,43,"",233.88,lta_recidivas
+5101902,Brasnorte,2022,51,"",237.95,lta_recidivas
+5101902,Brasnorte,2023,37,"",234.08,lta_recidivas
+5101902,Brasnorte,2024,36,"",229.9,lta_recidivas
+5101902,Brasnorte,2025,15,"",202.85,lta_recidivas
+5102504,Cáceres,2015,49,"","",lta_recidivas
+5102504,Cáceres,2016,17,"","",lta_recidivas
+5102504,Cáceres,2017,41,"","",lta_recidivas
+5102504,Cáceres,2018,24,"","",lta_recidivas
+5102504,Cáceres,2019,40,"",37.1,lta_recidivas
+5102504,Cáceres,2020,13,"",29.02,lta_recidivas
+5102504,Cáceres,2021,19,"",29.17,lta_recidivas
+5102504,Cáceres,2022,18,"",24.35,lta_recidivas
+5102504,Cáceres,2023,51,"",30.39,lta_recidivas
+5102504,Cáceres,2024,24,"",27.1,lta_recidivas
+5102504,Cáceres,2025,133,"",53.48,lta_recidivas
+5102603,Campinápolis,2015,66,"","",lta_recidivas
+5102603,Campinápolis,2016,57,"","",lta_recidivas
+5102603,Campinápolis,2017,99,"","",lta_recidivas
+5102603,Campinápolis,2018,90,"","",lta_recidivas
+5102603,Campinápolis,2019,45,"",460.29,lta_recidivas
+5102603,Campinápolis,2020,28,"",401.93,lta_recidivas
+5102603,Campinápolis,2021,47,"",384.62,lta_recidivas
+5102603,Campinápolis,2022,18,"",283.94,lta_recidivas
+5102603,Campinápolis,2023,20,"",197.96,lta_recidivas
+5102603,Campinápolis,2024,35,"",186.05,lta_recidivas
+5102603,Campinápolis,2025,77,"",251.15,lta_recidivas
+5102637,Campo Novo do Parecis,2015,15,"","",lta_recidivas
+5102637,Campo Novo do Parecis,2016,11,"","",lta_recidivas
+5102637,Campo Novo do Parecis,2017,15,"","",lta_recidivas
+5102637,Campo Novo do Parecis,2018,15,"","",lta_recidivas
+5102637,Campo Novo do Parecis,2019,13,"",41.01,lta_recidivas
+5102637,Campo Novo do Parecis,2020,9,"",36.55,lta_recidivas
+5102637,Campo Novo do Parecis,2021,17,"",39.09,lta_recidivas
+5102637,Campo Novo do Parecis,2022,11,"",34.41,lta_recidivas
+5102637,Campo Novo do Parecis,2023,12,"",30.97,lta_recidivas
+5102637,Campo Novo do Parecis,2024,6,"",25.59,lta_recidivas
+5102637,Campo Novo do Parecis,2025,8,"",23.43,lta_recidivas
+5102678,Campo Verde,2015,29,"","",lta_recidivas
+5102678,Campo Verde,2016,13,"","",lta_recidivas
+5102678,Campo Verde,2017,21,"","",lta_recidivas
+5102678,Campo Verde,2018,12,"","",lta_recidivas
+5102678,Campo Verde,2019,17,"",45.18,lta_recidivas
+5102678,Campo Verde,2020,8,"",33.59,lta_recidivas
+5102678,Campo Verde,2021,7,"",30.01,lta_recidivas
+5102678,Campo Verde,2022,15,"",26.66,lta_recidivas
+5102678,Campo Verde,2023,5,"",23.32,lta_recidivas
+5102678,Campo Verde,2024,11,"",20.28,lta_recidivas
+5102678,Campo Verde,2025,9,"",20.43,lta_recidivas
+5102686,Campos de Júlio,2015,"","","",lta_casos; lta_recidivas
+5102686,Campos de Júlio,2016,"","","",lta_casos; lta_recidivas
+5102686,Campos de Júlio,2017,"","","",lta_casos; lta_recidivas
+5102686,Campos de Júlio,2018,"","","",lta_casos; lta_recidivas
+5102686,Campos de Júlio,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102686,Campos de Júlio,2020,"","",77.57,lta_casos; lta_recidivas
+5102686,Campos de Júlio,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102686,Campos de Júlio,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102686,Campos de Júlio,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102686,Campos de Júlio,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102686,Campos de Júlio,2025,"","",33.75,lta_casos; lta_recidivas
+5102694,Canabrava do Norte,2015,19,"","",lta_recidivas
+5102694,Canabrava do Norte,2016,15,"","",lta_recidivas
+5102694,Canabrava do Norte,2017,7,"","",lta_recidivas
+5102694,Canabrava do Norte,2018,12,"","",lta_recidivas
+5102694,Canabrava do Norte,2019,21,"",315.35,lta_recidivas
+5102694,Canabrava do Norte,2020,20,"",318.93,lta_recidivas
+5102694,Canabrava do Norte,2021,23,"",352.1,lta_recidivas
+5102694,Canabrava do Norte,2022,7,"",354.28,lta_recidivas
+5102694,Canabrava do Norte,2023,6,"",332.58,lta_recidivas
+5102694,Canabrava do Norte,2024,10,"",288.35,lta_recidivas
+5102694,Canabrava do Norte,2025,10,"",247.66,lta_recidivas
+5102702,Canarana,2015,38,"","",lta_recidivas
+5102702,Canarana,2016,16,"","",lta_recidivas
+5102702,Canarana,2017,50,"","",lta_recidivas
+5102702,Canarana,2018,43,"","",lta_recidivas
+5102702,Canarana,2019,36,"",175.51,lta_recidivas
+5102702,Canarana,2020,44,"",178.47,lta_recidivas
+5102702,Canarana,2021,13,"",172.96,lta_recidivas
+5102702,Canarana,2022,10,"",129.56,lta_recidivas
+5102702,Canarana,2023,15,"",100.65,lta_recidivas
+5102702,Canarana,2024,22,"",84.34,lta_recidivas
+5102702,Canarana,2025,21,"",62.4,lta_recidivas
+5102793,Carlinda,2015,"","","",lta_casos; lta_recidivas
+5102793,Carlinda,2016,"","","",lta_casos; lta_recidivas
+5102793,Carlinda,2017,"","","",lta_casos; lta_recidivas
+5102793,Carlinda,2018,"","","",lta_casos; lta_recidivas
+5102793,Carlinda,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102793,Carlinda,2020,"","",107.19,lta_casos; lta_recidivas
+5102793,Carlinda,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102793,Carlinda,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102793,Carlinda,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102793,Carlinda,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102793,Carlinda,2025,"","",46.75,lta_casos; lta_recidivas
+5102850,Castanheira,2015,"","","",lta_casos; lta_recidivas
+5102850,Castanheira,2016,"","","",lta_casos; lta_recidivas
+5102850,Castanheira,2017,"","","",lta_casos; lta_recidivas
+5102850,Castanheira,2018,"","","",lta_casos; lta_recidivas
+5102850,Castanheira,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102850,Castanheira,2020,"","",113.81,lta_casos; lta_recidivas
+5102850,Castanheira,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102850,Castanheira,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102850,Castanheira,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102850,Castanheira,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5102850,Castanheira,2025,"","",20.7,lta_casos; lta_recidivas
+5103007,Chapada dos Guimarães,2015,32,"","",lta_recidivas
+5103007,Chapada dos Guimarães,2016,16,"","",lta_recidivas
+5103007,Chapada dos Guimarães,2017,35,"","",lta_recidivas
+5103007,Chapada dos Guimarães,2018,38,"","",lta_recidivas
+5103007,Chapada dos Guimarães,2019,44,"",171.89,lta_recidivas
+5103007,Chapada dos Guimarães,2020,31,"",169.51,lta_recidivas
+5103007,Chapada dos Guimarães,2021,27,"",174.37,lta_recidivas
+5103007,Chapada dos Guimarães,2022,38,"",177.46,lta_recidivas
+5103007,Chapada dos Guimarães,2023,42,"",182.54,lta_recidivas
+5103007,Chapada dos Guimarães,2024,34,"",173.16,lta_recidivas
+5103007,Chapada dos Guimarães,2025,57,"",199.33,lta_recidivas
+5103056,Cláudia,2015,"","","",lta_casos; lta_recidivas
+5103056,Cláudia,2016,"","","",lta_casos; lta_recidivas
+5103056,Cláudia,2017,"","","",lta_casos; lta_recidivas
+5103056,Cláudia,2018,"","","",lta_casos; lta_recidivas
+5103056,Cláudia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103056,Cláudia,2020,"","",200.69,lta_casos; lta_recidivas
+5103056,Cláudia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103056,Cláudia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103056,Cláudia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103056,Cláudia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103056,Cláudia,2025,"","",71.63,lta_casos; lta_recidivas
+5103106,Cocalinho,2015,"","","",lta_casos; lta_recidivas
+5103106,Cocalinho,2016,"","","",lta_casos; lta_recidivas
+5103106,Cocalinho,2017,"","","",lta_casos; lta_recidivas
+5103106,Cocalinho,2018,"","","",lta_casos; lta_recidivas
+5103106,Cocalinho,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103106,Cocalinho,2020,"","",35.54,lta_casos; lta_recidivas
+5103106,Cocalinho,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103106,Cocalinho,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103106,Cocalinho,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103106,Cocalinho,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103106,Cocalinho,2025,"","",19.31,lta_casos; lta_recidivas
+5103205,Colíder,2015,"","","",lta_casos; lta_recidivas
+5103205,Colíder,2016,"","","",lta_casos; lta_recidivas
+5103205,Colíder,2017,"","","",lta_casos; lta_recidivas
+5103205,Colíder,2018,"","","",lta_casos; lta_recidivas
+5103205,Colíder,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103205,Colíder,2020,"","",60.71,lta_casos; lta_recidivas
+5103205,Colíder,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103205,Colíder,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103205,Colíder,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103205,Colíder,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103205,Colíder,2025,"","",30.5,lta_casos; lta_recidivas
+5103254,Colniza,2015,70,"","",lta_recidivas
+5103254,Colniza,2016,56,"","",lta_recidivas
+5103254,Colniza,2017,62,"","",lta_recidivas
+5103254,Colniza,2018,41,"","",lta_recidivas
+5103254,Colniza,2019,26,"",141.29,lta_recidivas
+5103254,Colniza,2020,26,"",112.97,lta_recidivas
+5103254,Colniza,2021,26,"",93.78,lta_recidivas
+5103254,Colniza,2022,21,"",76.67,lta_recidivas
+5103254,Colniza,2023,19,"",68.97,lta_recidivas
+5103254,Colniza,2024,17,"",68.73,lta_recidivas
+5103254,Colniza,2025,13,"",66.31,lta_recidivas
+5103304,Comodoro,2015,37,"","",lta_recidivas
+5103304,Comodoro,2016,30,"","",lta_recidivas
+5103304,Comodoro,2017,51,"","",lta_recidivas
+5103304,Comodoro,2018,24,"","",lta_recidivas
+5103304,Comodoro,2019,47,"",188.16,lta_recidivas
+5103304,Comodoro,2020,39,"",187.41,lta_recidivas
+5103304,Comodoro,2021,24,"",178.8,lta_recidivas
+5103304,Comodoro,2022,23,"",154.27,lta_recidivas
+5103304,Comodoro,2023,20,"",153.78,lta_recidivas
+5103304,Comodoro,2024,24,"",133.75,lta_recidivas
+5103304,Comodoro,2025,22,"",119.38,lta_recidivas
+5103353,Confresa,2015,27,"","",lta_recidivas
+5103353,Confresa,2016,15,"","",lta_recidivas
+5103353,Confresa,2017,20,"","",lta_recidivas
+5103353,Confresa,2018,26,"","",lta_recidivas
+5103353,Confresa,2019,25,"",76.35,lta_recidivas
+5103353,Confresa,2020,21,"",70.78,lta_recidivas
+5103353,Confresa,2021,23,"",74.51,lta_recidivas
+5103353,Confresa,2022,21,"",72.53,lta_recidivas
+5103353,Confresa,2023,25,"",69.84,lta_recidivas
+5103353,Confresa,2024,31,"",70.65,lta_recidivas
+5103353,Confresa,2025,31,"",73.5,lta_recidivas
+5103361,Conquista D'Oeste,2015,"","","",lta_casos; lta_recidivas
+5103361,Conquista D'Oeste,2016,"","","",lta_casos; lta_recidivas
+5103361,Conquista D'Oeste,2017,"","","",lta_casos; lta_recidivas
+5103361,Conquista D'Oeste,2018,"","","",lta_casos; lta_recidivas
+5103361,Conquista D'Oeste,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103361,Conquista D'Oeste,2020,"","",111.27,lta_casos; lta_recidivas
+5103361,Conquista D'Oeste,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103361,Conquista D'Oeste,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103361,Conquista D'Oeste,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103361,Conquista D'Oeste,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103361,Conquista D'Oeste,2025,"","",231.18,lta_casos; lta_recidivas
+5103379,Cotriguaçu,2015,"","","",lta_casos; lta_recidivas
+5103379,Cotriguaçu,2016,"","","",lta_casos; lta_recidivas
+5103379,Cotriguaçu,2017,"","","",lta_casos; lta_recidivas
+5103379,Cotriguaçu,2018,"","","",lta_casos; lta_recidivas
+5103379,Cotriguaçu,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103379,Cotriguaçu,2020,"","",177.87,lta_casos; lta_recidivas
+5103379,Cotriguaçu,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103379,Cotriguaçu,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103379,Cotriguaçu,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103379,Cotriguaçu,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103379,Cotriguaçu,2025,"","",90.24,lta_casos; lta_recidivas
+5103403,Cuiabá,2015,86,"","",lta_recidivas
+5103403,Cuiabá,2016,46,"","",lta_recidivas
+5103403,Cuiabá,2017,44,"","",lta_recidivas
+5103403,Cuiabá,2018,60,"","",lta_recidivas
+5103403,Cuiabá,2019,61,"",9.98,lta_recidivas
+5103403,Cuiabá,2020,37,"",8.23,lta_recidivas
+5103403,Cuiabá,2021,22,"",7.34,lta_recidivas
+5103403,Cuiabá,2022,32,"",6.81,lta_recidivas
+5103403,Cuiabá,2023,38,"",6.02,lta_recidivas
+5103403,Cuiabá,2024,36,"",5.11,lta_recidivas
+5103403,Cuiabá,2025,54,"",5.51,lta_recidivas
+5103437,Curvelândia,2015,"","","",lta_casos; lta_recidivas
+5103437,Curvelândia,2016,"","","",lta_casos; lta_recidivas
+5103437,Curvelândia,2017,"","","",lta_casos; lta_recidivas
+5103437,Curvelândia,2018,"","","",lta_casos; lta_recidivas
+5103437,Curvelândia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103437,Curvelândia,2020,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103437,Curvelândia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103437,Curvelândia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103437,Curvelândia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103437,Curvelândia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103437,Curvelândia,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103452,Denise,2015,"","","",lta_casos; lta_recidivas
+5103452,Denise,2016,"","","",lta_casos; lta_recidivas
+5103452,Denise,2017,"","","",lta_casos; lta_recidivas
+5103452,Denise,2018,"","","",lta_casos; lta_recidivas
+5103452,Denise,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103452,Denise,2020,"","",36.53,lta_casos; lta_recidivas
+5103452,Denise,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103452,Denise,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103452,Denise,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103452,Denise,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103452,Denise,2025,"","",45.77,lta_casos; lta_recidivas
+5103502,Diamantino,2015,57,"","",lta_recidivas
+5103502,Diamantino,2016,17,"","",lta_recidivas
+5103502,Diamantino,2017,20,"","",lta_recidivas
+5103502,Diamantino,2018,34,"","",lta_recidivas
+5103502,Diamantino,2019,18,"",135.84,lta_recidivas
+5103502,Diamantino,2020,22,"",102.21,lta_recidivas
+5103502,Diamantino,2021,17,"",101.16,lta_recidivas
+5103502,Diamantino,2022,18,"",98.75,lta_recidivas
+5103502,Diamantino,2023,20,"",86.04,lta_recidivas
+5103502,Diamantino,2024,15,"",83,lta_recidivas
+5103502,Diamantino,2025,32,"",91.65,lta_recidivas
+5103601,Dom Aquino,2015,"","","",lta_casos; lta_recidivas
+5103601,Dom Aquino,2016,"","","",lta_casos; lta_recidivas
+5103601,Dom Aquino,2017,"","","",lta_casos; lta_recidivas
+5103601,Dom Aquino,2018,"","","",lta_casos; lta_recidivas
+5103601,Dom Aquino,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103601,Dom Aquino,2020,"","",22.21,lta_casos; lta_recidivas
+5103601,Dom Aquino,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103601,Dom Aquino,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103601,Dom Aquino,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103601,Dom Aquino,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103601,Dom Aquino,2025,"","",37.84,lta_casos; lta_recidivas
+5103700,Feliz Natal,2015,27,"","",lta_recidivas
+5103700,Feliz Natal,2016,16,"","",lta_recidivas
+5103700,Feliz Natal,2017,21,"","",lta_recidivas
+5103700,Feliz Natal,2018,18,"","",lta_recidivas
+5103700,Feliz Natal,2019,49,"",194.34,lta_recidivas
+5103700,Feliz Natal,2020,26,"",188,lta_recidivas
+5103700,Feliz Natal,2021,8,"",172.15,lta_recidivas
+5103700,Feliz Natal,2022,9,"",161.91,lta_recidivas
+5103700,Feliz Natal,2023,14,"",164.08,lta_recidivas
+5103700,Feliz Natal,2024,9,"",108.24,lta_recidivas
+5103700,Feliz Natal,2025,12,"",91.27,lta_recidivas
+5103809,Figueirópolis D'Oeste,2015,"","","",lta_casos; lta_recidivas
+5103809,Figueirópolis D'Oeste,2016,"","","",lta_casos; lta_recidivas
+5103809,Figueirópolis D'Oeste,2017,"","","",lta_casos; lta_recidivas
+5103809,Figueirópolis D'Oeste,2018,"","","",lta_casos; lta_recidivas
+5103809,Figueirópolis D'Oeste,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103809,Figueirópolis D'Oeste,2020,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103809,Figueirópolis D'Oeste,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103809,Figueirópolis D'Oeste,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103809,Figueirópolis D'Oeste,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103809,Figueirópolis D'Oeste,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103809,Figueirópolis D'Oeste,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103858,Gaúcha do Norte,2015,"","","",lta_casos; lta_recidivas
+5103858,Gaúcha do Norte,2016,"","","",lta_casos; lta_recidivas
+5103858,Gaúcha do Norte,2017,"","","",lta_casos; lta_recidivas
+5103858,Gaúcha do Norte,2018,"","","",lta_casos; lta_recidivas
+5103858,Gaúcha do Norte,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103858,Gaúcha do Norte,2020,"","",245.95,lta_casos; lta_recidivas
+5103858,Gaúcha do Norte,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103858,Gaúcha do Norte,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103858,Gaúcha do Norte,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103858,Gaúcha do Norte,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103858,Gaúcha do Norte,2025,"","",93.66,lta_casos; lta_recidivas
+5103908,General Carneiro,2015,11,"","",lta_recidivas
+5103908,General Carneiro,2016,8,"","",lta_recidivas
+5103908,General Carneiro,2017,30,"","",lta_recidivas
+5103908,General Carneiro,2018,21,"","",lta_recidivas
+5103908,General Carneiro,2019,20,"",333.78,lta_recidivas
+5103908,General Carneiro,2020,31,"",403.85,lta_recidivas
+5103908,General Carneiro,2021,25,"",458.85,lta_recidivas
+5103908,General Carneiro,2022,15,"",394.62,lta_recidivas
+5103908,General Carneiro,2023,12,"",356.01,lta_recidivas
+5103908,General Carneiro,2024,16,"",333.99,lta_recidivas
+5103908,General Carneiro,2025,20,"",289.77,lta_recidivas
+5103957,Glória D'Oeste,2015,"","","",lta_casos; lta_recidivas
+5103957,Glória D'Oeste,2016,"","","",lta_casos; lta_recidivas
+5103957,Glória D'Oeste,2017,"","","",lta_casos; lta_recidivas
+5103957,Glória D'Oeste,2018,"","","",lta_casos; lta_recidivas
+5103957,Glória D'Oeste,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103957,Glória D'Oeste,2020,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103957,Glória D'Oeste,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103957,Glória D'Oeste,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103957,Glória D'Oeste,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103957,Glória D'Oeste,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5103957,Glória D'Oeste,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104104,Guarantã do Norte,2015,20,"","",lta_recidivas
+5104104,Guarantã do Norte,2016,31,"","",lta_recidivas
+5104104,Guarantã do Norte,2017,22,"","",lta_recidivas
+5104104,Guarantã do Norte,2018,16,"","",lta_recidivas
+5104104,Guarantã do Norte,2019,23,"",64.38,lta_recidivas
+5104104,Guarantã do Norte,2020,23,"",65.28,lta_recidivas
+5104104,Guarantã do Norte,2021,11,"",53.26,lta_recidivas
+5104104,Guarantã do Norte,2022,14,"",49.74,lta_recidivas
+5104104,Guarantã do Norte,2023,18,"",52.22,lta_recidivas
+5104104,Guarantã do Norte,2024,11,"",46.4,lta_recidivas
+5104104,Guarantã do Norte,2025,30,"",52.17,lta_recidivas
+5104203,Guiratinga,2015,18,"","",lta_recidivas
+5104203,Guiratinga,2016,14,"","",lta_recidivas
+5104203,Guiratinga,2017,18,"","",lta_recidivas
+5104203,Guiratinga,2018,15,"","",lta_recidivas
+5104203,Guiratinga,2019,43,"",146.32,lta_recidivas
+5104203,Guiratinga,2020,47,"",183.74,lta_recidivas
+5104203,Guiratinga,2021,30,"",201.91,lta_recidivas
+5104203,Guiratinga,2022,22,"",217.67,lta_recidivas
+5104203,Guiratinga,2023,55,"",289.46,lta_recidivas
+5104203,Guiratinga,2024,41,"",307.33,lta_recidivas
+5104203,Guiratinga,2025,52,"",342.14,lta_recidivas
+5104500,Indiavaí,2015,"","","",lta_casos; lta_recidivas
+5104500,Indiavaí,2016,"","","",lta_casos; lta_recidivas
+5104500,Indiavaí,2017,"","","",lta_casos; lta_recidivas
+5104500,Indiavaí,2018,"","","",lta_casos; lta_recidivas
+5104500,Indiavaí,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104500,Indiavaí,2020,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104500,Indiavaí,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104500,Indiavaí,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104500,Indiavaí,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104500,Indiavaí,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104500,Indiavaí,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104526,Ipiranga do Norte,2015,"","","",lta_casos; lta_recidivas
+5104526,Ipiranga do Norte,2016,"","","",lta_casos; lta_recidivas
+5104526,Ipiranga do Norte,2017,"","","",lta_casos; lta_recidivas
+5104526,Ipiranga do Norte,2018,"","","",lta_casos; lta_recidivas
+5104526,Ipiranga do Norte,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104526,Ipiranga do Norte,2020,"","",35.08,lta_casos; lta_recidivas
+5104526,Ipiranga do Norte,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104526,Ipiranga do Norte,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104526,Ipiranga do Norte,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104526,Ipiranga do Norte,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104526,Ipiranga do Norte,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104542,Itanhangá,2015,"","","",lta_casos; lta_recidivas
+5104542,Itanhangá,2016,"","","",lta_casos; lta_recidivas
+5104542,Itanhangá,2017,"","","",lta_casos; lta_recidivas
+5104542,Itanhangá,2018,"","","",lta_casos; lta_recidivas
+5104542,Itanhangá,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104542,Itanhangá,2020,"","",82.17,lta_casos; lta_recidivas
+5104542,Itanhangá,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104542,Itanhangá,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104542,Itanhangá,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104542,Itanhangá,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104542,Itanhangá,2025,"","",62.48,lta_casos; lta_recidivas
+5104559,Itaúba,2015,"","","",lta_casos; lta_recidivas
+5104559,Itaúba,2016,"","","",lta_casos; lta_recidivas
+5104559,Itaúba,2017,"","","",lta_casos; lta_recidivas
+5104559,Itaúba,2018,"","","",lta_casos; lta_recidivas
+5104559,Itaúba,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104559,Itaúba,2020,"","",345.33,lta_casos; lta_recidivas
+5104559,Itaúba,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104559,Itaúba,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104559,Itaúba,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104559,Itaúba,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104559,Itaúba,2025,"","",145.77,lta_casos; lta_recidivas
+5104609,Itiquira,2015,"","","",lta_casos; lta_recidivas
+5104609,Itiquira,2016,"","","",lta_casos; lta_recidivas
+5104609,Itiquira,2017,"","","",lta_casos; lta_recidivas
+5104609,Itiquira,2018,"","","",lta_casos; lta_recidivas
+5104609,Itiquira,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104609,Itiquira,2020,"","",32.08,lta_casos; lta_recidivas
+5104609,Itiquira,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104609,Itiquira,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104609,Itiquira,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104609,Itiquira,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104609,Itiquira,2025,"","",11.06,lta_casos; lta_recidivas
+5104807,Jaciara,2015,"","","",lta_casos; lta_recidivas
+5104807,Jaciara,2016,"","","",lta_casos; lta_recidivas
+5104807,Jaciara,2017,"","","",lta_casos; lta_recidivas
+5104807,Jaciara,2018,"","","",lta_casos; lta_recidivas
+5104807,Jaciara,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104807,Jaciara,2020,"","",28.6,lta_casos; lta_recidivas
+5104807,Jaciara,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104807,Jaciara,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104807,Jaciara,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104807,Jaciara,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104807,Jaciara,2025,"","",25.66,lta_casos; lta_recidivas
+5104906,Jangada,2015,"","","",lta_casos; lta_recidivas
+5104906,Jangada,2016,"","","",lta_casos; lta_recidivas
+5104906,Jangada,2017,"","","",lta_casos; lta_recidivas
+5104906,Jangada,2018,"","","",lta_casos; lta_recidivas
+5104906,Jangada,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104906,Jangada,2020,"","",55.85,lta_casos; lta_recidivas
+5104906,Jangada,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104906,Jangada,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104906,Jangada,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104906,Jangada,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5104906,Jangada,2025,"","",28.85,lta_casos; lta_recidivas
+5105002,Jauru,2015,"","","",lta_casos; lta_recidivas
+5105002,Jauru,2016,"","","",lta_casos; lta_recidivas
+5105002,Jauru,2017,"","","",lta_casos; lta_recidivas
+5105002,Jauru,2018,"","","",lta_casos; lta_recidivas
+5105002,Jauru,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105002,Jauru,2020,"","",61.14,lta_casos; lta_recidivas
+5105002,Jauru,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105002,Jauru,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105002,Jauru,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105002,Jauru,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105002,Jauru,2025,"","",46.26,lta_casos; lta_recidivas
+5105101,Juara,2015,13,"","",lta_recidivas
+5105101,Juara,2016,22,"","",lta_recidivas
+5105101,Juara,2017,19,"","",lta_recidivas
+5105101,Juara,2018,32,"","",lta_recidivas
+5105101,Juara,2019,41,"",74.28,lta_recidivas
+5105101,Juara,2020,46,"",92.76,lta_recidivas
+5105101,Juara,2021,25,"",93.66,lta_recidivas
+5105101,Juara,2022,31,"",99.95,lta_recidivas
+5105101,Juara,2023,33,"",100.47,lta_recidivas
+5105101,Juara,2024,30,"",93.69,lta_recidivas
+5105101,Juara,2025,22,"",79.63,lta_recidivas
+5105150,Juína,2015,45,"","",lta_recidivas
+5105150,Juína,2016,30,"","",lta_recidivas
+5105150,Juína,2017,43,"","",lta_recidivas
+5105150,Juína,2018,63,"","",lta_recidivas
+5105150,Juína,2019,39,"",109.4,lta_recidivas
+5105150,Juína,2020,51,"",111.6,lta_recidivas
+5105150,Juína,2021,41,"",116.19,lta_recidivas
+5105150,Juína,2022,48,"",115.2,lta_recidivas
+5105150,Juína,2023,50,"",106.5,lta_recidivas
+5105150,Juína,2024,39,"",103.23,lta_recidivas
+5105150,Juína,2025,14,"",83.8,lta_recidivas
+5105176,Juruena,2015,"","","",lta_casos; lta_recidivas
+5105176,Juruena,2016,"","","",lta_casos; lta_recidivas
+5105176,Juruena,2017,"","","",lta_casos; lta_recidivas
+5105176,Juruena,2018,"","","",lta_casos; lta_recidivas
+5105176,Juruena,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105176,Juruena,2020,"","",94.91,lta_casos; lta_recidivas
+5105176,Juruena,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105176,Juruena,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105176,Juruena,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105176,Juruena,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105176,Juruena,2025,"","",81.82,lta_casos; lta_recidivas
+5105200,Juscimeira,2015,"","","",lta_casos; lta_recidivas
+5105200,Juscimeira,2016,"","","",lta_casos; lta_recidivas
+5105200,Juscimeira,2017,"","","",lta_casos; lta_recidivas
+5105200,Juscimeira,2018,"","","",lta_casos; lta_recidivas
+5105200,Juscimeira,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105200,Juscimeira,2020,"","",17.96,lta_casos; lta_recidivas
+5105200,Juscimeira,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105200,Juscimeira,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105200,Juscimeira,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105200,Juscimeira,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105200,Juscimeira,2025,"","",29.65,lta_casos; lta_recidivas
+5105234,Lambari D'Oeste,2015,"","","",lta_casos; lta_recidivas
+5105234,Lambari D'Oeste,2016,"","","",lta_casos; lta_recidivas
+5105234,Lambari D'Oeste,2017,"","","",lta_casos; lta_recidivas
+5105234,Lambari D'Oeste,2018,"","","",lta_casos; lta_recidivas
+5105234,Lambari D'Oeste,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105234,Lambari D'Oeste,2020,"","",19.94,lta_casos; lta_recidivas
+5105234,Lambari D'Oeste,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105234,Lambari D'Oeste,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105234,Lambari D'Oeste,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105234,Lambari D'Oeste,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105234,Lambari D'Oeste,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105259,Lucas do Rio Verde,2015,"","","",lta_casos; lta_recidivas
+5105259,Lucas do Rio Verde,2016,"","","",lta_casos; lta_recidivas
+5105259,Lucas do Rio Verde,2017,"","","",lta_casos; lta_recidivas
+5105259,Lucas do Rio Verde,2018,"","","",lta_casos; lta_recidivas
+5105259,Lucas do Rio Verde,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105259,Lucas do Rio Verde,2020,"","",48.5,lta_casos; lta_recidivas
+5105259,Lucas do Rio Verde,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105259,Lucas do Rio Verde,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105259,Lucas do Rio Verde,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105259,Lucas do Rio Verde,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105259,Lucas do Rio Verde,2025,"","",8.46,lta_casos; lta_recidivas
+5105309,Luciara,2015,"","","",lta_casos; lta_recidivas
+5105309,Luciara,2016,"","","",lta_casos; lta_recidivas
+5105309,Luciara,2017,"","","",lta_casos; lta_recidivas
+5105309,Luciara,2018,"","","",lta_casos; lta_recidivas
+5105309,Luciara,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105309,Luciara,2020,"","",87,lta_casos; lta_recidivas
+5105309,Luciara,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105309,Luciara,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105309,Luciara,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105309,Luciara,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105309,Luciara,2025,"","",48.94,lta_casos; lta_recidivas
+5105507,Vila Bela da Santíssima Trindade,2015,"","","",lta_casos; lta_recidivas
+5105507,Vila Bela da Santíssima Trindade,2016,"","","",lta_casos; lta_recidivas
+5105507,Vila Bela da Santíssima Trindade,2017,"","","",lta_casos; lta_recidivas
+5105507,Vila Bela da Santíssima Trindade,2018,"","","",lta_casos; lta_recidivas
+5105507,Vila Bela da Santíssima Trindade,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105507,Vila Bela da Santíssima Trindade,2020,"","",51.69,lta_casos; lta_recidivas
+5105507,Vila Bela da Santíssima Trindade,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105507,Vila Bela da Santíssima Trindade,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105507,Vila Bela da Santíssima Trindade,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105507,Vila Bela da Santíssima Trindade,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105507,Vila Bela da Santíssima Trindade,2025,"","",63.58,lta_casos; lta_recidivas
+5105580,Marcelândia,2015,37,"","",lta_recidivas
+5105580,Marcelândia,2016,32,"","",lta_recidivas
+5105580,Marcelândia,2017,34,"","",lta_recidivas
+5105580,Marcelândia,2018,27,"","",lta_recidivas
+5105580,Marcelândia,2019,23,"",288.02,lta_recidivas
+5105580,Marcelândia,2020,23,"",264.45,lta_recidivas
+5105580,Marcelândia,2021,12,"",228.72,lta_recidivas
+5105580,Marcelândia,2022,13,"",184.9,lta_recidivas
+5105580,Marcelândia,2023,8,"",147.12,lta_recidivas
+5105580,Marcelândia,2024,13,"",126.34,lta_recidivas
+5105580,Marcelândia,2025,15,"",109.58,lta_recidivas
+5105606,Matupá,2015,6,"","",lta_recidivas
+5105606,Matupá,2016,12,"","",lta_recidivas
+5105606,Matupá,2017,25,"","",lta_recidivas
+5105606,Matupá,2018,7,"","",lta_recidivas
+5105606,Matupá,2019,13,"",78.89,lta_recidivas
+5105606,Matupá,2020,11,"",83.73,lta_recidivas
+5105606,Matupá,2021,7,"",76.29,lta_recidivas
+5105606,Matupá,2022,10,"",55.3,lta_recidivas
+5105606,Matupá,2023,10,"",56.32,lta_recidivas
+5105606,Matupá,2024,10,"",50.31,lta_recidivas
+5105606,Matupá,2025,15,"",51.7,lta_recidivas
+5105622,Mirassol D'Oeste,2015,"","","",lta_casos; lta_recidivas
+5105622,Mirassol D'Oeste,2016,"","","",lta_casos; lta_recidivas
+5105622,Mirassol D'Oeste,2017,"","","",lta_casos; lta_recidivas
+5105622,Mirassol D'Oeste,2018,"","","",lta_casos; lta_recidivas
+5105622,Mirassol D'Oeste,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105622,Mirassol D'Oeste,2020,"","",16.84,lta_casos; lta_recidivas
+5105622,Mirassol D'Oeste,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105622,Mirassol D'Oeste,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105622,Mirassol D'Oeste,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105622,Mirassol D'Oeste,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105622,Mirassol D'Oeste,2025,"","",27.77,lta_casos; lta_recidivas
+5105903,Nobres,2015,"","","",lta_casos; lta_recidivas
+5105903,Nobres,2016,"","","",lta_casos; lta_recidivas
+5105903,Nobres,2017,"","","",lta_casos; lta_recidivas
+5105903,Nobres,2018,"","","",lta_casos; lta_recidivas
+5105903,Nobres,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105903,Nobres,2020,"","",58,lta_casos; lta_recidivas
+5105903,Nobres,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105903,Nobres,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105903,Nobres,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105903,Nobres,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5105903,Nobres,2025,"","",68.07,lta_casos; lta_recidivas
+5106000,Nortelândia,2015,"","","",lta_casos; lta_recidivas
+5106000,Nortelândia,2016,"","","",lta_casos; lta_recidivas
+5106000,Nortelândia,2017,"","","",lta_casos; lta_recidivas
+5106000,Nortelândia,2018,"","","",lta_casos; lta_recidivas
+5106000,Nortelândia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106000,Nortelândia,2020,"","",90.5,lta_casos; lta_recidivas
+5106000,Nortelândia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106000,Nortelândia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106000,Nortelândia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106000,Nortelândia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106000,Nortelândia,2025,"","",138.54,lta_casos; lta_recidivas
+5106109,Nossa Senhora do Livramento,2015,"","","",lta_casos; lta_recidivas
+5106109,Nossa Senhora do Livramento,2016,"","","",lta_casos; lta_recidivas
+5106109,Nossa Senhora do Livramento,2017,"","","",lta_casos; lta_recidivas
+5106109,Nossa Senhora do Livramento,2018,"","","",lta_casos; lta_recidivas
+5106109,Nossa Senhora do Livramento,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106109,Nossa Senhora do Livramento,2020,"","",35.63,lta_casos; lta_recidivas
+5106109,Nossa Senhora do Livramento,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106109,Nossa Senhora do Livramento,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106109,Nossa Senhora do Livramento,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106109,Nossa Senhora do Livramento,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106109,Nossa Senhora do Livramento,2025,"","",27.29,lta_casos; lta_recidivas
+5106158,Nova Bandeirantes,2015,9,"","",lta_recidivas
+5106158,Nova Bandeirantes,2016,18,"","",lta_recidivas
+5106158,Nova Bandeirantes,2017,17,"","",lta_recidivas
+5106158,Nova Bandeirantes,2018,11,"","",lta_recidivas
+5106158,Nova Bandeirantes,2019,11,"",91.03,lta_recidivas
+5106158,Nova Bandeirantes,2020,20,"",103.41,lta_recidivas
+5106158,Nova Bandeirantes,2021,9,"",89,lta_recidivas
+5106158,Nova Bandeirantes,2022,11,"",82.04,lta_recidivas
+5106158,Nova Bandeirantes,2023,12,"",84.8,lta_recidivas
+5106158,Nova Bandeirantes,2024,18,"",95.67,lta_recidivas
+5106158,Nova Bandeirantes,2025,10,"",83.54,lta_recidivas
+5106174,Nova Nazaré,2015,"","","",lta_casos; lta_recidivas
+5106174,Nova Nazaré,2016,"","","",lta_casos; lta_recidivas
+5106174,Nova Nazaré,2017,"","","",lta_casos; lta_recidivas
+5106174,Nova Nazaré,2018,"","","",lta_casos; lta_recidivas
+5106174,Nova Nazaré,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106174,Nova Nazaré,2020,"","",346.21,lta_casos; lta_recidivas
+5106174,Nova Nazaré,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106174,Nova Nazaré,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106174,Nova Nazaré,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106174,Nova Nazaré,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106174,Nova Nazaré,2025,"","",270.33,lta_casos; lta_recidivas
+5106182,Nova Lacerda,2015,"","","",lta_casos; lta_recidivas
+5106182,Nova Lacerda,2016,"","","",lta_casos; lta_recidivas
+5106182,Nova Lacerda,2017,"","","",lta_casos; lta_recidivas
+5106182,Nova Lacerda,2018,"","","",lta_casos; lta_recidivas
+5106182,Nova Lacerda,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106182,Nova Lacerda,2020,"","",98.5,lta_casos; lta_recidivas
+5106182,Nova Lacerda,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106182,Nova Lacerda,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106182,Nova Lacerda,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106182,Nova Lacerda,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106182,Nova Lacerda,2025,"","",78.86,lta_casos; lta_recidivas
+5106190,Nova Santa Helena,2015,"","","",lta_casos; lta_recidivas
+5106190,Nova Santa Helena,2016,"","","",lta_casos; lta_recidivas
+5106190,Nova Santa Helena,2017,"","","",lta_casos; lta_recidivas
+5106190,Nova Santa Helena,2018,"","","",lta_casos; lta_recidivas
+5106190,Nova Santa Helena,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106190,Nova Santa Helena,2020,"","",92.74,lta_casos; lta_recidivas
+5106190,Nova Santa Helena,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106190,Nova Santa Helena,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106190,Nova Santa Helena,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106190,Nova Santa Helena,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106190,Nova Santa Helena,2025,"","",103.94,lta_casos; lta_recidivas
+5106208,Nova Brasilândia,2015,"","","",lta_casos; lta_recidivas
+5106208,Nova Brasilândia,2016,"","","",lta_casos; lta_recidivas
+5106208,Nova Brasilândia,2017,"","","",lta_casos; lta_recidivas
+5106208,Nova Brasilândia,2018,"","","",lta_casos; lta_recidivas
+5106208,Nova Brasilândia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106208,Nova Brasilândia,2020,"","",217.39,lta_casos; lta_recidivas
+5106208,Nova Brasilândia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106208,Nova Brasilândia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106208,Nova Brasilândia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106208,Nova Brasilândia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106208,Nova Brasilândia,2025,"","",177.42,lta_casos; lta_recidivas
+5106216,Nova Canaã do Norte,2015,5,"","",lta_recidivas
+5106216,Nova Canaã do Norte,2016,10,"","",lta_recidivas
+5106216,Nova Canaã do Norte,2017,13,"","",lta_recidivas
+5106216,Nova Canaã do Norte,2018,8,"","",lta_recidivas
+5106216,Nova Canaã do Norte,2019,6,"",67.06,lta_recidivas
+5106216,Nova Canaã do Norte,2020,11,"",76.07,lta_recidivas
+5106216,Nova Canaã do Norte,2021,10,"",75.45,lta_recidivas
+5106216,Nova Canaã do Norte,2022,5,"",63.55,lta_recidivas
+5106216,Nova Canaã do Norte,2023,7,"",63,lta_recidivas
+5106216,Nova Canaã do Norte,2024,7,"",65.69,lta_recidivas
+5106216,Nova Canaã do Norte,2025,8,"",61.88,lta_recidivas
+5106224,Nova Mutum,2015,46,"","",lta_recidivas
+5106224,Nova Mutum,2016,46,"","",lta_recidivas
+5106224,Nova Mutum,2017,37,"","",lta_recidivas
+5106224,Nova Mutum,2018,22,"","",lta_recidivas
+5106224,Nova Mutum,2019,20,"",80.36,lta_recidivas
+5106224,Nova Mutum,2020,32,"",71.4,lta_recidivas
+5106224,Nova Mutum,2021,33,"",63.45,lta_recidivas
+5106224,Nova Mutum,2022,32,"",57.88,lta_recidivas
+5106224,Nova Mutum,2023,31,"",58.71,lta_recidivas
+5106224,Nova Mutum,2024,58,"",69.42,lta_recidivas
+5106224,Nova Mutum,2025,30,"",64.66,lta_recidivas
+5106232,Nova Olímpia,2015,"","","",lta_casos; lta_recidivas
+5106232,Nova Olímpia,2016,"","","",lta_casos; lta_recidivas
+5106232,Nova Olímpia,2017,"","","",lta_casos; lta_recidivas
+5106232,Nova Olímpia,2018,"","","",lta_casos; lta_recidivas
+5106232,Nova Olímpia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106232,Nova Olímpia,2020,"","",13.05,lta_casos; lta_recidivas
+5106232,Nova Olímpia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106232,Nova Olímpia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106232,Nova Olímpia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106232,Nova Olímpia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106232,Nova Olímpia,2025,"","",16.27,lta_casos; lta_recidivas
+5106240,Nova Ubiratã,2015,"","","",lta_casos; lta_recidivas
+5106240,Nova Ubiratã,2016,"","","",lta_casos; lta_recidivas
+5106240,Nova Ubiratã,2017,"","","",lta_casos; lta_recidivas
+5106240,Nova Ubiratã,2018,"","","",lta_casos; lta_recidivas
+5106240,Nova Ubiratã,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106240,Nova Ubiratã,2020,"","",107.88,lta_casos; lta_recidivas
+5106240,Nova Ubiratã,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106240,Nova Ubiratã,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106240,Nova Ubiratã,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106240,Nova Ubiratã,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106240,Nova Ubiratã,2025,"","",45.28,lta_casos; lta_recidivas
+5106257,Nova Xavantina,2015,22,"","",lta_recidivas
+5106257,Nova Xavantina,2016,10,"","",lta_recidivas
+5106257,Nova Xavantina,2017,17,"","",lta_recidivas
+5106257,Nova Xavantina,2018,12,"","",lta_recidivas
+5106257,Nova Xavantina,2019,20,"",77.76,lta_recidivas
+5106257,Nova Xavantina,2020,29,"",84.04,lta_recidivas
+5106257,Nova Xavantina,2021,13,"",85.94,lta_recidivas
+5106257,Nova Xavantina,2022,12,"",78.48,lta_recidivas
+5106257,Nova Xavantina,2023,21,"",84.29,lta_recidivas
+5106257,Nova Xavantina,2024,14,"",76.19,lta_recidivas
+5106257,Nova Xavantina,2025,13,"",59.94,lta_recidivas
+5106265,Novo Mundo,2015,"","","",lta_casos; lta_recidivas
+5106265,Novo Mundo,2016,"","","",lta_casos; lta_recidivas
+5106265,Novo Mundo,2017,"","","",lta_casos; lta_recidivas
+5106265,Novo Mundo,2018,"","","",lta_casos; lta_recidivas
+5106265,Novo Mundo,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106265,Novo Mundo,2020,"","",100.42,lta_casos; lta_recidivas
+5106265,Novo Mundo,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106265,Novo Mundo,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106265,Novo Mundo,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106265,Novo Mundo,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106265,Novo Mundo,2025,"","",50.85,lta_casos; lta_recidivas
+5106273,Novo Horizonte do Norte,2015,"","","",lta_casos; lta_recidivas
+5106273,Novo Horizonte do Norte,2016,"","","",lta_casos; lta_recidivas
+5106273,Novo Horizonte do Norte,2017,"","","",lta_casos; lta_recidivas
+5106273,Novo Horizonte do Norte,2018,"","","",lta_casos; lta_recidivas
+5106273,Novo Horizonte do Norte,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106273,Novo Horizonte do Norte,2020,"","",75.84,lta_casos; lta_recidivas
+5106273,Novo Horizonte do Norte,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106273,Novo Horizonte do Norte,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106273,Novo Horizonte do Norte,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106273,Novo Horizonte do Norte,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106273,Novo Horizonte do Norte,2025,"","",138.4,lta_casos; lta_recidivas
+5106281,Novo São Joaquim,2015,"","","",lta_casos; lta_recidivas
+5106281,Novo São Joaquim,2016,"","","",lta_casos; lta_recidivas
+5106281,Novo São Joaquim,2017,"","","",lta_casos; lta_recidivas
+5106281,Novo São Joaquim,2018,"","","",lta_casos; lta_recidivas
+5106281,Novo São Joaquim,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106281,Novo São Joaquim,2020,"","",282.61,lta_casos; lta_recidivas
+5106281,Novo São Joaquim,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106281,Novo São Joaquim,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106281,Novo São Joaquim,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106281,Novo São Joaquim,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106281,Novo São Joaquim,2025,"","",130.01,lta_casos; lta_recidivas
+5106299,Paranaíta,2015,12,"","",lta_recidivas
+5106299,Paranaíta,2016,13,"","",lta_recidivas
+5106299,Paranaíta,2017,5,"","",lta_recidivas
+5106299,Paranaíta,2018,9,"","",lta_recidivas
+5106299,Paranaíta,2019,11,"",90.89,lta_recidivas
+5106299,Paranaíta,2020,11,"",88.43,lta_recidivas
+5106299,Paranaíta,2021,11,"",84.17,lta_recidivas
+5106299,Paranaíta,2022,15,"",100.66,lta_recidivas
+5106299,Paranaíta,2023,5,"",92.82,lta_recidivas
+5106299,Paranaíta,2024,12,"",93.32,lta_recidivas
+5106299,Paranaíta,2025,8,"",86.88,lta_recidivas
+5106307,Paranatinga,2015,46,"","",lta_recidivas
+5106307,Paranatinga,2016,25,"","",lta_recidivas
+5106307,Paranatinga,2017,27,"","",lta_recidivas
+5106307,Paranatinga,2018,29,"","",lta_recidivas
+5106307,Paranatinga,2019,51,"",163.68,lta_recidivas
+5106307,Paranatinga,2020,42,"",157.33,lta_recidivas
+5106307,Paranatinga,2021,31,"",159.95,lta_recidivas
+5106307,Paranatinga,2022,7,"",136.35,lta_recidivas
+5106307,Paranatinga,2023,24,"",127.55,lta_recidivas
+5106307,Paranatinga,2024,16,"",94.35,lta_recidivas
+5106307,Paranatinga,2025,10,"",66.07,lta_recidivas
+5106315,Novo Santo Antônio,2015,"","","",lta_casos; lta_recidivas
+5106315,Novo Santo Antônio,2016,"","","",lta_casos; lta_recidivas
+5106315,Novo Santo Antônio,2017,"","","",lta_casos; lta_recidivas
+5106315,Novo Santo Antônio,2018,"","","",lta_casos; lta_recidivas
+5106315,Novo Santo Antônio,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106315,Novo Santo Antônio,2020,"","",171.19,lta_casos; lta_recidivas
+5106315,Novo Santo Antônio,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106315,Novo Santo Antônio,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106315,Novo Santo Antônio,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106315,Novo Santo Antônio,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106315,Novo Santo Antônio,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106372,Pedra Preta,2015,"","","",lta_casos; lta_recidivas
+5106372,Pedra Preta,2016,"","","",lta_casos; lta_recidivas
+5106372,Pedra Preta,2017,"","","",lta_casos; lta_recidivas
+5106372,Pedra Preta,2018,"","","",lta_casos; lta_recidivas
+5106372,Pedra Preta,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106372,Pedra Preta,2020,"","",22.02,lta_casos; lta_recidivas
+5106372,Pedra Preta,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106372,Pedra Preta,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106372,Pedra Preta,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106372,Pedra Preta,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106372,Pedra Preta,2025,"","",26.27,lta_casos; lta_recidivas
+5106422,Peixoto de Azevedo,2015,26,"","",lta_recidivas
+5106422,Peixoto de Azevedo,2016,39,"","",lta_recidivas
+5106422,Peixoto de Azevedo,2017,59,"","",lta_recidivas
+5106422,Peixoto de Azevedo,2018,15,"","",lta_recidivas
+5106422,Peixoto de Azevedo,2019,18,"",92.72,lta_recidivas
+5106422,Peixoto de Azevedo,2020,31,"",94.27,lta_recidivas
+5106422,Peixoto de Azevedo,2021,17,"",80.35,lta_recidivas
+5106422,Peixoto de Azevedo,2022,14,"",54.81,lta_recidivas
+5106422,Peixoto de Azevedo,2023,22,"",59.5,lta_recidivas
+5106422,Peixoto de Azevedo,2024,40,"",72.92,lta_recidivas
+5106422,Peixoto de Azevedo,2025,26,"",70.63,lta_recidivas
+5106455,Planalto da Serra,2015,"","","",lta_casos; lta_recidivas
+5106455,Planalto da Serra,2016,"","","",lta_casos; lta_recidivas
+5106455,Planalto da Serra,2017,"","","",lta_casos; lta_recidivas
+5106455,Planalto da Serra,2018,"","","",lta_casos; lta_recidivas
+5106455,Planalto da Serra,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106455,Planalto da Serra,2020,"","",174.1,lta_casos; lta_recidivas
+5106455,Planalto da Serra,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106455,Planalto da Serra,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106455,Planalto da Serra,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106455,Planalto da Serra,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106455,Planalto da Serra,2025,"","",121.92,lta_casos; lta_recidivas
+5106505,Poconé,2015,"","","",lta_casos; lta_recidivas
+5106505,Poconé,2016,"","","",lta_casos; lta_recidivas
+5106505,Poconé,2017,"","","",lta_casos; lta_recidivas
+5106505,Poconé,2018,"","","",lta_casos; lta_recidivas
+5106505,Poconé,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106505,Poconé,2020,"","",11.63,lta_casos; lta_recidivas
+5106505,Poconé,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106505,Poconé,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106505,Poconé,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106505,Poconé,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106505,Poconé,2025,"","",8.21,lta_casos; lta_recidivas
+5106653,Pontal do Araguaia,2015,"","","",lta_casos; lta_recidivas
+5106653,Pontal do Araguaia,2016,"","","",lta_casos; lta_recidivas
+5106653,Pontal do Araguaia,2017,"","","",lta_casos; lta_recidivas
+5106653,Pontal do Araguaia,2018,"","","",lta_casos; lta_recidivas
+5106653,Pontal do Araguaia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106653,Pontal do Araguaia,2020,"","",219.66,lta_casos; lta_recidivas
+5106653,Pontal do Araguaia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106653,Pontal do Araguaia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106653,Pontal do Araguaia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106653,Pontal do Araguaia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106653,Pontal do Araguaia,2025,"","",109.62,lta_casos; lta_recidivas
+5106703,Ponte Branca,2015,"","","",lta_casos; lta_recidivas
+5106703,Ponte Branca,2016,"","","",lta_casos; lta_recidivas
+5106703,Ponte Branca,2017,"","","",lta_casos; lta_recidivas
+5106703,Ponte Branca,2018,"","","",lta_casos; lta_recidivas
+5106703,Ponte Branca,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106703,Ponte Branca,2020,"","",584.05,lta_casos; lta_recidivas
+5106703,Ponte Branca,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106703,Ponte Branca,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106703,Ponte Branca,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106703,Ponte Branca,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106703,Ponte Branca,2025,"","",308.8,lta_casos; lta_recidivas
+5106752,Pontes e Lacerda,2015,41,"","",lta_recidivas
+5106752,Pontes e Lacerda,2016,17,"","",lta_recidivas
+5106752,Pontes e Lacerda,2017,30,"","",lta_recidivas
+5106752,Pontes e Lacerda,2018,39,"","",lta_recidivas
+5106752,Pontes e Lacerda,2019,25,"",68.74,lta_recidivas
+5106752,Pontes e Lacerda,2020,13,"",55.44,lta_recidivas
+5106752,Pontes e Lacerda,2021,29,"",60.11,lta_recidivas
+5106752,Pontes e Lacerda,2022,74,"",76.78,lta_recidivas
+5106752,Pontes e Lacerda,2023,126,"",110.63,lta_recidivas
+5106752,Pontes e Lacerda,2024,75,"",126.44,lta_recidivas
+5106752,Pontes e Lacerda,2025,87,"",149.98,lta_recidivas
+5106778,Porto Alegre do Norte,2015,"","","",lta_casos; lta_recidivas
+5106778,Porto Alegre do Norte,2016,"","","",lta_casos; lta_recidivas
+5106778,Porto Alegre do Norte,2017,"","","",lta_casos; lta_recidivas
+5106778,Porto Alegre do Norte,2018,"","","",lta_casos; lta_recidivas
+5106778,Porto Alegre do Norte,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106778,Porto Alegre do Norte,2020,"","",68.43,lta_casos; lta_recidivas
+5106778,Porto Alegre do Norte,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106778,Porto Alegre do Norte,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106778,Porto Alegre do Norte,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106778,Porto Alegre do Norte,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106778,Porto Alegre do Norte,2025,"","",61.02,lta_casos; lta_recidivas
+5106802,Porto dos Gaúchos,2015,"","","",lta_casos; lta_recidivas
+5106802,Porto dos Gaúchos,2016,"","","",lta_casos; lta_recidivas
+5106802,Porto dos Gaúchos,2017,"","","",lta_casos; lta_recidivas
+5106802,Porto dos Gaúchos,2018,"","","",lta_casos; lta_recidivas
+5106802,Porto dos Gaúchos,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106802,Porto dos Gaúchos,2020,"","",179.15,lta_casos; lta_recidivas
+5106802,Porto dos Gaúchos,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106802,Porto dos Gaúchos,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106802,Porto dos Gaúchos,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106802,Porto dos Gaúchos,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106802,Porto dos Gaúchos,2025,"","",103.85,lta_casos; lta_recidivas
+5106828,Porto Esperidião,2015,"","","",lta_casos; lta_recidivas
+5106828,Porto Esperidião,2016,"","","",lta_casos; lta_recidivas
+5106828,Porto Esperidião,2017,"","","",lta_casos; lta_recidivas
+5106828,Porto Esperidião,2018,"","","",lta_casos; lta_recidivas
+5106828,Porto Esperidião,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106828,Porto Esperidião,2020,"","",33.79,lta_casos; lta_recidivas
+5106828,Porto Esperidião,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106828,Porto Esperidião,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106828,Porto Esperidião,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106828,Porto Esperidião,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106828,Porto Esperidião,2025,"","",20.82,lta_casos; lta_recidivas
+5106851,Porto Estrela,2015,"","","",lta_casos; lta_recidivas
+5106851,Porto Estrela,2016,"","","",lta_casos; lta_recidivas
+5106851,Porto Estrela,2017,"","","",lta_casos; lta_recidivas
+5106851,Porto Estrela,2018,"","","",lta_casos; lta_recidivas
+5106851,Porto Estrela,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106851,Porto Estrela,2020,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106851,Porto Estrela,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106851,Porto Estrela,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106851,Porto Estrela,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106851,Porto Estrela,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5106851,Porto Estrela,2025,"","",218.45,lta_casos; lta_recidivas
+5107008,Poxoréu,2015,36,"","",lta_recidivas
+5107008,Poxoréu,2016,48,"","",lta_recidivas
+5107008,Poxoréu,2017,29,"","",lta_recidivas
+5107008,Poxoréu,2018,6,"","",lta_recidivas
+5107008,Poxoréu,2019,26,"",178.41,lta_recidivas
+5107008,Poxoréu,2020,40,"",184.52,lta_recidivas
+5107008,Poxoréu,2021,15,"",144.14,lta_recidivas
+5107008,Poxoréu,2022,13,"",113.93,lta_recidivas
+5107008,Poxoréu,2023,18,"",118.35,lta_recidivas
+5107008,Poxoréu,2024,15,"",98.05,lta_recidivas
+5107008,Poxoréu,2025,10,"",63.28,lta_recidivas
+5107040,Primavera do Leste,2015,32,"","",lta_recidivas
+5107040,Primavera do Leste,2016,39,"","",lta_recidivas
+5107040,Primavera do Leste,2017,23,"","",lta_recidivas
+5107040,Primavera do Leste,2018,21,"","",lta_recidivas
+5107040,Primavera do Leste,2019,33,"",49.64,lta_recidivas
+5107040,Primavera do Leste,2020,27,"",47.07,lta_recidivas
+5107040,Primavera do Leste,2021,19,"",39.76,lta_recidivas
+5107040,Primavera do Leste,2022,17,"",34.91,lta_recidivas
+5107040,Primavera do Leste,2023,28,"",34.51,lta_recidivas
+5107040,Primavera do Leste,2024,30,"",31.01,lta_recidivas
+5107040,Primavera do Leste,2025,25,"",28.13,lta_recidivas
+5107065,Querência,2015,11,"","",lta_recidivas
+5107065,Querência,2016,14,"","",lta_recidivas
+5107065,Querência,2017,12,"","",lta_recidivas
+5107065,Querência,2018,20,"","",lta_recidivas
+5107065,Querência,2019,22,"",95.57,lta_recidivas
+5107065,Querência,2020,11,"",92.94,lta_recidivas
+5107065,Querência,2021,17,"",93.9,lta_recidivas
+5107065,Querência,2022,12,"",84.03,lta_recidivas
+5107065,Querência,2023,11,"",68.01,lta_recidivas
+5107065,Querência,2024,13,"",53.48,lta_recidivas
+5107065,Querência,2025,11,"",48.18,lta_recidivas
+5107107,São José dos Quatro Marcos,2015,"","","",lta_casos; lta_recidivas
+5107107,São José dos Quatro Marcos,2016,"","","",lta_casos; lta_recidivas
+5107107,São José dos Quatro Marcos,2017,"","","",lta_casos; lta_recidivas
+5107107,São José dos Quatro Marcos,2018,"","","",lta_casos; lta_recidivas
+5107107,São José dos Quatro Marcos,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107107,São José dos Quatro Marcos,2020,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107107,São José dos Quatro Marcos,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107107,São José dos Quatro Marcos,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107107,São José dos Quatro Marcos,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107107,São José dos Quatro Marcos,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107107,São José dos Quatro Marcos,2025,"","",13.33,lta_casos; lta_recidivas
+5107156,Reserva do Cabaçal,2015,"","","",lta_casos; lta_recidivas
+5107156,Reserva do Cabaçal,2016,"","","",lta_casos; lta_recidivas
+5107156,Reserva do Cabaçal,2017,"","","",lta_casos; lta_recidivas
+5107156,Reserva do Cabaçal,2018,"","","",lta_casos; lta_recidivas
+5107156,Reserva do Cabaçal,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107156,Reserva do Cabaçal,2020,"","",103.86,lta_casos; lta_recidivas
+5107156,Reserva do Cabaçal,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107156,Reserva do Cabaçal,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107156,Reserva do Cabaçal,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107156,Reserva do Cabaçal,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107156,Reserva do Cabaçal,2025,"","",45.13,lta_casos; lta_recidivas
+5107180,Ribeirão Cascalheira,2015,16,"","",lta_recidivas
+5107180,Ribeirão Cascalheira,2016,21,"","",lta_recidivas
+5107180,Ribeirão Cascalheira,2017,103,"","",lta_recidivas
+5107180,Ribeirão Cascalheira,2018,48,"","",lta_recidivas
+5107180,Ribeirão Cascalheira,2019,64,"",510.89,lta_recidivas
+5107180,Ribeirão Cascalheira,2020,37,"",544.99,lta_recidivas
+5107180,Ribeirão Cascalheira,2021,30,"",554.44,lta_recidivas
+5107180,Ribeirão Cascalheira,2022,19,"",387.06,lta_recidivas
+5107180,Ribeirão Cascalheira,2023,21,"",334.23,lta_recidivas
+5107180,Ribeirão Cascalheira,2024,24,"",254.92,lta_recidivas
+5107180,Ribeirão Cascalheira,2025,15,"",211.24,lta_recidivas
+5107198,Ribeirãozinho,2015,"","","",lta_casos; lta_recidivas
+5107198,Ribeirãozinho,2016,"","","",lta_casos; lta_recidivas
+5107198,Ribeirãozinho,2017,"","","",lta_casos; lta_recidivas
+5107198,Ribeirãozinho,2018,"","","",lta_casos; lta_recidivas
+5107198,Ribeirãozinho,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107198,Ribeirãozinho,2020,"","",160.46,lta_casos; lta_recidivas
+5107198,Ribeirãozinho,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107198,Ribeirãozinho,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107198,Ribeirãozinho,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107198,Ribeirãozinho,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107198,Ribeirãozinho,2025,"","",99.58,lta_casos; lta_recidivas
+5107206,Rio Branco,2015,"","","",lta_casos; lta_recidivas
+5107206,Rio Branco,2016,"","","",lta_casos; lta_recidivas
+5107206,Rio Branco,2017,"","","",lta_casos; lta_recidivas
+5107206,Rio Branco,2018,"","","",lta_casos; lta_recidivas
+5107206,Rio Branco,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107206,Rio Branco,2020,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107206,Rio Branco,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107206,Rio Branco,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107206,Rio Branco,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107206,Rio Branco,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107206,Rio Branco,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107248,Santa Carmem,2015,"","","",lta_casos; lta_recidivas
+5107248,Santa Carmem,2016,"","","",lta_casos; lta_recidivas
+5107248,Santa Carmem,2017,"","","",lta_casos; lta_recidivas
+5107248,Santa Carmem,2018,"","","",lta_casos; lta_recidivas
+5107248,Santa Carmem,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107248,Santa Carmem,2020,"","",170.71,lta_casos; lta_recidivas
+5107248,Santa Carmem,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107248,Santa Carmem,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107248,Santa Carmem,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107248,Santa Carmem,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107248,Santa Carmem,2025,"","",55.93,lta_casos; lta_recidivas
+5107263,Santo Afonso,2015,"","","",lta_casos; lta_recidivas
+5107263,Santo Afonso,2016,"","","",lta_casos; lta_recidivas
+5107263,Santo Afonso,2017,"","","",lta_casos; lta_recidivas
+5107263,Santo Afonso,2018,"","","",lta_casos; lta_recidivas
+5107263,Santo Afonso,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107263,Santo Afonso,2020,"","",32.19,lta_casos; lta_recidivas
+5107263,Santo Afonso,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107263,Santo Afonso,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107263,Santo Afonso,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107263,Santo Afonso,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107263,Santo Afonso,2025,"","",38.23,lta_casos; lta_recidivas
+5107297,São José do Povo,2015,"","","",lta_casos; lta_recidivas
+5107297,São José do Povo,2016,"","","",lta_casos; lta_recidivas
+5107297,São José do Povo,2017,"","","",lta_casos; lta_recidivas
+5107297,São José do Povo,2018,"","","",lta_casos; lta_recidivas
+5107297,São José do Povo,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107297,São José do Povo,2020,"","",49.23,lta_casos; lta_recidivas
+5107297,São José do Povo,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107297,São José do Povo,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107297,São José do Povo,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107297,São José do Povo,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107297,São José do Povo,2025,"","",58.64,lta_casos; lta_recidivas
+5107305,São José do Rio Claro,2015,47,"","",lta_recidivas
+5107305,São José do Rio Claro,2016,46,"","",lta_recidivas
+5107305,São José do Rio Claro,2017,29,"","",lta_recidivas
+5107305,São José do Rio Claro,2018,44,"","",lta_recidivas
+5107305,São José do Rio Claro,2019,36,"",203.73,lta_recidivas
+5107305,São José do Rio Claro,2020,30,"",182.97,lta_recidivas
+5107305,São José do Rio Claro,2021,13,"",147.48,lta_recidivas
+5107305,São José do Rio Claro,2022,10,"",135.37,lta_recidivas
+5107305,São José do Rio Claro,2023,20,"",117.4,lta_recidivas
+5107305,São José do Rio Claro,2024,30,"",118.6,lta_recidivas
+5107305,São José do Rio Claro,2025,15,"",109.6,lta_recidivas
+5107354,São José do Xingu,2015,"","","",lta_casos; lta_recidivas
+5107354,São José do Xingu,2016,"","","",lta_casos; lta_recidivas
+5107354,São José do Xingu,2017,"","","",lta_casos; lta_recidivas
+5107354,São José do Xingu,2018,"","","",lta_casos; lta_recidivas
+5107354,São José do Xingu,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107354,São José do Xingu,2020,"","",97.84,lta_casos; lta_recidivas
+5107354,São José do Xingu,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107354,São José do Xingu,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107354,São José do Xingu,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107354,São José do Xingu,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107354,São José do Xingu,2025,"","",33.36,lta_casos; lta_recidivas
+5107404,São Pedro da Cipa,2015,"","","",lta_casos; lta_recidivas
+5107404,São Pedro da Cipa,2016,"","","",lta_casos; lta_recidivas
+5107404,São Pedro da Cipa,2017,"","","",lta_casos; lta_recidivas
+5107404,São Pedro da Cipa,2018,"","","",lta_casos; lta_recidivas
+5107404,São Pedro da Cipa,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107404,São Pedro da Cipa,2020,"","",34.47,lta_casos; lta_recidivas
+5107404,São Pedro da Cipa,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107404,São Pedro da Cipa,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107404,São Pedro da Cipa,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107404,São Pedro da Cipa,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107404,São Pedro da Cipa,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107578,Rondolândia,2015,"","","",lta_casos; lta_recidivas
+5107578,Rondolândia,2016,"","","",lta_casos; lta_recidivas
+5107578,Rondolândia,2017,"","","",lta_casos; lta_recidivas
+5107578,Rondolândia,2018,"","","",lta_casos; lta_recidivas
+5107578,Rondolândia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107578,Rondolândia,2020,"","",111.79,lta_casos; lta_recidivas
+5107578,Rondolândia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107578,Rondolândia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107578,Rondolândia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107578,Rondolândia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107578,Rondolândia,2025,"","",137.94,lta_casos; lta_recidivas
+5107602,Rondonópolis,2015,30,"","",lta_recidivas
+5107602,Rondonópolis,2016,21,"","",lta_recidivas
+5107602,Rondonópolis,2017,29,"","",lta_recidivas
+5107602,Rondonópolis,2018,33,"","",lta_recidivas
+5107602,Rondonópolis,2019,37,"",13.42,lta_recidivas
+5107602,Rondonópolis,2020,76,"",17.21,lta_recidivas
+5107602,Rondonópolis,2021,43,"",18.8,lta_recidivas
+5107602,Rondonópolis,2022,45,"",19.8,lta_recidivas
+5107602,Rondonópolis,2023,49,"",20.87,lta_recidivas
+5107602,Rondonópolis,2024,55,"",21.88,lta_recidivas
+5107602,Rondonópolis,2025,57,"",19.88,lta_recidivas
+5107701,Rosário Oeste,2015,"","","",lta_casos; lta_recidivas
+5107701,Rosário Oeste,2016,"","","",lta_casos; lta_recidivas
+5107701,Rosário Oeste,2017,"","","",lta_casos; lta_recidivas
+5107701,Rosário Oeste,2018,"","","",lta_casos; lta_recidivas
+5107701,Rosário Oeste,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107701,Rosário Oeste,2020,"","",45.69,lta_casos; lta_recidivas
+5107701,Rosário Oeste,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107701,Rosário Oeste,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107701,Rosário Oeste,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107701,Rosário Oeste,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107701,Rosário Oeste,2025,"","",46.05,lta_casos; lta_recidivas
+5107743,Santa Cruz do Xingu,2015,"","","",lta_casos; lta_recidivas
+5107743,Santa Cruz do Xingu,2016,"","","",lta_casos; lta_recidivas
+5107743,Santa Cruz do Xingu,2017,"","","",lta_casos; lta_recidivas
+5107743,Santa Cruz do Xingu,2018,"","","",lta_casos; lta_recidivas
+5107743,Santa Cruz do Xingu,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107743,Santa Cruz do Xingu,2020,"","",168.46,lta_casos; lta_recidivas
+5107743,Santa Cruz do Xingu,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107743,Santa Cruz do Xingu,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107743,Santa Cruz do Xingu,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107743,Santa Cruz do Xingu,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107743,Santa Cruz do Xingu,2025,"","",138.08,lta_casos; lta_recidivas
+5107750,Salto do Céu,2015,"","","",lta_casos; lta_recidivas
+5107750,Salto do Céu,2016,"","","",lta_casos; lta_recidivas
+5107750,Salto do Céu,2017,"","","",lta_casos; lta_recidivas
+5107750,Salto do Céu,2018,"","","",lta_casos; lta_recidivas
+5107750,Salto do Céu,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107750,Salto do Céu,2020,"","",106.72,lta_casos; lta_recidivas
+5107750,Salto do Céu,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107750,Salto do Céu,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107750,Salto do Céu,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107750,Salto do Céu,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107750,Salto do Céu,2025,"","",33.48,lta_casos; lta_recidivas
+5107768,Santa Rita do Trivelato,2015,"","","",lta_casos; lta_recidivas
+5107768,Santa Rita do Trivelato,2016,"","","",lta_casos; lta_recidivas
+5107768,Santa Rita do Trivelato,2017,"","","",lta_casos; lta_recidivas
+5107768,Santa Rita do Trivelato,2018,"","","",lta_casos; lta_recidivas
+5107768,Santa Rita do Trivelato,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107768,Santa Rita do Trivelato,2020,"","",342.73,lta_casos; lta_recidivas
+5107768,Santa Rita do Trivelato,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107768,Santa Rita do Trivelato,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107768,Santa Rita do Trivelato,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107768,Santa Rita do Trivelato,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107768,Santa Rita do Trivelato,2025,"","",204.05,lta_casos; lta_recidivas
+5107776,Santa Terezinha,2015,"","","",lta_casos; lta_recidivas
+5107776,Santa Terezinha,2016,"","","",lta_casos; lta_recidivas
+5107776,Santa Terezinha,2017,"","","",lta_casos; lta_recidivas
+5107776,Santa Terezinha,2018,"","","",lta_casos; lta_recidivas
+5107776,Santa Terezinha,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107776,Santa Terezinha,2020,"","",46.2,lta_casos; lta_recidivas
+5107776,Santa Terezinha,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107776,Santa Terezinha,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107776,Santa Terezinha,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107776,Santa Terezinha,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107776,Santa Terezinha,2025,"","",53.58,lta_casos; lta_recidivas
+5107792,Santo Antônio do Leste,2015,"","","",lta_casos; lta_recidivas
+5107792,Santo Antônio do Leste,2016,"","","",lta_casos; lta_recidivas
+5107792,Santo Antônio do Leste,2017,"","","",lta_casos; lta_recidivas
+5107792,Santo Antônio do Leste,2018,"","","",lta_casos; lta_recidivas
+5107792,Santo Antônio do Leste,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107792,Santo Antônio do Leste,2020,"","",95.49,lta_casos; lta_recidivas
+5107792,Santo Antônio do Leste,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107792,Santo Antônio do Leste,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107792,Santo Antônio do Leste,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107792,Santo Antônio do Leste,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107792,Santo Antônio do Leste,2025,"","",76.88,lta_casos; lta_recidivas
+5107800,Santo Antônio do Leverger,2015,"","","",lta_casos; lta_recidivas
+5107800,Santo Antônio do Leverger,2016,"","","",lta_casos; lta_recidivas
+5107800,Santo Antônio do Leverger,2017,"","","",lta_casos; lta_recidivas
+5107800,Santo Antônio do Leverger,2018,"","","",lta_casos; lta_recidivas
+5107800,Santo Antônio do Leverger,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107800,Santo Antônio do Leverger,2020,"","",34.63,lta_casos; lta_recidivas
+5107800,Santo Antônio do Leverger,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107800,Santo Antônio do Leverger,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107800,Santo Antônio do Leverger,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107800,Santo Antônio do Leverger,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107800,Santo Antônio do Leverger,2025,"","",23.37,lta_casos; lta_recidivas
+5107859,São Félix do Araguaia,2015,"","","",lta_casos; lta_recidivas
+5107859,São Félix do Araguaia,2016,"","","",lta_casos; lta_recidivas
+5107859,São Félix do Araguaia,2017,"","","",lta_casos; lta_recidivas
+5107859,São Félix do Araguaia,2018,"","","",lta_casos; lta_recidivas
+5107859,São Félix do Araguaia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107859,São Félix do Araguaia,2020,"","",71.1,lta_casos; lta_recidivas
+5107859,São Félix do Araguaia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107859,São Félix do Araguaia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107859,São Félix do Araguaia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107859,São Félix do Araguaia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107859,São Félix do Araguaia,2025,"","",35.24,lta_casos; lta_recidivas
+5107875,Sapezal,2015,"","","",lta_casos; lta_recidivas
+5107875,Sapezal,2016,"","","",lta_casos; lta_recidivas
+5107875,Sapezal,2017,"","","",lta_casos; lta_recidivas
+5107875,Sapezal,2018,"","","",lta_casos; lta_recidivas
+5107875,Sapezal,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107875,Sapezal,2020,"","",24.72,lta_casos; lta_recidivas
+5107875,Sapezal,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107875,Sapezal,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107875,Sapezal,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107875,Sapezal,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107875,Sapezal,2025,"","",23.43,lta_casos; lta_recidivas
+5107883,Serra Nova Dourada,2015,"","","",lta_casos; lta_recidivas
+5107883,Serra Nova Dourada,2016,"","","",lta_casos; lta_recidivas
+5107883,Serra Nova Dourada,2017,"","","",lta_casos; lta_recidivas
+5107883,Serra Nova Dourada,2018,"","","",lta_casos; lta_recidivas
+5107883,Serra Nova Dourada,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107883,Serra Nova Dourada,2020,"","",86.71,lta_casos; lta_recidivas
+5107883,Serra Nova Dourada,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107883,Serra Nova Dourada,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107883,Serra Nova Dourada,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107883,Serra Nova Dourada,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107883,Serra Nova Dourada,2025,"","",142.12,lta_casos; lta_recidivas
+5107909,Sinop,2015,131,"","",lta_recidivas
+5107909,Sinop,2016,127,"","",lta_recidivas
+5107909,Sinop,2017,126,"","",lta_recidivas
+5107909,Sinop,2018,118,"","",lta_recidivas
+5107909,Sinop,2019,97,"",87.87,lta_recidivas
+5107909,Sinop,2020,74,"",77.68,lta_recidivas
+5107909,Sinop,2021,52,"",65.43,lta_recidivas
+5107909,Sinop,2022,44,"",49.73,lta_recidivas
+5107909,Sinop,2023,35,"",36.36,lta_recidivas
+5107909,Sinop,2024,32,"",26.23,lta_recidivas
+5107909,Sinop,2025,32,"",19.87,lta_recidivas
+5107925,Sorriso,2015,35,"","",lta_recidivas
+5107925,Sorriso,2016,29,"","",lta_recidivas
+5107925,Sorriso,2017,33,"","",lta_recidivas
+5107925,Sorriso,2018,27,"","",lta_recidivas
+5107925,Sorriso,2019,38,"",37.99,lta_recidivas
+5107925,Sorriso,2020,24,"",34.4,lta_recidivas
+5107925,Sorriso,2021,10,"",29.26,lta_recidivas
+5107925,Sorriso,2022,7,"",22.25,lta_recidivas
+5107925,Sorriso,2023,12,"",18.23,lta_recidivas
+5107925,Sorriso,2024,9,"",11.7,lta_recidivas
+5107925,Sorriso,2025,13,"",9.08,lta_recidivas
+5107941,Tabaporã,2015,"","","",lta_casos; lta_recidivas
+5107941,Tabaporã,2016,"","","",lta_casos; lta_recidivas
+5107941,Tabaporã,2017,"","","",lta_casos; lta_recidivas
+5107941,Tabaporã,2018,"","","",lta_casos; lta_recidivas
+5107941,Tabaporã,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107941,Tabaporã,2020,"","",127.15,lta_casos; lta_recidivas
+5107941,Tabaporã,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107941,Tabaporã,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107941,Tabaporã,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107941,Tabaporã,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5107941,Tabaporã,2025,"","",90.17,lta_casos; lta_recidivas
+5107958,Tangará da Serra,2015,51,"","",lta_recidivas
+5107958,Tangará da Serra,2016,31,"","",lta_recidivas
+5107958,Tangará da Serra,2017,22,"","",lta_recidivas
+5107958,Tangará da Serra,2018,21,"","",lta_recidivas
+5107958,Tangará da Serra,2019,22,"",29.66,lta_recidivas
+5107958,Tangará da Serra,2020,15,"",21.89,lta_recidivas
+5107958,Tangará da Serra,2021,22,"",19.7,lta_recidivas
+5107958,Tangará da Serra,2022,13,"",17.7,lta_recidivas
+5107958,Tangará da Serra,2023,23,"",17.93,lta_recidivas
+5107958,Tangará da Serra,2024,10,"",15.41,lta_recidivas
+5107958,Tangará da Serra,2025,16,"",15.34,lta_recidivas
+5108006,Tapurah,2015,"","","",lta_casos; lta_recidivas
+5108006,Tapurah,2016,"","","",lta_casos; lta_recidivas
+5108006,Tapurah,2017,"","","",lta_casos; lta_recidivas
+5108006,Tapurah,2018,"","","",lta_casos; lta_recidivas
+5108006,Tapurah,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108006,Tapurah,2020,"","",107.93,lta_casos; lta_recidivas
+5108006,Tapurah,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108006,Tapurah,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108006,Tapurah,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108006,Tapurah,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108006,Tapurah,2025,"","",37.82,lta_casos; lta_recidivas
+5108055,Terra Nova do Norte,2015,"","","",lta_casos; lta_recidivas
+5108055,Terra Nova do Norte,2016,"","","",lta_casos; lta_recidivas
+5108055,Terra Nova do Norte,2017,"","","",lta_casos; lta_recidivas
+5108055,Terra Nova do Norte,2018,"","","",lta_casos; lta_recidivas
+5108055,Terra Nova do Norte,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108055,Terra Nova do Norte,2020,"","",90.86,lta_casos; lta_recidivas
+5108055,Terra Nova do Norte,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108055,Terra Nova do Norte,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108055,Terra Nova do Norte,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108055,Terra Nova do Norte,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108055,Terra Nova do Norte,2025,"","",71.5,lta_casos; lta_recidivas
+5108105,Tesouro,2015,15,"","",lta_recidivas
+5108105,Tesouro,2016,9,"","",lta_recidivas
+5108105,Tesouro,2017,16,"","",lta_recidivas
+5108105,Tesouro,2018,8,"","",lta_recidivas
+5108105,Tesouro,2019,32,"",433.56,lta_recidivas
+5108105,Tesouro,2020,38,"",548.95,lta_recidivas
+5108105,Tesouro,2021,35,"",684.06,lta_recidivas
+5108105,Tesouro,2022,8,"",664.8,lta_recidivas
+5108105,Tesouro,2023,24,"",785.55,lta_recidivas
+5108105,Tesouro,2024,14,"",716.35,lta_recidivas
+5108105,Tesouro,2025,14,"",604.21,lta_recidivas
+5108204,Torixoréu,2015,12,"","",lta_recidivas
+5108204,Torixoréu,2016,10,"","",lta_recidivas
+5108204,Torixoréu,2017,9,"","",lta_recidivas
+5108204,Torixoréu,2018,5,"","",lta_recidivas
+5108204,Torixoréu,2019,17,"",290.98,lta_recidivas
+5108204,Torixoréu,2020,17,"",321.37,lta_recidivas
+5108204,Torixoréu,2021,8,"",313.01,lta_recidivas
+5108204,Torixoréu,2022,7,"",292.22,lta_recidivas
+5108204,Torixoréu,2023,7,"",295.19,lta_recidivas
+5108204,Torixoréu,2024,13,"",265.41,lta_recidivas
+5108204,Torixoréu,2025,29,"",315.54,lta_recidivas
+5108303,União do Sul,2015,"","","",lta_casos; lta_recidivas
+5108303,União do Sul,2016,"","","",lta_casos; lta_recidivas
+5108303,União do Sul,2017,"","","",lta_casos; lta_recidivas
+5108303,União do Sul,2018,"","","",lta_casos; lta_recidivas
+5108303,União do Sul,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108303,União do Sul,2020,"","",381.68,lta_casos; lta_recidivas
+5108303,União do Sul,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108303,União do Sul,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108303,União do Sul,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108303,União do Sul,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108303,União do Sul,2025,"","",84.51,lta_casos; lta_recidivas
+5108352,Vale de São Domingos,2015,"","","",lta_casos; lta_recidivas
+5108352,Vale de São Domingos,2016,"","","",lta_casos; lta_recidivas
+5108352,Vale de São Domingos,2017,"","","",lta_casos; lta_recidivas
+5108352,Vale de São Domingos,2018,"","","",lta_casos; lta_recidivas
+5108352,Vale de São Domingos,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108352,Vale de São Domingos,2020,"","",32.32,lta_casos; lta_recidivas
+5108352,Vale de São Domingos,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108352,Vale de São Domingos,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108352,Vale de São Domingos,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108352,Vale de São Domingos,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108352,Vale de São Domingos,2025,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108402,Várzea Grande,2015,20,"","",lta_recidivas
+5108402,Várzea Grande,2016,14,"","",lta_recidivas
+5108402,Várzea Grande,2017,19,"","",lta_recidivas
+5108402,Várzea Grande,2018,17,"","",lta_recidivas
+5108402,Várzea Grande,2019,21,"",6.59,lta_recidivas
+5108402,Várzea Grande,2020,10,"",5.79,lta_recidivas
+5108402,Várzea Grande,2021,10,"",5.43,lta_recidivas
+5108402,Várzea Grande,2022,13,"",4.91,lta_recidivas
+5108402,Várzea Grande,2023,17,"",4.85,lta_recidivas
+5108402,Várzea Grande,2024,8,"",3.89,lta_recidivas
+5108402,Várzea Grande,2025,18,"",4.33,lta_recidivas
+5108501,Vera,2015,"","","",lta_casos; lta_recidivas
+5108501,Vera,2016,"","","",lta_casos; lta_recidivas
+5108501,Vera,2017,"","","",lta_casos; lta_recidivas
+5108501,Vera,2018,"","","",lta_casos; lta_recidivas
+5108501,Vera,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108501,Vera,2020,"","",86.26,lta_casos; lta_recidivas
+5108501,Vera,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108501,Vera,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108501,Vera,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108501,Vera,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108501,Vera,2025,"","",48.8,lta_casos; lta_recidivas
+5108600,Vila Rica,2015,"","","",lta_casos; lta_recidivas
+5108600,Vila Rica,2016,"","","",lta_casos; lta_recidivas
+5108600,Vila Rica,2017,"","","",lta_casos; lta_recidivas
+5108600,Vila Rica,2018,"","","",lta_casos; lta_recidivas
+5108600,Vila Rica,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108600,Vila Rica,2020,"","",36.13,lta_casos; lta_recidivas
+5108600,Vila Rica,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108600,Vila Rica,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108600,Vila Rica,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108600,Vila Rica,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108600,Vila Rica,2025,"","",32.95,lta_casos; lta_recidivas
+5108808,Nova Guarita,2015,"","","",lta_casos; lta_recidivas
+5108808,Nova Guarita,2016,"","","",lta_casos; lta_recidivas
+5108808,Nova Guarita,2017,"","","",lta_casos; lta_recidivas
+5108808,Nova Guarita,2018,"","","",lta_casos; lta_recidivas
+5108808,Nova Guarita,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108808,Nova Guarita,2020,"","",106.47,lta_casos; lta_recidivas
+5108808,Nova Guarita,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108808,Nova Guarita,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108808,Nova Guarita,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108808,Nova Guarita,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108808,Nova Guarita,2025,"","",88.06,lta_casos; lta_recidivas
+5108857,Nova Marilândia,2015,"","","",lta_casos; lta_recidivas
+5108857,Nova Marilândia,2016,"","","",lta_casos; lta_recidivas
+5108857,Nova Marilândia,2017,"","","",lta_casos; lta_recidivas
+5108857,Nova Marilândia,2018,"","","",lta_casos; lta_recidivas
+5108857,Nova Marilândia,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108857,Nova Marilândia,2020,"","",68.23,lta_casos; lta_recidivas
+5108857,Nova Marilândia,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108857,Nova Marilândia,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108857,Nova Marilândia,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108857,Nova Marilândia,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108857,Nova Marilândia,2025,"","",73.04,lta_casos; lta_recidivas
+5108907,Nova Maringá,2015,43,"","",lta_recidivas
+5108907,Nova Maringá,2016,19,"","",lta_recidivas
+5108907,Nova Maringá,2017,26,"","",lta_recidivas
+5108907,Nova Maringá,2018,18,"","",lta_recidivas
+5108907,Nova Maringá,2019,18,"",302.51,lta_recidivas
+5108907,Nova Maringá,2020,29,"",261.43,lta_recidivas
+5108907,Nova Maringá,2021,14,"",243.3,lta_recidivas
+5108907,Nova Maringá,2022,12,"",222.92,lta_recidivas
+5108907,Nova Maringá,2023,5,"",203.98,lta_recidivas
+5108907,Nova Maringá,2024,9,"",195.06,lta_recidivas
+5108907,Nova Maringá,2025,6,"",142.73,lta_recidivas
+5108956,Nova Monte Verde,2015,"","","",lta_casos; lta_recidivas
+5108956,Nova Monte Verde,2016,"","","",lta_casos; lta_recidivas
+5108956,Nova Monte Verde,2017,"","","",lta_casos; lta_recidivas
+5108956,Nova Monte Verde,2018,"","","",lta_casos; lta_recidivas
+5108956,Nova Monte Verde,2019,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108956,Nova Monte Verde,2020,"","",99.81,lta_casos; lta_recidivas
+5108956,Nova Monte Verde,2021,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108956,Nova Monte Verde,2022,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108956,Nova Monte Verde,2023,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108956,Nova Monte Verde,2024,"","","",lta_casos; lta_recidivas; lta_100k_media5
+5108956,Nova Monte Verde,2025,"","",69.89,lta_casos; lta_recidivas

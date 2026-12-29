@@ -25,18 +25,60 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2023,16.46
 5107800,Santo Antônio do Leverger,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2024,19.23
 5107800,Santo Antônio do Leverger,D1,aberturas_por_1000_hab,Empresas abertas no ano por mil habitantes,por 1.000 hab.,2025,16.45
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2013,72453854.73
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2014,76123212.64
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2015,59684443.49
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2016,25204613.59
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2017,46825429.92
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2018,54815294.32
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2019,21037838.08
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2020,35908972.59
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2021,38379932.59
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2022,21549447.6
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2023,28754993.74
-5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de 2024,2024,14285907.05
+5107800,Santo Antônio do Leverger,D1,agricultura_familiar,Estabelecimentos da agricultura familiar,% dos estabelecimentos,2017,61.5
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2002,7.33
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2003,2252.84
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2004,260.23
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2005,79.85
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2006,35.46
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2007,719.87
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2008,138.43
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2009,202.46
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2010,932.97
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2011,117.64
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2012,307.91
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2013,103.93
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2014,91.73
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2015,105.58
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2016,0
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2017,17.01
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2018,260.83
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2019,16.08
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2020,67.6
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2021,150.86
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2022,58.41
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2023,0
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2024,287.93
+5107800,Santo Antônio do Leverger,D1,bndes_pc,Operações automáticas do BNDES por habitante,R$ de dezembro de 2024 por hab.,2025,37.15
+5107800,Santo Antônio do Leverger,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2022,690095.8
+5107800,Santo Antônio do Leverger,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2023,949810.19
+5107800,Santo Antônio do Leverger,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2024,973155.2
+5107800,Santo Antônio do Leverger,D1,cfem_real,Compensação financeira pela mineração (CFEM),R$ de dezembro de 2024,2025,1382594.11
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2013,72453854.73
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2014,76123212.64
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2015,59684443.49
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2016,25204613.59
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2017,46825429.92
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2018,54815294.32
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2019,21037838.08
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2020,35908972.59
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2021,38379932.59
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2022,21549447.6
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2023,28754993.74
+5107800,Santo Antônio do Leverger,D1,credito_real_brl,Crédito rural com recursos públicos,R$ de dezembro de 2024,2024,14285907.05
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2013,195930153.63
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2014,147649528.8
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2015,170637108.3
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2016,103395915.65
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2017,92576330.42
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2018,89249581.37
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2019,55409163.29
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2020,70626320.97
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2021,89436008.21
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2022,95580086.07
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2023,110439935.34
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2024,54773354.94
+5107800,Santo Antônio do Leverger,D1,credito_rural_total,"Crédito rural contratado, todas as fontes",R$ de dezembro de 2024,2025,79267488.4
 5107800,Santo Antônio do Leverger,D1,empregos_formais,Empregos formais,vínculos em 31/12,2000,11105
 5107800,Santo Antônio do Leverger,D1,empregos_formais,Empregos formais,vínculos em 31/12,2001,13688
 5107800,Santo Antônio do Leverger,D1,empregos_formais,Empregos formais,vínculos em 31/12,2002,10697
@@ -62,24 +104,25 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D1,empregos_formais,Empregos formais,vínculos em 31/12,2022,2548
 5107800,Santo Antônio do Leverger,D1,empregos_formais,Empregos formais,vínculos em 31/12,2023,3190
 5107800,Santo Antônio do Leverger,D1,empregos_formais,Empregos formais,vínculos em 31/12,2024,3303
+5107800,Santo Antônio do Leverger,D1,empregos_formais,Empregos formais,vínculos em 31/12,2025,3251
 5107800,Santo Antônio do Leverger,D1,empresas_ativas,Empresas ativas (CNPJ),estabelecimentos ativos,2026,1677
 5107800,Santo Antônio do Leverger,D1,empresas_ativas_por_1000_hab,Empresas ativas por mil habitantes,por 1.000 hab.,2026,99.6
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2006,15.58
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2007,12.24
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2008,10.92
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2009,10.58
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2010,12.67
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2011,14.55
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2012,12.05
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2013,11.92
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2014,12.87
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2015,13.55
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2016,14.74
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2017,14.95
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2018,15.58
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2019,16.3
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2020,15.94
-5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas por mil habitantes,empresas por 1.000 hab.,2021,16.12
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2006,15.58
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2007,12.24
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2008,10.92
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2009,10.58
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2010,12.67
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2011,14.55
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2012,12.05
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2013,11.92
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2014,12.87
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2015,13.55
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2016,14.74
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2017,14.95
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2018,15.58
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2019,16.3
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2020,15.94
+5107800,Santo Antônio do Leverger,D1,empresas_por_1000_hab,Empresas e outras organizações por mil habitantes,organizações por 1.000 hab.,2021,16.12
 5107800,Santo Antônio do Leverger,D1,lavoura_pct,Lavoura (% do território),%,1985,0.0106
 5107800,Santo Antônio do Leverger,D1,lavoura_pct,Lavoura (% do território),%,1986,0.0098
 5107800,Santo Antônio do Leverger,D1,lavoura_pct,Lavoura (% do território),%,1987,0.0094
@@ -175,22 +218,23 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D1,mineracao_km2,Área de mineração,km²,2023,0
 5107800,Santo Antônio do Leverger,D1,mineracao_km2,Área de mineração,km²,2024,0
 5107800,Santo Antônio do Leverger,D1,mineracao_km2,Área de mineração,km²,2025,0
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2006,241
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2007,235
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2008,218
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2009,216
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2010,234
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2011,272
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2012,228
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2013,230
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2014,245
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2015,261
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2016,268
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2017,275
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2018,256
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2019,271
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2020,271
-5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas formais,empresas,2021,277
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2006,241
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2007,235
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2008,218
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2009,216
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2010,234
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2011,272
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2012,228
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2013,230
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2014,245
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2015,261
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2016,268
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2017,275
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2018,256
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2019,271
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2020,271
+5107800,Santo Antônio do Leverger,D1,numero_empresas,Empresas e outras organizações formais,organizações,2021,277
+5107800,Santo Antônio do Leverger,D1,orientacao_tecnica,Estabelecimentos com orientação técnica,% dos estabelecimentos,2017,14.11
 5107800,Santo Antônio do Leverger,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2000,54.8503
 5107800,Santo Antônio do Leverger,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2001,55.6269
 5107800,Santo Antônio do Leverger,D1,pastagem_baixo_vigor_pct,Pastagem com baixo vigor (% da pastagem),%,2002,53.3982
@@ -277,6 +321,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D1,perc_superior,Empregados formais com ensino superior,%,2022,10.8320251177394
 5107800,Santo Antônio do Leverger,D1,perc_superior,Empregados formais com ensino superior,%,2023,17.115987460815
 5107800,Santo Antônio do Leverger,D1,perc_superior,Empregados formais com ensino superior,%,2024,16.5607023917651
+5107800,Santo Antônio do Leverger,D1,perc_superior,Empregados formais com ensino superior,%,2025,16.7333128268
 5107800,Santo Antônio do Leverger,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2002,63.2
 5107800,Santo Antônio do Leverger,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2003,67.9
 5107800,Santo Antônio do Leverger,D1,pib_pc_rel_mt,PIB per capita em relação a MT,índice (100 = média de MT),2004,73.1
@@ -343,6 +388,19 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2021,56693.87
 5107800,Santo Antônio do Leverger,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2022,57670.48
 5107800,Santo Antônio do Leverger,D1,pib_real_pc,PIB per capita real,R$ de 2024 por habitante,2023,50771.23
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2013,8.08
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2014,18.48
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2015,4.55
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2016,1.16
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2017,5.12
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2018,5.27
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2019,2.2
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2020,4.37
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2021,4.8
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2022,3.42
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2023,2.97
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2024,4.42
+5107800,Santo Antônio do Leverger,D1,pronaf_pct,PRONAF no crédito rural,% do valor contratado,2025,4.92
 5107800,Santo Antônio do Leverger,D1,rebanho_bovino,Rebanho bovino,cabeças,2000,411000
 5107800,Santo Antônio do Leverger,D1,rebanho_bovino,Rebanho bovino,cabeças,2001,425000
 5107800,Santo Antônio do Leverger,D1,rebanho_bovino,Rebanho bovino,cabeças,2002,409191
@@ -368,48 +426,53 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D1,rebanho_bovino,Rebanho bovino,cabeças,2022,570434
 5107800,Santo Antônio do Leverger,D1,rebanho_bovino,Rebanho bovino,cabeças,2023,593385
 5107800,Santo Antônio do Leverger,D1,rebanho_bovino,Rebanho bovino,cabeças,2024,549713
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2002,1526.84
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2003,1550.37
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2004,1560.96
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2005,1475.83
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2006,1906.54
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2007,1951.46
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2008,1988.23
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2009,2182.44
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2010,1896.82
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2011,2058.89
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2012,2202.92
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2013,2343.91
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2014,2701.76
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2015,2656.11
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2016,2741.37
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2017,2826.66
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2018,2919.44
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2019,2616.89
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2020,2759.03
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2021,2282.99
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2022,3209.5
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2023,2312.18
-5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de 2024 por mês,2024,2289.11
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2007,-185
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2008,230
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2009,-298
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2010,30
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2011,-58
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2012,-175
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2013,-147
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2014,-483
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2015,-22
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2016,15
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2017,-27
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2018,-24
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2019,44
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2020,11
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2021,147
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2022,59
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2023,83
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2024,-57
-5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos formais (CAGED),vagas no ano,2025,30
+5107800,Santo Antônio do Leverger,D1,rebanho_bovino,Rebanho bovino,cabeças,2025,545700
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2000,1688.62
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2001,1588.58
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2002,1528.41
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2003,1551.21
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2004,1563.85
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2005,1487.09
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2006,1933.08
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2007,1988.34
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2008,2015.74
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2009,2218.41
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2010,1923.95
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2011,2088.89
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2012,2244.11
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2013,2379.88
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2014,2768.18
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2015,2689.32
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2016,2790.58
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2017,2882.23
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2018,2978.3
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2019,2722.26
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2020,2882.38
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2021,2411.96
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2022,2990.94
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2023,3011.77
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2024,3149.07
+5107800,Santo Antônio do Leverger,D1,remun_real_media,Remuneração média real,R$ de dezembro de 2024 por mês,2025,3291.47
+5107800,Santo Antônio do Leverger,D1,rend_trabalho,Rendimento médio do trabalho,R$ de dezembro de 2024 por mês,2022,2546.97
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2007,-185
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2008,230
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2009,-298
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2010,30
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2011,-58
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2012,-175
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2013,-147
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2014,-483
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2015,-22
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2016,15
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2017,-27
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2018,-24
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2019,44
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2020,11
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2021,147
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2022,59
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2023,83
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2024,-57
+5107800,Santo Antônio do Leverger,D1,saldo_anual,Saldo de empregos celetistas (CAGED),vagas no ano,2025,18
 5107800,Santo Antônio do Leverger,D1,sh_adespss_va,Participação da administração pública no VAB,%,2002,24.63
 5107800,Santo Antônio do Leverger,D1,sh_adespss_va,Participação da administração pública no VAB,%,2003,18.63
 5107800,Santo Antônio do Leverger,D1,sh_adespss_va,Participação da administração pública no VAB,%,2004,15.35
@@ -491,32 +554,40 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D1,sh_serv_va,Participação dos serviços no VAB,%,2019,21.33
 5107800,Santo Antônio do Leverger,D1,sh_serv_va,Participação dos serviços no VAB,%,2020,15.85
 5107800,Santo Antônio do Leverger,D1,sh_serv_va,Participação dos serviços no VAB,%,2021,11.91
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,100617.16
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,397776.02
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,498181.39
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,434607.24
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,200739.08
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,279516.49
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,507437.83
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,406535.43
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,224518.14
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,323863.73
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,347892.21
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,338317.87
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,355551.77
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,316881.95
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,458658.03
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,358625.59
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,462358.55
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,494389.84
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,457461.81
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,1270941.62
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,1316976.2
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,684481.04
-5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,751295.01
-5107800,Santo Antônio do Leverger,D2,area_protegida_total_ha,Área protegida (UC + TI),hectares,2019,34447.8881907313
+5107800,Santo Antônio do Leverger,D1,trabalho_sem_registro,Trabalho sem registro,% dos ocupados,2022,36.85
+5107800,Santo Antônio do Leverger,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2022,0.2325
+5107800,Santo Antônio do Leverger,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2023,0.261
+5107800,Santo Antônio do Leverger,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2024,0.271
+5107800,Santo Antônio do Leverger,D1,vaf_part_mt,Participação no valor adicionado fiscal do estado,% de Mato Grosso,2025,0.2887
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2000,43535.8
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2001,70434.47
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2002,55376.68
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2003,204275.39
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2004,253360.77
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2005,220500.24
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2006,103023.84
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2007,142993
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2008,257918.82
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2009,208353.03
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2010,115880.17
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2011,166703.73
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2012,178206.8
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2013,174157.08
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2014,199222.58
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2015,176159.39
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2016,239728.83
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2017,197842.31
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2018,245124.07
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2019,252163.74
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2020,243677.57
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2021,661660.91
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2022,683975.11
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2023,357418.98
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2024,383604
+5107800,Santo Antônio do Leverger,D1,vbp_real_brl,Valor bruto da produção agropecuária,R$ mil de 2024,2025,49379.8
+5107800,Santo Antônio do Leverger,D2,area_protegida_total_ha,Área protegida (UC e TI),hectares,2026,35296.97
+5107800,Santo Antônio do Leverger,D2,assentamentos,Projetos de assentamento,projetos,2026,12
 5107800,Santo Antônio do Leverger,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2017,88
-5107800,Santo Antônio do Leverger,D2,empregos_turismo,Empregos formais no turismo (Mapa do Turismo),empregos,2019,81
 5107800,Santo Antônio do Leverger,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2017,11
 5107800,Santo Antônio do Leverger,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2018,3
 5107800,Santo Antônio do Leverger,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2019,1
@@ -526,106 +597,165 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2023,9
 5107800,Santo Antônio do Leverger,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2024,14
 5107800,Santo Antônio do Leverger,D2,empresas_cadastur,Empresas de turismo no CadasTur,empresas,2025,15
-5107800,Santo Antônio do Leverger,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2017,1874
-5107800,Santo Antônio do Leverger,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2020,449
-5107800,Santo Antônio do Leverger,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2021,382
-5107800,Santo Antônio do Leverger,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2022,1246
-5107800,Santo Antônio do Leverger,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2023,414
-5107800,Santo Antônio do Leverger,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2024,1382
-5107800,Santo Antônio do Leverger,D2,leitos_hospedagem,Leitos em meios de hospedagem (CadasTur),leitos,2025,2423
-5107800,Santo Antônio do Leverger,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2017,101.89
-5107800,Santo Antônio do Leverger,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2018,0
-5107800,Santo Antônio do Leverger,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2019,0
-5107800,Santo Antônio do Leverger,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2020,26.41
-5107800,Santo Antônio do Leverger,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2021,22.22
-5107800,Santo Antônio do Leverger,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2022,81.73
-5107800,Santo Antônio do Leverger,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2023,27.15
-5107800,Santo Antônio do Leverger,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2024,82.29
-5107800,Santo Antônio do Leverger,D2,leitos_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2025,143.89
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2000,0
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2001,0
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2002,0
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2008,0
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2011,4
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2012,8
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2014,1
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2015,0
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2017,0
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2018,7
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2019,11
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2020,8
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2021,7
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2022,0
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2023,0
-5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações,países,2024,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2002,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2003,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2004,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2005,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2006,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2007,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2008,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2009,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2010,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2011,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2012,0
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2013,1125911
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2014,17853873
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2015,15783753
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2016,6524237
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2017,4687149
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2018,2581474
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2019,4790416
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2020,4548019
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2021,4035318
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2022,5398907
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2023,15501497
-5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de 2024,2024,15589000
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2002,537810
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2003,704108
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2004,787812
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2005,1139043
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2006,688310
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2007,769309
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2008,791060
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2009,940933
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2010,1243940
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2011,1628784
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2012,1212081
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2013,2341003
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2014,18936508
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2015,17011308
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2016,7497563
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2017,5286769
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2018,3048040
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2019,5104607
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2020,24025761
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2021,46818204
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2022,46752860
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2023,30557729
-5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de 2024,2024,15913000
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2000,0
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2001,0
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2002,0
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2008,0
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2011,2608710
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2012,1860292
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2014,44562
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2015,0
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2017,0
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2018,3976948
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2019,6506911
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2020,3969401
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2021,1010677
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2022,0
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2023,0
-5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações,US$ correntes (FOB),2024,0
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2013,1454
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2014,2063
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2015,2166
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2016,2236
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2017,1866
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2018,1070
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2019,1033
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2020,1154
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2021,1018
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2022,1176
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2023,1267
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2024,1127
+5107800,Santo Antônio do Leverger,D2,leite_mil_l,Produção de leite,mil litros,2025,1127
+5107800,Santo Antônio do Leverger,D2,leitos_hospedagem,Leitos em meios de hospedagem,leitos,2026,365
+5107800,Santo Antônio do Leverger,D2,leitos_hospedagem_por_1000_hab,Leitos de hospedagem por mil habitantes,por 1.000 hab.,2026,21.62
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2013,200
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2014,1390
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2015,1400
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2016,866
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2017,585
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2018,477
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2019,1260
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2020,1250
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2021,1200
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2022,2850
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2023,2750
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2024,7950
+5107800,Santo Antônio do Leverger,D2,mel_kg,Produção de mel de abelha,kg,2025,4500
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2000,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2001,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2002,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2003,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2004,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2005,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2006,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2007,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2008,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2009,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2010,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2011,4
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2012,8
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2013,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2014,1
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2015,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2016,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2017,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2018,7
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2019,11
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2020,8
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2021,7
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2022,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2023,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2024,0
+5107800,Santo Antônio do Leverger,D2,n_destinos_exp,Países de destino das exportações de empresas sediadas no município,países,2025,0
+5107800,Santo Antônio do Leverger,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2022,9.18
+5107800,Santo Antônio do Leverger,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2023,9.25
+5107800,Santo Antônio do Leverger,D2,ocupados_turismo,Pessoal ocupado em alojamento e alimentação,por 1.000 hab.,2024,8.81
+5107800,Santo Antônio do Leverger,D2,organicos,Produtores orgânicos cadastrados,produtores,2026,7
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2013,110100
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2014,1185395
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2015,1240100
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2016,397695
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2017,401055
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2018,204250
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2019,297680
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2020,297400
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2021,268045
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2022,384500
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2023,1148946
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2024,1148825
+5107800,Santo Antônio do Leverger,D2,peixes_kg,Produção de peixes de cultivo,kg,2025,340880
+5107800,Santo Antônio do Leverger,D2,pescadores_1000,Pescadores com registro,por 1.000 hab.,2025,36.701
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2013,1125911
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2014,17853873
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2015,15783753
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2016,6524237
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2017,4687149
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2018,2581474
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2019,4790416
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2020,4548019
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2021,4035318
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2022,5398907
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2023,15501497
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2024,15589000
+5107800,Santo Antônio do Leverger,D2,valor_aquicultura_brl2024,Valor da aquicultura,R$ de dezembro de 2024 (INPC),2025,4643023
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2013,2341003
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2014,18936508
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2015,17011308
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2016,7497563
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2017,5286769
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2018,3048040
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2019,5104607
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2020,24025761
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2021,46818204
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2022,46752860
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2023,30557729
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2024,15913000
+5107800,Santo Antônio do Leverger,D2,valor_bioeconomia_brl2024,Valor da bioeconomia,R$ de dezembro de 2024 (INPC),2025,4938506
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2000,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2001,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2002,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2003,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2004,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2005,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2006,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2007,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2008,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2009,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2010,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2011,2608710
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2012,1860292
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2013,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2014,44562
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2015,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2016,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2017,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2018,3976948
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2019,6506911
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2020,3969401
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2021,1010677
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2022,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2023,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2024,0
+5107800,Santo Antônio do Leverger,D2,valor_exp_fob_usd,Exportações de empresas sediadas no município,US$ correntes (FOB),2025,0
 5107800,Santo Antônio do Leverger,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2017,10638
-5107800,Santo Antônio do Leverger,D2,visitas_nacionais_est,Visitas domésticas estimadas (Mapa do Turismo),visitas,2019,10638
+5107800,Santo Antônio do Leverger,D3,analfabetismo,Analfabetismo,% das pessoas de 15 anos ou mais,2022,10.09
+5107800,Santo Antônio do Leverger,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2023,39.32
+5107800,Santo Antônio do Leverger,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2024,31.6
+5107800,Santo Antônio do Leverger,D3,cad_pobreza,População inscrita em situação de pobreza,% da população,2025,29.38
 5107800,Santo Antônio do Leverger,D3,cagr_pop_2010_2025,Crescimento populacional 2010–2025,% ao ano,2025,-0.61
+5107800,Santo Antônio do Leverger,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2022,100
+5107800,Santo Antônio do Leverger,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2023,100
+5107800,Santo Antônio do Leverger,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2024,100
+5107800,Santo Antônio do Leverger,D3,cobertura_aps,Cobertura potencial da atenção primária,% da população,2025,100
+5107800,Santo Antônio do Leverger,D3,creche_0a3,Crianças de 0 a 3 anos na escola ou creche,%,2022,26.32
+5107800,Santo Antônio do Leverger,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2018,75.58
+5107800,Santo Antônio do Leverger,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2019,83.24
+5107800,Santo Antônio do Leverger,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2020,96.96
+5107800,Santo Antônio do Leverger,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2021,133.12
+5107800,Santo Antônio do Leverger,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2022,189.1
+5107800,Santo Antônio do Leverger,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2023,343.14
+5107800,Santo Antônio do Leverger,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2024,454.13
+5107800,Santo Antônio do Leverger,D3,dengue_media5,"Dengue, média de cinco anos",casos por 100 mil hab.,2025,651.79
+5107800,Santo Antônio do Leverger,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2010,47.94
+5107800,Santo Antônio do Leverger,D3,envelhecimento,Índice de envelhecimento,idosos por 100 crianças,2022,73.58
+5107800,Santo Antônio do Leverger,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2019,21.21
+5107800,Santo Antônio do Leverger,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2020,21.21
+5107800,Santo Antônio do Leverger,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2021,24.24
+5107800,Santo Antônio do Leverger,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2022,23.53
+5107800,Santo Antônio do Leverger,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2023,20.59
+5107800,Santo Antônio do Leverger,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2024,21.21
+5107800,Santo Antônio do Leverger,D3,escolas_quadra,Escolas públicas com quadra de esportes,% das escolas,2025,27.27
 5107800,Santo Antônio do Leverger,D3,gini,Índice de Gini,índice 0–1,1991,0.49
 5107800,Santo Antônio do Leverger,D3,gini,Índice de Gini,índice 0–1,2000,0.62
 5107800,Santo Antônio do Leverger,D3,gini,Índice de Gini,índice 0–1,2010,0.49
+5107800,Santo Antônio do Leverger,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2019,377.04
+5107800,Santo Antônio do Leverger,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2022,208.36
+5107800,Santo Antônio do Leverger,D3,hanseniase_media3,"Hanseníase, média de três anos",casos novos por 100 mil hab.,2025,286.42
+5107800,Santo Antônio do Leverger,D3,icsap,Internações por condições sensíveis à atenção primária,% das internações,2025,12.72
 5107800,Santo Antônio do Leverger,D3,ideb_finais,IDEB — anos finais,índice 0–10,2005,2.7
 5107800,Santo Antônio do Leverger,D3,ideb_finais,IDEB — anos finais,índice 0–10,2007,3
 5107800,Santo Antônio do Leverger,D3,ideb_finais,IDEB — anos finais,índice 0–10,2009,3.8
@@ -636,6 +766,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D3,ideb_finais,IDEB — anos finais,índice 0–10,2019,4
 5107800,Santo Antônio do Leverger,D3,ideb_finais,IDEB — anos finais,índice 0–10,2021,4.3
 5107800,Santo Antônio do Leverger,D3,ideb_finais,IDEB — anos finais,índice 0–10,2023,4.5
+5107800,Santo Antônio do Leverger,D3,ideb_finais,IDEB — anos finais,índice 0–10,2025,4.3
 5107800,Santo Antônio do Leverger,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2005,3.2
 5107800,Santo Antônio do Leverger,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2007,3.4
 5107800,Santo Antônio do Leverger,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2009,3.7
@@ -646,15 +777,58 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2019,5.3
 5107800,Santo Antônio do Leverger,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2021,4.6
 5107800,Santo Antônio do Leverger,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2023,5.3
-5107800,Santo Antônio do Leverger,D3,idhm,IDHM,índice 0–1,1970,0.328
-5107800,Santo Antônio do Leverger,D3,idhm,IDHM,índice 0–1,1980,0.543
-5107800,Santo Antônio do Leverger,D3,idhm,IDHM,índice 0–1,1991,0.52
+5107800,Santo Antônio do Leverger,D3,ideb_iniciais,IDEB — anos iniciais,índice 0–10,2025,5.4
+5107800,Santo Antônio do Leverger,D3,idhm,IDHM,índice 0–1,1991,0.363
 5107800,Santo Antônio do Leverger,D3,idhm,IDHM,índice 0–1,2000,0.534
 5107800,Santo Antônio do Leverger,D3,idhm,IDHM,índice 0–1,2010,0.656
 5107800,Santo Antônio do Leverger,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2010,1.35
 5107800,Santo Antônio do Leverger,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2015,1.09
 5107800,Santo Antônio do Leverger,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2020,1.24
 5107800,Santo Antônio do Leverger,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2023,1.38
+5107800,Santo Antônio do Leverger,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2024,0.95
+5107800,Santo Antônio do Leverger,D3,leitos_sus_per_1000,Leitos SUS por mil habitantes,por 1.000 hab.,2025,0.95
+5107800,Santo Antônio do Leverger,D3,leitos_uti,Leitos de UTI,leitos,2015,0
+5107800,Santo Antônio do Leverger,D3,leitos_uti,Leitos de UTI,leitos,2020,0
+5107800,Santo Antônio do Leverger,D3,leitos_uti,Leitos de UTI,leitos,2023,0
+5107800,Santo Antônio do Leverger,D3,leitos_uti,Leitos de UTI,leitos,2024,0
+5107800,Santo Antônio do Leverger,D3,leitos_uti,Leitos de UTI,leitos,2025,0
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2000,28.24
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2001,28.09
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2002,28.98
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2003,28.65
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2004,23.11
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2005,29.05
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2006,26.37
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2007,25.38
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2008,26.6
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2009,24.32
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2010,20.89
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2011,24.26
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2012,22.07
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2013,24.75
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2014,20.35
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2015,21.19
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2016,20
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2017,17.48
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2018,18.85
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2019,19.11
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2020,16.22
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2021,14.59
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2022,16.81
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2023,15.62
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2024,15.38
+5107800,Santo Antônio do Leverger,D3,maes_menos20,Nascidos de mães com menos de 20 anos,% dos nascidos vivos,2025,16.67
+5107800,Santo Antônio do Leverger,D3,medicos_mil,Médicos,por 1.000 hab.,2015,0.57
+5107800,Santo Antônio do Leverger,D3,medicos_mil,Médicos,por 1.000 hab.,2020,0.41
+5107800,Santo Antônio do Leverger,D3,medicos_mil,Médicos,por 1.000 hab.,2023,0.46
+5107800,Santo Antônio do Leverger,D3,medicos_mil,Médicos,por 1.000 hab.,2024,1.01
+5107800,Santo Antônio do Leverger,D3,medicos_mil,Médicos,por 1.000 hab.,2025,1.25
+5107800,Santo Antônio do Leverger,D3,moradias_mcmv,"Moradias subsidiadas do Minha Casa, Minha Vida",por 1.000 domicílios,2026,39.03
+5107800,Santo Antônio do Leverger,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2019,302
+5107800,Santo Antônio do Leverger,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2022,316
+5107800,Santo Antônio do Leverger,D3,mort_cronicas,Mortalidade por doenças crônicas de 30 a 69 anos,por 100 mil hab. da faixa,2025,353.7
+5107800,Santo Antônio do Leverger,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2022,12.1
+5107800,Santo Antônio do Leverger,D3,obitos_agressao_media3,"Óbitos por agressão, média de três anos",por 100 mil hab.,2025,14.3
 5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2013,10.34
 5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2014,10.78
 5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2015,9.81
@@ -663,35 +837,38 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2018,9.03
 5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2019,8.15
 5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2020,8.24
-5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,9.22
-5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,12.99
-5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,13.97
-5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,13.35
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,12.6479
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,13.8462
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,11.2328
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,15.9639
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,19.0588
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,14.7132
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,17.8234
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,18.6102
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,14.8664
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,20.65
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,14.0331
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,12.9929
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,17.7119
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,11.4224
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,14.0435
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,10.9612
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,11.9424
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,12.4627
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,11.7509
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,13.6882
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,10.9525
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,14.0825
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,18.5454
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,13.1651
-5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,13.9233
+5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2021,9.23
+5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2022,13.71
+5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2023,14.92
+5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2024,13.9
+5107800,Santo Antônio do Leverger,D3,perc_pop_bf,Famílias no Bolsa Família por 100 habitantes,famílias por 100 hab.,2025,11.72
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1998,13.0273
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,1999,12.732
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2000,12.2625
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2001,15.1756
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2002,15.9694
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2003,14.4694
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2004,16.4922
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2005,17.2682
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2006,14.1879
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2007,18.7742
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2008,12.1325
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2009,11.4903
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2010,16.8546
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2011,12.0263
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2012,13.9261
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2013,11.9763
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2014,14.24
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2015,14.1814
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2016,14.7538
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2017,13.4765
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2018,12.7493
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2019,15.495
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2020,18.7982
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2021,13.6817
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2022,14.5763
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2023,15.884
+5107800,Santo Antônio do Leverger,D3,pm25_media,"Material particulado fino (PM2,5), média do ano",µg/m³,2024,21.6283
 5107800,Santo Antônio do Leverger,D3,populacao,População,habitantes,2000,15435
 5107800,Santo Antônio do Leverger,D3,populacao,População,habitantes,2001,15436
 5107800,Santo Antônio do Leverger,D3,populacao,População,habitantes,2002,15445
@@ -718,6 +895,9 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D3,populacao,População,habitantes,2023,15246
 5107800,Santo Antônio do Leverger,D3,populacao,População,habitantes,2024,16795
 5107800,Santo Antônio do Leverger,D3,populacao,População,habitantes,2025,16839
+5107800,Santo Antônio do Leverger,D3,renda_ate_meio_sm,População com renda de até meio salário mínimo por pessoa,% dos moradores,2022,35.74
+5107800,Santo Antônio do Leverger,D3,renda_dpc,Rendimento domiciliar por pessoa,R$ de dezembro de 2024 por mês,2022,1320.11
+5107800,Santo Antônio do Leverger,D3,superior_completo,Ensino superior completo,% das pessoas de 25 anos ou mais,2022,8.96
 5107800,Santo Antônio do Leverger,D3,taxa_desocupacao_pct,Taxa de desocupação (Censo 2022),% da força de trabalho,2022,2.5
 5107800,Santo Antônio do Leverger,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2018,60.9
 5107800,Santo Antônio do Leverger,D3,taxa_homicidios_100k,Homicídios por 100 mil habitantes,por 100 mil hab.,2019,18
@@ -746,46 +926,64 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2019,60.1
 5107800,Santo Antônio do Leverger,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2020,76.5
 5107800,Santo Antônio do Leverger,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2021,29.1
-5107800,Santo Antônio do Leverger,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,85.3
+5107800,Santo Antônio do Leverger,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2022,91.8
+5107800,Santo Antônio do Leverger,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2023,91.8
+5107800,Santo Antônio do Leverger,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2024,65.5
+5107800,Santo Antônio do Leverger,D3,taxa_mort_ext_100k,Óbitos por causas externas,por 100 mil hab.,2025,53.4
 5107800,Santo Antônio do Leverger,D3,taxa_participacao_pct,Taxa de participação na força de trabalho (Censo 2022),%,2022,45.8
-5107800,Santo Antônio do Leverger,D3,taxa_pobreza_pct,População em situação de pobreza,%,1991,78.8
-5107800,Santo Antônio do Leverger,D3,taxa_pobreza_pct,População em situação de pobreza,%,2000,65.12
-5107800,Santo Antônio do Leverger,D3,taxa_pobreza_pct,População em situação de pobreza,%,2010,42.34
+5107800,Santo Antônio do Leverger,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,1991,78.8
+5107800,Santo Antônio do Leverger,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2000,65.12
+5107800,Santo Antônio do Leverger,D3,taxa_pobreza_pct,População vulnerável à pobreza,%,2010,42.34
 5107800,Santo Antônio do Leverger,D3,taxa_urbanizacao,Taxa de urbanização,%,2022,59.12
+5107800,Santo Antônio do Leverger,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2019,7.89
+5107800,Santo Antônio do Leverger,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2020,7.88
+5107800,Santo Antônio do Leverger,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2021,0
+5107800,Santo Antônio do Leverger,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2022,1.57
+5107800,Santo Antônio do Leverger,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2023,18.82
+5107800,Santo Antônio do Leverger,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2024,12.3
+5107800,Santo Antônio do Leverger,D3,tempo_integral,"Ensino fundamental em tempo integral, rede pública",% das matrículas,2025,12.45
 5107800,Santo Antônio do Leverger,D3,tempo_saude_min,Tempo de viagem até unidade de saúde,minutos,2019,38.496
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2002,28.1
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2003,27.6
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2004,25.5
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2005,28.8
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2006,28.3
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2007,21.3
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2008,16.6
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2009,14.5
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2010,18.5
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2011,19.1
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2012,17.8
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2013,16.9
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2014,12.4
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2015,13.5
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2016,13.1
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2017,12.8
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2018,15.5
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2019,12.6
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2020,15.9
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2021,10.3
-5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (média de 3 anos),por 1.000 nascidos vivos,2022,8.7
-5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,313.07
-5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,313.94
-5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,262.28
-5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,227.16
-5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,212.68
-5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,226.93
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2002,28.1
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2003,27.5
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2004,25.3
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2005,28.7
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2006,28.3
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2007,21.3
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2008,16.6
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2009,14.5
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2010,20
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2011,20.5
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2012,19.3
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2013,18.5
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2014,17
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2015,17.9
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2016,16
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2017,12.8
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2018,16.9
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2019,15.4
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2020,18.8
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2021,11.8
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2022,10.2
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2023,13.9
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2024,20.1
+5107800,Santo Antônio do Leverger,D3,tmi_suavizado,Mortalidade infantil (3 anos somados),por 1.000 nascidos vivos,2025,21.7
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2013,540.1
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2014,541.95
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2015,480.82
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2016,473.77
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2017,474.06
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2018,512.24
 5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2019,485.4
 5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2020,469.46
-5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,476.31
-5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,802.95
-5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1429.26
-5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1431.61
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2021,474.09
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2022,1150.54
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2023,1576.04
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2024,1503.39
+5107800,Santo Antônio do Leverger,D3,transf_pc_real,Transferências BF + BPC por habitante,R$ de 2024 por habitante,2025,1326.49
+5107800,Santo Antônio do Leverger,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2019,38.87
+5107800,Santo Antônio do Leverger,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2022,46.53
+5107800,Santo Antônio do Leverger,D3,tuberculose_media3,"Tuberculose, média de três anos",casos novos por 100 mil hab.,2025,32.73
+5107800,Santo Antônio do Leverger,D4,agrotoxicos,Estabelecimentos que usaram agrotóxico,% dos estabelecimentos,2017,23.01
 5107800,Santo Antônio do Leverger,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1985,0.7557
 5107800,Santo Antônio do Leverger,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1986,0.6577
 5107800,Santo Antônio do Leverger,D4,agua_antropica_km2,Superfície de água em reservatórios e aquicultura,km²,1987,1.0358
@@ -950,6 +1148,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D4,area_queimada_pct,Área queimada no ano (% do território),%,2023,1.1886
 5107800,Santo Antônio do Leverger,D4,area_queimada_pct,Área queimada no ano (% do território),%,2024,3.9157
 5107800,Santo Antônio do Leverger,D4,area_queimada_pct,Área queimada no ano (% do território),%,2025,1.0176
+5107800,Santo Antônio do Leverger,D4,barragens,Barragens cadastradas,barragens,2026,3
 5107800,Santo Antônio do Leverger,D4,chuva_anual_mm,Chuva no ano,mm,1981,1442.0728
 5107800,Santo Antônio do Leverger,D4,chuva_anual_mm,Chuva no ano,mm,1982,1629.9598
 5107800,Santo Antônio do Leverger,D4,chuva_anual_mm,Chuva no ano,mm,1983,1469.9204
@@ -1040,6 +1239,7 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2023,-26.8986
 5107800,Santo Antônio do Leverger,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2024,-22.7308
 5107800,Santo Antônio do Leverger,D4,chuva_desvio_pct,Desvio da chuva em relação à média de 1991–2020,%,2025,-3.8354
+5107800,Santo Antônio do Leverger,D4,demanda_agua,Demanda de água,m³/s,2020,0.423887
 5107800,Santo Antônio do Leverger,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2003,36.19
 5107800,Santo Antônio do Leverger,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2004,59.01
 5107800,Santo Antônio do Leverger,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2005,43.73
@@ -1062,29 +1262,85 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2022,7
 5107800,Santo Antônio do Leverger,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2023,33.75
 5107800,Santo Antônio do Leverger,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2024,96.37
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2001,138.4
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2002,138.4
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2003,133.8
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2004,133.8
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2005,76
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2006,76
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2007,48.3
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2008,48.3
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2009,54.6000000000001
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2010,54.6000000000001
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2011,31.3
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2012,42.7000000000001
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2013,50.5999999999997
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2014,42.7000000000003
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2015,70.6000000000001
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2016,75.3999999999996
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2017,42.5
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2018,46.2000000000001
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2019,32.0999999999999
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2020,29.2000000000003
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2021,18.8
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2022,33.0999999999999
-5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano,km²,2023,57.1000000000001
+5107800,Santo Antônio do Leverger,D4,densidade_focos_por_1000km2,Densidade de focos de calor,focos por 1.000 km²,2025,11.99
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2000,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2001,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2002,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2003,1
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2004,1
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2005,1
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2006,1
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2007,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2008,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2009,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2010,1
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2011,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2012,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2013,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2014,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2015,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2016,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2017,1
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2018,1
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2019,1
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2020,5
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2021,1
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2022,0
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2023,2
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2024,1
+5107800,Santo Antônio do Leverger,D4,desastres,Registros de desastre,registros,2025,0
+5107800,Santo Antônio do Leverger,D4,embargos_ibama,Área embargada pelo Ibama,ha,2026,3176.38
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2000,3215906.7
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2001,2809988.8
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2002,3233651.2
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2003,2688338.8
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2004,2315526.9
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2005,2026000.4
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2006,1755588.8
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2007,1552221.7
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2008,1755075
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2009,1968635.9
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2010,1483649.3
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2011,1695822
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2012,1564416.2
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2013,1835442
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2014,1816567.4
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2015,1874343.1
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2016,1956340.4
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2017,1722654.1
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2018,1749677.7
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2019,1642358.2
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2020,1629184.2
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2021,1760534.2
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2022,2090667.1
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2023,2018121.1
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2024,1821078.9
+5107800,Santo Antônio do Leverger,D4,emissoes,Emissões brutas de gases de efeito estufa,t CO₂e,2025,1579169.7
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2001,138.4
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2002,138.4
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2003,133.8
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2004,133.8
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2005,76
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2006,76
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2007,48.3
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2008,48.3
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2009,54.6000000000001
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2010,54.6000000000001
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2011,31.3
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2012,42.7000000000001
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2013,50.5999999999997
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2014,42.7000000000003
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2015,70.6000000000001
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2016,75.3999999999996
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2017,42.5
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2018,46.2000000000001
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2019,32.0999999999999
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2020,29.2000000000003
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2021,18.8
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2022,33.0999999999999
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2023,57.1000000000001
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2024,38.46
+5107800,Santo Antônio do Leverger,D4,incremento_desmat_km2,Desmatamento no ano PRODES (agosto a julho),km²,2025,11.57
 5107800,Santo Antônio do Leverger,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2000,23.56
 5107800,Santo Antônio do Leverger,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2001,25.03
 5107800,Santo Antônio do Leverger,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2002,26.49
@@ -1109,32 +1365,63 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2021,38.25
 5107800,Santo Antônio do Leverger,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2022,38.6
 5107800,Santo Antônio do Leverger,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2023,39.21
-5107800,Santo Antônio do Leverger,D4,perc_imoveis_conformes,Imóveis do CAR declarados conformes,%,2024,1
-5107800,Santo Antônio do Leverger,D4,perc_territorio_protegido,Território em UC ou TI,%,2019,3.66
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2000,75.8
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2001,74.33
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2002,72.86
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2003,71.44
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2004,70.02
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2005,69.22
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2006,68.41
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2007,67.9
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2008,67.38
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2009,66.8
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2010,66.23
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2011,65.89
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2012,65.44
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2013,64.9
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2014,64.45
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2015,63.7
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2016,62.9
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2017,62.45
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2018,61.96
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2019,61.62
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2020,61.31
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2021,61.11
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2022,60.76
-5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação natural remanescente,%,2023,60.15
+5107800,Santo Antônio do Leverger,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2024,39.61
+5107800,Santo Antônio do Leverger,D4,perc_desmatado_acum,Território desmatado (acumulado),%,2025,39.74
+5107800,Santo Antônio do Leverger,D4,perc_imoveis_analisados,Imóveis do CAR com análise registrada,%,2026,13.6
+5107800,Santo Antônio do Leverger,D4,perc_imoveis_conformes,Imóveis do CAR analisados e em conformidade,%,2026,0.9
+5107800,Santo Antônio do Leverger,D4,perc_territorio_protegido,Território em UC ou TI,%,2026,3.75
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2000,75.8
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2001,74.33
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2002,72.86
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2003,71.44
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2004,70.02
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2005,69.22
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2006,68.41
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2007,67.9
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2008,67.38
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2009,66.8
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2010,66.23
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2011,65.89
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2012,65.44
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2013,64.9
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2014,64.45
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2015,63.7
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2016,62.9
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2017,62.45
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2018,61.96
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2019,61.62
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2020,61.31
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2021,61.11
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2022,60.76
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2023,60.15
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2024,59.74
+5107800,Santo Antônio do Leverger,D4,perc_veg_natural_remanescente,Vegetação nativa remanescente (PRODES),%,2025,59.62
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2000,70.37
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2001,33.99
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2002,34.76
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2003,34.85
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2004,34.85
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2005,34.16
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2006,33.39
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2007,33.56
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2008,33.39
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2009,33.39
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2010,32.96
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2011,32.1
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2012,31.32
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2013,30.55
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2014,26.16
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2015,20.05
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2016,0
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2017,12.56
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2018,12.56
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2019,3.36
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2020,28.71
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2021,100.21
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2022,100.72
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2023,101.06
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2024,105.3
+5107800,Santo Antônio do Leverger,D4,pivo_ha,Área irrigada por pivô central,ha,2025,171.53
 5107800,Santo Antônio do Leverger,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1985,9.8223
 5107800,Santo Antônio do Leverger,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1986,5.1949
 5107800,Santo Antônio do Leverger,D4,queimada_nativa_pct,Vegetação nativa queimada no ano (% do território),%,1987,5.9108
@@ -1259,61 +1546,113 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D4,superficie_agua_pct,Superfície de água (% do território),%,2023,0.8195
 5107800,Santo Antônio do Leverger,D4,superficie_agua_pct,Superfície de água (% do território),%,2024,0.7624
 5107800,Santo Antônio do Leverger,D4,superficie_agua_pct,Superfície de água (% do território),%,2025,1.0961
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2000,23.09
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2001,23.85
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2002,24.92
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2003,25.99
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2004,26.57
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2005,27.93
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2006,29.01
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2007,29.39
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2008,29.18
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2009,29.26
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2010,29.07
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2011,30.14
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2012,30.47
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2013,30.83
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2014,31.04
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2015,31.12
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2016,31.13
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2017,31.07
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2018,31.65
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2019,31.76
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2020,32.72
-5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2021,34.23
-5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2021,2
-5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2022,2
-5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2023,2
-5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2024,2
-5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2025,2
-5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2026,1
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2000,22.34
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2001,23.73
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2002,25.37
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2003,26.8
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2004,27.94
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2005,28.82
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2006,29.38
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2007,29.72
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2008,30.09
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2009,30.88
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2010,31.05
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2011,31.51
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2012,31.83
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2013,32.15
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2014,32.35
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2015,32.72
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2016,32.94
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2017,33.16
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2018,33.25
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2019,33.37
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2020,33.82
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2021,33.87
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2022,34.6
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2023,35.22
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2024,35.39
+5107800,Santo Antônio do Leverger,D4,taxa_antropizacao,Taxa de antropização,%,2025,36.14
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2000,0
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2001,0
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2002,0
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2003,0
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2004,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2005,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2006,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2007,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2008,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2009,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2010,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2011,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2012,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2013,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2014,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2015,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2016,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2017,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2018,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2019,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2020,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2021,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2022,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2023,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2024,1
+5107800,Santo Antônio do Leverger,D5,agencias_bancarias,Agências bancárias,agências,2025,1
+5107800,Santo Antônio do Leverger,D5,agua_rede_censo,Domicílios abastecidos pela rede geral de água,% dos domicílios,2022,51.03
+5107800,Santo Antônio do Leverger,D5,banda_larga,Banda larga fixa,acessos por 100 hab.,2025,9.2820238732
 5107800,Santo Antônio do Leverger,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2021,47.88
-5107800,Santo Antônio do Leverger,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,49.1
-5107800,Santo Antônio do Leverger,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,48.33
+5107800,Santo Antônio do Leverger,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2022,50.4
+5107800,Santo Antônio do Leverger,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2023,49.93
 5107800,Santo Antônio do Leverger,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2024,52.29
+5107800,Santo Antônio do Leverger,D5,cobertura_4g5g_pct,População coberta por 4G ou 5G,%,2025,69.83
+5107800,Santo Antônio do Leverger,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2024,3.8572191984
+5107800,Santo Antônio do Leverger,D5,cobertura_5g,Moradores com cobertura 5G,% dos moradores,2025,0.1575036075
 5107800,Santo Antônio do Leverger,D5,cobertura_area_agricultavel,Área agricultável coberta por sinal móvel,%,2024,5.22
 5107800,Santo Antônio do Leverger,D5,consumo_per_capita_kwh,Consumo de energia por habitante,kWh por hab./ano,2023,2191.7
+5107800,Santo Antônio do Leverger,D5,esgoto_rede_censo,Domicílios ligados à rede de esgoto,% dos domicílios,2022,2.71
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2013,16.6977515283
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2014,18.5969521808
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2015,19.6448044867
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2016,22.2753766634
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2017,23.5537190083
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2018,28.497535447
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2019,30.3824873707
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2020,31.3606682746
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2021,32.9299511287
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2022,38.7970615243
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2023,40.7975862521
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2024,39.3867222388
+5107800,Santo Antônio do Leverger,D5,frota_100hab,Frota de veículos,por 100 hab.,2025,42.1996555615
+5107800,Santo Antônio do Leverger,D5,geracao_distribuida,Geração distribuída de energia,W por hab.,2026,1165.7072621727
 5107800,Santo Antônio do Leverger,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2021,51.07
 5107800,Santo Antônio do Leverger,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2022,56.6
 5107800,Santo Antônio do Leverger,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2023,57.57
 5107800,Santo Antônio do Leverger,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2024,42.73
+5107800,Santo Antônio do Leverger,D5,ibc,Índice Brasileiro de Conectividade (IBC),índice 0–100,2025,53.31
 5107800,Santo Antônio do Leverger,D5,idx_atend_agua_total,População atendida com água,%,2005,72.8
 5107800,Santo Antônio do Leverger,D5,idx_atend_agua_total,População atendida com água,%,2006,72.7
 5107800,Santo Antônio do Leverger,D5,idx_atend_agua_total,População atendida com água,%,2012,59.1
 5107800,Santo Antônio do Leverger,D5,idx_atend_agua_total,População atendida com água,%,2020,67.7
 5107800,Santo Antônio do Leverger,D5,idx_atend_agua_total,População atendida com água,%,2021,67.6
 5107800,Santo Antônio do Leverger,D5,idx_atend_agua_total,População atendida com água,%,2022,90.1
-5107800,Santo Antônio do Leverger,D5,idx_coleta_esgoto,Esgoto coletado,%,2005,7.5
-5107800,Santo Antônio do Leverger,D5,idx_coleta_esgoto,Esgoto coletado,%,2006,7.5
-5107800,Santo Antônio do Leverger,D5,idx_coleta_esgoto,Esgoto coletado,%,2012,3.2
+5107800,Santo Antônio do Leverger,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2005,7.5
+5107800,Santo Antônio do Leverger,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2006,7.5
+5107800,Santo Antônio do Leverger,D5,idx_coleta_esgoto,Índice de coleta de esgoto,% da água consumida,2012,3.2
 5107800,Santo Antônio do Leverger,D5,idx_perda_distrib,Perdas na distribuição de água,%,2005,0
 5107800,Santo Antônio do Leverger,D5,idx_perda_distrib,Perdas na distribuição de água,%,2006,0
 5107800,Santo Antônio do Leverger,D5,idx_perda_distrib,Perdas na distribuição de água,%,2012,27.8
 5107800,Santo Antônio do Leverger,D5,idx_perda_distrib,Perdas na distribuição de água,%,2020,29.8
 5107800,Santo Antônio do Leverger,D5,idx_perda_distrib,Perdas na distribuição de água,%,2021,40.5
 5107800,Santo Antônio do Leverger,D5,idx_perda_distrib,Perdas na distribuição de água,%,2022,40.4
-5107800,Santo Antônio do Leverger,D5,perc_domic_com_energia,Domicílios com energia elétrica,%,2026,98.58
-5107800,Santo Antônio do Leverger,D5,perc_pavimentado,Malha viária pavimentada,%,,98.1
+5107800,Santo Antônio do Leverger,D5,internet_domicilio,Domicílios com internet,% dos domicílios,2022,81.93
+5107800,Santo Antônio do Leverger,D5,internet_rural,Estabelecimentos agropecuários com internet,% dos estabelecimentos,2017,25.7346767422
+5107800,Santo Antônio do Leverger,D5,lixo_coletado_censo,Domicílios com coleta de lixo,% dos domicílios,2022,68.35
+5107800,Santo Antônio do Leverger,D5,perc_pavimentado,Malha principal mapeada: trecho pavimentado,%,,96.9
+5107800,Santo Antônio do Leverger,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2024,0
+5107800,Santo Antônio do Leverger,D5,residuos_inadequados,Resíduos com destino final inadequado,% da massa,2025,0
+5107800,Santo Antônio do Leverger,D5,rodovias_km_sinfra,Extensão das rodovias estaduais e federais,km,2026,483.5
+5107800,Santo Antônio do Leverger,D5,rodovias_pav_sinfra,Rodovias estaduais e federais pavimentadas,% da extensão,2026,52.43
+5107800,Santo Antônio do Leverger,D5,via_pavimentada,Domicílios em via pavimentada,% dos domicílios em setores urbanos,2022,56.29
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1989,3.26
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1990,2.88
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1991,4.81
@@ -1323,11 +1662,11 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1995,8.57
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1996,6.74
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1997,12.27
-5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,11.22
-5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,17.89
-5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,15.39
-5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,16.69
-5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,17.78
+5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1998,11.79
+5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,1999,18.94
+5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2000,16.25
+5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2001,18.42
+5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2002,18.61
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2003,9.95
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2004,6.39
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2005,9.91
@@ -1335,12 +1674,12 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2007,10.18
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2009,15.14
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2013,10.86
-5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2017,0
-5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2018,7.94
-5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2019,13.72
+5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2019,14.05
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2020,10.09
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2021,10.97
 5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2022,9.96
+5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2023,13.82
+5107800,Santo Antônio do Leverger,D6,autonomia_fiscal_pct,Autonomia fiscal,% da receita corrente,2024,9.99
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1989,26.61
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1990,55.1
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,1991,65.29
@@ -1362,25 +1701,34 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2007,31.07
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2009,25.17
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2013,33.25
-5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2017,100
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2018,28.7
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2019,26.72
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2020,21.68
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2021,24.45
 5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2022,27.35
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,100.04
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,96.68
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,93.44
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,106.22
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,104.84
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,203.68
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,195.48
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,194.95
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,94.58
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,86.35
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,80.67
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,83.01
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,82.49
+5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2023,25.3
+5107800,Santo Antônio do Leverger,D6,dep_fpm_pct,Dependência do FPM,% da receita corrente,2024,26.92
+5107800,Santo Antônio do Leverger,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2013,16.58
+5107800,Santo Antônio do Leverger,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2018,19.39
+5107800,Santo Antônio do Leverger,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2019,19.1
+5107800,Santo Antônio do Leverger,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2020,18.49
+5107800,Santo Antônio do Leverger,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2021,22.37
+5107800,Santo Antônio do Leverger,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2022,22.84
+5107800,Santo Antônio do Leverger,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2023,18.89
+5107800,Santo Antônio do Leverger,D6,dep_icms_pct,Dependência do ICMS,% da receita corrente,2024,16.85
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1989,63.32
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1990,90.14
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1991,90.77
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1992,92.99
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1993,87.38
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1994,89.66
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1995,88.95
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1996,84.19
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1997,76.55
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1998,85.78
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,1999,78.86
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2000,82.15
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2001,78.49
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2002,78.97
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2003,83.98
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2004,91.53
@@ -1389,44 +1737,101 @@ id_municipio,municipio,dimensao,indicador,rotulo,unidade,ano,valor
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2007,84.58
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2009,62.36
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2013,82.5
-5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2017,100
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2018,88.16
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2019,84
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2020,88.97
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2021,85.23
 5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2022,84.12
-5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2013,2640
-5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2017,3426.27
-5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2018,3752.88
-5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2019,3953.33
-5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2020,3768.95
-5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2021,4036.25
-5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de 2024 por habitante,2022,5247.72
-5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,23.66
-5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2017,0
-5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2018,0
-5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2019,0
-5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2020,0
-5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,22.86
-5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,33.34
-5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,35.75
-5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2017,0
-5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2018,0
-5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2019,0
-5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2020,0
-5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,40.64
-5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,32.81
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2002,2037.25
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2003,2116.18
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2004,2068.05
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2005,2292.63
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2006,2434.36
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2007,2084.09
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2009,3286.64
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2013,3001.37
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2017,3375.86
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2018,4186.5
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2019,4581.31
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2020,4965.8
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2021,5269.29
-5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de 2024 por habitante,2022,5491.89
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2023,80.93
+5107800,Santo Antônio do Leverger,D6,dep_transferencias_pct,Dependência de transferências,% da receita corrente,2024,86.6
+5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,2640
+5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,3752.88
+5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,3953.33
+5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,3768.95
+5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,4036.25
+5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,5247.72
+5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,6487.07
+5107800,Santo Antônio do Leverger,D6,despesa_pc_real,Despesa por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,5936.54
+5107800,Santo Antônio do Leverger,D6,divida_rcl,Dívida consolidada líquida,% da receita corrente líquida,2025,-1.99
+5107800,Santo Antônio do Leverger,D6,emendas_especiais_pc,Emendas em transferências especiais por habitante,R$ de dezembro de 2024 por hab.,2025,685.55
+5107800,Santo Antônio do Leverger,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2013,3.1
+5107800,Santo Antônio do Leverger,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2019,109.98
+5107800,Santo Antônio do Leverger,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2020,7.84
+5107800,Santo Antônio do Leverger,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2021,16.65
+5107800,Santo Antônio do Leverger,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2022,22.88
+5107800,Santo Antônio do Leverger,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2023,20.28
+5107800,Santo Antônio do Leverger,D6,iptu_pc,IPTU por habitante,R$ de dezembro de 2024 por hab.,2024,21.31
+5107800,Santo Antônio do Leverger,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2013,216.23
+5107800,Santo Antônio do Leverger,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2019,271.23
+5107800,Santo Antônio do Leverger,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2020,261.04
+5107800,Santo Antônio do Leverger,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2021,323.07
+5107800,Santo Antônio do Leverger,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2022,325.21
+5107800,Santo Antônio do Leverger,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2023,542.86
+5107800,Santo Antônio do Leverger,D6,iss_pc,ISS por habitante,R$ de dezembro de 2024 por hab.,2024,392.74
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2013,25.42
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2014,25
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2015,32.69
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2016,35.95
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2017,34.65
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2018,29.82
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2019,32.17
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2020,26.94
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2021,20.35
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2022,28.03
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2023,28.02
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2024,34.11
+5107800,Santo Antônio do Leverger,D6,minimo_ensino,Aplicação de impostos em ensino,% da receita de impostos e transferências,2025,28.91
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2013,20.85
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2014,17.89
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2015,24.61
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2016,25.45
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2017,32.04
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2018,19.63
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2019,20.97
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2020,34.06
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2021,25.23
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2022,22.86
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2024,16.17
+5107800,Santo Antônio do Leverger,D6,minimo_saude,Aplicação de receita própria em saúde,% da receita de impostos e transferências,2025,16.38
+5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2013,23.44
+5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2021,16.99
+5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2022,21.88
+5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2023,22.98
+5107800,Santo Antônio do Leverger,D6,perc_desp_educacao,Despesa com educação,% da despesa total,2024,24.31
+5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2013,29.21
+5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2021,32.09
+5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2022,26.61
+5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2023,28.36
+5107800,Santo Antônio do Leverger,D6,perc_desp_saude,Despesa com saúde,% da despesa total,2024,25.8
+5107800,Santo Antônio do Leverger,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2019,45.65
+5107800,Santo Antônio do Leverger,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2020,45.06
+5107800,Santo Antônio do Leverger,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2021,46.95
+5107800,Santo Antônio do Leverger,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2023,55.82
+5107800,Santo Antônio do Leverger,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2024,55.25
+5107800,Santo Antônio do Leverger,D6,pessoal_mil_hab,Pessoal da administração direta,por 1.000 hab.,2025,49.94
+5107800,Santo Antônio do Leverger,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2021,50.74
+5107800,Santo Antônio do Leverger,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2022,50.96
+5107800,Santo Antônio do Leverger,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2023,46.12
+5107800,Santo Antônio do Leverger,D6,pessoal_rcl,Despesa com pessoal,% da receita corrente líquida,2025,38.52
+5107800,Santo Antônio do Leverger,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2019,0
+5107800,Santo Antônio do Leverger,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2020,4.18
+5107800,Santo Antônio do Leverger,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2021,50.68
+5107800,Santo Antônio do Leverger,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2023,56.87
+5107800,Santo Antônio do Leverger,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2024,61.75
+5107800,Santo Antônio do Leverger,D6,pessoal_sem_vinculo,Pessoal sem vínculo permanente,% do pessoal da administração direta,2025,58.98
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2002,2037.25
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2003,2116.18
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2004,2068.05
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2005,2292.63
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2006,2434.36
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2007,2084.09
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2009,3286.64
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2013,3001.37
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2018,4186.5
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2019,4581.31
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2020,4965.8
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2021,5269.29
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2022,5491.89
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2023,6715.04
+5107800,Santo Antônio do Leverger,D6,receita_pc_real,Receita corrente por habitante,R$ de dezembro de 2024 (INPC) por habitante,2024,6265.25
+5107800,Santo Antônio do Leverger,D6,servicos_online,Serviços oferecidos na página da prefeitura,"serviços, de 13",2024,10

@@ -1,21 +1,21 @@
 # Dados complementares — Google Earth Engine
 
-Cálculo de dezembro de 2026 para os 141 municípios de Mato Grosso (Projeto DSIP-MT). Os dados não integram os Relatórios Parciais I (Fase I, congelados em 08/07/2026); constituem dados complementares, como os do Observatório Sebrae.
+Cálculo de dezembro de 2026 para os 141 municípios de Mato Grosso (Projeto DSIP-MT). Os dados não integram os Relatórios Parciais I da Fase I; constituem dados complementares, como os do Observatório Sebrae.
 
 ## Origem
 
-- Plataforma: Google Earth Engine (projeto `dsip-mt`, cota não comercial).
+- Plataforma: Google Earth Engine.
 - Mapas de origem (30 m, Landsat), todos do MapBiomas Brasil:
   - **Fogo, Coleção 5.1** — `projects/mapbiomas-public/assets/brazil/fire/collection5_1/mapbiomas_fire_collection51_annual_burned_v1` (banda `burned_area_AAAA`, valor 1 = área queimada no ano);
   - **Água, Coleção 5** — `projects/mapbiomas-public/assets/brazil/water/collection5/mapbiomas_brazil_collection5_water_annual_v4` (banda `classification_AAAA`, valor 1 = superfície de água no ano);
   - **Água, Coleção 5, mensal** — `projects/mapbiomas-public/assets/brazil/water/collection5/mapbiomas_brazil_collection5_water_monthly_v4` (uma imagem por mês; valor > 0 = água no mês).
 - Verificação independente: **MODIS MCD64A1, versão 6.1** (NASA, área queimada mensal, 500 m), `MODIS/061/MCD64A1`.
-- Malha municipal: a mesma da Fase I (`07_Entrega_Fase_I/01_Bases_Brutas/dados_coletados/shapefiles/municipios_mt.gpkg`, IBGE via geobr), sem simplificação, com arestas planas em EPSG:4326.
-- Script: `coletar_gee.py` (Python 3.12, `earthengine-api` 1.7.56). As versões dos ativos, os parâmetros de cálculo e o custo de cada tarefa estão em `proveniencia_gee.json`; o estado das tarefas, em `tarefas.json`.
+- Malha municipal: a mesma da Fase I (IBGE, obtida pelo pacote geobr), sem simplificação, com arestas planas em EPSG:4326.
+- Script: `coletar_gee.py` (Python 3.12, `earthengine-api` 1.7.56). As versões dos ativos e os parâmetros de cálculo estão em `proveniencia_gee.json`.
 
-## Segunda rodada: fontes adicionais (22/12/2026)
+## Fontes adicionais
 
-Calculadas por `coletar_gee_ampliado.py` e tratadas por `tratar_gee_ampliado.py`, com a mesma malha municipal; versões e custo em `proveniencia_gee_ampliado.json`, estado das tarefas em `tarefas_ampliado.json`.
+Calculadas por `coletar_gee_ampliado.py` e tratadas por `tratar_gee_ampliado.py`, com a mesma malha municipal. As versões e os parâmetros estão em `proveniencia_gee_ampliado.json`.
 
 | Tema | Ativo no Earth Engine | Resolução | Anos |
 |---|---|---|---|
@@ -37,37 +37,31 @@ Os caminhos iniciados por `...` completam-se com `projects/mapbiomas-public/asse
 - **Corpos d'água.** 1 natural; 3 reservatório; 4 hidrelétrica; 6 aquicultura.
 - **Chuva.** Soma dos dias de cada mês e média espacial do município; o desvio compara o ano com a média de 1991–2020 do próprio município.
 - **Luzes noturnas.** Radiância com fundo e luzes efêmeras removidos pelo produtor, multiplicada pela área do pixel e dividida pela área do município.
-- **PM2,5.** Média espacial do município na estimativa anual do Atmospheric Composition Analysis Group (Universidade de Washington em St. Louis), que combina a profundidade óptica de aerossóis medida por satélite com um modelo de transporte químico e a calibra com estações de superfície. O modelo de previsão CAMS, testado inicialmente, foi mantido apenas como verificação: passa por mudanças de versão ao longo da série e altera a ordem dos municípios de um ano para outro.
+- **PM2,5.** Média espacial do município na estimativa anual do Atmospheric Composition Analysis Group (Universidade de Washington em St. Louis), que combina a profundidade óptica de aerossóis medida por satélite com um modelo de transporte químico e a calibra com estações de superfície. O modelo de previsão CAMS serve apenas de verificação, pois passa por mudanças de versão ao longo da série e altera a ordem dos municípios de um ano para outro.
 - **Tempo até unidade de saúde.** Minutos de viagem motorizada até a unidade mais próxima, ponderados pela população de cada pixel. O mapa original omite unidades: em 42 dos 141 municípios, a própria sede aparecia a mais de 10 minutos da unidade mais próxima, embora o CNES de 2023 registre unidade de atendimento em todos eles. Por isso, as 141 sedes (`sedes_municipais_mt.csv`, coordenadas do cadastro municipal do DATASUS) foram incluídas como pontos de atendimento, e adota-se o menor entre o tempo do mapa e o tempo até a sede mais próxima. O cálculo do tempo foi validado contra o mapa original em 800 pontos (razão mediana de 1,003; diferença máxima de 3,5 minutos).
 
-## Método (MapBiomas Fogo e Água, primeira rodada)
+## Método (MapBiomas Fogo e Água)
 
-A área de cada pixel (`ee.Image.pixelArea`, em km²) é multiplicada pela máscara da camada (queimado, água) e somada por município com o redutor `sum`, na grade nativa do MapBiomas (EPSG:4326, `crsTransform` da própria coleção, cerca de 30 m), sem `bestEffort`. Os pixels cortados pela divisa municipal entram pela fração que fica dentro do município. A área do município (`area_municipio_km2`) é somada da mesma forma, e os percentuais usam essa área como denominador. As três camadas do MapBiomas estão na mesma grade de pixels (conferido em 21/12/2026). A área queimada do MODIS é a união dos 12 meses do ano (`BurnDate` > 0), somada na projeção nativa do produto.
+A área de cada pixel (`ee.Image.pixelArea`, em km²) é multiplicada pela máscara da camada (queimado, água) e somada por município com o redutor `sum`, na grade nativa do MapBiomas (EPSG:4326, `crsTransform` da própria coleção, cerca de 30 m), sem `bestEffort`. Os pixels cortados pela divisa municipal entram pela fração que fica dentro do município. A área do município (`area_municipio_km2`) é somada da mesma forma, e os percentuais usam essa área como denominador. As três camadas do MapBiomas estão na mesma grade de pixels. A área queimada do MODIS é a união dos 12 meses do ano (`BurnDate` > 0), somada na projeção nativa do produto.
 
-## Execução e verificação (21/12/2026)
-
-Quatro tarefas em lote, exportadas para o Google Drive (pasta `DSIP-MT_GEE_exportacoes`) e baixadas para `01_brutos/`: teste de Poconé (0,5 EECU-h), anual para os 141 municípios (23,4 EECU-h), mensal para o PN-13 (33,4 EECU-h) e MODIS (0,1 EECU-h), cerca de 57 EECU-h no total. O projeto operava em modo restrito por ter excedido a cota mensal, o que alongou a fila para cerca de três horas.
-
-Verificações realizadas:
+## Verificação: fogo e água
 
 - **Linhas:** 5.781 linhas anuais (141 municípios × 41 anos), 6.396 mensais (13 × 492 meses) e 533 do pulso de inundação (13 × 41), sem valores ausentes nas variáveis do MapBiomas.
 - **Área:** a área municipal somada pelos pixels difere no máximo 0,05% da área geodésica do polígono (elipsoide GRS80); soma de Mato Grosso: 903.213 km², contra 903.204 km².
-- **Poconé:** o teste interativo de 2020 e a rodada completa coincidem (17.155,9 km² de área; 4.910,6 km² queimados; 581,0 km² de água).
+- **Poconé:** o cálculo isolado de 2020 e o conjunto completo coincidem (17.155,9 km² de área; 4.910,6 km² queimados; 581,0 km² de água).
 - **MODIS:** correlação anual de r = 0,97 no PN-13 (2001–2025) e de r = 0,94 por município e ano em Mato Grosso; o MODIS registra área cerca de 1,6 vez maior, efeito da resolução de 500 m.
-- **Focos INPE (AQUA, Fase I):** correlação anual de r = 0,96 no PN-13 (2003–2024); r = 0,93 por município e ano no PN-13 e r = 0,60 em Mato Grosso, onde focos de desmatamento e pequenas queimadas pesam mais.
+- **Focos do INPE (satélite AQUA):** correlação anual de r = 0,96 no PN-13 (2003–2024); r = 0,93 por município e ano no PN-13 e r = 0,60 em Mato Grosso, onde focos de desmatamento e pequenas queimadas pesam mais.
 - **Mensal × anual:** nos municípios pantaneiros a superfície anual supera o máximo mensal (mediana de 1,19 a 1,27 vez em Cáceres, Barão de Melgaço, Santo Antônio do Leverger e Poconé), coerente com o limiar de 1 mês; nos municípios fora da planície fica próxima de 1, coerente com o limiar de 6 meses.
 
-## Execução e verificação, segunda rodada (22 e 23/12/2026)
+## Verificação: fontes adicionais
 
-Nove camadas foram calculadas por exportação em lote (chuva v3 e v2, luzes anuais e mensais, tempo de viagem original e corrigido, recorrência do fogo, PM2,5 do CAMS e mineração), com custo de 52,4 EECU-h. Como o projeto operava em modo restrito, com uma tarefa por vez, e a mineração ocupou a fila por oito horas e meia, as camadas anuais de 30 m (uso da terra, vigor, fogo por cobertura, corpos d'água e, para conferência, a própria mineração) passaram a consultas diretas, na etapa `blocos` de `coletar_gee_ampliado.py`: poucos municípios por consulta, duas consultas por vez, com vários anos reunidos em uma chave por pixel, desfeita após a soma. As quatro exportações equivalentes foram canceladas antes de começar e figuram como "Cancelled" em `tarefas_ampliado.json`.
-
-Verificações realizadas (`tratar_gee_ampliado.py conferir`):
+As camadas anuais de 30 m foram calculadas em consultas diretas, com poucos municípios por consulta, e as demais, por exportação em lote. As verificações constam da etapa `conferir` de `tratar_gee_ampliado.py`.
 
 - **Consulta direta × exportação:** a mineração, calculada pelos dois caminhos nos 141 municípios e 41 anos, coincide nas 6.292 combinações de município, ano e classe (diferença máxima inferior a 1e-8 km²).
-- **Uso da terra:** a soma das classes reproduz a área de cada município em todos os anos, e não há classe fora da legenda oficial. A vegetação nativa supera a da Fase I (coleção anterior) em 2,3 pontos percentuais na média de 2000 a 2021, com correlação de 0,98; a diferença chega a 35 pontos em Rio Branco e a 15 em Glória D'Oeste (2021), porque a Coleção 11 classifica como formação savânica ou campestre parte da área antes atribuída à pastagem.
+- **Uso da terra:** a soma das classes reproduz a área de cada município em todos os anos, e não há classe fora da legenda oficial. A vegetação nativa supera a da base `d4_uso_terra.csv` (coleção anterior) em 2,3 pontos percentuais na média de 2000 a 2021, com correlação de 0,98; a diferença chega a 35 pontos em Rio Branco e a 15 em Glória D'Oeste (2021), porque a Coleção 11 classifica como formação savânica ou campestre parte da área antes atribuída à pastagem.
 - **Vigor:** a pastagem avaliada coincide com a classe 15 do uso da terra (diferença máxima de 0,02 km²).
 - **Mineração:** a área em solo exposto coincide com a classe 30 do uso da terra; a diferença entre as duas medidas corresponde à área em revegetação.
-- **Fogo por cobertura e recorrência:** a soma das classes e a soma das repetições reproduzem a área queimada anual da primeira rodada (diferença máxima de 0,001 km²).
+- **Fogo por cobertura e recorrência:** a soma das classes e a soma das repetições reproduzem a área queimada anual da base de fogo e água (diferença máxima de 0,001 km²).
 - **Corpos d'água:** a soma dos tipos difere da superfície de água anual em até 12 km² (Cáceres, 1988), menos de 0,3% do total do PN-13 em cada ano.
 - **Tempo de viagem:** toda a população está coberta; a inclusão das sedes reduziu o tempo em mais de cinco minutos em 50 municípios e não o aumentou em nenhum.
 
@@ -75,11 +69,11 @@ Verificações realizadas (`tratar_gee_ampliado.py conferir`):
 
 Os dados do MapBiomas são públicos, sob licença **CC BY 4.0**, e podem ser redistribuídos com citação. Forma de citar: "Projeto MapBiomas — Coleção 5.1 de Fogo / Coleção 5 de Água, acessadas no Google Earth Engine em dezembro de 2026". Os produtos MODIS são de uso livre, com citação de Giglio, L. et al., MCD64A1 MODIS/Terra+Aqua Burned Area Monthly L3 Global 500m SIN Grid V061, NASA EOSDIS LP DAAC.
 
-Demais fontes, todas com redistribuição permitida mediante citação: **CHIRPS v3** (domínio público; doi:10.15780/G2JQ0P); **VIIRS, luzes noturnas anuais** (domínio público; Elvidge et al., 2021, doi:10.3390/rs13050922); **SatPM2.5 V6.GL.02** (CC BY 4.0; Shen et al., 2024, doi:10.1021/acsestair.3c00054, acessado pelo catálogo comunitário do Earth Engine: Roy et al., 2026, doi:10.1029/2026EF009796); **MERRA-2** (NASA/GMAO, uso livre), só para conferência; **CAMS**, só para conferência (licença Copernicus: "Gerado com informações do Copernicus Atmosphere Monitoring Service, 2026; nem a Comissão Europeia nem o ECMWF respondem pelo uso dado a essas informações"); **Malaria Atlas Project, tempo até unidade de saúde** (CC BY 4.0; Weiss et al., Nature Medicine, 2020); **WorldPop R2025A** (CC BY 4.0; Bondarenko et al., 2025). O **ERA5-Land**, usado apenas para conferir a chuva, provém do Copernicus Climate Change Service (Muñoz-Sabater et al., 2021, doi:10.5194/essd-13-4349-2021): contém informações modificadas do serviço, 2026, e nem a Comissão Europeia nem o ECMWF respondem pelo uso dado a elas.
+Demais fontes, todas com redistribuição permitida mediante citação: **CHIRPS v3** (domínio público; doi:10.15780/G2JQ0P); **VIIRS, luzes noturnas anuais** (CC BY 4.0, Earth Observation Group, Payne Institute for Public Policy, Colorado School of Mines; Elvidge et al., 2021, doi:10.3390/rs13050922); **SatPM2.5 V6.GL.02** (CC BY 4.0; Shen et al., 2024, doi:10.1021/acsestair.3c00054, acessado pelo catálogo comunitário do Earth Engine: Roy et al., 2026, doi:10.1029/2026EF009796); **MERRA-2** (NASA/GMAO, uso livre), só para conferência; **CAMS**, só para conferência (licença Copernicus: "Gerado com informações do Copernicus Atmosphere Monitoring Service, 2026; nem a Comissão Europeia nem o ECMWF respondem pelo uso dado a essas informações"); **Malaria Atlas Project, tempo até unidade de saúde** (CC BY 4.0; Weiss et al., Nature Medicine, 2020); **WorldPop R2025A** (CC BY 4.0; Bondarenko et al., 2025). O **ERA5-Land**, usado apenas para conferir a chuva, provém do Copernicus Climate Change Service (Muñoz-Sabater et al., 2021, doi:10.5194/essd-13-4349-2021): contém informações modificadas do serviço, 2026, e nem a Comissão Europeia nem o ECMWF respondem pelo uso dado a elas.
 
 ## Arquivos
 
-`01_brutos/` — tabelas exportadas pelo Earth Engine (CSV). `02_tratados/` — bases no formato id_municipio × ano (e × mês).
+Bases no formato id_municipio × ano (e × mês).
 
 | Base tratada | Conteúdo | Anos | Cobertura |
 |---|---|---|---|
@@ -101,13 +95,13 @@ Demais fontes, todas com redistribuição permitida mediante citação: **CHIRPS
 | gee_tempo_saude.csv | Tempo de viagem até unidade de saúde e população a mais de 30 e 60 minutos | 2019 | 141 municípios |
 | dicionario_gee.csv | Descrição de cada variável | — | — |
 
-Na pasta principal, além dos scripts, encontra-se `sedes_municipais_mt.csv`, com as coordenadas das 141 sedes e o número de unidades de saúde do CNES em 2023, entrada do cálculo do tempo de viagem.
+Acompanha as bases o arquivo `sedes_municipais_mt.csv`, com as coordenadas das 141 sedes e o número de unidades de saúde do CNES em 2023, entrada do cálculo do tempo de viagem.
 
 ## Ressalvas
 
 - **Água anual e bioma.** O MapBiomas adota limiares diferentes por bioma: no Pantanal, conta como água o pixel com água em pelo menos 1 mês do ano; no Cerrado e na Amazônia, em pelo menos 6 meses. A superfície de água dos municípios pantaneiros corresponde, portanto, à área alagada no ano e não se compara diretamente à dos municípios fora do Pantanal.
 - **Meses nublados.** Os mapas mensais de água preenchem lacunas de nuvem com informação dos meses e anos vizinhos (documento de método da Coleção 5, seção 3.2); nos meses mais chuvosos, o valor depende mais desse preenchimento.
-- **Coleções.** As séries usam uma única coleção de cada produto do início ao fim. Não devem ser misturadas com números de coleções anteriores (por exemplo, a Coleção de uso da terra até 2021 usada na Fase I).
+- **Coleções.** As séries usam uma única coleção de cada produto do início ao fim. Não devem ser misturadas com números de coleções anteriores (por exemplo, a coleção de uso da terra da base `d4_uso_terra.csv`, disponível até 2021).
 - **Escala.** Os valores servem para comparar municípios e anos; não se prestam à avaliação de imóveis rurais individuais.
 - **Fogo.** A área queimada mede a extensão atingida pelo fogo no ano, e não o número de focos de calor; as duas medidas respondem a perguntas distintas e podem divergir.
 
@@ -120,4 +114,4 @@ Na pasta principal, além dos scripts, encontra-se `sedes_municipais_mt.csv`, co
 
 ## Uso no projeto
 
-Os indicadores entram no Observatório DSIP-MT (https://daniellindomar.github.io/dsip-mt/) nas dimensões D1, D3 e D4, identificados pelo selo "GEE". As séries mensais do PN-13 são apresentadas na página D4, na seção sobre água e fogo, e servem também ao planejamento do trabalho de campo (calendário de cheia e seca).
+Os indicadores entram no Observatório DSIP-MT (https://daniellindomar.github.io/dsip-mt/) nas dimensões D1, D3 e D4, identificados pelo selo "GEE". As séries mensais do PN-13 são apresentadas na página D4, na seção sobre água e fogo.

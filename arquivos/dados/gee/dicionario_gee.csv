@@ -5,8 +5,10 @@ gee_fogo_agua_anual.csv,area_queimada_pct,Área queimada no ano sobre a área do
 gee_fogo_agua_anual.csv,superficie_agua_km2,"Superfície de água anual (no Pantanal, água em pelo menos 1 mês; nos demais biomas, em pelo menos 6 meses)",km²,"MapBiomas Água, Coleção 5"
 gee_fogo_agua_anual.csv,superficie_agua_pct,Superfície de água anual sobre a área do município,%,"MapBiomas Água, Coleção 5"
 gee_fogo_agua_anual.csv,modis_area_queimada_km2,"Área queimada no ano segundo o MODIS (500 m), usada só para verificação",km²,NASA MODIS MCD64A1 v6.1
+gee_fogo_agua_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
 gee_agua_mensal_pn13.csv,agua_km2,Área com água no mês (PN-13),km²,"MapBiomas Água, Coleção 5 (mensal)"
 gee_agua_mensal_pn13.csv,agua_pct,Área com água no mês sobre a área do município,%,"MapBiomas Água, Coleção 5 (mensal)"
+gee_agua_mensal_pn13.csv,mes,Mês,mês (1–12),Cálculo próprio (Earth Engine)
 gee_pulso_inundacao_pn13.csv,agua_max_mes_km2,Maior área com água entre os 12 meses do ano (cheia),km²,"MapBiomas Água, Coleção 5 (mensal)"
 gee_pulso_inundacao_pn13.csv,mes_max,Mês da maior área com água,mês (1–12),"MapBiomas Água, Coleção 5 (mensal)"
 gee_pulso_inundacao_pn13.csv,agua_min_mes_km2,Menor área com água entre os 12 meses do ano (seca),km²,"MapBiomas Água, Coleção 5 (mensal)"
@@ -21,30 +23,46 @@ gee_uso_terra_anual.csv,veg_nativa_km2,"Vegetação nativa: florestal, savânica
 gee_uso_terra_anual.csv,veg_nativa_pct,Vegetação nativa sobre a área do município,%,"MapBiomas, Coleção 11"
 gee_uso_terra_anual.csv,mosaico_usos_km2,Mosaico de usos: agropecuária sem distinção entre pastagem e lavoura (classe 21),km²,"MapBiomas, Coleção 11"
 gee_uso_terra_anual.csv,nao_mapeado_km2,Área sem classe no mapa,km²,"MapBiomas, Coleção 11"
+gee_uso_terra_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee_uso_terra_anual.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
 gee_vigor_pastagem.csv,vigor_baixo_km2,Pastagem com baixo vigor vegetativo,km²,"MapBiomas, Coleção 11"
 gee_vigor_pastagem.csv,vigor_medio_km2,Pastagem com médio vigor vegetativo,km²,"MapBiomas, Coleção 11"
 gee_vigor_pastagem.csv,vigor_alto_km2,Pastagem com alto vigor vegetativo,km²,"MapBiomas, Coleção 11"
 gee_vigor_pastagem.csv,pastagem_avaliada_km2,Pastagem com vigor classificado,km²,"MapBiomas, Coleção 11"
 gee_vigor_pastagem.csv,pastagem_baixo_vigor_pct,Pastagem com baixo vigor sobre a pastagem avaliada,%,"MapBiomas, Coleção 11"
 gee_vigor_pastagem.csv,pastagem_alto_vigor_pct,Pastagem com alto vigor sobre a pastagem avaliada,%,"MapBiomas, Coleção 11"
+gee_vigor_pastagem.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee_vigor_pastagem.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
 gee_mineracao_anual.csv,mineracao_km2,"Área de mineração (garimpo e industrial, incluída a área em revegetação)",km²,"MapBiomas, Coleção 11"
 gee_mineracao_anual.csv,garimpo_km2,Área de garimpo,km²,"MapBiomas, Coleção 11"
 gee_mineracao_anual.csv,mineracao_industrial_km2,Área de mineração industrial,km²,"MapBiomas, Coleção 11"
 gee_mineracao_anual.csv,mineracao_ouro_km2,Área de mineração em processos minerários de ouro,km²,"MapBiomas, Coleção 11; ANM/SIGMINE"
+gee_mineracao_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee_mineracao_anual.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
 gee_fogo_cobertura_anual.csv,queimada_total_km2,"Área queimada no ano, todas as classes",km²,"MapBiomas Fogo, Coleção 5.1"
 gee_fogo_cobertura_anual.csv,queimada_nativa_km2,Vegetação nativa queimada no ano,km²,"MapBiomas Fogo, Coleção 5.1"
 gee_fogo_cobertura_anual.csv,queimada_pastagem_km2,Pastagem queimada no ano,km²,"MapBiomas Fogo, Coleção 5.1"
 gee_fogo_cobertura_anual.csv,queimada_lavoura_km2,Lavoura queimada no ano,km²,"MapBiomas Fogo, Coleção 5.1"
 gee_fogo_cobertura_anual.csv,queimada_nativa_pct_territorio,Vegetação nativa queimada sobre a área do município,%,"MapBiomas Fogo, Coleção 5.1"
 gee_fogo_cobertura_anual.csv,queimada_nativa_pct_fogo,Vegetação nativa sobre o total queimado no ano,%,"MapBiomas Fogo, Coleção 5.1"
+gee_fogo_cobertura_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee_fogo_cobertura_anual.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
 gee_fogo_recorrencia.csv,queimado_1x_pct,"Território queimado ao menos uma vez, 1985–2025",%,"MapBiomas Fogo, Coleção 5.1"
 gee_fogo_recorrencia.csv,queimado_3x_pct,"Território queimado em três ou mais anos, 1985–2025",%,"MapBiomas Fogo, Coleção 5.1"
 gee_fogo_recorrencia.csv,queimado_10x_pct,"Território queimado em dez ou mais anos, 1985–2025",%,"MapBiomas Fogo, Coleção 5.1"
+gee_fogo_recorrencia.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee_fogo_recorrencia.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
+gee_fogo_recorrencia.csv,queimado_1x_km2,Território queimado em um ou mais anos entre 1985 e 2025,km²,"MapBiomas Fogo, Coleção 5.1"
+gee_fogo_recorrencia.csv,queimado_3x_km2,Território queimado em três ou mais anos entre 1985 e 2025,km²,"MapBiomas Fogo, Coleção 5.1"
+gee_fogo_recorrencia.csv,queimado_10x_km2,Território queimado em dez ou mais anos entre 1985 e 2025,km²,"MapBiomas Fogo, Coleção 5.1"
 gee_chuva_mensal.csv,chuva_mm,"Chuva no mês, média do município",mm,"CHIRPS v3 (Climate Hazards Center, UCSB)"
+gee_chuva_mensal.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee_chuva_mensal.csv,mes,Mês,mês (1–12),Cálculo próprio (Earth Engine)
 gee_chuva_anual.csv,chuva_anual_mm,"Chuva no ano, média do município",mm,"CHIRPS v3 (Climate Hazards Center, UCSB)"
 gee_chuva_anual.csv,chuva_mai_set_mm,Chuva de maio a setembro,mm,"CHIRPS v3 (Climate Hazards Center, UCSB)"
 gee_chuva_anual.csv,chuva_normal_mm,Média anual de 1991 a 2020,mm,"CHIRPS v3 (Climate Hazards Center, UCSB)"
 gee_chuva_anual.csv,chuva_desvio_pct,Desvio da chuva do ano em relação à média de 1991–2020,%,"CHIRPS v3 (Climate Hazards Center, UCSB)"
+gee_chuva_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
 gee_chuva_conferencia_pn13.csv,chirps_v3_mm,"Chuva no ano, média dos 13 municípios ponderada pela área",mm,"CHIRPS v3 (Climate Hazards Center, UCSB)"
 gee_chuva_conferencia_pn13.csv,chirps_v2_mm,"Chuva no ano pela versão anterior, média dos 13 municípios ponderada pela área; só para conferência",mm,"CHIRPS v2 (Climate Hazards Center, UCSB)"
 gee_chuva_conferencia_pn13.csv,era5_land_mm,"Chuva no ano pela reanálise, média do recorte; só para conferência",mm,ERA5-Land (Copernicus/ECMWF)
@@ -54,13 +72,18 @@ gee_corpos_agua_anual.csv,agua_reservatorio_km2,Superfície de água em outros r
 gee_corpos_agua_anual.csv,agua_aquicultura_km2,Superfície de água em aquicultura,km²,"MapBiomas Água, Coleção 5"
 gee_corpos_agua_anual.csv,agua_antropica_km2,"Superfície de água em corpos antrópicos (hidrelétricas, reservatórios e aquicultura)",km²,"MapBiomas Água, Coleção 5"
 gee_corpos_agua_anual.csv,agua_antropica_pct,Corpos antrópicos sobre a superfície de água,%,"MapBiomas Água, Coleção 5"
+gee_corpos_agua_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
+gee_corpos_agua_anual.csv,area_municipio_km2,Área do município somada pixel a pixel na grade de 30 m do MapBiomas,km²,Cálculo próprio (Earth Engine)
 gee_luzes_noturnas.csv,luz_soma,Radiância noturna somada (radiância x área),nW/cm²/sr x km²,"NOAA/VIIRS, compostos anuais V2.1 (2013–2021) e V2.2 (2022–2025)"
 gee_luzes_noturnas.csv,luz_media,Radiância noturna média do município,nW/cm²/sr,"NOAA/VIIRS, compostos anuais V2.1 (2013–2021) e V2.2 (2022–2025)"
 gee_luzes_noturnas.csv,area_iluminada_km2,Área com luz noturna detectada,km²,"NOAA/VIIRS, compostos anuais V2.1 (2013–2021) e V2.2 (2022–2025)"
 gee_luzes_noturnas.csv,area_iluminada_pct,Área com luz noturna detectada sobre a área do município,%,"NOAA/VIIRS, compostos anuais V2.1 (2013–2021) e V2.2 (2022–2025)"
+gee_luzes_noturnas.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
 gee_luzes_conferencia.csv,luz_anual,"Radiância noturna somada por grupo (PN-13 e demais municípios), compostos anuais",nW/cm²/sr x km²,"NOAA/VIIRS, compostos anuais V2.1 (2013–2021) e V2.2 (2022–2025)"
 gee_luzes_conferencia.csv,luz_mediana_mensal,"Radiância noturna somada por grupo (PN-13 e demais municípios), mediana dos 12 compostos mensais; só para conferência",nW/cm²/sr x km²,"NOAA/VIIRS, compostos mensais V1"
+gee_luzes_conferencia.csv,pn13,Municípios do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
 gee_pm25_anual.csv,pm25_media,"PM2,5 junto ao solo, média do ano e do município (estimativa por satélite calibrada com estações)",µg/m³,"Universidade de Washington em St. Louis (ACAG), SatPM2.5 V6.GL.02"
+gee_pm25_anual.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT
 gee_pm25_conferencia_pn13.csv,satelite_1km,"PM2,5, média do ano nos 13 municípios, ponderada pela área",µg/m³,"Universidade de Washington em St. Louis (ACAG), SatPM2.5 V6.GL.02"
 gee_pm25_conferencia_pn13.csv,merra2,"PM2,5 pela reanálise, média do ano no recorte; só para conferência",µg/m³,MERRA-2 (NASA/GMAO)
 gee_pm25_conferencia_pn13.csv,merra2_jul_out,"PM2,5 pela reanálise, média de julho a outubro no recorte; só para conferência",µg/m³,MERRA-2 (NASA/GMAO)
@@ -72,3 +95,4 @@ gee_tempo_saude.csv,pop_mais_60min_pct,População a mais de 60 minutos da unida
 gee_tempo_saude.csv,pop_coberta_pct,População em área com tempo de viagem estimado,%,Malaria Atlas Project (2019) e WorldPop R2025A (população de 2022)
 gee_tempo_saude.csv,populacao_modelo,"População do município na grade do WorldPop (2022), peso das médias",pessoas,WorldPop R2025A
 gee_tempo_saude.csv,tempo_mapa_original_min,"Tempo médio pelo mapa original, sem a inclusão das sedes municipais; só para conferência",minutos,Malaria Atlas Project (2019) e WorldPop R2025A (população de 2022)
+gee_tempo_saude.csv,pn13,Município do Pantanal Norte (1) ou demais municípios de Mato Grosso (0),0 ou 1,DSIP-MT

@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-4612fc92a98ad2309c09590b34bb029a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-52f7903614f2587269b5f8d073ab30e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -231,21 +231,20 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li>Plataforma: Observatório Setorial Territorial do Sebrae — https://observatorio.sebrae.com.br/ (desenvolvido pela Datawheel).</li>
 <li>Acesso: API pública Tesseract OLAP do OST (<code>https://apiv2-observatorio.sebrae.com.br/tesseract/</code>), filtro <code>State:51</code> (Mato Grosso).</li>
-<li>Script: <code>coletar_sebrae.py</code> (Python 3.12, só biblioteca padrão). Cada consulta, com a URL completa, está em <code>consultas.csv</code>.</li>
-<li>A chave <code>id_municipio</code> é o código IBGE de 7 dígitos, igual à das bases da Fase I. Os indicadores per capita usam a população de <code>d3_demografico.csv</code> da Fase I (mesmo ano; na falta, ano vizinho).</li>
+<li>A chave <code>id_municipio</code> é o código IBGE de 7 dígitos, igual à das bases tratadas do projeto. Os indicadores por habitante usam a população do IBGE (<code>d3_demografico.csv</code>) do mesmo ano ou, na falta deste, do ano vizinho.</li>
 </ul>
 </section>
 <section id="termos-de-uso" class="level2">
 <h2 class="anchored" data-anchor-id="termos-de-uso">Termos de uso</h2>
-<p>O OST declara “Todos os direitos reservados” e não publica licença de reuso; dúvidas: apoiodados@sebrae.com.br. Os dados abaixo vêm, em sua maioria, de fontes oficiais públicas (ANATEL, MTur, Receita Federal, BCB, MJSP/Sinesp, IBGE), republicadas pelo OST. Regra adotada no projeto:</p>
+<p>O OST declara “Todos os direitos reservados” e não publica licença de reuso. Os dados abaixo vêm, em sua maioria, de fontes oficiais públicas (ANATEL, MTur, Receita Federal, PNCP, MJSP/Sinesp e IBGE), republicadas pelo OST. As condições de uso são as seguintes:</p>
 <ul>
 <li><strong>Fontes oficiais públicas:</strong> podem ser usadas e redistribuídas com citação da fonte original e da forma de acesso (“via Observatório Sebrae”).</li>
-<li><strong>ISDEL</strong> (índice calculado pelo próprio Sebrae): uso interno e exibição com citação “© Sebrae”; <strong>não redistribuir</strong> o arquivo sem autorização.</li>
+<li><strong>ISDEL</strong> (índice calculado pelo próprio Sebrae): o site exibe apenas o valor mais recente de cada município, com a citação “© Sebrae”. A base não é distribuída, pois a redistribuição depende de autorização do Sebrae.</li>
 </ul>
 </section>
 <section id="arquivos" class="level2">
 <h2 class="anchored" data-anchor-id="arquivos">Arquivos</h2>
-<p><code>01_brutos/</code> — respostas da API em CSV (uma por consulta). <code>02_tratados/</code> — bases no formato id_municipio × ano.</p>
+<p>Bases no formato id_municipio × ano.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -275,8 +274,8 @@ ul.task-list li input[type="checkbox"] {
 <td>sebrae_turismo_cadastur.csv</td>
 <td>MTur — CadasTur (prestadores de serviços turísticos)</td>
 <td>2017–2026</td>
-<td>133 / 11</td>
-<td>Empresas (contagem distinta), leitos, UH; 2026 parcial</td>
+<td>132 / 12</td>
+<td>Prestadores, contados uma só vez no ano; 2026 parcial</td>
 </tr>
 <tr class="odd">
 <td>sebrae_turismo_mapa.csv</td>
@@ -310,44 +309,31 @@ ul.task-list li input[type="checkbox"] {
 <td>sebrae_compras_publicas.csv</td>
 <td>PNCP — compras públicas homologadas (comprador no município)</td>
 <td>2023–2026</td>
-<td>27 / 4</td>
-<td><strong>Cobertura insuficiente</strong>; não usar para comparação</td>
+<td>27 / 2</td>
+<td>Cobertura de poucos municípios; não serve à comparação</td>
 </tr>
 <tr class="even">
-<td>sebrae_agencias_bancarias.csv</td>
-<td>Banco Central — agências e postos</td>
-<td>2021–2026</td>
-<td>141 / 13</td>
-<td>Último mês de cada ano (2026: jun.)</td>
-</tr>
-<tr class="odd">
 <td>sebrae_homicidios.csv</td>
 <td>MJSP — Sinesp (homicídios)</td>
 <td>2018–2022</td>
 <td>141 / 13</td>
-<td>Taxa por 100 mil hab. calculada com a população da Fase I</td>
+<td>Taxa por 100 mil hab. calculada com a população do IBGE</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>sebrae_censo_ocupacao.csv</td>
 <td>IBGE — Censo 2022 (condição de ocupação)</td>
 <td>2022</td>
 <td>141 / 13</td>
 <td>Taxas de desocupação e de participação</td>
 </tr>
-<tr class="odd">
-<td>sebrae_isdel.csv</td>
-<td>Sebrae — ISDEL (© Sebrae)</td>
-<td>2015–2021</td>
-<td>141 / 13</td>
-<td>Índice geral e 5 dimensões; não redistribuir</td>
-</tr>
 </tbody>
 </table>
-<p><strong>Não coletado:</strong> agricultura familiar (MDA — CAF): os cubos <code>MDA_CAF</code> e <code>MDA_CAF_Renda</code> retornaram erro HTTP 500 no servidor do OST em 30/09/2026; repetir a coleta depois. ENEM (<code>INEP_enem</code>) não foi usado: a média municipal muda de escala a partir de 2020 (≈500 → ≈330), o que indica mudança de tratamento na fonte. A complexidade econômica (<code>ECI New</code>) não tem recorte municipal.</p>
+<p><strong>CadasTur.</strong> O número de trimestres informados na fonte varia de um a quatro por ano, e o ano com mais trimestres pode reunir mais prestadores. O total anual de leitos e de unidades habitacionais é, na fonte, a soma das posições trimestrais; como não equivale à capacidade de hospedagem, essas variáveis não constam da base.</p>
+<p><strong>Temas sem base.</strong> Os dados da agricultura familiar (MDA — CAF) estavam indisponíveis na fonte na data da coleta. A média municipal do ENEM não consta das bases porque sua escala muda a partir de 2020 (de cerca de 500 para cerca de 330 pontos), o que impede a leitura da série. O índice de complexidade econômica não tem recorte municipal.</p>
 </section>
 <section id="uso-no-projeto" class="level2">
 <h2 class="anchored" data-anchor-id="uso-no-projeto">Uso no projeto</h2>
-<p>Os indicadores selecionados entram no Observatório DSIP-MT (https://daniellindomar.github.io/dsip-mt/) nas dimensões D1 (empresas, ISDEL), D2 (turismo), D3 (homicídios, ocupação) e D5 (conectividade, agências), identificados como “OST” e com a fonte original na nota.</p>
+<p>Os indicadores selecionados entram no Observatório DSIP-MT (https://daniellindomar.github.io/dsip-mt/) nas dimensões D1 (empresas, ISDEL), D2 (turismo), D3 (homicídios, ocupação) e D5 (conectividade), identificados como “OST” e com a fonte original na nota.</p>
 
 
 </section>
@@ -845,7 +831,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Projeto DSIP-MT · Convênio 984799/2025 SUDECO–UNEMAT · Versão preliminar para a equipe do projeto · Atualizado em 23/12/2026 · Encontrou um erro? Use o link “Criar uma issue” (GitHub) ou escreva à coordenação.</p>
+<p>Projeto DSIP-MT · Convênio 984799/2025 SUDECO–UNEMAT · Versão preliminar para a equipe do projeto · Atualizado em 29/12/2026 · Encontrou um erro? Use o link “Criar uma issue” (GitHub) ou escreva à coordenação.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

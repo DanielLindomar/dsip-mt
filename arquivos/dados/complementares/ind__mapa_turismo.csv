@@ -1,0 +1,142 @@
+id_municipio,municipio,ano,no_mapa_turismo,categoria_mapa_turismo,regiao_turistica,data_referencia
+5100102,Acorizal,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5100201,Água Boa,2026,TRUE,Município com oferta turística complementar,Região Turística Roncador Xingu,2026-12-28
+5100250,Alta Floresta,2026,TRUE,Município com oferta turística complementar,Região Turística da Amazônia Mato-grossense,2026-12-28
+5100300,Alto Araguaia,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5100359,Alto Boa Vista,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5100409,Alto Garças,2026,TRUE,Município com oferta turística complementar,Região Turística Domo de Araguainha,2026-12-28
+5100508,Alto Paraguai,2026,TRUE,Município de apoio ao turismo,Região Turística Circuito das Águas,2026-12-28
+5100607,Alto Taquari,2026,TRUE,Município com oferta turística complementar,Região Turística Domo de Araguainha,2026-12-28
+5100805,Apiacás,2026,TRUE,Município com oferta turística complementar,Região Turística da Amazônia Mato-grossense,2026-12-28
+5101001,Araguaiana,2026,TRUE,Município com oferta turística complementar,Região Turística Roncador Xingu,2026-12-28
+5101209,Araguainha,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5101258,Araputanga,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5101308,Arenápolis,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5101407,Aripuanã,2026,TRUE,Município com oferta turística complementar,Região Turística Vale do Juruena,2026-12-28
+5101605,Barão de Melgaço,2026,TRUE,Município de apoio ao turismo,Região Turística  Pantanal Mato-Grossense,2026-12-28
+5101704,Barra do Bugres,2026,TRUE,Município com oferta turística complementar,Região Turística das Nascentes,2026-12-28
+5101803,Barra do Garças,2026,TRUE,Município turístico,Região Turística Roncador Xingu,2026-12-28
+5101852,Bom Jesus do Araguaia,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5101902,Brasnorte,2026,TRUE,Município com oferta turística complementar,Região Turística das Nascentes,2026-12-28
+5102504,Cáceres,2026,TRUE,Município com oferta turística complementar,Região Turística  Pantanal Mato-Grossense,2026-12-28
+5102603,Campinápolis,2026,TRUE,Município de apoio ao turismo,Região Turística Roncador Xingu,2026-12-28
+5102637,Campo Novo do Parecis,2026,TRUE,Município turístico,Região Turística das Nascentes,2026-12-28
+5102678,Campo Verde,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5102686,Campos de Júlio,2026,TRUE,Município com oferta turística complementar,Região Turística das Nascentes,2026-12-28
+5102694,Canabrava do Norte,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5102702,Canarana,2026,TRUE,Município turístico,Região Turística Roncador Xingu,2026-12-28
+5102793,Carlinda,2026,TRUE,Município de apoio ao turismo,Região Turística da Amazônia Mato-grossense,2026-12-28
+5102850,Castanheira,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103007,Chapada dos Guimarães,2026,TRUE,Município com oferta turística complementar,Região Turística Circuito das Águas,2026-12-28
+5103056,Cláudia,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103106,Cocalinho,2026,TRUE,Município com oferta turística complementar,Região Turística Roncador Xingu,2026-12-28
+5103205,Colíder,2026,TRUE,Município com oferta turística complementar,Região Turística Portal da Amazônia,2026-12-28
+5103254,Colniza,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103304,Comodoro,2026,TRUE,Município de apoio ao turismo,Região Turística Vale do Guaporé,2026-12-28
+5103353,Confresa,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103361,Conquista D'Oeste,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103379,Cotriguaçu,2026,TRUE,Município de apoio ao turismo,Região Turística Vale do Juruena,2026-12-28
+5103403,Cuiabá,2026,TRUE,Município turístico,Região Turística Metropolitana,2026-12-28
+5103437,Curvelândia,2026,TRUE,Município de apoio ao turismo,Região Turística Vale do Cabaçal,2026-12-28
+5103452,Denise,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103502,Diamantino,2026,TRUE,Município com oferta turística complementar,Região Turística Circuito das Águas,2026-12-28
+5103601,Dom Aquino,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103700,Feliz Natal,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103809,Figueirópolis D'Oeste,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103858,Gaúcha do Norte,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103908,General Carneiro,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5103957,Glória D'Oeste,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5104104,Guarantã do Norte,2026,TRUE,Município com oferta turística complementar,Região Turística Portal da Amazônia,2026-12-28
+5104203,Guiratinga,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5104500,Indiavaí,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5104526,Ipiranga do Norte,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5104542,Itanhangá,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5104559,Itaúba,2026,TRUE,Município com oferta turística complementar,Região Turística Portal da Amazônia,2026-12-28
+5104609,Itiquira,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5104807,Jaciara,2026,TRUE,Município com oferta turística complementar,Região Turística Vale do São Lourenço,2026-12-28
+5104906,Jangada,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5105002,Jauru,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5105101,Juara,2026,TRUE,Município com oferta turística complementar,Região Turística Portal do Agronegócio,2026-12-28
+5105150,Juína,2026,TRUE,Município com oferta turística complementar,Região Turística Vale do Juruena,2026-12-28
+5105176,Juruena,2026,TRUE,Município com oferta turística complementar,Região Turística Vale do Juruena,2026-12-28
+5105200,Juscimeira,2026,TRUE,Município com oferta turística complementar,Região Turística Vale do São Lourenço,2026-12-28
+5105234,Lambari D'Oeste,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5105259,Lucas do Rio Verde,2026,TRUE,Município turístico,Região Turística Portal do Agronegócio,2026-12-28
+5105309,Luciara,2026,TRUE,Município com oferta turística complementar,Região Turística Norte Araguaia,2026-12-28
+5105507,Vila Bela da Santíssima Trindade,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5105580,Marcelândia,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5105606,Matupá,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5105622,Mirassol D'Oeste,2026,TRUE,Município turístico,Região Turística Vale do Cabaçal,2026-12-28
+5105903,Nobres,2026,TRUE,Município turístico,Região Turística Circuito das Águas,2026-12-28
+5106000,Nortelândia,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106109,Nossa Senhora do Livramento,2026,TRUE,Município com oferta turística complementar,Região Turística  Pantanal Mato-Grossense,2026-12-28
+5106158,Nova Bandeirantes,2026,TRUE,Município de apoio ao turismo,Região Turística da Amazônia Mato-grossense,2026-12-28
+5106174,Nova Nazaré,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106182,Nova Lacerda,2026,TRUE,Município de apoio ao turismo,Região Turística Vale do Guaporé,2026-12-28
+5106190,Nova Santa Helena,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106208,Nova Brasilândia,2026,TRUE,Município de apoio ao turismo,Região Turística Circuito das Águas,2026-12-28
+5106216,Nova Canaã do Norte,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106224,Nova Mutum,2026,TRUE,Município turístico,Região Turística Portal do Agronegócio,2026-12-28
+5106232,Nova Olímpia,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106240,Nova Ubiratã,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106257,Nova Xavantina,2026,TRUE,Município com oferta turística complementar,Região Turística Roncador Xingu,2026-12-28
+5106265,Novo Mundo,2026,TRUE,Município de apoio ao turismo,Região Turística Portal da Amazônia,2026-12-28
+5106273,Novo Horizonte do Norte,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106281,Novo São Joaquim,2026,TRUE,Município de apoio ao turismo,Região Turística Roncador Xingu,2026-12-28
+5106299,Paranaíta,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106307,Paranatinga,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106315,Novo Santo Antônio,2026,TRUE,Município de apoio ao turismo,Região Turística Norte Araguaia,2026-12-28
+5106372,Pedra Preta,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106422,Peixoto de Azevedo,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106455,Planalto da Serra,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106505,Poconé,2026,TRUE,Município turístico,Região Turística  Pantanal Mato-Grossense,2026-12-28
+5106653,Pontal do Araguaia,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106703,Ponte Branca,2026,TRUE,Município com oferta turística complementar,Região Turística Domo de Araguainha,2026-12-28
+5106752,Pontes e Lacerda,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5106778,Porto Alegre do Norte,2026,TRUE,Município com oferta turística complementar,Região Turística Norte Araguaia,2026-12-28
+5106802,Porto dos Gaúchos,2026,TRUE,Município com oferta turística complementar,Região Turística Portal do Agronegócio,2026-12-28
+5106828,Porto Esperidião,2026,TRUE,Município com oferta turística complementar,Região Turística  Pantanal Mato-Grossense,2026-12-28
+5106851,Porto Estrela,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107008,Poxoréu,2026,TRUE,Município com oferta turística complementar,Região Turística Rota dos Ipês e das Águas,2026-12-28
+5107040,Primavera do Leste,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107065,Querência,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107107,São José dos Quatro Marcos,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107156,Reserva do Cabaçal,2026,TRUE,Município de apoio ao turismo,Região Turística Vale do Cabaçal,2026-12-28
+5107180,Ribeirão Cascalheira,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107198,Ribeirãozinho,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107206,Rio Branco,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107248,Santa Carmem,2026,TRUE,Município com oferta turística complementar,Região Turística Portal do Agronegócio,2026-12-28
+5107263,Santo Afonso,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107297,São José do Povo,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107305,São José do Rio Claro,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107354,São José do Xingu,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107404,São Pedro da Cipa,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107578,Rondolândia,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107602,Rondonópolis,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107701,Rosário Oeste,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107743,Santa Cruz do Xingu,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107750,Salto do Céu,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107768,Santa Rita do Trivelato,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107776,Santa Terezinha,2026,TRUE,Município de apoio ao turismo,Região Turística Norte Araguaia,2026-12-28
+5107792,Santo Antônio do Leste,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107800,Santo Antônio do Leverger,2026,TRUE,Município de apoio ao turismo,Região Turística  Pantanal Mato-Grossense,2026-12-28
+5107859,São Félix do Araguaia,2026,TRUE,Município de apoio ao turismo,Região Turística Norte Araguaia,2026-12-28
+5107875,Sapezal,2026,TRUE,Município turístico,Região Turística das Nascentes,2026-12-28
+5107883,Serra Nova Dourada,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5107909,Sinop,2026,TRUE,Município turístico,Região Turística Portal do Agronegócio,2026-12-28
+5107925,Sorriso,2026,TRUE,Município turístico,Região Turística Portal do Agronegócio,2026-12-28
+5107941,Tabaporã,2026,TRUE,Município de apoio ao turismo,Região Turística Portal do Agronegócio,2026-12-28
+5107958,Tangará da Serra,2026,TRUE,Município turístico,Região Turística das Nascentes,2026-12-28
+5108006,Tapurah,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5108055,Terra Nova do Norte,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5108105,Tesouro,2026,TRUE,Município com oferta turística complementar,Região Turística Domo de Araguainha,2026-12-28
+5108204,Torixoréu,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5108303,União do Sul,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5108352,Vale de São Domingos,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5108402,Várzea Grande,2026,TRUE,Município turístico,Região Turística Metropolitana,2026-12-28
+5108501,Vera,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5108600,Vila Rica,2026,TRUE,Município de apoio ao turismo,Região Turística Norte Araguaia,2026-12-28
+5108808,Nova Guarita,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5108857,Nova Marilândia,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5108907,Nova Maringá,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28
+5108956,Nova Monte Verde,2026,FALSE,Fora do Mapa do Turismo,"",2026-12-28

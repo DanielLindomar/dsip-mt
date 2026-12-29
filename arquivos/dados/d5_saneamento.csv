@@ -50,8 +50,8 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,idx_atend_agua_total,id
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2001,79.6,100,,,,37,,9072,
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2002,78,98.2,,,24.3,38,,9009,
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2003,84.4,100,,,0,38.2,,9800,
-5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2004,92,100,,,0,43.7,,10800,
-5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2005,100,100,,,0,45.6,,12000,
+5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2004,92,100,,,,43.7,,10800,
+5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2005,100,100,,,,45.6,,12000,
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2006,100,100,,,8.4,48.1,,12100,
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2007,100,100,,,2,53.5,,13790,
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2008,96.3,100,2.5,0,7,59.4,4,13790,720
@@ -59,7 +59,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,idx_atend_agua_total,id
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2010,100,100,2.2,0,5.9,64.4,4,15644,734
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2011,98,98,2.4,0,0,73.9,4,15644,926
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2012,100,98.5,2.4,0,0.1,80.1,4,16284,926
-5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2013,96.8,95.4,1.9,0,0,80.1,4,16284,926
+5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2013,96.8,95.4,1.9,0,,80.1,4,16284,926
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2014,99.7,95.5,1.9,0,0.2,80.1,4,17116,926
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2015,97.8,93.7,2.4,0,0,80.5,4,17116,926
 5100300,Alto Araguaia,resto_mt,Demais MT,FALSE,2016,100,94.7,2.4,0,0.8,99.8,4,17841,926
@@ -734,7 +734,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,idx_atend_agua_total,id
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2016,100,100,,,0,13,,3492,
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2017,100,100,,,0.7,13,,3444,
 5103809,Figueirópolis D'Oeste,resto_mt,Demais MT,FALSE,2018,97.4,97.4,,,0.7,13.5,,3444,
-5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2006,75.5,100,,,0,13.6,,4240,
+5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2006,75.5,100,,,,13.6,,4240,
 5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2007,74.4,100,,,0,13.8,,4326,
 5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2009,59.7,100,,,0,10,,3700,
 5103858,Gaúcha do Norte,resto_mt,Demais MT,FALSE,2011,34.9,100,,,0,20.4,,2241,
@@ -817,7 +817,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,idx_atend_agua_total,id
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,1997,,100,,,,8.3,,1374,
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,1998,,100,,,,,,1422,
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,1999,,80.5,,,,,,914,
-5104500,Indiavaí,resto_mt,Demais MT,FALSE,2002,,,,,0,10.4,,,
+5104500,Indiavaí,resto_mt,Demais MT,FALSE,2002,,,,,,10.4,,,
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2009,73,100,,,,,,1955,
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2013,97.3,100,,,21.9,13,,2425,
 5104500,Indiavaí,resto_mt,Demais MT,FALSE,2014,96.5,99.2,,,22.1,13,,2430,
@@ -1444,9 +1444,9 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,idx_atend_agua_total,id
 5106299,Paranaíta,resto_mt,Demais MT,FALSE,1997,,78.9,,,,17.6,,3943,
 5106299,Paranaíta,resto_mt,Demais MT,FALSE,1998,,77.2,,,,,,3703,
 5106299,Paranaíta,resto_mt,Demais MT,FALSE,1999,,67.1,,,,,,3083,
-5106299,Paranaíta,resto_mt,Demais MT,FALSE,2001,42.9,79.8,,,0,26,,4285,
-5106299,Paranaíta,resto_mt,Demais MT,FALSE,2002,49.5,92.3,,,0,26,,4875,
-5106299,Paranaíta,resto_mt,Demais MT,FALSE,2003,71,100,,,0,26,,6852,
+5106299,Paranaíta,resto_mt,Demais MT,FALSE,2001,42.9,79.8,,,,26,,4285,
+5106299,Paranaíta,resto_mt,Demais MT,FALSE,2002,49.5,92.3,,,,26,,4875,
+5106299,Paranaíta,resto_mt,Demais MT,FALSE,2003,71,100,,,,26,,6852,
 5106299,Paranaíta,resto_mt,Demais MT,FALSE,2004,76.6,100,,,7.1,26,,7089,
 5106299,Paranaíta,resto_mt,Demais MT,FALSE,2005,81.4,100,,,6.6,26,,7350,
 5106299,Paranaíta,resto_mt,Demais MT,FALSE,2006,86.8,100,,,10.9,27,,7650,
@@ -1619,7 +1619,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,idx_atend_agua_total,id
 5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,1998,,81.9,,,,,,4914,
 5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,1999,,46.2,,,,,,2940,
 5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2006,63.4,100,,,1.2,30,,6000,
-5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2007,62.2,100,,,0,31.5,,6000,
+5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2007,62.2,100,,,,31.5,,6000,
 5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2008,50.1,96.2,,,0.6,31.5,,5000,
 5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2009,49.5,95,,,2.6,32,,5000,
 5106778,Porto Alegre do Norte,resto_mt,Demais MT,FALSE,2010,46.5,96.5,,,2.1,32,,5000,
@@ -1963,7 +1963,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,idx_atend_agua_total,id
 5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2018,70.2,98.1,,,8,55,,12099,
 5107701,Rosário Oeste,resto_mt,Demais MT,FALSE,2020,100,100,,,45,35,,17054,
 5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2004,100,100,,,0,10,,4716,
-5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2009,66.5,100,,,0,20,,1567,
+5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2009,66.5,100,,,,20,,1567,
 5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2010,82.5,100,,,16.7,20,1.2,1567,200
 5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2011,79.7,96.6,8,0,16.7,20,1.2,1567,126
 5107743,Santa Cruz do Xingu,resto_mt,Demais MT,FALSE,2012,77.2,93.6,,,15,24,,1567,
@@ -2137,7 +2137,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,idx_atend_agua_total,id
 5107925,Sorriso,resto_mt,Demais MT,FALSE,2021,100,100,44.4,100,14.9,477.7,344,94941,66620
 5107925,Sorriso,resto_mt,Demais MT,FALSE,2022,87.7,,44.1,100,24.8,584.9,365.2,97069,60710
 5107941,Tabaporã,resto_mt,Demais MT,FALSE,2001,11.6,20.3,,,0,8.8,,1380,
-5107941,Tabaporã,resto_mt,Demais MT,FALSE,2002,16.2,28.3,,,0,15.8,,2040,
+5107941,Tabaporã,resto_mt,Demais MT,FALSE,2002,16.2,28.3,,,,15.8,,2040,
 5107941,Tabaporã,resto_mt,Demais MT,FALSE,2009,46.5,95.8,,,,32,,5000,
 5107941,Tabaporã,resto_mt,Demais MT,FALSE,2010,50.3,95.4,,,1.2,32,,5000,
 5107941,Tabaporã,resto_mt,Demais MT,FALSE,2011,52.8,100,,,22.7,32,,5207,
@@ -2196,7 +2196,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,idx_atend_agua_total,id
 5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,1998,,67.7,,,,,,4112,
 5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,1999,,15.7,,,,,,944,
 5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2001,7.5,16.7,,,,32,,995,
-5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2002,25.3,59.6,,,0,37,,3312,
+5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2002,25.3,59.6,,,,37,,3312,
 5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2003,25.9,60.8,,,0,32,,3305,
 5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2004,29.7,69.9,,,0,33.5,,3620,
 5108055,Terra Nova do Norte,resto_mt,Demais MT,FALSE,2005,30.7,72.3,,,0,34,,3642,
@@ -2368,7 +2368,7 @@ id_municipio,municipio,grupo,subgrupo,pantanal_norte,ano,idx_atend_agua_total,id
 5108857,Nova Marilândia,resto_mt,Demais MT,FALSE,2021,67.4,100,,,5.7,19.8,,2245,
 5108857,Nova Marilândia,resto_mt,Demais MT,FALSE,2022,68.1,,,,3,19.8,,2403,
 5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2001,84.1,94,,,,13,,3357,
-5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2002,89.5,96.3,,,0,16,,3595,
+5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2002,89.5,96.3,,,,16,,3595,
 5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2007,95.8,100,,,,29,,5320,
 5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2010,51.9,100,,,1.5,30,,3421,
 5108907,Nova Maringá,resto_mt,Demais MT,FALSE,2011,50.4,97,,,1.5,30,,3421,
