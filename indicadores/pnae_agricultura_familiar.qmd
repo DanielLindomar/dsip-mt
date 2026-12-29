@@ -1,0 +1,14 @@
+---
+title: "Compras da agricultura familiar na alimentação escolar"
+description: "D1 — % do repasse federal. Mapa dos 141 municípios de Mato Grosso e ranking do Pantanal Norte."
+toc: false
+page-layout: full
+---
+
+```{r}
+#| include: false
+IND_ID <- "pnae_agricultura_familiar"
+```
+
+{{< include _indicador.qmd >}}
+

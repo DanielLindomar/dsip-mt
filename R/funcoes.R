@@ -332,6 +332,7 @@ mapa_municipio <- function(mun_id = NULL, altura = 360, prefixo = "") {
 
 # As classes de cor usam só os valores do ano de referência; o valor de ano anterior aparece em cinza, com o ano na legenda flutuante.
 COR_ANTES <- "#A3A9B5"
+COR_SEM_DADO <- "#D9D6CD"   # distinto da classe mais clara das escalas, que pode ser zero
 antes_ref <- function(id) { u <- ULT$ultimos[ULT$ultimos$indicador == id, ]; ar <- ano_ref(id); if (is.na(ar)) 0L else sum(!u$ano %in% ar) }
 nota_mapa <- function(id) {
   n <- antes_ref(id); if (n == 0) return("")
@@ -345,8 +346,8 @@ mapa_indicador <- function(id, altura = 460, prefixo = "../municipios/") {
   v <- ifelse(antes, NA, g$valor)
   br <- unique(quantile(v, probs = seq(0, 1, 0.2), na.rm = TRUE))
   pal_nome <- if (isTRUE(r$sentido < 0)) "Reds" else "Blues"
-  pal <- if (length(br) >= 4) colorBin(pal_nome, domain = v, bins = br, na.color = "#f3f4f6")
-         else colorNumeric(pal_nome, domain = v, na.color = "#f3f4f6")
+  pal <- if (length(br) >= 4) colorBin(pal_nome, domain = v, bins = br, na.color = COR_SEM_DADO)
+         else colorNumeric(pal_nome, domain = v, na.color = COR_SEM_DADO)
   rot <- sprintf("<b>%s</b><br>%s%s", esc(g$municipio), fmt_valor(g$valor, r$fmt),
                  ifelse(is.na(g$ano), "", paste0(" (", g$ano, ")")))
   pn <- g$grupo == "pantanal_norte"
