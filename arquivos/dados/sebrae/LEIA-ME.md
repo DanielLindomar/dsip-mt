@@ -28,7 +28,7 @@ Bases no formato id_municipio × ano.
 | sebrae_empresas_ativas.csv | Receita Federal — CNPJ (situação "Ativa") | retrato em 30/09/2026 | 141 / 13 | Por porte (MEI, ME, EPP, demais) e grande setor |
 | sebrae_aberturas_empresas.csv | Receita Federal — CNPJ (data de início de atividade) | 2000–2026 | 141 / 13 | Todas as situações cadastrais atuais; 2026 parcial (até set.) |
 | sebrae_compras_publicas.csv | PNCP — compras públicas homologadas (comprador no município) | 2023–2026 | 27 / 2 | Cobertura de poucos municípios; não serve à comparação |
-| sebrae_homicidios.csv | MJSP — Sinesp (homicídios) | 2018–2022 | 141 / 13 | Taxa por 100 mil hab. calculada com a população do IBGE |
+| sebrae_homicidios.csv | MJSP — Sinesp (homicídios) | 2018–2022 | 141 / 13 | Taxa por 100 mil hab. calculada com a população do IBGE. Traz todas as contagens, inclusive as de um a quatro casos, por se tratar de estatística policial já pública |
 | sebrae_censo_ocupacao.csv | IBGE — Censo 2022 (condição de ocupação) | 2022 | 141 / 13 | Taxas de desocupação e de participação |
 
 **CadasTur.** O número de trimestres informados na fonte varia de um a quatro por ano, e o ano com mais trimestres pode reunir mais prestadores. O total anual de leitos e de unidades habitacionais é, na fonte, a soma das posições trimestrais; como não equivale à capacidade de hospedagem, essas variáveis não constam da base.

@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-52f7903614f2587269b5f8d073ab30e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-00337f5e803ac2bf0c3c74577ca7a42e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -231,7 +231,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Cada indicador dispõe de uma página própria, que apresenta o <strong>mapa dos 141 municípios de Mato Grosso</strong>, o <strong><em>ranking</em> dos 13 municípios do Pantanal Norte</strong>, a evolução temporal e a tabela completa de valores. Os 156 indicadores encontram-se listados a seguir, agrupados por dimensão e por tema, com a unidade e o ano de referência. Os selos <span class="selo-ost">OST</span>, <span class="selo-gee">GEE</span> e <span class="selo-compl">COMPL</span> identificam os dados complementares, que não integram os Relatórios Parciais I.</p>
+<p>Cada indicador dispõe de uma página própria, que apresenta o <strong>mapa dos 141 municípios de Mato Grosso</strong>, o <strong><em>ranking</em> dos 13 municípios do Pantanal Norte</strong>, a evolução temporal, quando há mais de um ano comparável, e a tabela completa de valores. Os 156 indicadores encontram-se listados a seguir, agrupados por dimensão e por tema, com a unidade e o ano de referência. Os selos <span class="selo-ost">OST</span>, <span class="selo-gee">GEE</span> e <span class="selo-compl">COMPL</span> identificam os dados complementares, que não integram os Relatórios Parciais I.</p>
 <div class="cell">
 <div class="cell-output-display">
 <h3 class="anchored">D1 · Perfil econômico-produtivo</h3>
@@ -816,7 +816,7 @@ Homicídios por 100 mil habitantes
 <div class="lista-ind">
 <a class="cartao cartao-ind" href="moradias_mcmv.html">
 <h4 class="anchored">
-Moradias subsidiadas do Minha Casa, Minha Vida
+Moradias subsidiadas entregues pelo Minha Casa, Minha Vida
 <span class="selo-compl">COMPL</span>
 </h4>
 <p>por 1.000 domicílios · 2026</p>
@@ -1051,7 +1051,7 @@ Extensão das rodovias estaduais e federais
 </a>
 <a class="cartao cartao-ind" href="perc_pavimentado.html">
 <h4 class="anchored">Malha principal mapeada: trecho pavimentado</h4>
-<p>% · retrato único</p>
+<p>% · 2026</p>
 </a>
 <a class="cartao cartao-ind" href="via_pavimentada.html">
 <h4 class="anchored">
@@ -1326,6 +1326,9 @@ Serviços oferecidos na página da prefeitura
 </script>
 <div id="dica-grafico" role="tooltip" aria-hidden="true"></div>
 <script>
+// O quarto-nav.js trata o href de todo link como texto; nos links dentro de SVG ele é um objeto, e o script parava com erro.
+if (window.SVGAnimatedString && !SVGAnimatedString.prototype.replace)
+  SVGAnimatedString.prototype.replace = function (a, b) { return this.baseVal.replace(a, b); };
 // Dica imediata para elementos com data-tip (pontos, barras e linhas dos gráficos SVG; selos).
 (function () {
   var dica = document.getElementById("dica-grafico");

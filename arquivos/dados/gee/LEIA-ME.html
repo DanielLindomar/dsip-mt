@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-52f7903614f2587269b5f8d073ab30e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-00337f5e803ac2bf0c3c74577ca7a42e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -575,6 +575,9 @@ ul.task-list li input[type="checkbox"] {
 </script>
 <div id="dica-grafico" role="tooltip" aria-hidden="true"></div>
 <script>
+// O quarto-nav.js trata o href de todo link como texto; nos links dentro de SVG ele é um objeto, e o script parava com erro.
+if (window.SVGAnimatedString && !SVGAnimatedString.prototype.replace)
+  SVGAnimatedString.prototype.replace = function (a, b) { return this.baseVal.replace(a, b); };
 // Dica imediata para elementos com data-tip (pontos, barras e linhas dos gráficos SVG; selos).
 (function () {
   var dica = document.getElementById("dica-grafico");

@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-52f7903614f2587269b5f8d073ab30e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-00337f5e803ac2bf0c3c74577ca7a42e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -278,7 +278,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="kpi"><div class="kpi-rotulo">Arestas de citação</div><div class="kpi-valor">135.404</div><div class="kpi-meta">3.984 trabalhos com referências indexadas</div></div>
 </div>
 <p>A coleta teve origem na verificação da estratégia de busca prevista no Protocolo 1. Constatou-se, em teste realizado no Portal de Periódicos da CAPES em 17/08/2026, que a forma de escrita da expressão alterava o resultado em mais de uma ordem de grandeza: a expressão digitada sem agrupamento dos termos alternativos recuperou 20.056 registros, volume superior ao universo de 3.793 trabalhos que mencionam o Pantanal na base, ao passo que a forma com parênteses recuperou 529. Verificou-se, ainda, que o índice de busca por assunto do Portal opera sobre dados do OpenAlex, razão pela qual a extração passou a ser realizada diretamente nessa base, que oferece as referências citadas, as afiliações institucionais e as contagens de citação.</p>
-<p>Foram recuperados 10.449 registros cujo título ou resumo contém o termo Pantanal. As trinta expressões do protocolo foram, então, aplicadas localmente a esse universo, o que tornou a lógica booleana controlada e cada correspondência auditável. Com os descritores em português, obtiveram-se 4.648 trabalhos; com a reaplicação das expressões em inglês, o corpus alcançou 8.690 trabalhos, sem perda de nenhum registro da versão anterior. Do total, 4.122 trabalhos estão publicados em português, 3.599 em inglês, 227 em espanhol e 62 em outros idiomas, com predomínio de artigos de periódico (6.163), seguidos de dissertações e teses (1.074).</p>
+<p>Foram recuperados 10.449 registros cujo título ou resumo contém o termo Pantanal. As trinta expressões do protocolo foram, então, aplicadas localmente a esse universo, o que tornou a lógica booleana controlada e cada correspondência auditável. Com os descritores em português, obtiveram-se 4.648 trabalhos; com a reaplicação das expressões em inglês, o corpus alcançou 8.690 trabalhos, sem perda de nenhum dos registros obtidos com os descritores em português. Do total, 4.122 trabalhos estão publicados em português, 3.599 em inglês, 227 em espanhol e 82 em outros idiomas; 660 não têm idioma informado. Predominam os artigos de periódico (6.163), seguidos de dissertações e teses (1.074).</p>
 </section>
 <section id="auditoria-da-correspondência" class="level2">
 <h2 class="anchored" data-anchor-id="auditoria-da-correspondência">Auditoria da correspondência</h2>
@@ -768,6 +768,9 @@ ul.task-list li input[type="checkbox"] {
 </script>
 <div id="dica-grafico" role="tooltip" aria-hidden="true"></div>
 <script>
+// O quarto-nav.js trata o href de todo link como texto; nos links dentro de SVG ele é um objeto, e o script parava com erro.
+if (window.SVGAnimatedString && !SVGAnimatedString.prototype.replace)
+  SVGAnimatedString.prototype.replace = function (a, b) { return this.baseVal.replace(a, b); };
 // Dica imediata para elementos com data-tip (pontos, barras e linhas dos gráficos SVG; selos).
 (function () {
   var dica = document.getElementById("dica-grafico");

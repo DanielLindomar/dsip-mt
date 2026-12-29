@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-52f7903614f2587269b5f8d073ab30e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-00337f5e803ac2bf0c3c74577ca7a42e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -209,7 +209,7 @@ ul.task-list li input[type="checkbox"] {
    
   <ul class="collapse">
   <li><a href="#síntese" id="toc-síntese" class="nav-link active" data-scroll-target="#síntese">Síntese</a></li>
-  <li><a href="#relatórios-parciais-i-fase-i-julho-de-2026" id="toc-relatórios-parciais-i-fase-i-julho-de-2026" class="nav-link" data-scroll-target="#relatórios-parciais-i-fase-i-julho-de-2026">Relatórios Parciais I (Fase I, julho de 2026)</a></li>
+  <li><a href="#relatórios-parciais-i-fase-i-junho-de-2026-revisados-em-dezembro-de-2026" id="toc-relatórios-parciais-i-fase-i-junho-de-2026-revisados-em-dezembro-de-2026" class="nav-link" data-scroll-target="#relatórios-parciais-i-fase-i-junho-de-2026-revisados-em-dezembro-de-2026">Relatórios Parciais I (Fase I, junho de 2026, revisados em dezembro de 2026)</a></li>
   <li><a href="#notas-metodológicas" id="toc-notas-metodológicas" class="nav-link" data-scroll-target="#notas-metodológicas">Notas metodológicas</a></li>
   <li><a href="#revisão-de-literatura" id="toc-revisão-de-literatura" class="nav-link" data-scroll-target="#revisão-de-literatura">Revisão de literatura</a></li>
   <li><a href="#análise-bibliométrica-protocolo-1" id="toc-análise-bibliométrica-protocolo-1" class="nav-link" data-scroll-target="#análise-bibliométrica-protocolo-1">Análise bibliométrica (Protocolo 1)</a></li>
@@ -259,8 +259,8 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </section>
-<section id="relatórios-parciais-i-fase-i-julho-de-2026" class="level2">
-<h2 class="anchored" data-anchor-id="relatórios-parciais-i-fase-i-julho-de-2026">Relatórios Parciais I (Fase I, julho de 2026)</h2>
+<section id="relatórios-parciais-i-fase-i-junho-de-2026-revisados-em-dezembro-de-2026" class="level2">
+<h2 class="anchored" data-anchor-id="relatórios-parciais-i-fase-i-junho-de-2026-revisados-em-dezembro-de-2026">Relatórios Parciais I (Fase I, junho de 2026, revisados em dezembro de 2026)</h2>
 <div class="cell">
 <div class="cell-output-display">
 <div class="cartoes">
@@ -372,7 +372,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<p>Os pacotes completos de cada área, que incluem os relatórios em Word, as matrizes, os instrumentos de campo, os anexos e os <em>scripts</em>, encontram-se no repositório do projeto, e a situação de cada área é apresentada em <a href="../revisao/index.html">Revisão de literatura</a>.</p>
+<p>Os pacotes completos de cada área, que incluem os relatórios em Word, as matrizes, os instrumentos de campo, os anexos e os <em>scripts</em>, encontram-se na pasta do projeto no Drive da coordenação, de acesso restrito à equipe, e a situação de cada área é apresentada em <a href="../revisao/index.html">Revisão de literatura</a>.</p>
 </section>
 <section id="análise-bibliométrica-protocolo-1" class="level2">
 <h2 class="anchored" data-anchor-id="análise-bibliométrica-protocolo-1">Análise bibliométrica (Protocolo 1)</h2>
@@ -397,7 +397,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="como-citar" class="level2">
 <h2 class="anchored" data-anchor-id="como-citar">Como citar</h2>
 <blockquote class="blockquote">
-<p>UNIVERSIDADE DO ESTADO DE MATO GROSSO. Projeto Desenvolvimento Sustentável e Inclusivo do Pantanal Norte Mato-grossense (DSIP-MT). <em>Título do relatório</em>. Convênio 984799/2025 SUDECO–UNEMAT. Versão com a <em>data indicada na capa</em>. Disponível em: https://daniellindomar.github.io/dsip-mt/. Acesso em: dia mês ano.</p>
+<p>UNIVERSIDADE DO ESTADO DE MATO GROSSO. Projeto Diretrizes para o Desenvolvimento Sustentável e Inclusivo do Pantanal Matogrossense (DSIP-MT). <em>Título do relatório</em>. Convênio 984799/2025 SUDECO–UNEMAT. Versão com a <em>data indicada na capa</em>. Disponível em: https://daniellindomar.github.io/dsip-mt/. Acesso em: dia mês ano.</p>
 </blockquote>
 
 
@@ -458,6 +458,9 @@ ul.task-list li input[type="checkbox"] {
 </script>
 <div id="dica-grafico" role="tooltip" aria-hidden="true"></div>
 <script>
+// O quarto-nav.js trata o href de todo link como texto; nos links dentro de SVG ele é um objeto, e o script parava com erro.
+if (window.SVGAnimatedString && !SVGAnimatedString.prototype.replace)
+  SVGAnimatedString.prototype.replace = function (a, b) { return this.baseVal.replace(a, b); };
 // Dica imediata para elementos com data-tip (pontos, barras e linhas dos gráficos SVG; selos).
 (function () {
   var dica = document.getElementById("dica-grafico");
